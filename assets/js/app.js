@@ -1144,15 +1144,6 @@ const PH = (() => {
     await loadExams();
     const s = lib.stats;
 
-    const statWrap = $('[data-stats]');
-    if (statWrap) {
-      statWrap.innerHTML = `
-        <div class="stat"><b>${fmtNum(s.subjects)}</b><span>${t('stats.subjects')}</span><small>${t('stats.subjectsNote')}</small></div>
-        <div class="stat"><b>${fmtNum(s.files)}</b><span>${t('stats.files')}</span><small>${t('stats.filesNote')}</small></div>
-        <div class="stat"><b>${fmtNum(s.pages)}</b><span>${t('stats.pages')}</span><small>${t('stats.pagesNote')}</small></div>
-        <div class="stat"><b>${fmtSize(s.size)}</b><span>${t('stats.size')}</span><small>${s.pdf} PDF · ${s.pptx} PPTX</small></div>`;
-    }
-
     const subjWrap = $('[data-subjects-preview]');
     if (subjWrap) subjWrap.innerHTML = lib.subjects.map(subjectCard).join('');
 
