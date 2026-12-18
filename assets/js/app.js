@@ -1134,7 +1134,6 @@ const PH = (() => {
     renderRecent();
     document.addEventListener('ph:recent', renderRecent);
     renderExamHero();
-    renderTodayCard();
     startExamChips();
   }
 
@@ -2263,113 +2262,6 @@ const PH = (() => {
     return `<a class="${cls}" href="${href}" target="_blank" rel="noopener">${icon('share')}${esc(t('share.wa'))}</a>`;
   }
 
-  /* ------------------------- today's plan ------------------------- */
-  function cairoDateStr() {
-    return new Intl.DateTimeFormat('en-CA', { timeZone: 'Africa/Cairo', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date());
-  }
-  function cairoLongDate() {
-    return new Intl.DateTimeFormat(state.lang === 'ar' ? 'ar-EG-u-nu-latn' : 'en-GB',
-      { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'Africa/Cairo' }).format(new Date());
-  }
-  function dayGap(fromStr, toStr) {
-    const a = Date.parse(fromStr + 'T00:00:00+02:00');
-    const b = Date.parse(toStr + 'T00:00:00+02:00');
-    if (isNaN(a) || isNaN(b)) return null;
-    return Math.round((b - a) / 86400000);
-  }
-
-  /* What is left in one subject, split over the days before its own exam in the
-     faculty schedule. Nothing is invented: a subject with no exam in the
-     schedule, or whose exam has passed, gets no plan and says so. */
-  function subjectPlan(slug) {
-    const S = store();
-    const files = filesOf(slug);
-    const left = files.filter((f) => !(S && S.isDone(fileKey(f))));
-    const e = examFor(slug);
-    if (!e) return { slug, files, left, exam: null, days: null, perDay: 0, todayFiles: [], state: 'noexam' };
-    const days = dayGap(cairoDateStr(), e.date);
-    let perDay = 0;
-    let todayFiles = [];
-    let st = 'upcoming';
-    if (days === null) st = 'noexam';
-    else if (days < 0) st = 'passed';
-    else if (days === 0) { st = 'today'; perDay = left.length; todayFiles = left.slice(); }
-    else { perDay = Math.max(1, Math.ceil(left.length / days)); todayFiles = left.slice(0, perDay); }
-    return { slug, files, left, exam: e, days, perDay, todayFiles, state: st };
-  }
-  function planSubjects() {
-    return examList()
-      .map((e) => subjectPlan(e.subject))
-      .sort((a, b) => String(a.exam.date).localeCompare(String(b.exam.date)));
-  }
-
-  function todayCardHtml(p, compact) {
-    const s = subjectBySlug(p.slug) || { name: p.exam.name, nameAr: p.exam.name, color: '#38E8FF' };
-    const doneCount = p.files.length - p.left.length;
-    const head = `<div class="today-card-head">
-        <div>
-          <h2>${esc(compact ? t('today.title') : s.name)}${!compact && s.nameAr ? ` <span class="today-ar" lang="ar" dir="auto">${esc(s.nameAr)}</span>` : ''}</h2>
-          <p class="today-exam">${esc(fmtExamWhen(p.exam, state.lang))}</p>
-        </div>
-        <span class="pill ${p.state === 'passed' ? 'planned' : 'live'}">${esc(examChipText(p.exam))}</span>
-      </div>`;
-    let body = '';
-    if (p.state === 'passed') {
-      body = `<p class="note-line">${t('today.passed')}</p>`;
-    } else if (!p.files.length) {
-      body = `<p class="note-line">${t('today.noFiles')}</p>${waButtonHtml('btn btn-sm btn-ghost', s.name)}`;
-    } else if (!p.left.length) {
-      body = `<p class="note-line">${t('plan.none')}</p>`;
-    } else {
-      const rows = compact ? p.todayFiles.slice(0, 3) : p.todayFiles;
-      body = `<p class="today-line">${compact ? esc(s.name) + ' · ' : ''}${tv('today.perDay', { n: p.todayFiles.length })} · ${tv('subj.progress', { a: doneCount, b: p.files.length })}</p>
-        <div class="today-list">${rows.map((f) => fileRow(f, {})).join('')}</div>
-        ${compact ? `<a class="btn btn-sm btn-primary" href="/plan">${t('today.open')} ${icon('arrow')}</a>` : ''}`;
-    }
-    return `<div class="today-card${compact ? ' home-today' : ''}" style="--accent:${s.color}">${head}${body}</div>`;
-  }
-
-  async function renderTodayPlan() {
-    const wrap = $('[data-today]');
-    if (!wrap) return;
-    await loadLib();
-    await loadExams();
-    const draw = () => {
-      const rows = planSubjects();
-      const head = `<div class="today-head">
-          <p class="eyebrow">${t('today.eyebrow')}</p>
-          <h1 class="today-h1">${t('today.title')}</h1>
-          <p class="today-date">${esc(cairoLongDate())}</p>
-          <p class="lead">${t('today.lead')}</p>
-        </div>`;
-      wrap.innerHTML = head + rows.map((p) => todayCardHtml(p, false)).join('');
-    };
-    draw();
-    if (!renderTodayPlan._wired) {
-      renderTodayPlan._wired = true;
-      document.addEventListener('ph:lang', draw);
-      document.addEventListener('ph:data', draw);
-    }
-  }
-
-  async function renderTodayCard() {
-    const wrap = $('[data-today-plan]');
-    if (!wrap) return;
-    await loadLib();
-    await loadExams();
-    const draw = () => {
-      const next = planSubjects().filter((p) => p.state === 'today' || p.state === 'upcoming').filter((p) => p.todayFiles.length)[0];
-      if (!next) { wrap.innerHTML = ''; return; }
-      wrap.innerHTML = todayCardHtml(next, true);
-    };
-    draw();
-    if (!renderTodayCard._wired) {
-      renderTodayCard._wired = true;
-      document.addEventListener('ph:lang', draw);
-      document.addEventListener('ph:data', draw);
-    }
-  }
-
   /* ------------------------- share the site ------------------------- */
   const SITE_URL = 'https://pharma-hub.pages.dev';
   function shareMessage() {
@@ -2496,7 +2388,6 @@ const PH = (() => {
       else if (page === 'deck') await renderDeck();
       else if (page === 'about') await loadLib();
       else if (page === 'progress') await renderPlanPage();
-      else if (page === 'plan') await renderTodayPlan();
     } catch (err) {
       const main = $('main');
       if (main) {

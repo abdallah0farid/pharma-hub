@@ -401,7 +401,6 @@ const STUDY = (() => {
       { href: '/quiz', ic: ICON.quiz, title: t('tool.quiz'), text: noSets ? t('tool.awaiting') : t('tool.quizText'), meta: idx.totals.questions + '' },
       { href: '/cards', ic: ICON.cards, title: t('tool.cards'), text: t('tool.cardsText'), meta: idx.totals.cards + '' },
       { href: '/progress', ic: ICON.chart, title: t('tool.progress'), text: t('tool.progressText'), meta: nMis ? String(nMis) : '' },
-      { href: '/plan', ic: ICON.sun, title: t('tool.plan'), text: t('tool.planText'), meta: '' },
       { href: '/tools', ic: ICON.tools, title: t('tool.tools'), text: t('tool.toolsText'), meta: '' },
     ];
     $('[data-study-tools]').innerHTML = tools.map((x) => `
