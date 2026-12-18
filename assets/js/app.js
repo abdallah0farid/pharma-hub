@@ -84,6 +84,21 @@ const PH = (() => {
       'install.iosSteps': 'On iPhone: open this page in Safari, tap Share, then “Add to Home Screen”.',
       'deck.trackOriginal': 'Original audio',
       'deck.trackNarration': 'AI explanation',
+      'deck.prev': 'Prev',
+      'deck.next': 'Next',
+      'deck.play': 'Play',
+      'deck.pause': 'Pause',
+      'deck.playOriginal': 'Play original',
+      'deck.playNarration': 'Play narration',
+      'deck.tapPlay': 'Tap play',
+      'deck.pending': 'Narration pending',
+      'deck.notGenerated': 'Narration not generated yet',
+      'deck.auto': 'Auto-play the next slide',
+      'deck.slideText': 'Slide text',
+      'deck.mindmap': 'Mind map',
+      'deck.originalFile': 'Original',
+      'deck.noOriginalAudio': 'This slide has no original audio inside the file',
+      'deck.title': 'Narrated deck',
       'file.download': 'Download',
       'file.originalOne': 'Original',
       'file.pages': 'pages',
@@ -282,6 +297,21 @@ const PH = (() => {
       'install.iosSteps': 'على الآيفون: افتح الصفحة دي في سفاري، دوس زر المشاركة، وبعدين «إضافة إلى الشاشة الرئيسية».',
       'deck.trackOriginal': 'الصوت الأصلي',
       'deck.trackNarration': 'شرح AI',
+      'deck.prev': 'السابق',
+      'deck.next': 'التالي',
+      'deck.play': 'شغّل',
+      'deck.pause': 'إيقاف مؤقت',
+      'deck.playOriginal': 'شغّل الصوت الأصلي',
+      'deck.playNarration': 'شغّل شرح AI',
+      'deck.tapPlay': 'دوس شغّل',
+      'deck.pending': 'الشرح لسه ما اتولّدش',
+      'deck.notGenerated': 'الشرح الصوتي للملف ده لسه ما اتولّدش',
+      'deck.auto': 'شغّل السلايد اللي بعدها أوتوماتيك',
+      'deck.slideText': 'نص السلايد',
+      'deck.mindmap': 'خريطة ذهنية',
+      'deck.originalFile': 'الملف الأصلي',
+      'deck.noOriginalAudio': 'السلايد دي مالهاش صوت أصلي جوه الملف',
+      'deck.title': 'شرح مصوّر',
       'file.download': 'تحميل',
       'file.originalOne': 'الأصل',
       'file.pages': 'صفحة',
@@ -1484,7 +1514,7 @@ const PH = (() => {
       });
     }
     drawTrackLabels();
-    document.addEventListener('ph:lang', drawTrackLabels);
+    document.addEventListener('ph:lang', () => { drawTrackLabels(); drawLinks(); setStatus(); const dt = $('[data-deck-title]'); if (dt) dt.textContent = deck.title; });
     function drawTracks() {
       const box = $('[data-deck-tracks]');
       if (!box) return;
@@ -1507,10 +1537,10 @@ const PH = (() => {
     /* The play button names the track it will actually play, so the original
        clip and my narration are never confused with each other. */
     function playLabelText() {
-      if (!audio.paused) return 'Pause';
+      if (!audio.paused) return t('deck.pause');
       const s = deck.slides[idx];
       const playingOriginal = track === 'original' && hasOriginal && s && s.audioOriginal;
-      return playingOriginal ? 'Play original' : 'Play narration';
+      return playingOriginal ? t('deck.playOriginal') : t('deck.playNarration');
     }
 
     $('[data-deck-title]').textContent = deck.title;
@@ -1520,27 +1550,29 @@ const PH = (() => {
         <a href="/subject?s=${deck.subjectSlug}">${esc(deck.subject)}</a><span>/</span>
         <span>${esc(deck.original.name)}</span>`;
     }
-    if (linksEl) {
+    function drawLinks() {
+      if (!linksEl) return;
       linksEl.innerHTML = `
         <a class="btn btn-sm" href="${deck.deckUrl}" download>${icon('download')}PowerPoint</a>
-        ${deck.mindmapUrl ? `<a class="btn btn-sm" href="${deck.mindmapUrl}" target="_blank" rel="noopener">${icon('spark')}Mind map</a>` : ''}
-        <a class="btn btn-sm btn-ghost" href="${deck.original.download}">${icon('download')}Original</a>`;
+        ${deck.mindmapUrl ? `<a class="btn btn-sm" href="${deck.mindmapUrl}" target="_blank" rel="noopener">${icon('spark')}${esc(t('deck.mindmap'))}</a>` : ''}
+        <a class="btn btn-sm btn-ghost" href="${deck.original.download}">${icon('download')}${esc(t('deck.originalFile'))}</a>`;
     }
+    drawLinks();
 
     function setStatus() {
       if (audioOk && track === 'original' && deck.originalAudio && deck.originalAudio.status === 'embedded') {
         const s = deck.slides[idx];
         if (s && !s.audioOriginal) {
-          statusEl.innerHTML = `<span class="pill key">هذه السلايد ليس فيها صوت أصلي في الملف</span>`;
+          statusEl.innerHTML = `<span class="pill key">${esc(t('deck.noOriginalAudio'))}</span>`;
           playBtn.disabled = false;
           playLabel.textContent = playLabelText();
           return;
         }
       }
       if (!audioOk) {
-        statusEl.innerHTML = `<span class="pill key">Narration not generated yet</span>`;
+        statusEl.innerHTML = `<span class="pill key">${esc(t('deck.notGenerated'))}</span>`;
         playBtn.disabled = true;
-        playLabel.textContent = 'Narration pending';
+        playLabel.textContent = t('deck.pending');
       } else {
         statusEl.textContent = '';
         playBtn.disabled = false;
@@ -1619,7 +1651,7 @@ const PH = (() => {
       audio.dataset.track = track;
       if (autoplay && audioOk) {
         if (audio.readyState < 3) statusEl.innerHTML = `<span class="pill key" data-loading>جاري تحميل الصوت…</span>`;
-        audio.play().catch(() => { playLabel.textContent = 'Tap play'; });
+        audio.play().catch(() => { playLabel.textContent = t('deck.tapPlay'); });
       }
       preload(idx + 1);
       preload(idx + 2);
@@ -1649,7 +1681,7 @@ const PH = (() => {
       const pill = $('[data-loading]');
       if (pill) pill.remove();
     });
-    audio.addEventListener('play', () => { playLabel.textContent = 'Pause'; syncBigPlay(); });
+    audio.addEventListener('play', () => { playLabel.textContent = t('deck.pause'); syncBigPlay(); });
     audio.addEventListener('pause', () => { if (audioOk) playLabel.textContent = playLabelText(); syncBigPlay(); });
     let triedAlt = false;
     audio.addEventListener('error', () => {
@@ -1658,7 +1690,7 @@ const PH = (() => {
       if (!triedAlt && current.endsWith('.wav')) {
         triedAlt = true;
         audio.src = current.replace(/\.wav$/, '.mp3');
-        if (playAfterLoad) audio.play().catch(() => { playLabel.textContent = 'Tap play'; });
+        if (playAfterLoad) audio.play().catch(() => { playLabel.textContent = t('deck.tapPlay'); });
         return;
       }
       audioOk = false;
@@ -1681,7 +1713,7 @@ const PH = (() => {
     });
     playBtn.addEventListener('click', () => {
       if (!audioOk) return;
-      if (audio.paused) audio.play().catch(() => { playLabel.textContent = 'Tap play'; });
+      if (audio.paused) audio.play().catch(() => { playLabel.textContent = t('deck.tapPlay'); });
       else audio.pause();
     });
     $$('[data-deck-track]').forEach((b) => b.addEventListener('click', () => {
@@ -1711,8 +1743,8 @@ const PH = (() => {
     function fsSyncPlay() {
       if (fsPlay) {
         fsPlay.textContent = audio.paused ? '▶' : '❚❚';
-        fsPlay.setAttribute('aria-label', audio.paused ? 'Play' : 'Pause');
-        fsPlay.title = audio.paused ? 'Play' : 'Pause';
+        fsPlay.setAttribute('aria-label', audio.paused ? t('deck.play') : t('deck.pause'));
+        fsPlay.title = audio.paused ? t('deck.play') : t('deck.pause');
       }
       if (fsProgress) fsProgress.textContent = progress.textContent || '';
     }
