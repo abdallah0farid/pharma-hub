@@ -19,7 +19,7 @@ const STUDY = (() => {
 
   const STR = {
     en: {
-      'study.eyebrow': 'Study',
+      'study.eyebrow': 'My stats',
       'study.h1': 'Practice it, then keep track of it.',
       'study.lead': 'The questions are Abdallah\'s own question banks, kept exactly as he wrote them: his numbering, his options and his answer key, with his explanation where the bank has one. Your score, your streak and your mistakes stay on this device. No account, nothing paid.',
       'study.tools': 'Study tools',
@@ -114,7 +114,7 @@ const STUDY = (() => {
       'empty.subjects': 'Back to the subjects',
     },
     ar: {
-      'study.eyebrow': 'المذاكرة',
+      'study.eyebrow': 'إحصائياتي',
       'study.h1': 'ذاكر بالأسئلة، وتابع مستواك.',
       'study.lead': 'الأسئلة من بنوك أسئلة عبدالله نفسه، زي ما كتبها بالظبط: ترقيمه واختياراته ومفتاح إجاباته، ومعاها شرحه لو موجود في البنك. درجاتك وسلسلة أيامك وأخطاؤك محفوظة على جهازك. بدون حساب وبدون أي حاجة مدفوعة.',
       'study.tools': 'أدوات المذاكرة',

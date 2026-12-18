@@ -2,7 +2,7 @@
    Network first for everything on this site, cache as the offline fallback, so a
    new deploy is visible on the next load instead of the load after it.
    The lecture files are never cached here: they stream from the site. */
-const CACHE = 'pharma-hub-v61';
+const CACHE = 'pharma-hub-v62';
 const SHELL = [
   '/', '/subjects', '/subject', '/search', '/status', '/about', '/deck', '/404',
   '/study', '/quiz', '/cards', '/progress', '/tools', '/sheet',
