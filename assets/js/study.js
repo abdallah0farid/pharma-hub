@@ -53,6 +53,8 @@ const STUDY = (() => {
       'action.export': 'Download my data',
       'quiz.question': 'Question {a} of {b}',
       'quiz.correct': 'Correct',
+      'quiz.answer': 'The right answer:',
+      'quiz.yours': 'What you picked:',
       'quiz.wrong': 'Not quite',
       'quiz.page': 'page {p}',
       'quiz.source': 'From {f}',
@@ -137,6 +139,8 @@ const STUDY = (() => {
       'action.export': 'نزّل بياناتي',
       'quiz.question': 'سؤال {a} من {b}',
       'quiz.correct': 'صح',
+      'quiz.answer': 'الإجابة الصح:',
+      'quiz.yours': 'اللي اخترته:',
       'quiz.wrong': 'مش للأسف',
       'quiz.page': 'صفحة {p}',
       'quiz.source': 'من {f}',
@@ -569,8 +573,10 @@ const STUDY = (() => {
     const fb = $('[data-fb]');
     fb.hidden = false;
     fb.className = 'q-feedback ' + (ok ? 'ok' : 'bad');
-    fb.innerHTML = `<strong>${esc(ok ? t('quiz.correct') : t('quiz.wrong'))}</strong>
-      ${it.w ? `<p>${esc(it.w)}</p>` : ''}
+    fb.innerHTML = `<p class="fb-verdict"><span class="v-badge ${ok ? 'ok' : 'bad'}">${esc(ok ? t('quiz.correct') : t('quiz.wrong'))}</span></p>
+      <p class="fb-line"><span class="rl-label">${esc(t('quiz.answer'))}</span><span class="rl-text" dir="auto">${esc(it.c[it.a])}</span></p>
+      ${ok ? '' : `<p class="fb-line"><span class="rl-label">${esc(t('quiz.yours'))}</span><span class="rl-text" dir="auto">${esc(it.c[choice])}</span></p>`}
+      ${it.w ? `<p class="fb-why" dir="auto">${esc(it.w)}</p>` : ''}
       <p class="q-src">${esc(t('quiz.source', { f: it.title }))}${it.p ? ' · ' + esc(t('quiz.page', { p: it.p })) : ''}</p>`;
     const next = $('[data-next]');
     next.disabled = false;
@@ -620,10 +626,11 @@ const STUDY = (() => {
       const a = run.answers[i];
       if (!a) return '';
       return `<li class="review-item ${a.ok ? 'ok' : 'bad'}">
-        <p class="review-q">${esc(it.q)}</p>
-        <p class="review-line"><span>${esc(t('quiz.correct'))}:</span> ${esc(it.c[it.a])}</p>
-        ${a.ok ? '' : `<p class="review-line bad"><span>${esc(t('quiz.wrong'))}:</span> ${esc(it.c[a.chosen])}</p>`}
-        ${it.w ? `<p class="review-why">${esc(it.w)}</p>` : ''}
+        <p class="review-q" dir="auto">${esc(it.q)}</p>
+        <p class="fb-verdict"><span class="v-badge ${a.ok ? 'ok' : 'bad'}">${esc(a.ok ? t('quiz.correct') : t('quiz.wrong'))}</span></p>
+        <p class="fb-line"><span class="rl-label">${esc(t('quiz.answer'))}</span><span class="rl-text" dir="auto">${esc(it.c[it.a])}</span></p>
+        ${a.ok ? '' : `<p class="fb-line"><span class="rl-label">${esc(t('quiz.yours'))}</span><span class="rl-text" dir="auto">${esc(it.c[a.chosen])}</span></p>`}
+        ${it.w ? `<p class="fb-why" dir="auto">${esc(it.w)}</p>` : ''}
         <p class="q-src">${esc(it.title)}${it.p ? ' · ' + esc(t('quiz.page', { p: it.p })) : ''}</p>
       </li>`;
     }).join('');

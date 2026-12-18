@@ -569,7 +569,12 @@ window.addEventListener('resize', () => {
   try {
     pdfjsMod = await import('/assets/vendor/pdfjs/pdf.min.mjs');
     pdfjsMod.GlobalWorkerOptions.workerSrc = '/assets/vendor/pdfjs/pdf.worker.min.mjs';
-    pdf = await pdfjsMod.getDocument({ url }).promise;
+    // Draw the glyphs from the font programs inside the PDF itself. Some of his
+    // files embed subset fonts that the browser refuses to install as a web font,
+    // and then pdf.js falls back to a system font whose advances do not match the
+    // PDF, which spaces the words wrongly on screen. Rendering the outlines
+    // directly keeps the page exactly as it looks in any other viewer.
+    pdf = await pdfjsMod.getDocument({ url, disableFontFace: true, useSystemFonts: false }).promise;
     pagesEl.innerHTML = Array.from({ length: pdf.numPages }, (_, i) =>
       `<div class="ex-page" data-page="${i + 1}"><span class="ex-num">${i + 1}</span><canvas></canvas><div class="ex-marks"></div><div class="ex-text"></div></div>`).join('');
     pageEls = Array.from(pagesEl.children);
