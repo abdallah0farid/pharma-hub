@@ -9,7 +9,7 @@ const PH = (() => {
   /* ------------------------------ i18n ------------------------------ */
   const I18N = {
     en: {
-      'brand.sub': 'Created by Abdallah Farid',
+      'brand.sub': 'Abdallah Farid',
       'nav.home': 'Home',
       'nav.subjects': 'Subjects',
       'nav.study': 'My stats',
@@ -210,7 +210,7 @@ const PH = (() => {
       'toast.download': 'Download started',
       'toast.copied': 'Link copied',
 
-      'footer.made': 'Designed & Developed by Abdallah Farid',
+      'footer.made': 'Abdallah Farid',
       'footer.for': 'Made for Pharmacy Students.',
       'footer.source': 'The files are the batch originals, opened and downloaded exactly as they are.',
       'footer.note': 'A static site with no accounts, no cookies and no tracking.',
@@ -226,7 +226,7 @@ const PH = (() => {
       'lang.name': 'English'
     },
     ar: {
-      'brand.sub': 'من تصميم Abdallah Farid',
+      'brand.sub': 'Abdallah Farid',
       'nav.home': 'الرئيسية',
       'nav.subjects': 'المواد',
       'nav.study': 'إحصائياتي',
@@ -427,7 +427,7 @@ const PH = (() => {
       'toast.download': 'التحميل بدأ',
       'toast.copied': 'اللينك اتنسخ',
 
-      'footer.made': 'تصميم وتطوير Abdallah Farid',
+      'footer.made': 'Abdallah Farid',
       'footer.for': 'اتعمل لطلبة الصيدلة.',
       'footer.source': 'الملفات هي أصول الدفعة، بتتفتح وتتنزّل زي ما هي بالظبط.',
       'footer.note': 'موقع ثابت من غير حسابات ومن غير كوكيز ومن غير تتبع.',

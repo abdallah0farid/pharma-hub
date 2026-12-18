@@ -962,7 +962,22 @@ body.share-open{overflow:hidden}
 .brand-emblem{width:30px;height:30px;flex:0 0 auto;align-self:center;margin-inline-start:6px;margin-inline-end:2px;
   border-radius:50%;object-fit:contain;display:block;
   filter:drop-shadow(0 1px 4px rgba(0,0,0,.5))}
-@media (max-width:400px){
+@media (max-width:380px){
   .nav-inner{gap:12px}
   .brand-emblem{width:26px;height:26px;margin-inline-start:4px;margin-inline-end:0}
+}
+
+/* ---- his name: on its own, in neon, everywhere it appears ---- */
+.neon-name{
+  font-weight:700;letter-spacing:.03em;
+  color:#8DEBFF;
+  background:linear-gradient(92deg,#38E8FF 0%,#7C6BFF 52%,#FF6BD6 100%);
+  -webkit-background-clip:text;background-clip:text;
+  -webkit-text-fill-color:transparent;
+  filter:drop-shadow(0 0 5px rgba(56,232,255,.55)) drop-shadow(0 0 12px rgba(168,85,247,.30));
+}
+.brand-text .neon-name{font-size:.72rem;line-height:1.25}
+.footer .sig.neon-name{font-size:.95rem;letter-spacing:.05em}
+@supports not ((-webkit-background-clip:text) or (background-clip:text)){
+  .neon-name{color:#7CE7FF;-webkit-text-fill-color:currentColor;filter:none;text-shadow:0 0 8px rgba(56,232,255,.6)}
 }
