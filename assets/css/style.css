@@ -827,5 +827,7 @@ p { margin: 0; }
   body[data-page="deck"] .breadcrumb { display: none; }
   body[data-page="deck"] h1 { font-size: 1.05rem !important; margin: 2px 0 0; }
   body[data-page="deck"] .deck { margin-top: 6px; gap: 6px; }
-  body[data-page="deck"] .deck-stage img { max-height: 46vh; }
+  body[data-page="deck"] .deck-stage img { max-height: 44vh; }
+  /* the player keeps the whole screen; the brand in the header still goes home */
+  body[data-page="deck"] .tabbar { display: none; }
 }
