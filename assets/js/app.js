@@ -58,7 +58,6 @@ const PH = (() => {
       'stats.subjectsNote': 'Semester 1',
 
       'home.subjects.title': 'Semester 1 subjects',
-      'home.subjects.lead': 'Eight subjects, each with its own page and every file under its original name.',
       'home.subjects.all': 'All subjects',
       'home.latest.eyebrow': 'New',
       'home.latest.title': 'Latest uploads',
@@ -288,7 +287,6 @@ const PH = (() => {
       'stats.subjectsNote': 'الفصل الأول',
 
       'home.subjects.title': 'مواد الفصل الأول',
-      'home.subjects.lead': 'تمانية مواد، كل مادة بصفحتها، وكل ملف باسمه الأصلي.',
       'home.subjects.all': 'كل المواد',
       'home.latest.eyebrow': 'جديد',
       'home.latest.title': 'آخر ما اتضاف',
