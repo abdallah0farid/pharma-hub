@@ -1,4 +1,4 @@
 {
- "whatsapp": "",
- "note": "His WhatsApp number for the send-me-a-file button. Empty means the button stays hidden."
+ "whatsapp": "201029693315",
+ "note": "His WhatsApp number for the send-me-a-file button, international format with no plus. It appears only in that button."
 }

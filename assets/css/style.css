@@ -955,3 +955,4 @@ body.share-open{overflow:hidden}
   .share-qr img{width:min(220px,62vw);height:auto;aspect-ratio:1}
   .share-card{padding:18px 16px}
 }
+.empty-actions{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:12px}

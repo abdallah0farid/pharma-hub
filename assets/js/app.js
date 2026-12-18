@@ -1316,7 +1316,7 @@ const PH = (() => {
       listWrap.innerHTML = shown.length
         ? shown.map((f) => fileRow(f)).join('')
         : (!files.length
-          ? `<div class="empty"><span class="empty-icon">${icon('folder')}</span><h3>${t('subject.empty.title')}</h3><p>${t('subject.empty.body')}</p><a class="btn btn-sm" href="/subjects">${t('subject.empty.back')}</a></div>`
+          ? `<div class="empty"><span class="empty-icon">${icon('folder')}</span><h3>${t('subject.empty.title')}</h3><p>${t('subject.empty.body')}</p><div class="empty-actions"><a class="btn btn-sm" href="/subjects">${t('subject.empty.back')}</a>${waButtonHtml('btn btn-sm btn-primary', s.name)}</div></div>`
           : `<div class="empty"><span class="empty-icon">${icon('folder')}</span><h3>${t('search.none.title')}</h3><p>${t('filter.empty.hint')}</p></div>`);
       if (countWrap) countWrap.textContent = `${shown.length} ${t('subject.count')}`;
     }
@@ -2248,14 +2248,17 @@ const PH = (() => {
     if (d.length === 11 && d.charAt(0) === '0') d = '20' + d.slice(1);
     return d;
   }
-  function waHref() {
+  function waHref(subjectName) {
     const n = waNumber();
     if (!n) return '';
-    const msg = state.lang === 'ar' ? 'عندي ملف ممكن يفيد الدفعة على PHARMA HUB' : 'I have a file that could help the class on PHARMA HUB';
+    const name = String(subjectName || '').trim();
+    const msg = state.lang === 'ar'
+      ? (name ? 'عايز أبعت ملف لمادة ' + name + ' على PHARMA HUB' : 'عايز أبعت ملف على PHARMA HUB')
+      : (name ? 'I want to send a file for ' + name + ' on PHARMA HUB' : 'I want to send a file on PHARMA HUB');
     return 'https://wa.me/' + n + '?text=' + encodeURIComponent(msg);
   }
-  function waButtonHtml(cls) {
-    const href = waHref();
+  function waButtonHtml(cls, subjectName) {
+    const href = waHref(subjectName);
     if (!href) return '';
     return `<a class="${cls}" href="${href}" target="_blank" rel="noopener">${icon('share')}${esc(t('share.wa'))}</a>`;
   }
@@ -2314,7 +2317,7 @@ const PH = (() => {
     if (p.state === 'passed') {
       body = `<p class="note-line">${t('today.passed')}</p>`;
     } else if (!p.files.length) {
-      body = `<p class="note-line">${t('today.noFiles')}</p>${waButtonHtml('btn btn-sm btn-ghost')}`;
+      body = `<p class="note-line">${t('today.noFiles')}</p>${waButtonHtml('btn btn-sm btn-ghost', s.name)}`;
     } else if (!p.left.length) {
       body = `<p class="note-line">${t('plan.none')}</p>`;
     } else {
