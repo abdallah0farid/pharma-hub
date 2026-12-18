@@ -18,6 +18,8 @@ window.PH_STORE = (function () {
   db.marks = db.marks || {};
   db.exams = db.exams || {};
   db.prefs = db.prefs || {};
+  db.favs = db.favs || {};
+  db.grades = db.grades || {};
 
   function save() {
     try { localStorage.setItem(KEY, JSON.stringify(db)); } catch (e) {}
@@ -66,8 +68,27 @@ window.PH_STORE = (function () {
     pref(k, d) { return db.prefs[k] === undefined ? d : db.prefs[k]; },
     setPref(k, v) { db.prefs[k] = v; save(); },
 
+    /* files he put a star on */
+    isFav(id) { return !!db.favs[key(id)]; },
+    setFav(id, v) { if (v) db.favs[key(id)] = Date.now(); else delete db.favs[key(id)]; save(); },
+    toggleFav(id) { const v = !db.favs[key(id)]; this.setFav(id, v); return v; },
+    favIds() { return Object.keys(db.favs); },
+    favCount() { return Object.keys(db.favs).length; },
+
+    /* his own mark in each subject, keyed by the subject slug */
+    grade(slug) { const v = db.grades[key(slug)]; return typeof v === 'number' ? v : null; },
+    setGrade(slug, v) {
+      const k = key(slug);
+      if (v === '' || v === null || v === undefined) { delete db.grades[k]; save(); return; }
+      const n = Number(v);
+      if (!isFinite(n)) { delete db.grades[k]; save(); return; }
+      db.grades[k] = Math.max(0, n);
+      save();
+    },
+    allGrades() { return Object.assign({}, db.grades); },
+
     /* everything, for the "download my data" button */
     raw() { return JSON.parse(JSON.stringify(db)); },
-    clear() { db = { done: {}, page: {}, marks: {}, exams: {}, prefs: {} }; save(); }
+    clear() { db = { done: {}, page: {}, marks: {}, exams: {}, prefs: {}, favs: {}, grades: {} }; save(); }
   };
 })();

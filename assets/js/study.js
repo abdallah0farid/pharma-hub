@@ -48,6 +48,10 @@ const STUDY = (() => {
       'tool.planText': 'The files left in each subject, split over the days before its exam.',
       'tool.tools': 'Dictionary and calculators',
       'tool.toolsText': 'Scientific terms, molarity, dilution, unit conversion and a Pomodoro timer.',
+      'tool.grades': 'Grade calculator',
+      'tool.gradesText': 'Put your mark in each subject: the weighted average, your percentage in each one, and how many marks you still need to pass.',
+      'tool.favs': 'Favourite files',
+      'tool.favsText': 'Star any file and find every starred file in one place, on this device.',
       'action.practice': 'Practice',
       'action.cards': 'Cards',
       'action.exam': 'Subject exam',
@@ -143,6 +147,10 @@ const STUDY = (() => {
       'tool.planText': 'الملفات اللي باقية في كل مادة، مقسومة على الأيام اللي قبل امتحانها.',
       'tool.tools': 'القاموس والحاسبات',
       'tool.toolsText': 'مصطلحات علمية، المولارية، التخفيف، تحويل الوحدات، ومؤقت بومودورو.',
+      'tool.grades': 'حاسبة الدرجات',
+      'tool.gradesText': 'تدخّل درجة كل مادة وتشوف المعدل الموزون، ونسبتك في كل مادة، ومحتاج كام درجة للنجاح.',
+      'tool.favs': 'الملفات المفضلة',
+      'tool.favsText': 'تحط نجمة على أي ملف وتلاقي كل الملفات المفضلة في مكان واحد، على الجهاز ده.',
       'action.practice': 'تدريب',
       'action.cards': 'كروت',
       'action.exam': 'امتحان المادة',
@@ -339,6 +347,7 @@ const STUDY = (() => {
     cards: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="12" height="14" rx="2.5"/><path d="M7.5 3.5h9A2.5 2.5 0 0 1 19 6v11"/></svg>',
     chart: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19V5"/><path d="M4 19h16"/><path d="M8 15V9"/><path d="M12.5 15V6.5"/><path d="M17 15v-4"/></svg>',
     tools: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 6.5a3.5 3.5 0 0 0 4.8 4.6L20 10.5 13 3.5l-1 1.2a3.5 3.5 0 0 0 2.5 1.8z"/><path d="M12.5 11.5 4 20l1.5 1.5 8.5-8.5"/></svg>',
+    star: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.7l2.6 5.2 5.8.8-4.2 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8-4.2-4.1 5.8-.8z"/></svg>',
     sun: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6l1.4 1.4M17 17l1.4 1.4M18.4 5.6 17 7M7 17l-1.4 1.4"/></svg>',
     flame: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3s5 4.5 5 9a5 5 0 0 1-10 0c0-1.6.7-3 1.5-4.2"/><path d="M12 21a3 3 0 0 0 3-3c0-2-3-4-3-4s-3 2-3 4a3 3 0 0 0 3 3z"/></svg>',
   };
@@ -388,6 +397,9 @@ const STUDY = (() => {
     const idx = await data();
     const s = read();
     const files = await fileCount();
+    const S2 = window.PH_STORE;
+    const favN = S2 ? S2.favCount() : 0;
+    const gradeN = S2 ? Object.keys(S2.allGrades()).length : 0;
 
     drawMyStats(s);
     $('[data-study-stats]').innerHTML = statRow(s);
@@ -397,6 +409,8 @@ const STUDY = (() => {
 
     const noSets = idx.totals.questions === 0;
     const tools = [
+      { href: '/grades', ic: ICON.chart, title: t('tool.grades'), text: t('tool.gradesText'), meta: gradeN ? gradeN + '/8' : '' },
+      { href: '/favs', ic: ICON.star, title: t('tool.favs'), text: t('tool.favsText'), meta: favN ? String(favN) : '' },
       { href: '/quiz?d=daily', ic: ICON.sun, title: t('tool.daily'), text: noSets ? t('tool.awaiting') : t('tool.dailyText'), meta: dailyDone ? '✓' : '' },
       { href: '/quiz', ic: ICON.quiz, title: t('tool.quiz'), text: noSets ? t('tool.awaiting') : t('tool.quizText'), meta: idx.totals.questions + '' },
       { href: '/cards', ic: ICON.cards, title: t('tool.cards'), text: t('tool.cardsText'), meta: idx.totals.cards + '' },

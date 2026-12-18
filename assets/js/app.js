@@ -17,6 +17,12 @@ const PH = (() => {
       'nav.search': 'Search',
       'nav.status': 'Status',
       'nav.about': 'About',
+      'nav.grades': 'Grade calculator',
+      'nav.favs': 'Favourite files',
+      'fav.add': 'Add to favourites',
+      'fav.remove': 'Remove from favourites',
+      'fav.added': 'Added to favourites',
+      'fav.removed': 'Removed from favourites',
       'nav.menu': 'Menu',
       'nav.lang': 'العربية',
       'nav.langLabel': 'Switch language to Arabic',
@@ -234,6 +240,12 @@ const PH = (() => {
       'nav.search': 'بحث',
       'nav.status': 'حالة الميزات',
       'nav.about': 'عن المنصة',
+      'nav.grades': 'حاسبة الدرجات',
+      'nav.favs': 'الملفات المفضلة',
+      'fav.add': 'ضيفه للمفضلة',
+      'fav.remove': 'شيله من المفضلة',
+      'fav.added': 'اتضاف للمفضلة',
+      'fav.removed': 'اتشال من المفضلة',
       'nav.menu': 'القائمة',
       'nav.lang': 'English',
       'nav.langLabel': 'تغيير اللغة إلى الإنجليزية',
@@ -463,6 +475,7 @@ const PH = (() => {
     folder: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 7.5A2 2 0 0 1 5.5 5.5h3.7l2 2.5h7.3a2 2 0 0 1 2 2v7a2 2 0 0 1-2 2h-13a2 2 0 0 1-2-2z"/></svg>',
     close: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="m6 6 12 12M18 6 6 18"/></svg>',
     spark: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5 13.8 9l5.7 1.8-5.7 1.8L12 18.5 10.2 12.6 4.5 10.8 10.2 9z"/></svg>',
+    star: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.7l2.6 5.2 5.8.8-4.2 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8-4.2-4.1 5.8-.8z"/></svg>',
     check: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7"/></svg>',
     quiz: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 9.2a3 3 0 1 1 4.2 2.7c-.8.4-1.2 1-1.2 1.8v.4"/><circle cx="12" cy="17.4" r="1" fill="currentColor" stroke="none"/><rect x="3.6" y="3.6" width="16.8" height="16.8" rx="4"/></svg>',
     cards: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.2" y="6.2" width="11.6" height="13.6" rx="2.4"/><path d="M7.6 3.6h9a2.4 2.4 0 0 1 2.4 2.4v10.6"/></svg>',
@@ -939,6 +952,9 @@ const PH = (() => {
 
   function fileRow(f, opts = {}) {
     const isPptx = f.ext === 'pptx';
+    const S = store();
+    const favOn = S ? S.isFav(f.id) : false;
+    const favLabel = t(favOn ? 'fav.remove' : 'fav.add');
     const pagesLabel = f.pages ? `<span>${fmtNum(f.pages)} ${isPptx ? t('file.slides') : t('file.pages')}</span>` : '';
     const lec = f.lecture ? `<span class="lecture-tag">${t('file.lecture')} ${f.lecture}</span>` : '';
     const subj = opts.showSubject && state.lib
@@ -960,6 +976,7 @@ const PH = (() => {
           ${studyRow(f)}
         </div>
         <div class="file-actions">
+          <button class="fav-btn${favOn ? ' is-on' : ''}" type="button" data-fav="${f.id}" aria-pressed="${favOn}" aria-label="${esc(favLabel)}" title="${esc(favLabel)}">${icon('star')}</button>
           ${primaryOpen(f, 'btn btn-sm btn-primary')}
           <a class="btn btn-sm" href="${f.download}" data-download="${f.id}" rel="noopener"${f.local ? ' download' : ''}>${icon('download')}${t('file.download')}</a>
         </div>
@@ -1964,6 +1981,8 @@ const PH = (() => {
       { label: t('nav.home'), href: '/' },
       { label: t('nav.subjects'), href: '/subjects' },
       { label: t('nav.study'), href: '/study' },
+      { label: t('nav.grades'), href: '/grades' },
+      { label: t('nav.favs'), href: '/favs' },
       { label: t('nav.tools'), href: '/tools' },
       { label: t('nav.search'), href: '/search' },
       { label: t('nav.status'), href: '/status' },
@@ -2028,6 +2047,22 @@ const PH = (() => {
       if (dl) { pushRecent(dl.dataset.download); toast(t('toast.download')); }
       const studyMenuBtn = e.target.closest('[data-study-menu]');
       if (studyMenuBtn) { e.preventDefault(); openFileMenu(studyMenuBtn.dataset.studyMenu); return; }
+      const favBtn = e.target.closest('[data-fav]');
+      if (favBtn) {
+        e.preventDefault();
+        const S2 = store();
+        if (!S2) return;
+        const id = favBtn.getAttribute('data-fav');
+        const on = S2.toggleFav(id);
+        favBtn.classList.toggle('is-on', on);
+        favBtn.setAttribute('aria-pressed', String(on));
+        const lbl = t(on ? 'fav.remove' : 'fav.add');
+        favBtn.setAttribute('aria-label', lbl);
+        favBtn.setAttribute('title', lbl);
+        toast(t(on ? 'fav.added' : 'fav.removed'));
+        document.dispatchEvent(new CustomEvent('ph:favs', { detail: { id: id, on: on } }));
+        return;
+      }
       const langBtn = e.target.closest('[data-lang-toggle]');
       if (langBtn) { setLang(state.lang === 'en' ? 'ar' : 'en'); return; }
       const searchBtn = e.target.closest('[data-open-search]');
@@ -2421,5 +2456,5 @@ const PH = (() => {
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot);
   else boot();
 
-  return { openPreview, setLang, toast, icon, loadLib, get lang() { return state.lang; } };
+  return { openPreview, setLang, toast, icon, loadLib, loadStudyIndex, fileRow, store, get lang() { return state.lang; } };
 })();
