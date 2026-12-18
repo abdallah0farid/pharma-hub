@@ -433,12 +433,13 @@ html[data-theme="light"] .hero-canvas {
   background: rgba(8, 13, 27, 0.92); -webkit-backdrop-filter: blur(20px); backdrop-filter: blur(20px);
   border-top: 1px solid var(--line);
 }
-.tabbar-inner { display: grid; grid-template-columns: repeat(5, 1fr); gap: 4px; }
+.tabbar-inner { display: grid; grid-template-columns: repeat(6, 1fr); gap: 3px; }
 .tab {
   display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 7px 2px;
   border-radius: 12px; color: var(--muted-2); font-size: 0.64rem; font-weight: 600;
 }
 .tab svg { width: 20px; height: 20px; }
+.tab > span:last-child { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .tab[aria-current="page"] { color: var(--cyan); background: rgba(0, 229, 255, 0.1); }
 
 /* ---------- toast / skeleton / empty ---------- */
@@ -497,6 +498,9 @@ html[data-theme="light"] .hero-canvas {
 }
 @media (max-width: 720px) {
   :root { --nav-h: 60px; }
+  .tab { font-size: 0.58rem; padding: 7px 0; gap: 3px; }
+  .tab svg { width: 19px; height: 19px; }
+  .tabbar-inner { gap: 2px; }
   .wrap { width: min(100% - 28px, var(--max)); }
   .section { padding: 52px 0; }
   .tabbar { display: block; }
@@ -1398,3 +1402,96 @@ html[data-theme="light"] .mistake { background: #FFFFFF; border-color: rgba(30, 
 html[data-theme="light"] .tl-sum div,
 html[data-theme="light"] .grade-tiles div { background: #F7FAFF; border-color: rgba(30, 45, 80, 0.14); }
 html[data-theme="light"] .lock-card input { background: #FFFFFF; }
+
+
+/* ---------- site guide (شرح الموقع) ---------- */
+.guide-grid { display: grid; grid-template-columns: minmax(0, 400px) minmax(0, 1fr); gap: 30px; align-items: start; }
+.guide-main { display: flex; flex-direction: column; gap: 14px; }
+.guide-player {
+  position: relative; width: 100%; aspect-ratio: 9 / 16; border-radius: 20px; overflow: hidden;
+  background: #05080F; border: 1px solid var(--line-2); box-shadow: var(--shadow);
+}
+.guide-player video { display: block; width: 100%; height: 100%; object-fit: contain; background: #05080F; }
+.guide-cover {
+  position: absolute; inset: 0; z-index: 2; display: flex; flex-direction: column; align-items: center;
+  justify-content: center; gap: 14px; width: 100%; padding: 0; border: 0; cursor: pointer; color: #fff;
+  background: linear-gradient(180deg, rgba(5, 8, 15, 0.08) 0%, rgba(5, 8, 15, 0.6) 100%);
+  transition: opacity 0.25s ease;
+}
+.guide-cover::after {
+  content: ""; position: absolute; inset: 0;
+  background: radial-gradient(circle at 50% 45%, rgba(0, 229, 255, 0.18), transparent 62%);
+}
+.guide-cover-play {
+  position: relative; z-index: 1; width: 76px; height: 76px; border-radius: 50%; display: grid; place-items: center;
+  background: linear-gradient(135deg, var(--cyan), var(--blue) 60%, var(--purple)); color: #04101F;
+  box-shadow: 0 18px 44px -14px rgba(0, 229, 255, 0.85);
+}
+.guide-cover-play svg { width: 30px; height: 30px; margin-inline-start: 4px; }
+.guide-cover-meta {
+  position: relative; z-index: 1; font-size: 0.82rem; font-weight: 600; color: #EAF0FF;
+  background: rgba(8, 13, 27, 0.74); border: 1px solid var(--line-2); padding: 6px 13px; border-radius: 999px;
+}
+.guide-player.is-playing .guide-cover { opacity: 0; pointer-events: none; }
+.guide-actions { display: flex; gap: 10px; flex-wrap: wrap; }
+.guide-actions .btn { flex: 1 1 46%; }
+.guide-note { margin: 0; font-size: 0.8rem; line-height: 1.7; }
+.guide-side { display: flex; flex-direction: column; gap: 18px; }
+.guide-wa { display: flex; flex-direction: column; align-items: flex-start; gap: 10px; }
+.guide-wa-title { font-size: 1.35rem; margin: 0; }
+.guide-wa p { margin: 0; }
+.guide-wa-btn {
+  width: 100%; margin-top: 4px; background: #25D366; color: #052012; border-color: transparent;
+  font-weight: 700; box-shadow: 0 16px 40px -20px rgba(37, 211, 102, 0.9);
+}
+.guide-wa-btn:hover { background: #31E074; transform: translateY(-1px); }
+.guide-wa-btn svg { width: 20px; height: 20px; }
+.guide-wa-num { margin: 0; font-size: 0.82rem; letter-spacing: 0.04em; }
+.guide-covers h3 { margin-bottom: 14px; }
+.guide-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 9px; }
+.guide-list li { position: relative; padding-inline-start: 22px; color: var(--muted); font-size: 0.88rem; line-height: 1.65; }
+.guide-list li::before {
+  content: ""; position: absolute; inset-inline-start: 4px; top: 0.62em; width: 7px; height: 7px; border-radius: 50%;
+  background: linear-gradient(135deg, var(--cyan), var(--purple));
+}
+
+
+/* the fill modes need their own way out: the button under the player is off screen there */
+.guide-shrink {
+  position: absolute; top: 12px; inset-inline-end: 12px; z-index: 4; display: none;
+  align-items: center; gap: 7px; padding: 8px 13px; border-radius: 999px; cursor: pointer;
+  background: rgba(8, 13, 27, 0.84); color: #EAF0FF; border: 1px solid rgba(120, 160, 255, 0.35);
+  font: inherit; font-size: 0.8rem; font-weight: 600; backdrop-filter: blur(10px);
+}
+.guide-shrink svg { width: 16px; height: 16px; }
+.guide-player:fullscreen .guide-shrink,
+.guide-player:-webkit-full-screen .guide-shrink,
+.guide-player.is-expanded .guide-shrink { display: inline-flex; }
+
+/* a phone should meet the video, not a wall of text */
+.guide-title { font-size: clamp(1.8rem, 1.2rem + 2.4vw, 2.6rem); margin-top: 6px; }
+@media (max-width: 720px) {
+  .guide-hero { padding: 26px 0 4px; }
+  .guide-title { font-size: 1.55rem; }
+  .guide-hero .lead { font-size: 0.92rem; line-height: 1.62; margin-top: 8px; }
+}
+@media (min-width: 861px) {
+  .guide-player { max-height: 72vh; }
+}
+
+/* the fill mode: real fullscreen where the browser allows it, this where it does not */
+.guide-player:fullscreen, .guide-player:-webkit-full-screen {
+  width: 100%; height: 100%; aspect-ratio: auto; border: 0; border-radius: 0; background: #000;
+}
+.guide-player:fullscreen video, .guide-player:-webkit-full-screen video { width: 100%; height: 100%; object-fit: contain; }
+.guide-player.is-expanded {
+  position: fixed; inset: 0; z-index: 400; width: 100%; height: 100%; aspect-ratio: auto;
+  border: 0; border-radius: 0; background: #000;
+}
+body.guide-locked { overflow: hidden; }
+
+@media (max-width: 860px) {
+  .guide-grid { grid-template-columns: minmax(0, 1fr); gap: 22px; }
+  .guide-player, .guide-actions, .guide-note { max-width: 400px; margin-inline: auto; }
+  .guide-actions, .guide-note { width: 100%; }
+}
