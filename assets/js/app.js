@@ -58,7 +58,7 @@ const PH = (() => {
       'stats.subjectsNote': 'Semester 1',
 
       'home.subjects.title': 'Semester 1 subjects',
-      'home.subjects.lead': 'Five subjects, each with its own page and every file under its original name.',
+      'home.subjects.lead': 'Eight subjects, each with its own page and every file under its original name.',
       'home.subjects.all': 'All subjects',
       'home.latest.eyebrow': 'New',
       'home.latest.title': 'Latest uploads',
@@ -174,9 +174,9 @@ const PH = (() => {
 
       'pitch.eyebrow': 'YOUR LIBRARY',
       'pitch.title': 'Your whole batch, in one place.',
-      'pitch.lead': 'Five subjects, thirty-eight files, and ten lectures explained slide by slide out loud. Open, listen, revise. No account, no digging through links.',
+      'pitch.lead': 'Eight subjects, thirty-eight files, and ten lectures explained slide by slide out loud. Open, listen, revise. No account, no digging through links.',
       'pitch.c1.t': 'Every lecture of the batch',
-      'pitch.c1.b': 'Five subjects, every file under its own name, and a page for each subject. Open a file inside the site or download it.',
+      'pitch.c1.b': 'Eight subjects, every file under its own name, and a page for each subject. Open a file inside the site or download it.',
       'pitch.c2.t': 'Slides that talk',
       'pitch.c2.b': 'Ten lectures narrated slide by slide. Press play and listen, and every slide starts on its own as you flip.',
       'pitch.c3.t': 'Mind maps',
@@ -288,7 +288,7 @@ const PH = (() => {
       'stats.subjectsNote': 'الفصل الأول',
 
       'home.subjects.title': 'مواد الفصل الأول',
-      'home.subjects.lead': 'خمس مواد، كل مادة بصفحتها، وكل ملف باسمه الأصلي.',
+      'home.subjects.lead': 'تمانية مواد، كل مادة بصفحتها، وكل ملف باسمه الأصلي.',
       'home.subjects.all': 'كل المواد',
       'home.latest.eyebrow': 'جديد',
       'home.latest.title': 'آخر ما اتضاف',
@@ -404,9 +404,9 @@ const PH = (() => {
 
       'pitch.eyebrow': 'مكتبتك',
       'pitch.title': 'دفعتك كلها في مكان واحد.',
-      'pitch.lead': 'خمس مواد وتمانية وتلاتين ملف، وعشر محاضرات مشروحة سلايد سلايد بالصوت. تفتح، تسمع، وتذاكر، من غير حساب ومن غير ما تدور في لينكات كتير.',
+      'pitch.lead': 'تمانية مواد وتمانية وتلاتين ملف، وعشر محاضرات مشروحة سلايد سلايد بالصوت. تفتح، تسمع، وتذاكر، من غير حساب ومن غير ما تدور في لينكات كتير.',
       'pitch.c1.t': 'كل محاضرات الدفعة',
-      'pitch.c1.b': 'خمس مواد، وكل ملف باسمه الأصلي، وصفحة لوحدها لكل مادة. تفتح الملف جوه الموقع أو تنزّله.',
+      'pitch.c1.b': 'تمانية مواد، وكل ملف باسمه الأصلي، وصفحة لوحدها لكل مادة. تفتح الملف جوه الموقع أو تنزّله.',
       'pitch.c2.t': 'سلايدات بالصوت',
       'pitch.c2.b': 'عشر محاضرات مشروحة سلايد سلايد. تشغّل وتسمع، وكل سلايد بيشتغل لوحده أول ما تقلب عليه.',
       'pitch.c3.t': 'خرائط ذهنية',
