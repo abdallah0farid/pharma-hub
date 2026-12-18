@@ -1316,3 +1316,44 @@ html[data-theme="light"] .mk-miss { background: #fff; border-color: rgba(30, 45,
   border-radius: 999px; padding: 4px 12px; background: rgba(120, 160, 255, 0.08); cursor: pointer; }
 .mk-handin:hover { border-color: rgba(0, 229, 255, 0.5); color: var(--cyan); }
 html[data-theme="light"] .mk-handin { background: #F1F5FD; border-color: rgba(30, 45, 80, 0.18); color: #1B2540; }
+
+/* ------------------- light mode, third pass: dark-drawn accents ------------------- */
+html[data-theme="light"] .subject-hero {
+  background: linear-gradient(150deg, #FFFFFF, #EDF3FD 62%, #E5EEFB);
+  border-color: rgba(30, 45, 80, 0.13);
+  box-shadow: 0 22px 50px -36px rgba(20, 35, 70, 0.3);
+}
+html[data-theme="light"] .subject-hero::before { opacity: 0.55; }
+html[data-theme="light"] .breadcrumb { color: #4B5B7B; }
+html[data-theme="light"] .exam-card { background: #F7FAFF; border-color: rgba(0, 150, 190, 0.28); }
+html[data-theme="light"] .exam-card-line { color: #26314F; }
+html[data-theme="light"] .exam-card-line b { color: #0B5C74; }
+html[data-theme="light"] .exam-card-note { color: #4B5B7B; }
+html[data-theme="light"] .clock-units .cu { background: #F1F5FD; }
+html[data-theme="light"] .clock-units .cu b { color: #0B6E8F; }
+html[data-theme="light"] .clock-units .cu span { color: #4B5B7B; }
+html[data-theme="light"] .eyebrow,
+html[data-theme="light"] .quiz-count,
+html[data-theme="light"] .bar-head b,
+html[data-theme="light"] .study-stat-ico,
+html[data-theme="light"] .tool-ico,
+html[data-theme="light"] .exam-hero-link,
+html[data-theme="light"] .deck-progress,
+html[data-theme="light"] .sheet-opts b,
+html[data-theme="light"] .gloss-ar,
+html[data-theme="light"] .mk-score b,
+html[data-theme="light"] .pomo-mode,
+html[data-theme="light"] .chooser-item > svg,
+html[data-theme="light"] .empty-icon { color: #0B6E8F; }
+html[data-theme="light"] .result { background: #FFFFFF; border-color: rgba(30, 45, 80, 0.13); }
+html[data-theme="light"] .result:hover { background: #F7FAFF; }
+html[data-theme="light"] .pill.live { color: #0B6E4B; background: rgba(0, 150, 90, 0.1); border-color: rgba(0, 150, 90, 0.3); }
+html[data-theme="light"] .pill.backend { color: #1746A2; background: rgba(56, 123, 255, 0.1); border-color: rgba(56, 123, 255, 0.3); }
+html[data-theme="light"] .pill.key { color: #6B21A8; background: rgba(168, 85, 247, 0.1); border-color: rgba(168, 85, 247, 0.3); }
+html[data-theme="light"] .pill.planned { color: #3A4664; background: rgba(140, 160, 200, 0.14); border-color: rgba(140, 160, 200, 0.34); }
+html[data-theme="light"] .note { color: #4A1D6E; border-color: rgba(168, 85, 247, 0.34); background: rgba(168, 85, 247, 0.07); }
+html[data-theme="light"] .note strong { color: #3B1361; }
+html[data-theme="light"] .tab[aria-current="page"] { color: #0B6E8F; background: rgba(0, 150, 190, 0.1); }
+html[data-theme="light"] .hero h1 .grad { color: #101B33; }
+html[data-theme="light"] .deck-tracks .btn.is-on { color: #1B2540; }
+html[data-theme="light"] .lock-card input { color: #B3261E; }
