@@ -181,6 +181,7 @@ const PH = (() => {
       'lock.pass': 'Password',
       'lock.cta': 'Open the board',
       'lock.error': 'Wrong username or password.',
+      'lock.throttled': 'Too many wrong attempts. Try again in {s} seconds.',
       'lock.out': 'Log out',
       'status.title': 'Status board',
       'status.lead': 'Every feature from both briefs, with its real status. Nothing is marked as working unless it is working right now.',
@@ -397,6 +398,7 @@ const PH = (() => {
       'lock.pass': 'كلمة السر',
       'lock.cta': 'دخول',
       'lock.error': 'اسم المستخدم أو كلمة السر غلط.',
+      'lock.throttled': 'محاولات غلط كتير. حاول تاني بعد {s} ثانية.',
       'lock.out': 'خروج',
       'status.title': 'لوحة الحالة',
       'status.lead': 'كل ميزة في البريفين، وحالتها الحقيقية. مفيش ميزة مكتوب عليها شغالة غير لو شغالة فعلاً دلوقتي.',
@@ -1351,8 +1353,11 @@ const PH = (() => {
       headers: { 'content-type': 'application/json' },
       body: JSON.stringify({ user: user, pass: pass })
     });
-    if (!res.ok) return null;
-    return res.json();
+    if (res.ok) return { ok: true, data: await res.json() };
+    /* A locked client is told how long to wait, in seconds. */
+    let wait = 0;
+    if (res.status === 429) wait = parseInt(res.headers.get('retry-after') || '0', 10) || 0;
+    return { ok: false, retryAfter: wait };
   }
 
   async function renderStatusGate() {
@@ -1406,15 +1411,21 @@ const PH = (() => {
       const p = form.pass.value || '';
       const btn = $('.lock-submit', form);
       if (btn) { btn.disabled = true; btn.dataset.busy = '1'; }
-      let data = null;
-      try { data = await askServer(u, p); } catch (e2) { data = null; }
+      let answer = null;
+      try { answer = await askServer(u, p); } catch (e2) { answer = null; }
       if (btn) { btn.disabled = false; delete btn.dataset.busy; }
-      if (!data) {
-        if (err) { err.textContent = t('lock.error'); err.hidden = false; }
+      if (!answer || !answer.ok) {
+        if (err) {
+          err.textContent = answer && answer.retryAfter
+            ? t('lock.throttled').replace('{s}', answer.retryAfter)
+            : t('lock.error');
+          err.hidden = false;
+        }
         form.pass.value = '';
         form.pass.focus();
         return;
       }
+      const data = answer.data;
       if (err) err.hidden = true;
       form.pass.value = '';
       statusData = data;
