@@ -981,3 +981,10 @@ body.share-open{overflow:hidden}
 @supports not ((-webkit-background-clip:text) or (background-clip:text)){
   .neon-name{color:#7CE7FF;-webkit-text-fill-color:currentColor;filter:none;text-shadow:0 0 8px rgba(56,232,255,.6)}
 }
+
+/* ---- PHARMA HUB on one line, his name under it, nothing wrapping ---- */
+.brand-text b{white-space:nowrap}
+.brand-text span{white-space:nowrap}
+@media (max-width:420px){
+  .brand-text b{font-size:.9rem;letter-spacing:.03em}
+}
