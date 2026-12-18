@@ -3,11 +3,11 @@
    new deploy is visible on the next load instead of the load after it.
    The lecture files are never cached here: they stream from the site, and a
    shelf of whole PDFs would fill the phone's storage for no gain. */
-const CACHE = 'pharma-hub-v77';
+const CACHE = 'pharma-hub-v78';
 const SHELL = [
   '/', '/subjects', '/subject', '/search', '/status', '/about', '/deck', '/404',
-  '/study', '/quiz', '/cards', '/progress', '/tools', '/sheet', '/grades', '/favs', '/glossary', '/timeline', '/card', '/review',
-  './assets/css/style.css', './assets/js/app.js', './assets/js/study.js', './assets/js/grades.js', './assets/js/favs.js', './assets/js/glossary.js', './assets/js/timeline.js', './assets/js/card.js', './assets/js/hero3d.js', './assets/js/review.js',
+  '/study', '/quiz', '/cards', '/progress', '/tools', '/sheet', '/grades', '/favs', '/glossary', '/timeline', '/card', '/review', '/mock',
+  './assets/css/style.css', './assets/js/app.js', './assets/js/study.js', './assets/js/grades.js', './assets/js/favs.js', './assets/js/glossary.js', './assets/js/timeline.js', './assets/js/card.js', './assets/js/hero3d.js', './assets/js/review.js', './assets/js/mock.js',
   './assets/vendor/three.module.min.js',
   './data/library.json', './data/study/index.json', './data/glossary/index.json', './data/exams.json',
   './data/study/pool.json', './data/glossary.json', './data/site.json', './assets/img/qr-site.svg',

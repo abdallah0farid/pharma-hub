@@ -1001,6 +1001,7 @@ const PH = (() => {
         </div>
         <div class="file-actions">
           <button class="fav-btn${favOn ? ' is-on' : ''}" type="button" data-fav="${f.id}" aria-pressed="${favOn}" aria-label="${esc(favLabel)}" title="${esc(favLabel)}">${icon('star')}</button>
+          ${f.qr ? `<button class="icon-btn qr-btn" type="button" data-qr="${esc(f.id)}" aria-label="${esc(t('menu.qr'))}" title="${esc(t('menu.qr'))}">${icon('qr')}</button>` : ''}
           ${primaryOpen(f, 'btn btn-sm btn-primary')}
           <a class="btn btn-sm" href="${f.download}" data-download="${f.id}" rel="noopener"${servedFile(f) ? ` download="${esc(f.name)}"` : ''}>${icon('download')}${t('file.download')}</a>
         </div>
@@ -1271,6 +1272,8 @@ const PH = (() => {
       <div class="toolbar" style="margin-top:20px;margin-bottom:0">
         ${s.folderUrl ? `<a class="btn btn-sm" href="${s.folderUrl}" target="_blank" rel="noopener">${icon('folder')}${t('subject.filesFolder')}</a>` : ''}
         ${files.length ? `<a class="btn btn-sm btn-primary" href="/review?s=${esc(s.slug)}">${icon('spark')}${t('subject.review')}</a>` : ''}
+        ${files.some((f) => state.study && state.study[f.id] && state.study[f.id].questions > 0)
+          ? `<a class="btn btn-sm btn-primary" href="/mock?s=${esc(s.slug)}">${icon('quiz')}${t('subject.mock')}</a>` : ''}
         ${files.length ? `<a class="btn btn-sm btn-ghost" href="/search?s=${s.slug}">${icon('search')}${t('subject.searchInside')}</a>` : ''}
         ${files.length ? `<a class="btn btn-sm btn-ghost" href="/quiz?s=${s.slug}">${icon('quiz')}${t('subject.exam')}</a>` : ''}
         ${files.length ? `<a class="btn btn-sm btn-ghost" href="/quiz?s=${s.slug}&quick=1">${icon('quiz')}${t('subj.quickQuiz')}</a>` : ''}
@@ -2253,6 +2256,7 @@ const PH = (() => {
         const file = state.lib && state.lib.files.find((x) => x.id === q.dataset.qr);
         closeFileMenu();
         openQr(file);
+        return;
       }
     });
   }
@@ -2502,7 +2506,8 @@ const PH = (() => {
     'qr.close': 'Close',
     'qr.alt': 'QR code that opens this file',
     'qr.none': 'This file has no link of its own.',
-    'subject.review': 'Last-hour review'
+    'subject.review': 'Last-hour review',
+    'subject.mock': 'Mock exam'
   });
   Object.assign(I18N.ar, {
     'theme.toLight': 'الوضع النهاري',
@@ -2519,7 +2524,8 @@ const PH = (() => {
     'qr.close': 'قفل',
     'qr.alt': 'QR بيفتح الملف ده',
     'qr.none': 'الملف ده مالوش لينك لوحده.',
-    'subject.review': 'مراجعة آخر ساعة'
+    'subject.review': 'مراجعة آخر ساعة',
+    'subject.mock': 'امتحان تجريبي'
   });
 
   /* ------------------------------ theme ------------------------------ */
@@ -2597,6 +2603,13 @@ const PH = (() => {
     startExamChips();
   }
   document.addEventListener('click', (e) => {
+    const qb = e.target.closest('[data-qr]');
+    if (qb && state.lib) {
+      e.preventDefault();
+      const file = state.lib.files.find((x) => x.id === qb.dataset.qr);
+      if (file) openQr(file);
+      return;
+    }
     const b = e.target.closest('[data-pin]');
     if (!b) return;
     e.preventDefault();
