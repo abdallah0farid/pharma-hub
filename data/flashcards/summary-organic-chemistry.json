@@ -1,0 +1,191 @@
+{
+ "slug": "summary-organic-chemistry",
+ "title": "ملخص الأورجانيك — Organic Chemistry I summary",
+ "subject": "Organic chemistry 1",
+ "subjectSlug": "organic-chemistry-1",
+ "file": "Summary Organic Chemistry.pdf",
+ "fileId": "local-summary-organic-chemistry",
+ "note": "Every card is a line taken from his own Summary file. Nothing here is generated or added.",
+ "cards": [
+  {
+   "n": 1,
+   "f": "Atom & Electron Shells",
+   "b": "An atom consists of a positively charged nucleus (protons + neutrons) surrounded by negatively charged electrons arranged in energy shells (K = 2e−, L = 8e−, M = 18e−, N = 32e−)."
+  },
+  {
+   "n": 2,
+   "f": "Atomic Orbitals vs. Planetary Orbits",
+   "b": "An orbital is NOT a fixed circular path; it is a 3D region around the nucleus with a 95% probability of finding an electron (visualized by photographing one electron repeatedly)."
+  },
+  {
+   "n": 3,
+   "f": "Orbital Shapes & Energy Rule (Dr. Hosam Note)",
+   "b": "s-orbitals are spherical; p-orbitals (px, py, pz) are dumbbell-shaped (2 lobes) perpendicular at 90°; d-orbitals have 5 orientations. Importantly, the 4s orbital is lower in energy than 3d, so 4s fills first."
+  },
+  {
+   "n": 4,
+   "f": "Valency & Odd (Unpaired) Electrons (Dr. Hosam Rule)",
+   "b": "A covalent bond requires 2 electrons. To know how many bonds an atom can form, look at the unpaired (odd/single) electrons in its outermost shell."
+  },
+  {
+   "n": 5,
+   "f": "Lewis Acid & Lewis Base (Dr. Hosam Verbal Addition)",
+   "b": "Beyond high-school H+/OH− definitions: a Lewis Acid is any species with an empty orbital in its outer shell (e.g., H+, AlCl3); a Lewis Base is any species with a lone pair (e.g., NH3)."
+  },
+  {
+   "n": 6,
+   "f": "Hydrogen Bonding — 3 Mandatory Conditions & Solubility",
+   "b": "For H to form an H-bond, it must: (1) carry δ+, (2) be covalently bonded to a high-EN atom (O, N, F), and (3) sit between two high-EN atoms. This explains why H2O is liquid (not gas) at room temperature and why alcohols mix with water while oil separates."
+  },
+  {
+   "n": 7,
+   "f": "Why Carbon Hybridizes",
+   "b": "Ground-state carbon (1s2 2s2 2p2) has only 2 unpaired electrons and could only form 2 bonds. Therefore, one 2s electron is promoted to 2p, and the orbitals mix (\"in a blender\") to form equal-energy, single-lobe teardrop hybrid orbitals capable of 4 bonds."
+  },
+  {
+   "n": 8,
+   "f": "Alkanes (Paraffins, CnH2n+2)",
+   "b": "Saturated aliphatic hydrocarbons (C1–C10: methane to decane). The prefix n- starts from C4 (n-butane) because C1–C3 cannot branch."
+  },
+  {
+   "n": 9,
+   "f": "Alkyl Groups (R–) & Carbon Classification",
+   "b": "Removing an H from 2° carbon gives sec- butyl (2-butyl); from 3° carbon gives tert-butyl. A quaternary (4°) carbon cannot form an alkyl group (no H to remove). Note that iso-butyl has no simple number equivalent and repeats often in exams."
+  },
+  {
+   "n": 10,
+   "f": "Halogenation (Free Radical Substitution)",
+   "b": "CH4 + 2 Cl2 in direct sunlight explodes to C + 4 HCl; in diffused UV light (hν) it gives stepwise CH3Cl → CH2Cl2 → CHCl3 → CCl4. Propane gives 55% isopropyl chloride + 45% n-propyl chloride."
+  },
+  {
+   "n": 11,
+   "f": "Homolysis vs. Heterolysis (Dr. Hosam Verbal Addition)",
+   "b": "UV light causes homolysis (equal bond cleavage of nonpolar Cl2 into two Cl• free radicals), whereas heterolysis (unequal cleavage) forms a Nucleophile (−) and an Electrophile (+)."
+  },
+  {
+   "n": 12,
+   "f": "Clinical Hazards of Free Radicals (Dr. Hosam Emphasis)",
+   "b": "Free radicals are ultra-fast, random, and unstable—they damage DNA and cause cancer. Daily sources emphasized: (1) UV sunlight (11–12 PM), (2) electric water kettles/heaters with direct coil contact, and (3) burnt toasted bread / burnt oven-food edges."
+  },
+  {
+   "n": 13,
+   "f": "Nitration & Isomerisation",
+   "b": "R–H + conc. HNO3 / heat → R–NO2 + H2O; n-butane + anhyd. AlCl3 → isobutane."
+  },
+  {
+   "n": 14,
+   "f": "Cycloalkanes (CnH2n) Angle Strain & Naming",
+   "b": "Ideal sp3 angle is 109.5°. Cyclopropane (60°) has huge strain (Δ=49.5°) and pops open easily; Cyclohexane (109.5°) has zero strain and is the most stable. For naming: the part (ring vs. chain) with more carbons is the parent; use lowest locant sum and alphabetical order (e.g., 1-chloro-2-hydroxy-4- cyclopropylbutane)."
+  },
+  {
+   "n": 15,
+   "f": "IUPAC Rules for Alkenes (C=C)",
+   "b": "Select the longest carbon chain containing the double bond, number from the end nearer C=C, and place the position before the parent name (e.g., 4-methyl-1-pentene, 3-propyl-1-hexene)."
+  },
+  {
+   "n": 16,
+   "f": "Physical Properties",
+   "b": "Nonpolar molecules held by London dispersion forces (b.p./m.p. increase with molecular size). Alkenes up to C4 are gases (Slide 8 typo note: slide says \"except 2-butyne\" which is an alkyne copy-paste typo; likely meant 2-butene)."
+  },
+  {
+   "n": 17,
+   "f": "Synthesis of Alkenes",
+   "b": "(1) Dehydrohalogenation (E2): Base removes β-H and leaving group exits α-C; follows Zaitsev's Rule (more substituted alkene is major, e.g., 2- bromobutane → 81% 2-butene + 19% 1-butene). (2) Dehydration of Alcohols (HA /"
+  },
+  {
+   "n": 18,
+   "f": "Equal Priority Rule (C=C vs. C≡C)",
+   "b": "Number from whichever multiple bond is closer to a chain end. If tied in distance, C=C (-ene) takes the lower number. Alphabetically, -en- always comes before -yne (e.g., pent-1-en-4-yne, 2-hepten-4-yne)."
+  },
+  {
+   "n": 19,
+   "f": "Synthesis by Double Dehydrohalogenation",
+   "b": "(1) From vicinal dihalides (adjacent halogens) + 2 NaNH2; (2) From geminal dihalides (halogens on same C, made from ketone + PCl5) + 3 equiv NaNH2 / heat, then HA."
+  },
+  {
+   "n": 20,
+   "f": "Hydrogenation & Halogenation",
+   "b": "H2/Pt (1 or 2 mol) gives alkene then alkane; Br2/Cl2 (1 equiv → dihaloalkene; 2 equiv → tetrahaloalkane)."
+  },
+  {
+   "n": 21,
+   "f": "Addition of HX",
+   "b": "Follows Markovnikov twice to give a geminal dihalide (HBr + peroxides gives anti-Markovnikov)."
+  },
+  {
+   "n": 22,
+   "f": "Hydration (Keto–Enol Tautomerism Link!)",
+   "b": "(1) H2SO4 / H2O / HgSO4: Markovnikov addition forms an unstable Enol that tautomerizes into a Ketone. (2) Hydroboration-"
+  },
+  {
+   "n": 23,
+   "f": "Oxidation (BH3, H2O2)",
+   "b": "Anti-Markovnikov addition forms an Enol that tautomerizes into an Aldehyde."
+  },
+  {
+   "n": 24,
+   "f": "Ozonolysis (1) O3, 2) HOAc or Zn/H2O)",
+   "b": "Cleaves C≡C via diketone into Carboxylic Acids (unlike alkenes which give aldehydes/ketones)."
+  },
+  {
+   "n": 25,
+   "f": "Why 3D Stereochemistry Matters in Pharmacy",
+   "b": "Enantiomers bind differently to 3-point chiral receptors/enzymes: Thalidomide (R = sedative; S = teratogenic); Epinephrine ((R)- (−) natural fits; (S)-(+) doesn't); Esomeprazole (S-isomer, higher bioavailability than racemic Omeprazole); L-Methotrexate (better absorbed than D)."
+  },
+  {
+   "n": 26,
+   "f": "Constitutional (Structural) Isomers (Different Connectivity)",
+   "b": "(1) Chain (n-butane vs. 2-methylpropane); (2) Positional (but-1-ene vs. but-2-ene); (3) Functional (propanoic acid vs. methyl ethanoate, C3H6O2); (4) Ring-Chain (propene vs. cyclopropane, C3H6); (5)"
+  },
+  {
+   "n": 27,
+   "f": "Tautomerism",
+   "b": "Diad 1,2, Triad 1,3, Keto–Enol, Imine–Enamine, Oxime–Nitroso, Alkyne–Allene)."
+  },
+  {
+   "n": 28,
+   "f": "Keto–Enol Tautomerism Factors",
+   "b": "Normally >99% keto, but conjugation, intramolecular H-bonding, and α-H acidity shift equilibrium toward Enol (e.g.,"
+  },
+  {
+   "n": 29,
+   "f": "Geometrical (cis/trans, E/Z)",
+   "b": "Same connectivity, restricted rotation (e.g., cis-2-butene b.p. 227 K vs. trans-2-butene b.p. 274 K)."
+  },
+  {
+   "n": 30,
+   "f": "Optical Activity & Chirality",
+   "b": "Measured by polarimeter (α): d / (+) rotates plane-polarized light clockwise; l / (−) counterclockwise. A chiral (stereogenic) carbon has 4 different groups."
+  },
+  {
+   "n": 31,
+   "f": "Enantiomers vs. Diastereomers",
+   "b": "Enantiomers are non-superimposable mirror images (opposite configuration at ALL chiral centers). Diastereomers are non-mirror stereoisomers (opposite at SOME centers, same at others)."
+  },
+  {
+   "n": 32,
+   "f": "D/L System (Fischer) vs. R/S System (CIP Rules)",
+   "b": "In Fischer projections, principal group on right = D, left = L. In R/S, rank 4 groups by atomic number (I > Br > Cl > S > F > O > N > 13C > 12C > 3H > 2H > 1H); with lowest priority (#4) in the back, clockwise 1→2→3 = R (rectus), counterclockwise = S (sinister)."
+  },
+  {
+   "n": 33,
+   "f": "Cross-Link to Dr. Hosam",
+   "b": "Heterolytic cleavage yields ionic intermediates—Nucleophiles (electron-rich, −) and Electrophiles (electron-poor, +)—driving Substitution, Elimination, and Addition."
+  },
+  {
+   "n": 34,
+   "f": "Carbocation Stability & Leaving Group / Nucleophilicity",
+   "b": "Carbocation stability order is 3° > 2° > 1° > methyl (faster SN1/E1). Leaving group & polarizability order in protic solvents: I− > Br− > Cl− > F−."
+  },
+  {
+   "n": 35,
+   "f": "Solvent Effects (High-Yield Exam Rule)",
+   "b": "Polar protic solvents (−OH, −NH2) H-bond to nucleophiles, slowing SN2 and favoring SN1 / E1. Polar aprotic solvents (DMSO, acetone) leave nucleophiles free, speeding SN2 / E2."
+  },
+  {
+   "n": 36,
+   "f": "Synthetic Utility of Alkyl Halides",
+   "b": "Reacting R–X with OH− gives alcohols; SH− → thiols; RO− → ethers; RS− → thioethers; NH3 → 1° amines; RC≡C− → alkynes; CN− → nitriles."
+  }
+ ]
+}

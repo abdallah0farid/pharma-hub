@@ -67,6 +67,14 @@
    "name": "Organic chemistry 1",
    "lectures": [
     {
+     "slug": "summary-organic-chemistry",
+     "title": "ملخص الأورجانيك — Organic Chemistry I summary",
+     "file": "Summary Organic Chemistry.pdf",
+     "fileId": "local-summary-organic-chemistry",
+     "questions": 0,
+     "cards": 36
+    },
+    {
      "slug": "org-alkene",
      "title": "Alkenes",
      "file": "Lecture_3-Alkene.pdf",
@@ -282,8 +290,8 @@
   }
  ],
  "totals": {
-  "lectures": 31,
+  "lectures": 32,
   "questions": 305,
-  "cards": 608
+  "cards": 644
  }
 }

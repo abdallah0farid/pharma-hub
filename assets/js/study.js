@@ -23,6 +23,13 @@ const STUDY = (() => {
       'study.h1': 'Practice it, then keep track of it.',
       'study.lead': 'The questions are Abdallah\'s own question banks, kept exactly as he wrote them: his numbering, his options and his answer key, with his explanation where the bank has one. Your score, your streak and your mistakes stay on this device. No account, nothing paid.',
       'study.tools': 'Study tools',
+      'mine.title': 'My stats',
+      'mine.lead': 'What you have done on this device, and nothing else.',
+      'mine.files': 'Files finished',
+      'mine.notes': 'Notes written',
+      'mine.avg': 'Quiz average',
+      'mine.sessions': 'Quiz sessions',
+      'mine.empty': 'Nothing yet. Open a file or answer a quiz and these fill up.',
       'study.subjects': 'Practice by subject',
       'study.coverage': 'His own question banks: {q} questions. Flashcards are ready for {n} files.',
       'stat.streak': 'Day streak',
@@ -37,6 +44,8 @@ const STUDY = (() => {
       'tool.cardsText': 'Term on the front, answer on the back. Flip, mark what you knew.',
       'tool.progress': 'Progress and mistakes',
       'tool.progressText': 'Your scores, your accuracy per subject, and the questions you got wrong.',
+      'tool.plan': "Today's plan",
+      'tool.planText': 'The files left in each subject, split over the days before its exam.',
       'tool.tools': 'Dictionary and calculators',
       'tool.toolsText': 'Scientific terms, molarity, dilution, unit conversion and a Pomodoro timer.',
       'action.practice': 'Practice',
@@ -109,6 +118,13 @@ const STUDY = (() => {
       'study.h1': 'ذاكر بالأسئلة، وتابع مستواك.',
       'study.lead': 'الأسئلة من بنوك أسئلة عبدالله نفسه، زي ما كتبها بالظبط: ترقيمه واختياراته ومفتاح إجاباته، ومعاها شرحه لو موجود في البنك. درجاتك وسلسلة أيامك وأخطاؤك محفوظة على جهازك. بدون حساب وبدون أي حاجة مدفوعة.',
       'study.tools': 'أدوات المذاكرة',
+      'mine.title': 'إحصائياتي',
+      'mine.lead': 'اللي عملته إنت على الجهاز ده، ومش حاجة تانية.',
+      'mine.files': 'ملفات خلصتها',
+      'mine.notes': 'ملاحظات كتبتها',
+      'mine.avg': 'متوسط الكويز',
+      'mine.sessions': 'جلسات كويز',
+      'mine.empty': 'لسه مفيش حاجة. افتح ملف أو حل كويز والأرقام هتظهر هنا.',
       'study.subjects': 'ذاكر حسب المادة',
       'study.coverage': 'بنوك أسئلته: {q} سؤال. والفلاش كاردز جاهزة لـ {n} ملف.',
       'stat.streak': 'أيام متتالية',
@@ -123,6 +139,8 @@ const STUDY = (() => {
       'tool.cardsText': 'المصطلح قدام، والإجابة ورا. اقلب وعلّم اللي عرفته.',
       'tool.progress': 'التقدم والأخطاء',
       'tool.progressText': 'درجاتك، ونسبة الصح لكل مادة، والأسئلة اللي غلطت فيها.',
+      'tool.plan': 'خطة النهاردة',
+      'tool.planText': 'الملفات اللي باقية في كل مادة، مقسومة على الأيام اللي قبل امتحانها.',
       'tool.tools': 'القاموس والحاسبات',
       'tool.toolsText': 'مصطلحات علمية، المولارية، التخفيف، تحويل الوحدات، ومؤقت بومودورو.',
       'action.practice': 'تدريب',
@@ -336,6 +354,33 @@ const STUDY = (() => {
     return items.map(([v, l, ic]) => `<div class="stat study-stat"><span class="study-stat-ico">${ic}</span><b>${esc(String(v))}</b><span>${esc(l)}</span></div>`).join('');
   }
 
+  /* ------------------------------ my stats ------------------------------ */
+  /* Everything here comes from this device: the files he marked done, the notes
+     he wrote inside them, and the quizzes he has answered. */
+  function drawMyStats(s) {
+    const wrap = $('[data-my-stats]');
+    if (!wrap) return;
+    const store = window.PH_STORE;
+    const raw = store && store.raw ? store.raw() : { done: {}, marks: {} };
+    const filesDone = Object.keys(raw.done || {}).length;
+    let notes = 0;
+    Object.keys(raw.marks || {}).forEach((k) => { notes += (raw.marks[k] || []).length; });
+    const atts = (s.attempts || []).filter((a) => a && a.total);
+    const avg = atts.length ? Math.round(atts.reduce((n, a) => n + (a.correct / a.total) * 100, 0) / atts.length) : null;
+    const empty = !filesDone && !notes && !atts.length;
+    const tiles = [
+      [filesDone, t('mine.files')],
+      [notes, t('mine.notes')],
+      [avg === null ? '—' : avg + '%', t('mine.avg')],
+      [atts.length, t('mine.sessions')],
+    ];
+    wrap.innerHTML = `<div class="my-stats">
+        <div class="my-stats-head"><h2>${esc(t('mine.title'))}</h2><p>${esc(t('mine.lead'))}</p></div>
+        <div class="my-stats-grid">${tiles.map(([v, l]) => `<div class="my-stat"><b>${esc(String(v))}</b><span>${esc(l)}</span></div>`).join('')}</div>
+        ${empty ? `<p class="note-line" style="margin:10px 0 0">${esc(t('mine.empty'))}</p>` : ''}
+      </div>`;
+  }
+
   /* ------------------------------ study hub ------------------------------ */
   async function renderHub() {
     const root = $('[data-study-hub]');
@@ -344,6 +389,7 @@ const STUDY = (() => {
     const s = read();
     const files = await fileCount();
 
+    drawMyStats(s);
     $('[data-study-stats]').innerHTML = statRow(s);
     const todayRec = s.days[dayKey()];
     const dailyDone = todayRec && todayRec.answered > 0;
@@ -355,6 +401,7 @@ const STUDY = (() => {
       { href: '/quiz', ic: ICON.quiz, title: t('tool.quiz'), text: noSets ? t('tool.awaiting') : t('tool.quizText'), meta: idx.totals.questions + '' },
       { href: '/cards', ic: ICON.cards, title: t('tool.cards'), text: t('tool.cardsText'), meta: idx.totals.cards + '' },
       { href: '/progress', ic: ICON.chart, title: t('tool.progress'), text: t('tool.progressText'), meta: nMis ? String(nMis) : '' },
+      { href: '/plan', ic: ICON.sun, title: t('tool.plan'), text: t('tool.planText'), meta: '' },
       { href: '/tools', ic: ICON.tools, title: t('tool.tools'), text: t('tool.toolsText'), meta: '' },
     ];
     $('[data-study-tools]').innerHTML = tools.map((x) => `

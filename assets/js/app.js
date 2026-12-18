@@ -453,6 +453,7 @@ const PH = (() => {
     info: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 11v5.5"/><circle cx="12" cy="7.8" r="1" fill="currentColor" stroke="none"/></svg>',
     open: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6"/><path d="M20 4 11 13"/><path d="M18.5 14.5V19a1.5 1.5 0 0 1-1.5 1.5H5A1.5 1.5 0 0 1 3.5 19V7A1.5 1.5 0 0 1 5 5.5h4.5"/></svg>',
     download: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v10"/><path d="m7.5 10.5 4.5 4.5 4.5-4.5"/><path d="M4.5 19.5h15"/></svg>',
+    share: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="17.5" cy="5.5" r="2.5"/><circle cx="6.5" cy="12" r="2.5"/><circle cx="17.5" cy="18.5" r="2.5"/><path d="m8.8 10.8 6.4-3.9M8.8 13.2l6.4 3.9"/></svg>',
     arrow: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h13"/><path d="m12.5 5.5 6.5 6.5-6.5 6.5"/></svg>',
     flask: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6"/><path d="M10 3v5.5L5.2 17a2.4 2.4 0 0 0 2.1 3.5h9.4a2.4 2.4 0 0 0 2.1-3.5L14 8.5V3"/><path d="M7.4 14h9.2"/></svg>',
     leaf: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20c0-8 5-14 16-15 0 11-6 16-13 15"/><path d="M9 15c2-3 5-5 8-6"/></svg>',
@@ -502,7 +503,36 @@ const PH = (() => {
     'exam.mins': 'min',
     'exam.secs': 'sec',
     'exam.nextUp': 'Next up',
-    'exam.schedule': 'From the faculty schedule, Level 1, first semester 2026/2027.'
+    'exam.schedule': 'From the faculty schedule, Level 1, first semester 2026/2027.',
+    'share.open': 'Share the site',
+    'share.title': 'Send the site to your class',
+    'share.lead': 'This code opens the site on any phone. Point a camera at it, or send the link.',
+    'share.qr': 'QR code for the site',
+    'share.copyLink': 'Copy the link',
+    'share.copied': 'Copied ✓',
+    'share.message': 'A message you can paste',
+    'share.copyMsg': 'Copy the message',
+    'share.native': 'Share',
+    'share.close': 'Close',
+    'share.wa': 'Got a file? Send it',
+    'today.eyebrow': 'Today',
+    'today.title': "Today's plan",
+    'today.lead': 'The files left in each subject, split over the days before its exam. The dates are the faculty schedule, not estimates.',
+    'today.open': "See today's plan",
+    'today.passed': 'The exam date has passed.',
+    'today.noExam': 'No exam for this subject in the schedule.',
+    'today.noFiles': 'No files for this subject yet.',
+    'today.daysLeft': '{n} days left',
+    'today.perDay': '{n} file(s) today',
+    'today.examToday': 'Exam today',
+    'today.started': 'The exam has started.',
+    'stats.mine': 'My stats',
+    'stats.mineLead': 'What you have done on this device, and nothing else.',
+    'stats.filesDone': 'Files finished',
+    'stats.notes': 'Notes written',
+    'stats.quizAvg': 'Quiz average',
+    'stats.sessions': 'Quiz sessions',
+    'stats.none': 'Nothing yet. Open a file or answer a quiz and these fill up.',
   });
   Object.assign(I18N.ar, {
     'file.done': 'علّم كـ تم',
@@ -535,7 +565,36 @@ const PH = (() => {
     'exam.mins': 'دقيقة',
     'exam.secs': 'ثانية',
     'exam.nextUp': 'اللي بعده',
-    'exam.schedule': 'من جدول الكلية، المستوى الأول، الفصل الدراسي الأول 2026/2027.'
+    'exam.schedule': 'من جدول الكلية، المستوى الأول، الفصل الدراسي الأول 2026/2027.',
+    'share.open': 'شارك الموقع',
+    'share.title': 'ابعت الموقع للدفعة',
+    'share.lead': 'الكود ده يفتح الموقع على أي موبايل. صوّره بالكاميرا، أو ابعت اللينك.',
+    'share.qr': 'كود QR للموقع',
+    'share.copyLink': 'انسخ اللينك',
+    'share.copied': 'اتنسخ ✓',
+    'share.message': 'رسالة جاهزة تبعتها',
+    'share.copyMsg': 'انسخ الرسالة',
+    'share.native': 'شارك',
+    'share.close': 'إغلاق',
+    'share.wa': 'عندك ملف؟ ابعته',
+    'today.eyebrow': 'النهاردة',
+    'today.title': 'خطة النهاردة',
+    'today.lead': 'الملفات اللي باقية في كل مادة، مقسومة على الأيام اللي قبل امتحانها. التواريخ من جدول الكلية، مش تقديرات.',
+    'today.open': 'شوف خطة النهاردة',
+    'today.passed': 'تاريخ الامتحان عدّى.',
+    'today.noExam': 'المادة دي ملهاش امتحان في الجدول.',
+    'today.noFiles': 'مفيش ملفات للمادة دي لحد دلوقتي.',
+    'today.daysLeft': 'باقي {n} يوم',
+    'today.perDay': '{n} ملف النهاردة',
+    'today.examToday': 'الامتحان النهاردة',
+    'today.started': 'الامتحان بدأ.',
+    'stats.mine': 'إحصائياتي',
+    'stats.mineLead': 'اللي عملته إنت على الجهاز ده، ومش حاجة تانية.',
+    'stats.filesDone': 'ملفات خلصتها',
+    'stats.notes': 'ملاحظات كتبتها',
+    'stats.quizAvg': 'متوسط الكويز',
+    'stats.sessions': 'جلسات كويز',
+    'stats.none': 'لسه مفيش حاجة. افتح ملف أو حل كويز والأرقام هتظهر هنا.',
   });
   const tv = (key, vars) => {
     let out = t(key);
@@ -623,7 +682,8 @@ const PH = (() => {
     index: null,
     indexPromise: null,
     study: null,
-    studyPromise: null
+    studyPromise: null,
+    site: { whatsapp: '' }
   };
 
   /* ------------------------------ utils ------------------------------ */
@@ -754,10 +814,40 @@ const PH = (() => {
           <span><b>${s.pages}</b> ${t('subjects.pages')}</span>
           <span><b>${fmtSize(s.size)}</b></span>
         </div>
+        ${examChipHtml(s.slug)}
         <div class="subject-foot">
           <span class="subject-go">${t('subjects.open')} ${icon('arrow')}</span>
         </div>
       </a>`;
+  }
+
+  /* A small live countdown on each subject card: how long until that subject's
+     own exam, from the faculty schedule. Nothing is shown for a subject the
+     schedule does not list. */
+  function examChipHtml(slug) {
+    const e = examFor(slug);
+    if (!e) return '';
+    return `<div class="exam-chip" data-exam-chip="${esc(slug)}">${examChipText(e)}</div>`;
+  }
+  function examChipText(e) {
+    if (!e) return '';
+    const ms = new Date(e.startISO).getTime() - Date.now();
+    if (ms <= 0) {
+      const end = new Date(e.endISO).getTime();
+      return Date.now() < end ? t('today.started') : t('subj.examPast');
+    }
+    const p = clockParts(ms);
+    const pad = (n) => String(n).padStart(2, '0');
+    return t('exam.subjectDate') + ' ' + t('today.daysLeft').replace('{n}', p.d) + ' · ' + pad(p.h) + ':' + pad(p.m);
+  }
+  function startExamChips() {
+    if (startExamChips._t) return;
+    startExamChips._t = setInterval(() => {
+      $$('[data-exam-chip]').forEach((el) => {
+        const e = examFor(el.dataset.examChip);
+        if (e) el.textContent = examChipText(e);
+      });
+    }, 30000);
   }
 
   /* The row's way in is the narrated deck; the original file keeps its own chip.
@@ -1020,6 +1110,7 @@ const PH = (() => {
   /* ------------------------------ pages ------------------------------ */
   async function renderHome() {
     const lib = await loadLib();
+    await loadExams();
     const s = lib.stats;
 
     const statWrap = $('[data-stats]');
@@ -1043,6 +1134,8 @@ const PH = (() => {
     renderRecent();
     document.addEventListener('ph:recent', renderRecent);
     renderExamHero();
+    renderTodayCard();
+    startExamChips();
   }
 
   /* One big countdown under his name. It counts to the first exam that has not
@@ -1105,8 +1198,12 @@ const PH = (() => {
 
   async function renderSubjects() {
     const lib = await loadLib();
+    await loadExams();
     const wrap = $('[data-subjects]');
-    if (wrap) wrap.innerHTML = lib.subjects.map(subjectCard).join('');
+    if (wrap) {
+      wrap.innerHTML = lib.subjects.map(subjectCard).join('');
+      startExamChips();
+    }
   }
 
   async function renderSubjectPage() {
@@ -1938,6 +2035,7 @@ const PH = (() => {
       if (searchBtn) { openPalette(); }
       const menuBtn = e.target.closest('[data-open-menu]');
       if (menuBtn) { openPalette(); }
+      if (e.target.closest('[data-open-share]')) { openShare(); return; }
     });
 
     document.addEventListener('keydown', (e) => {
@@ -2128,9 +2226,260 @@ const PH = (() => {
     }
   }
 
+
+  /* ------------------------ the site's own settings ------------------------ */
+  /* One small file the site reads for anything that is his to set. The WhatsApp
+     number stays empty until he gives one, and nothing that needs it is shown
+     while it is empty. */
+  async function loadSite() {
+    try {
+      const r = await fetch('data/site.json', { cache: 'no-cache' });
+      if (r.ok) {
+        const j = await r.json();
+        state.site = { whatsapp: String(j.whatsapp || '').trim() };
+      }
+    } catch (e) { /* keep the empty default */ }
+    return state.site;
+  }
+  function waNumber() {
+    let d = String(state.site.whatsapp || '').replace(/[^0-9]/g, '');
+    if (!d) return '';
+    if (d.indexOf('00') === 0) d = d.slice(2);
+    if (d.length === 11 && d.charAt(0) === '0') d = '20' + d.slice(1);
+    return d;
+  }
+  function waHref() {
+    const n = waNumber();
+    if (!n) return '';
+    const msg = state.lang === 'ar' ? 'عندي ملف ممكن يفيد الدفعة على PHARMA HUB' : 'I have a file that could help the class on PHARMA HUB';
+    return 'https://wa.me/' + n + '?text=' + encodeURIComponent(msg);
+  }
+  function waButtonHtml(cls) {
+    const href = waHref();
+    if (!href) return '';
+    return `<a class="${cls}" href="${href}" target="_blank" rel="noopener">${icon('share')}${esc(t('share.wa'))}</a>`;
+  }
+
+  /* ------------------------- today's plan ------------------------- */
+  function cairoDateStr() {
+    return new Intl.DateTimeFormat('en-CA', { timeZone: 'Africa/Cairo', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date());
+  }
+  function cairoLongDate() {
+    return new Intl.DateTimeFormat(state.lang === 'ar' ? 'ar-EG-u-nu-latn' : 'en-GB',
+      { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'Africa/Cairo' }).format(new Date());
+  }
+  function dayGap(fromStr, toStr) {
+    const a = Date.parse(fromStr + 'T00:00:00+02:00');
+    const b = Date.parse(toStr + 'T00:00:00+02:00');
+    if (isNaN(a) || isNaN(b)) return null;
+    return Math.round((b - a) / 86400000);
+  }
+
+  /* What is left in one subject, split over the days before its own exam in the
+     faculty schedule. Nothing is invented: a subject with no exam in the
+     schedule, or whose exam has passed, gets no plan and says so. */
+  function subjectPlan(slug) {
+    const S = store();
+    const files = filesOf(slug);
+    const left = files.filter((f) => !(S && S.isDone(fileKey(f))));
+    const e = examFor(slug);
+    if (!e) return { slug, files, left, exam: null, days: null, perDay: 0, todayFiles: [], state: 'noexam' };
+    const days = dayGap(cairoDateStr(), e.date);
+    let perDay = 0;
+    let todayFiles = [];
+    let st = 'upcoming';
+    if (days === null) st = 'noexam';
+    else if (days < 0) st = 'passed';
+    else if (days === 0) { st = 'today'; perDay = left.length; todayFiles = left.slice(); }
+    else { perDay = Math.max(1, Math.ceil(left.length / days)); todayFiles = left.slice(0, perDay); }
+    return { slug, files, left, exam: e, days, perDay, todayFiles, state: st };
+  }
+  function planSubjects() {
+    return examList()
+      .map((e) => subjectPlan(e.subject))
+      .sort((a, b) => String(a.exam.date).localeCompare(String(b.exam.date)));
+  }
+
+  function todayCardHtml(p, compact) {
+    const s = subjectBySlug(p.slug) || { name: p.exam.name, nameAr: p.exam.name, color: '#38E8FF' };
+    const doneCount = p.files.length - p.left.length;
+    const head = `<div class="today-card-head">
+        <div>
+          <h2>${esc(compact ? t('today.title') : s.name)}</h2>
+          <p class="today-exam">${esc(fmtExamWhen(p.exam, state.lang))}</p>
+        </div>
+        <span class="pill ${p.state === 'passed' ? 'planned' : 'live'}">${esc(examChipText(p.exam))}</span>
+      </div>`;
+    let body = '';
+    if (p.state === 'passed') {
+      body = `<p class="note-line">${t('today.passed')}</p>`;
+    } else if (!p.files.length) {
+      body = `<p class="note-line">${t('today.noFiles')}</p>${waButtonHtml('btn btn-sm btn-ghost')}`;
+    } else if (!p.left.length) {
+      body = `<p class="note-line">${t('plan.none')}</p>`;
+    } else {
+      const rows = compact ? p.todayFiles.slice(0, 3) : p.todayFiles;
+      body = `<p class="today-line">${compact ? esc(s.name) + ' · ' : ''}${tv('today.perDay', { n: p.todayFiles.length })} · ${tv('subj.progress', { a: doneCount, b: p.files.length })}</p>
+        <div class="today-list">${rows.map((f) => fileRow(f, {})).join('')}</div>
+        ${compact ? `<a class="btn btn-sm btn-primary" href="/plan">${t('today.open')} ${icon('arrow')}</a>` : ''}`;
+    }
+    return `<div class="today-card${compact ? ' home-today' : ''}" style="--accent:${s.color}">${head}${body}</div>`;
+  }
+
+  async function renderTodayPlan() {
+    const wrap = $('[data-today]');
+    if (!wrap) return;
+    await loadExams();
+    const draw = () => {
+      const rows = planSubjects();
+      const head = `<div class="today-head">
+          <p class="eyebrow">${t('today.eyebrow')}</p>
+          <h1 class="today-h1">${t('today.title')}</h1>
+          <p class="today-date">${esc(cairoLongDate())}</p>
+          <p class="lead">${t('today.lead')}</p>
+        </div>`;
+      wrap.innerHTML = head + rows.map((p) => todayCardHtml(p, false)).join('');
+    };
+    draw();
+    if (!renderTodayPlan._wired) {
+      renderTodayPlan._wired = true;
+      document.addEventListener('ph:lang', draw);
+      document.addEventListener('ph:data', draw);
+    }
+  }
+
+  async function renderTodayCard() {
+    const wrap = $('[data-today-plan]');
+    if (!wrap) return;
+    await loadExams();
+    const draw = () => {
+      const next = planSubjects().filter((p) => p.state === 'today' || p.state === 'upcoming').filter((p) => p.todayFiles.length)[0];
+      if (!next) { wrap.innerHTML = ''; return; }
+      wrap.innerHTML = todayCardHtml(next, true);
+    };
+    draw();
+    if (!renderTodayCard._wired) {
+      renderTodayCard._wired = true;
+      document.addEventListener('ph:lang', draw);
+      document.addEventListener('ph:data', draw);
+    }
+  }
+
+  /* ------------------------- share the site ------------------------- */
+  const SITE_URL = 'https://pharma-hub.pages.dev';
+  function shareMessage() {
+    if (state.lang === 'ar') {
+      return [
+        'أهلاً 👋',
+        'ده PHARMA HUB — مكتبة دفعتنا في مكان واحد: كل المحاضرات والملفات بأسمائها الأصلية، تفتح جوه الموقع أو تنزّلها زي ما هي.',
+        'ومعاها كويز من بنك الأسئلة، وفلاش كاردز، وخطة مذاكرة لحد كل امتحان.',
+        SITE_URL,
+        'أي ملف ناقص ابعتلي وأنا أضيفه.'
+      ].join('\n');
+    }
+    return [
+      'Hi 👋',
+      'This is PHARMA HUB: our batch library in one place. Every lecture and file under its original name, opened inside the site or downloaded as it is.',
+      'Plus a quiz built from the question bank, flashcards and a study plan up to each exam.',
+      SITE_URL,
+      'If a file is missing, send it to me and I will add it.'
+    ].join('\n');
+  }
+
+  let shareEl = null;
+  function buildShare() {
+    if (shareEl) return shareEl;
+    const nav = $('.nav-right');
+    if (nav && !nav.querySelector('[data-open-share]')) {
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'icon-btn';
+      btn.setAttribute('data-open-share', '');
+      btn.setAttribute('data-i18n-label', 'share.open');
+      btn.setAttribute('aria-label', t('share.open'));
+      btn.innerHTML = icon('share');
+      nav.insertBefore(btn, nav.firstChild);
+    }
+    shareEl = document.createElement('div');
+    shareEl.className = 'share-modal';
+    shareEl.hidden = true;
+    shareEl.innerHTML = `
+      <div class="share-card" role="dialog" aria-modal="true" aria-labelledby="share-h">
+        <button class="share-x" type="button" data-share-close aria-label="${esc(t('share.close'))}">${icon('close')}</button>
+        <h2 id="share-h">${t('share.title')}</h2>
+        <p class="share-lead">${t('share.lead')}</p>
+        <div class="share-qr"><img src="assets/img/qr-site.svg" alt="${esc(t('share.qr'))}" width="220" height="220" /></div>
+        <p class="share-url"><a href="${SITE_URL}" target="_blank" rel="noopener">pharma-hub.pages.dev</a></p>
+        <div class="share-actions">
+          <button class="btn btn-sm" type="button" data-share-copy-link>${t('share.copyLink')}</button>
+          <button class="btn btn-sm btn-primary" type="button" data-share-native>${icon('share')}${t('share.native')}</button>
+        </div>
+        <div class="share-msg">
+          <p class="share-msg-label">${t('share.message')}</p>
+          <textarea readonly rows="6" data-share-text></textarea>
+          <button class="btn btn-sm" type="button" data-share-copy-msg>${t('share.copyMsg')}</button>
+        </div>
+        <div class="share-wa">${waButtonHtml('btn btn-sm btn-ghost')}</div>
+      </div>`;
+    document.body.appendChild(shareEl);
+    shareEl.addEventListener('click', (e) => {
+      if (e.target === shareEl || e.target.closest('[data-share-close]')) closeShare();
+      const copyLink = e.target.closest('[data-share-copy-link]');
+      if (copyLink) copyText(SITE_URL, copyLink);
+      const copyMsg = e.target.closest('[data-share-copy-msg]');
+      if (copyMsg) copyText(shareMessage(), copyMsg);
+      const native = e.target.closest('[data-share-native]');
+      if (native) {
+        if (navigator.share) {
+          navigator.share({ title: 'PHARMA HUB', text: shareMessage(), url: SITE_URL }).catch(() => {});
+        } else {
+          copyText(SITE_URL, native);
+        }
+      }
+    });
+    return shareEl;
+  }
+  function openShare() {
+    const el = buildShare();
+    const ta = $('[data-share-text]', el);
+    if (ta) ta.value = shareMessage();
+    el.hidden = false;
+    document.body.classList.add('share-open');
+    const x = $('[data-share-close]', el);
+    if (x) x.focus();
+  }
+  function closeShare() {
+    if (!shareEl) return;
+    shareEl.hidden = true;
+    document.body.classList.remove('share-open');
+  }
+  function copyText(text, btn) {
+    const done = () => {
+      if (!btn) return;
+      const old = btn.textContent;
+      btn.textContent = t('share.copied');
+      setTimeout(() => { btn.textContent = old; }, 1600);
+      toast(t('share.copied'));
+    };
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(done).catch(() => {});
+      return;
+    }
+    const ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); done(); } catch (e) {}
+    document.body.removeChild(ta);
+  }
+
   /* ------------------------------ boot ------------------------------ */
   async function boot() {
     wireGlobal();
+    await loadSite();
+    buildShare();
     const page = document.body.dataset.page;
     if (page === 'home' || page === 'subject' || page === 'search') await loadStudyIndex();
     try {
@@ -2142,6 +2491,7 @@ const PH = (() => {
       else if (page === 'deck') await renderDeck();
       else if (page === 'about') await loadLib();
       else if (page === 'progress') await renderPlanPage();
+      else if (page === 'plan') await renderTodayPlan();
     } catch (err) {
       const main = $('main');
       if (main) {
