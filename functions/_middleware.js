@@ -170,6 +170,13 @@ export async function onRequest(context) {
      content: letting them through keeps the lock screen looking like the site
      and keeps the function off every asset request */
   if (url.pathname.startsWith('/assets/')) return next();
+  /* Chrome has to be able to read these before it will offer to install the
+     site as an app, and it reads them without the page: the manifest, the
+     service worker and the tiny favicon. None of them carries a lecture, a
+     data file or a page. */
+  if (url.pathname === '/manifest.webmanifest') return next();
+  if (url.pathname === '/sw.js') return next();
+  if (url.pathname === '/favicon.ico') return next();
 
   if (await unlocked(request, env)) return next();
 
