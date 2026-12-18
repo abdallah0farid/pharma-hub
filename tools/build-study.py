@@ -19,9 +19,8 @@ OUT_C = os.path.join(ROOT, "data", "flashcards")
 OUT_S = os.path.join(ROOT, "data", "study")
 SUBJECT_FILES = ["analytical.json", "medicinal.json", "organic.json", "orientation.json", "terminology.json"]
 
-NOTE = ("Practice questions written from the lecture file itself, one question per idea, "
-        "with the page it comes from. They are not official exam questions and were not "
-        "set by the doctor.")
+NOTE = ("Abdallah's own question banks, kept exactly as he wrote them: his numbering, "
+        "his options and his answer key. They are not exam questions set by the doctor.")
 
 CAIRO = timezone(timedelta(hours=2))
 

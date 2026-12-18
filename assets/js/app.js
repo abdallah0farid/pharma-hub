@@ -432,6 +432,93 @@ const PH = (() => {
     code: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m8.5 8-4 4 4 4"/><path d="m15.5 8 4 4-4 4"/><path d="m13.4 5.5-2.8 13"/></svg>'
   };
 
+  /* ------- what he marks on this device: done, continue, notes, plan ------- */
+  Object.assign(I18N.en, {
+    'file.done': 'Mark done',
+    'file.doneOn': 'Done ✓',
+    'file.cont': 'Continue · page {n}',
+    'file.myNotes': '{n} notes',
+    'subj.progress': '{a} of {b} files done',
+    'subj.examIn': '{n} days to the exam',
+    'subj.examToday': 'Exam day is today',
+    'subj.examPast': 'The exam date has passed',
+    'subj.planLine': 'About {n} file(s) a day',
+    'subj.setDate': 'Set the exam date',
+    'subj.quickQuiz': 'Quick quiz · 10',
+    'plan.title': 'Exam countdown and plan',
+    'plan.lead': 'Pick the exam date for a subject. The site counts the days left and splits the files you have not marked done over them.',
+    'plan.date': 'Exam date',
+    'plan.left': '{n} days left',
+    'plan.done': '{a} of {b} files done',
+    'plan.perDay': '{n} file(s) a day',
+    'plan.none': 'All the files are marked done.',
+    'plan.clear': 'Clear the date',
+    'plan.local': 'The date and the marks are stored in this browser only.'
+  });
+  Object.assign(I18N.ar, {
+    'file.done': 'علّم كـ تم',
+    'file.doneOn': 'تم ✓',
+    'file.cont': 'كمّل من صفحة {n}',
+    'file.myNotes': '{n} ملاحظة',
+    'subj.progress': '{a} من {b} ملف خلصوا',
+    'subj.examIn': 'باقي {n} يوم على الامتحان',
+    'subj.examToday': 'الامتحان النهاردة',
+    'subj.examPast': 'تاريخ الامتحان عدّى',
+    'subj.planLine': 'حوالي {n} ملف في اليوم',
+    'subj.setDate': 'حدد تاريخ الامتحان',
+    'subj.quickQuiz': 'كويز سريع · 10',
+    'plan.title': 'العد التنازلي وخطة المراجعة',
+    'plan.lead': 'حدد تاريخ امتحان المادة، والموقع بيحسب الأيام الباقية ويقسم الملفات اللي لسه مخلصتهاش عليها.',
+    'plan.date': 'تاريخ الامتحان',
+    'plan.left': 'باقي {n} يوم',
+    'plan.done': '{a} من {b} ملف خلصوا',
+    'plan.perDay': '{n} ملف في اليوم',
+    'plan.none': 'كل الملفات متعلّمة كـ تم.',
+    'plan.clear': 'امسح التاريخ',
+    'plan.local': 'التاريخ والعلامات محفوظين في المتصفح ده بس.'
+  });
+  const tv = (key, vars) => {
+    let out = t(key);
+    Object.keys(vars || {}).forEach((k) => { out = out.split('{' + k + '}').join(vars[k]); });
+    return out;
+  };
+  const store = () => window.PH_STORE || null;
+  /* The key a file is remembered under: its own path for the files this site
+     serves, its id for the ones that open in the built-in viewer. */
+  function fileKey(f) { return f.local && f.view ? f.view : f.id; }
+  /* The page in this site that reads a file page by page, when there is one. */
+  function readerUrl(f) {
+    const sid = fileKey(f);
+    if (f.openUrl) {
+      const u = f.openUrl;
+      return u + (u.indexOf('?') >= 0 ? '&' : '?') + 'id=' + encodeURIComponent(sid) + '&s=' + encodeURIComponent(f.subject || '');
+    }
+    if (f.exam) {
+      return '/exam.html?f=' + encodeURIComponent(f.exam.url) + '&n=' + encodeURIComponent(f.exam.name) +
+        '&id=' + encodeURIComponent(f.exam.url) + '&s=' + encodeURIComponent(f.subject || '');
+    }
+    return '';
+  }
+  function daysLeft(dateStr) {
+    if (!dateStr) return null;
+    const now = new Date();
+    now.setHours(0, 0, 0, 0);
+    const d = new Date(dateStr + 'T00:00:00');
+    if (isNaN(d.getTime())) return null;
+    return Math.round((d - now) / 86400000);
+  }
+  function planOf(slug, files) {
+    const S = store();
+    const ids = files.map(fileKey);
+    const done = S ? S.doneCount(ids) : 0;
+    const total = files.length;
+    const left = Math.max(0, total - done);
+    const date = S ? S.examDate(slug) : '';
+    const days = daysLeft(date);
+    const perDay = (days && days > 0) ? Math.ceil(left / days) : left;
+    return { date, days, done, total, left, perDay, pct: total ? Math.round((done / total) * 100) : 0 };
+  }
+
   const state = {
     lang: 'en',
     lib: null,
@@ -621,6 +708,47 @@ const PH = (() => {
       </div>`;
   }
 
+  /* Done mark, the page he stopped on, and how many notes he wrote on the
+     file, right on its row. Nothing is sent anywhere: it is this browser. */
+  function markRow(f) {
+    const S = store();
+    if (!S) return '';
+    const id = fileKey(f);
+    const done = S.isDone(id);
+    const last = S.lastPage(id);
+    const notes = S.markCount(id);
+    const url = readerUrl(f);
+    const bits = [`<button class="study-chip mark-chip${done ? ' is-done' : ''}" data-done-toggle="${esc(id)}" aria-pressed="${done}">
+        ${icon('check')}${done ? t('file.doneOn') : t('file.done')}</button>`];
+    if (url && last > 1) {
+      bits.push(`<a class="study-chip" href="${esc(url)}">${icon('open')}${tv('file.cont', { n: last })}</a>`);
+    }
+    if (url && notes > 0) {
+      bits.push(`<a class="study-chip" href="${esc(url)}">${icon('book')}${tv('file.myNotes', { n: notes })}</a>`);
+    }
+    return `<div class="study-actions">${bits.join('')}</div>`;
+  }
+
+  document.addEventListener('click', (e) => {
+    const btn = e.target.closest ? e.target.closest('[data-done-toggle]') : null;
+    if (!btn) return;
+    e.preventDefault();
+    const S = store();
+    if (!S) return;
+    const on = S.toggleDone(btn.dataset.doneToggle);
+    btn.classList.toggle('is-done', on);
+    btn.setAttribute('aria-pressed', String(on));
+    btn.innerHTML = icon('check') + (on ? t('file.doneOn') : t('file.done'));
+  });
+  /* the exam date he picks, from either the subject page or the plan card */
+  document.addEventListener('change', (e) => {
+    const inp = e.target.closest ? e.target.closest('input[data-exam-date]') : null;
+    if (!inp) return;
+    const S = store();
+    if (!S) return;
+    S.setExamDate(inp.getAttribute('data-exam-slug') || '', inp.value || '');
+  });
+
   function fileRow(f, opts = {}) {
     const isPptx = f.ext === 'pptx';
     const pagesLabel = f.pages ? `<span>${fmtNum(f.pages)} ${isPptx ? t('file.slides') : t('file.pages')}</span>` : '';
@@ -639,6 +767,7 @@ const PH = (() => {
             <span>${t('file.added')} ${esc(f.modified)}</span>
             ${lec}
           </div>
+          ${markRow(f)}
           ${derivedRow(f)}
           ${studyRow(f)}
         </div>
@@ -694,7 +823,7 @@ const PH = (() => {
     if (f.openUrl) {
       pushRecent(id);
       document.dispatchEvent(new CustomEvent('ph:recent'));
-      location.href = f.openUrl;
+      location.href = readerUrl(f);
       return;
     }
     const el = ensureModal();
@@ -867,10 +996,13 @@ const PH = (() => {
         <span><b>${s.pages}</b> ${t('subjects.pages')}</span>
         <span><b>${fmtSize(s.size)}</b></span>
       </div>
+      <div class="subj-progress" data-subj-progress></div>
+      <div class="plan-card" data-subj-plan></div>
       <div class="toolbar" style="margin-top:20px;margin-bottom:0">
         ${s.folderUrl ? `<a class="btn btn-sm" href="${s.folderUrl}" target="_blank" rel="noopener">${icon('folder')}${t('subject.filesFolder')}</a>` : ''}
         ${files.length ? `<a class="btn btn-sm btn-ghost" href="/search?s=${s.slug}">${icon('search')}${t('subject.searchInside')}</a>` : ''}
         ${files.length ? `<a class="btn btn-sm btn-ghost" href="/quiz?s=${s.slug}">${icon('quiz')}${t('subject.exam')}</a>` : ''}
+        ${files.length ? `<a class="btn btn-sm btn-ghost" href="/quiz?s=${s.slug}&quick=1">${icon('quiz')}${t('subj.quickQuiz')}</a>` : ''}
       </div>
       <p class="study-note" data-study-note></p>`;
 
@@ -885,6 +1017,31 @@ const PH = (() => {
     };
     drawStudyNote();
     document.addEventListener('ph:lang', drawStudyNote);
+
+    /* the bar he asked for: how many of the subject's files are marked done,
+       and the countdown with a plain split of what is left over the days left */
+    const progWrap = $('[data-subj-progress]');
+    const planWrap = $('[data-subj-plan]');
+    const drawMarks = () => {
+      const pl = planOf(slug, files);
+      if (progWrap) {
+        progWrap.innerHTML = `<div class="prog-line"><span>${tv('subj.progress', { a: pl.done, b: pl.total })}</span><b>${pl.pct}%</b></div>
+          <div class="prog-bar" role="progressbar" aria-valuenow="${pl.pct}" aria-valuemin="0" aria-valuemax="100"><i style="width:${pl.pct}%"></i></div>`;
+      }
+      if (planWrap) {
+        let line;
+        if (pl.days === null) line = t('subj.setDate');
+        else if (pl.days > 0) line = tv('subj.examIn', { n: pl.days }) + (pl.left ? ' · ' + tv('subj.planLine', { n: pl.perDay }) : ' · ' + t('plan.none'));
+        else if (pl.days === 0) line = t('subj.examToday');
+        else line = t('subj.examPast');
+        planWrap.innerHTML = `<label class="plan-label">${t('plan.date')}
+            <input type="date" data-exam-date data-exam-slug="${esc(slug)}" value="${esc(pl.date || '')}"></label>
+          <p class="plan-line">${esc(line)}</p>`;
+      }
+    };
+    drawMarks();
+    document.addEventListener('ph:lang', drawMarks);
+    document.addEventListener('ph:data', drawMarks);
 
     const listWrap = $('[data-file-list]');
     const chipsWrap = $('[data-filters]');
@@ -1769,6 +1926,40 @@ const PH = (() => {
     });
   }
 
+  /* --------------------- exam countdown and plan page --------------------- */
+  async function renderPlanPage() {
+    const wrap = $('[data-exam-plan]');
+    if (!wrap) return;
+    const lib = await loadLib();
+    const rows = lib.subjects.filter((s) => (s.fileCount || 0) > 0).map((s) => {
+      const files = lib.files.filter((f) => f.subject === s.slug);
+      const pl = planOf(s.slug, files);
+      let line;
+      if (pl.days === null) line = t('subj.setDate');
+      else if (pl.days > 0) line = tv('subj.examIn', { n: pl.days }) + (pl.left ? ' · ' + tv('subj.planLine', { n: pl.perDay }) : ' · ' + t('plan.none'));
+      else if (pl.days === 0) line = t('subj.examToday');
+      else line = t('subj.examPast');
+      return `<div class="plan-row">
+          <div class="plan-row-main">
+            <h4>${esc(s.name)}</h4>
+            <p>${tv('plan.done', { a: pl.done, b: pl.total })} · ${esc(line)}</p>
+            <div class="prog-bar"><i style="width:${pl.pct}%"></i></div>
+          </div>
+          <label class="plan-label">${t('plan.date')}
+            <input type="date" data-exam-date data-exam-slug="${esc(s.slug)}" value="${esc(pl.date || '')}"></label>
+        </div>`;
+    }).join('');
+    wrap.innerHTML = `<h2 class="study-h1" style="font-size:1.15rem;margin-bottom:6px">${t('plan.title')}</h2>
+      <p class="note-line">${t('plan.lead')}</p>
+      <div class="plan-list">${rows || `<p class="note-line">${t('plan.none')}</p>`}</div>
+      <p class="note-line">${t('plan.local')}</p>`;
+    if (!renderPlanPage.wired) {
+      renderPlanPage.wired = true;
+      document.addEventListener('ph:data', () => renderPlanPage());
+      document.addEventListener('ph:lang', () => renderPlanPage());
+    }
+  }
+
   /* ------------------------------ boot ------------------------------ */
   async function boot() {
     wireGlobal();
@@ -1782,6 +1973,7 @@ const PH = (() => {
       else if (page === 'status') await renderStatusGate();
       else if (page === 'deck') await renderDeck();
       else if (page === 'about') await loadLib();
+      else if (page === 'progress') await renderPlanPage();
     } catch (err) {
       const main = $('main');
       if (main) {

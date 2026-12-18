@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-<title>Exam paper · PHARMA HUB</title>
-<meta name="description" content="A file Abdallah Farid sent himself, shown page after page exactly as it is." />
+<title>File · PHARMA HUB</title>
+<meta name="description" content="A file from the batch, page after page exactly as it is, with your notes on it." />
 <meta name="theme-color" content="#080D1B" />
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
 <link rel="apple-touch-icon" sizes="180x180" href="assets/img/apple-touch-icon.png" />
@@ -20,17 +20,66 @@
 <style>
   .ex-bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:12px 0}
   .ex-count{font-size:.86rem;color:#8B97BA;min-width:96px;text-align:center}
+  .ex-read{height:3px;border-radius:999px;background:rgba(120,140,190,.16);overflow:hidden;margin:2px 0 14px}
+  .ex-read i{display:block;height:100%;width:0;background:linear-gradient(90deg,#00E5FF,#7C5CFF);transition:width .2s}
   .ex-pages{display:flex;flex-direction:column;gap:14px;margin-top:6px}
   .ex-page{position:relative;background:#0B1120;border:1px solid rgba(120,140,190,.18);border-radius:12px;overflow:hidden;min-height:180px}
   .ex-page canvas{display:block;width:100%;height:auto;background:#fff}
-  .ex-page .ex-num{position:absolute;top:6px;left:8px;font-size:.72rem;letter-spacing:.04em;color:#8B97BA;background:rgba(8,13,27,.72);padding:2px 7px;border-radius:999px}
+  .ex-page .ex-num{position:absolute;top:6px;left:8px;font-size:.72rem;letter-spacing:.04em;color:#8B97BA;background:rgba(8,13,27,.72);padding:2px 7px;border-radius:999px;z-index:3}
+  .ex-marks{position:absolute;inset:0;pointer-events:none;z-index:2}
+  .ex-hl{position:absolute;background:rgba(255,214,10,.34);border-radius:2px;box-shadow:0 0 0 1px rgba(255,214,10,.28) inset}
+  .ex-hl.has-note{background:rgba(0,229,255,.26);box-shadow:0 0 0 1px rgba(0,229,255,.34) inset}
+  .ex-text{position:absolute;inset:0;overflow:hidden;z-index:1;line-height:1}
+  .ex-text span{position:absolute;color:transparent;white-space:pre;transform-origin:0 0;cursor:text}
+  .ex-text ::selection,.ex-text span::selection{background:rgba(0,229,255,.4)}
   .ex-note{font-size:.82rem;color:#8B97BA;margin-top:12px}
   .ex-msg{color:#8B97BA;font-size:.9rem;padding:22px 0;text-align:center}
-  /* a long file name with underscores in it must wrap, not push the page sideways */
   [data-ex-title]{overflow-wrap:anywhere;word-break:break-word;max-width:100%}
   .breadcrumb{overflow-wrap:anywhere}
   .ex-bar{max-width:100%}
-  @media (min-width:900px){ .ex-pages{max-width:900px;margin-left:auto;margin-right:auto} }
+  .btn.is-on{border-color:rgba(0,229,255,.55);color:#00E5FF}
+  /* selection bar */
+  .ex-sel{position:fixed;left:50%;transform:translateX(-50%);bottom:18px;z-index:60;display:flex;gap:8px;
+    background:rgba(12,18,36,.96);border:1px solid rgba(0,229,255,.35);border-radius:999px;padding:8px 10px;
+    box-shadow:0 18px 40px rgba(0,0,0,.5);backdrop-filter:blur(10px)}
+  .ex-sel button{font:inherit;font-size:.86rem;padding:8px 14px;border-radius:999px;border:1px solid rgba(120,140,190,.35);
+    background:rgba(255,255,255,.04);color:#E8EEFF;cursor:pointer}
+  .ex-sel button[data-ex-hl]{border-color:rgba(255,214,10,.6);color:#FFD60A}
+  .ex-sel button[data-ex-note]{border-color:rgba(0,229,255,.6);color:#00E5FF}
+  /* notes sheet */
+  .ex-sheet{position:fixed;inset:0;z-index:70;background:rgba(4,7,15,.72);display:flex;align-items:flex-end;justify-content:center}
+  .ex-sheet-card{width:100%;max-width:640px;max-height:78vh;overflow:auto;background:#0B1120;border:1px solid rgba(120,140,190,.25);
+    border-radius:18px 18px 0 0;padding:16px 16px 24px}
+  .ex-sheet-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px}
+  .ex-sheet-head b{font-size:1rem}
+  .ex-sheet-head button{background:none;border:0;color:#8B97BA;font-size:1.5rem;line-height:1;cursor:pointer}
+  .ex-mark{border:1px solid rgba(120,140,190,.22);border-radius:12px;padding:10px 12px;margin-bottom:10px;background:rgba(255,255,255,.02)}
+  .ex-mark-q{font-size:.9rem;color:#E8EEFF;margin:0 0 6px;border-inline-start:3px solid #FFD60A;padding-inline-start:8px}
+  .ex-mark-n{font-size:.86rem;color:#9FB0D8;margin:0 0 8px}
+  .ex-mark-foot{display:flex;gap:8px;align-items:center;font-size:.78rem;color:#7D8AAE}
+  .ex-mark-foot button{font:inherit;font-size:.78rem;background:none;border:1px solid rgba(120,140,190,.3);color:#9FB0D8;
+    border-radius:999px;padding:4px 10px;cursor:pointer}
+  .ex-form{position:fixed;inset:0;z-index:80;background:rgba(4,7,15,.8);display:flex;align-items:center;justify-content:center;padding:18px}
+  .ex-form-card{width:100%;max-width:520px;background:#0B1120;border:1px solid rgba(0,229,255,.3);border-radius:16px;padding:16px}
+  .ex-form-card textarea{width:100%;min-height:110px;resize:vertical;background:rgba(255,255,255,.04);color:#E8EEFF;
+    border:1px solid rgba(120,140,190,.3);border-radius:10px;padding:10px;font:inherit;font-size:.92rem}
+  .ex-form-actions{display:flex;gap:8px;justify-content:flex-end;margin-top:10px}
+  .ex-toast{position:fixed;left:50%;transform:translateX(-50%);bottom:74px;z-index:90;background:rgba(12,18,36,.96);
+    border:1px solid rgba(0,229,255,.3);color:#E8EEFF;font-size:.85rem;padding:9px 14px;border-radius:999px;box-shadow:0 14px 30px rgba(0,0,0,.45)}
+  /* floating study controls */
+  .ex-float{position:fixed;right:14px;bottom:14px;z-index:60;display:flex;gap:6px;align-items:center;
+    background:rgba(12,18,36,.95);border:1px solid rgba(120,140,190,.3);border-radius:999px;padding:6px 8px}
+  .ex-float button{font:inherit;font-size:.82rem;padding:6px 10px;border-radius:999px;border:1px solid rgba(120,140,190,.3);
+    background:rgba(255,255,255,.04);color:#E8EEFF;cursor:pointer}
+  .ex-float span{font-size:.78rem;color:#9FB0D8;min-width:44px;text-align:center}
+  /* study mode: the page alone, nothing else on screen */
+  body.is-study .nav,body.is-study .ex-bar,body.is-study .breadcrumb,body.is-study .ex-note,body.is-study .ex-top h1,body.is-study .footer{display:none}
+  body.is-study .section{padding-top:10px;padding-bottom:0}
+  body.is-study .wrap{max-width:none;padding-left:0;padding-right:0}
+  body.is-study .ex-pages{gap:6px}
+  body.is-study .ex-page{border-radius:0;border-left:0;border-right:0}
+  body.is-study .ex-read{margin:0 12px 10px}
+  @media (min-width:900px){ .ex-pages{max-width:900px;margin-left:auto;margin-right:auto} body.is-study .ex-pages{max-width:1100px} }
 </style>
 </head>
 <body data-page="exam">
@@ -54,53 +103,165 @@
 <main id="main">
 <section class="section" style="padding-bottom:26px">
   <div class="wrap">
-    <div class="breadcrumb"><a href="/subjects">Subjects</a><span>/</span><a href="/subject?s=organic-chemistry-1">Organic chemistry 1</a><span>/</span><span data-ex-crumb>Exam paper</span></div>
-    <h1 style="font-size:clamp(1.4rem,1.1rem+1.6vw,2rem)" data-ex-title>Exam paper</h1>
-    <div class="ex-bar">
-      <button class="btn btn-sm" data-ex-prev aria-label="Previous page">Prev</button>
-      <span class="ex-count" data-ex-count>Loading…</span>
-      <button class="btn btn-sm" data-ex-next aria-label="Next page">Next</button>
-      <a class="btn btn-sm" data-ex-download href="#" download>Download the file</a>
-      <a class="btn btn-sm" href="/subject?s=organic-chemistry-1">Back to the file</a>
+    <div class="ex-top">
+      <div class="breadcrumb"><a href="/subjects" data-ex-back>Subjects</a><span>/</span><span data-ex-crumb>File</span></div>
+      <h1 style="font-size:clamp(1.4rem,1.1rem+1.6vw,2rem)" data-ex-title>File</h1>
+      <div class="ex-bar">
+        <button class="btn btn-sm" data-ex-prev>Prev</button>
+        <span class="ex-count" data-ex-count>Loading…</span>
+        <button class="btn btn-sm" data-ex-next>Next</button>
+        <button class="btn btn-sm btn-ghost" data-ex-done>Done</button>
+        <button class="btn btn-sm btn-ghost" data-ex-notes>Notes</button>
+        <button class="btn btn-sm btn-ghost" data-ex-study>Study mode</button>
+        <a class="btn btn-sm" data-ex-download href="#" download>Download</a>
+      </div>
+      <div class="ex-read" aria-hidden="true"><i data-ex-read></i></div>
     </div>
     <div class="ex-pages" data-ex-pages></div>
     <div class="ex-msg" data-ex-msg>Opening the file…</div>
-    <p class="ex-note">His own file, one page after another exactly as he sent it, each page as wide as the screen so the text stays big. Scroll down for the rest of the page and straight on into the next one; pinch to zoom. Nothing was rewritten, re-rendered or compressed, and Download gives the same bytes.</p>
+    <p class="ex-note" data-ex-note-text></p>
   </div>
 </section>
 </main>
+<div class="ex-sel" data-ex-sel hidden>
+  <button data-ex-hl>Highlight</button>
+  <button data-ex-note>Note</button>
+  <button data-ex-cancel>Cancel</button>
+</div>
+<div class="ex-sheet" data-ex-sheet hidden>
+  <div class="ex-sheet-card">
+    <div class="ex-sheet-head"><b data-ex-sheet-title>My notes</b><button data-ex-sheet-close aria-label="Close">&times;</button></div>
+    <div class="ex-sheet-body" data-ex-sheet-body></div>
+  </div>
+</div>
+<div class="ex-form" data-ex-form hidden>
+  <div class="ex-form-card">
+    <p class="ex-mark-q" data-ex-form-quote></p>
+    <textarea data-ex-form-text placeholder="Write your note here…"></textarea>
+    <div class="ex-form-actions">
+      <button class="btn btn-sm btn-ghost" data-ex-form-cancel>Cancel</button>
+      <button class="btn btn-sm btn-primary" data-ex-form-save>Save</button>
+    </div>
+  </div>
+</div>
+<div class="ex-float" data-ex-float hidden>
+  <button data-ex-zoomout aria-label="Smaller">A&minus;</button>
+  <span data-ex-zoomlabel>100%</span>
+  <button data-ex-zoomin aria-label="Bigger">A+</button>
+  <button data-ex-exit>Exit</button>
+</div>
+<div class="ex-toast" data-ex-toast hidden></div>
+<script src="assets/js/store.js"></script>
 <script type="module">
+const S = window.PH_STORE;
+let LANG = 'ar';
+try { LANG = localStorage.getItem('ph.lang') || 'ar'; } catch (e) {}
+const isAr = LANG !== 'en';
+document.documentElement.lang = isAr ? 'ar' : 'en';
+document.documentElement.dir = isAr ? 'rtl' : 'ltr';
+
+const TX = {
+  ar: {
+    subjects: 'المواد', prev: 'السابق', next: 'التالي', done: 'تم', doneOn: 'تم ✓',
+    notes: 'ملاحظات', study: 'وضع المذاكرة', exit: 'خروج', download: 'تحميل الملف',
+    page: (a, b) => `صفحة ${a} من ${b}`, opening: 'بفتح الملف…', nofile: 'مفيش ملف مفتوح.',
+    failed: 'الملف مش عارف يفتح هنا. استخدم تحميل الملف واقرأه.',
+    note: 'ملفك زي ما هو، صفحة ورا صفحة وبعرض الشاشة. حدد أي سطر واكتب عليه ملاحظة، وارجع لأي صفحة وقت ما تحب.',
+    hl: 'تحديد', noteBtn: 'ملاحظة', cancel: 'إلغاء', save: 'حفظ',
+    notePh: 'اكتب ملاحظتك هنا…', myNotes: 'ملاحظاتي',
+    noNotes: 'لسه مفيش تحديد ولا ملاحظات في الملف ده. حدد سطر من الصفحة وابدأ.',
+    resume: (n) => `رجّعناك لصفحة ${n}، آخر مكان وقفت عنده.`,
+    saved: 'اتحفظت.', deleted: 'اتمسحت.', markPage: (n) => `صفحة ${n}`, open: 'روح للصفحة',
+    zoom: 'تكبير', markedDone: 'الملف اتعلّم كـ تم.', unmarked: 'شيلنا علامة تم.',
+    clearAll: 'امسح الكل'
+  },
+  en: {
+    subjects: 'Subjects', prev: 'Prev', next: 'Next', done: 'Done', doneOn: 'Done ✓',
+    notes: 'Notes', study: 'Study mode', exit: 'Exit', download: 'Download the file',
+    page: (a, b) => `Page ${a} of ${b}`, opening: 'Opening the file…', nofile: 'No file was given.',
+    failed: 'The file could not be opened here. Use Download to read it.',
+    note: 'Your own file, one page after another, each page as wide as the screen. Highlight any line and write a note on it, and come back to any page whenever you like.',
+    hl: 'Highlight', noteBtn: 'Note', cancel: 'Cancel', save: 'Save',
+    notePh: 'Write your note here…', myNotes: 'My notes',
+    noNotes: 'No highlights or notes in this file yet. Select a line on the page to start.',
+    resume: (n) => `Back to page ${n}, where you stopped last time.`,
+    saved: 'Saved.', deleted: 'Deleted.', markPage: (n) => `Page ${n}`, open: 'Go to the page',
+    zoom: 'Zoom', markedDone: 'Marked as done.', unmarked: 'Done mark removed.',
+    clearAll: 'Clear all'
+  }
+};
+const T = TX[isAr ? 'ar' : 'en'];
+const $ = (s) => document.querySelector(s);
+
 const params = new URLSearchParams(location.search);
 const raw = params.get('f') || '';
 // only ever show a file that lives in this site's own /files/ folder
 const url = raw.startsWith('/files/') && !raw.includes('..') ? raw : '';
-const name = params.get('n') || url.split('/').pop() || 'Exam paper';
-const pagesEl = document.querySelector('[data-ex-pages]');
-const countEl = document.querySelector('[data-ex-count]');
-const msgEl = document.querySelector('[data-ex-msg]');
-document.querySelector('[data-ex-title]').textContent = name;
-document.querySelector('[data-ex-crumb]').textContent = name;
+const name = params.get('n') || url.split('/').pop() || 'File';
+const fileId = params.get('id') || url || 'unknown';
+const subjectSlug = params.get('s') || 'organic-chemistry-1';
+
+const pagesEl = $('[data-ex-pages]');
+const countEl = $('[data-ex-count]');
+const msgEl = $('[data-ex-msg]');
+const readEl = $('[data-ex-read]');
+const toastEl = $('[data-ex-toast]');
 document.title = name + ' · PHARMA HUB';
-const dl = document.querySelector('[data-ex-download]');
-dl.href = url || '/subject?s=organic-chemistry-1';
+$('[data-ex-title]').textContent = name;
+$('[data-ex-crumb]').textContent = name;
+$('[data-ex-back]').textContent = T.subjects;
+$('[data-ex-back]').href = '/subject?s=' + encodeURIComponent(subjectSlug);
+$('[data-ex-prev]').textContent = T.prev;
+$('[data-ex-next]').textContent = T.next;
+$('[data-ex-download]').textContent = T.download;
+$('[data-ex-note-text]').textContent = T.note;
+$('[data-ex-msg]').textContent = T.opening;
+$('[data-ex-hl]').textContent = T.hl;
+document.querySelector('[data-ex-note]').textContent = T.noteBtn;
+$('[data-ex-cancel]').textContent = T.cancel;
+$('[data-ex-sheet-title]').textContent = T.myNotes;
+$('[data-ex-form-text]').placeholder = T.notePh;
+$('[data-ex-form-save]').textContent = T.save;
+$('[data-ex-form-cancel]').textContent = T.cancel;
+$('[data-ex-exit]').textContent = T.exit;
+$('[data-ex-study]').textContent = T.study;
+
+const dl = $('[data-ex-download]');
+dl.href = url || '/subject?s=' + encodeURIComponent(subjectSlug);
 
 let pdf = null;
+let pdfjsMod = null;
 let pageEls = [];
 let current = 1;
 const rendered = new Set();
 const rendering = new Set();
+const textBuilt = new Set();
+let zoom = Number(S.pref('zoom', 1)) || 1;
+let pending = null;          // the current selection: {page, text, rects}
+let saveTimer = null;
 
-function pageWidth() {
-  return Math.max(240, pagesEl.clientWidth);
+function toast(msg) {
+  toastEl.textContent = msg;
+  toastEl.hidden = false;
+  clearTimeout(toast._t);
+  toast._t = setTimeout(() => { toastEl.hidden = true; }, 2600);
 }
 
+function pageWidth() { return Math.max(240, pagesEl.clientWidth); }
+function setCount() { countEl.textContent = T.page(current, pdf ? pdf.numPages : 0); }
+function setReadBar() {
+  if (!pdf) return;
+  readEl.style.width = Math.round((current / pdf.numPages) * 100) + '%';
+}
+
+/* ------------------------------- drawing ------------------------------- */
 async function renderPage(n) {
   if (!pdf || rendered.has(n) || rendering.has(n)) return;
   rendering.add(n);
   const el = pageEls[n - 1];
   const page = await pdf.getPage(n);
   const base = page.getViewport({ scale: 1 });
-  const cssW = pageWidth();
+  const cssW = pageWidth() * zoom;
   const scale = cssW / base.width;
   const viewport = page.getViewport({ scale });
   const dpr = Math.min(window.devicePixelRatio || 1, 2);
@@ -115,6 +276,40 @@ async function renderPage(n) {
   el.style.minHeight = '0';
   rendered.add(n);
   rendering.delete(n);
+  buildTextLayer(n);
+  drawMarks(el);
+}
+
+/* A transparent text layer over the page so a line can be selected. The
+   highlight itself is drawn from the selection's own rectangles, so what is
+   stored is exactly what he selected, whatever the text layer measures. */
+async function buildTextLayer(n) {
+  if (textBuilt.has(n) || !pdf) return;
+  textBuilt.add(n);
+  const el = pageEls[n - 1];
+  const layer = el.querySelector('.ex-text');
+  if (!layer) return;
+  const page = await pdf.getPage(n);
+  const view = page.getViewport({ scale: 1 });
+  const k = (el.clientWidth || pageWidth()) / view.width;
+  let tc;
+  try { tc = await page.getTextContent(); } catch (e) { return; }
+  const frag = document.createDocumentFragment();
+  (tc.items || []).forEach((it) => {
+    if (!it.str || !it.str.trim()) return;
+    const tr = pdfjsMod.Util.transform(view.transform, it.transform);
+    const fh = Math.hypot(tr[2], tr[3]) * k;
+    if (!fh || fh < 1) return;
+    const sp = document.createElement('span');
+    sp.textContent = it.str;
+    sp.style.left = (tr[4] * k) + 'px';
+    sp.style.top = (tr[5] * k - fh) + 'px';
+    sp.style.fontSize = fh + 'px';
+    sp.style.fontFamily = 'sans-serif';
+    frag.appendChild(sp);
+  });
+  layer.innerHTML = '';
+  layer.appendChild(frag);
 }
 
 function watch() {
@@ -128,66 +323,280 @@ function watch() {
 }
 
 function updateCount() {
+  if (!pdf) return;
   if (window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 4) {
     current = pageEls.length;
-    countEl.textContent = `Page ${current} of ${pdf.numPages}`;
-    return;
+  } else {
+    const y = window.scrollY + 130;
+    let n = 1;
+    for (let i = 0; i < pageEls.length; i += 1) {
+      if (pageEls[i].offsetTop <= y) n = i + 1;
+    }
+    current = n;
   }
-  const y = window.scrollY + 130;
-  let n = 1;
-  for (let i = 0; i < pageEls.length; i += 1) {
-    if (pageEls[i].offsetTop <= y) n = i + 1;
-  }
-  current = n;
-  countEl.textContent = `Page ${n} of ${pdf.numPages}`;
+  setCount();
+  setReadBar();
+  // remember where he stopped, but not on every pixel of the way
+  clearTimeout(saveTimer);
+  saveTimer = setTimeout(() => S.setLastPage(fileId, current), 700);
 }
 
-function jump(n) {
+function jump(n, smooth = true) {
   const target = pageEls[Math.min(Math.max(1, n), pageEls.length) - 1];
   if (target) {
-    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    target.scrollIntoView({ behavior: smooth ? 'smooth' : 'auto', block: 'start' });
     current = Number(target.dataset.page);
-    countEl.textContent = `Page ${current} of ${pdf.numPages}`;
+    setCount();
+    setReadBar();
     renderPage(current);
   }
 }
 
+/* ------------------------------ highlights ------------------------------ */
+function rectsOf(range, pageEl) {
+  const pr = pageEl.getBoundingClientRect();
+  if (!pr.width || !pr.height) return [];
+  return Array.from(range.getClientRects())
+    .filter((r) => r.width > 1 && r.height > 1)
+    .map((r) => ({
+      x: (r.left - pr.left) / pr.width,
+      y: (r.top - pr.top) / pr.height,
+      w: r.width / pr.width,
+      h: r.height / pr.height
+    }));
+}
+
+function drawMarks(pageEl) {
+  if (!pageEl) return;
+  const n = Number(pageEl.dataset.page);
+  const layer = pageEl.querySelector('.ex-marks');
+  if (!layer) return;
+  const marks = S.marks(fileId).filter((m) => Number(m.page) === n);
+  layer.innerHTML = marks.map((m) => (m.rects || []).map((r) =>
+    `<i class="ex-hl${m.note ? ' has-note' : ''}" style="left:${(r.x * 100).toFixed(3)}%;top:${(r.y * 100).toFixed(3)}%;width:${(r.w * 100).toFixed(3)}%;height:${(r.h * 100).toFixed(3)}%"></i>`
+  ).join('')).join('');
+}
+
+function redrawAllMarks() { pageEls.forEach(drawMarks); }
+
+function updateNotesBtn() {
+  const n = S.markCount(fileId);
+  const btn = document.querySelector('[data-ex-notes]');
+  btn.textContent = n ? `${T.notes} (${n})` : T.notes;
+}
+
+/* ------------------------------- selection ------------------------------- */
+const selBar = document.querySelector('[data-ex-sel]');
+function hideSelBar() { selBar.hidden = true; }
+
+function onSelectEnd() {
+  const sel = window.getSelection();
+  if (!sel || sel.isCollapsed || !sel.rangeCount) { hideSelBar(); return; }
+  const text = sel.toString().replace(/\s+/g, ' ').trim();
+  if (text.length < 2) { hideSelBar(); return; }
+  const range = sel.getRangeAt(0);
+  let node = range.startContainer;
+  const el = (node.nodeType === 1 ? node : node.parentElement);
+  const pageEl = el && el.closest ? el.closest('.ex-page') : null;
+  if (!pageEl) { hideSelBar(); return; }
+  const rects = rectsOf(range, pageEl);
+  if (!rects.length) { hideSelBar(); return; }
+  pending = { page: Number(pageEl.dataset.page), text: text.slice(0, 700), rects };
+  selBar.hidden = false;
+}
+
+document.addEventListener('pointerup', () => setTimeout(onSelectEnd, 10));
+document.addEventListener('touchend', () => setTimeout(onSelectEnd, 60));
+document.addEventListener('selectionchange', () => {
+  const sel = window.getSelection();
+  if (!sel || sel.isCollapsed) hideSelBar();
+});
+
+function saveMark(note) {
+  if (!pending) return;
+  const m = {
+    id: 'm' + Date.now().toString(36) + Math.random().toString(36).slice(2, 6),
+    page: pending.page,
+    text: pending.text,
+    rects: pending.rects,
+    note: (note || '').trim(),
+    ts: Date.now()
+  };
+  S.addMark(fileId, m);
+  drawMarks(pageEls[m.page - 1]);
+  updateNotesBtn();
+  if (!sheet.hidden) drawSheet();
+  pending = null;
+  hideSelBar();
+  try { window.getSelection().removeAllRanges(); } catch (e) {}
+  toast(T.saved);
+}
+
+document.querySelector('[data-ex-hl]').addEventListener('click', () => saveMark(''));
+document.querySelector('[data-ex-cancel]').addEventListener('click', () => {
+  pending = null; hideSelBar();
+  try { window.getSelection().removeAllRanges(); } catch (e) {}
+});
+
+/* ------------------------------ note form ------------------------------ */
+const form = document.querySelector('[data-ex-form]');
+const formText = document.querySelector('[data-ex-form-text]');
+document.querySelector('[data-ex-note]').addEventListener('click', () => {
+  if (!pending) return;
+  document.querySelector('[data-ex-form-quote]').textContent = '«' + pending.text.slice(0, 140) + '»';
+  formText.value = '';
+  form.hidden = false;
+  setTimeout(() => formText.focus(), 60);
+});
+document.querySelector('[data-ex-form-cancel]').addEventListener('click', () => { form.hidden = true; });
+document.querySelector('[data-ex-form-save]').addEventListener('click', () => {
+  form.hidden = true;
+  saveMark(formText.value);
+});
+
+/* ------------------------------ notes sheet ------------------------------ */
+const sheet = document.querySelector('[data-ex-sheet]');
+const sheetBody = document.querySelector('[data-ex-sheet-body]');
+document.querySelector('[data-ex-sheet-close]').addEventListener('click', () => { sheet.hidden = true; });
+sheet.addEventListener('click', (e) => { if (e.target === sheet) sheet.hidden = true; });
+
+function drawSheet() {
+  const marks = S.marks(fileId).sort((a, b) => a.page - b.page || a.ts - b.ts);
+  if (!marks.length) {
+    sheetBody.innerHTML = `<p class="note-line">${T.noNotes}</p>`;
+    return;
+  }
+  sheetBody.innerHTML = marks.map((m) => `
+    <div class="ex-mark" data-mark="${m.id}">
+      <p class="ex-mark-q">${escapeHtml(m.text)}</p>
+      ${m.note ? `<p class="ex-mark-n">${escapeHtml(m.note)}</p>` : ''}
+      <div class="ex-mark-foot">
+        <button data-goto="${m.page}">${T.markPage(m.page)}</button>
+        <button data-del="${m.id}">${isAr ? 'مسح' : 'Delete'}</button>
+      </div>
+    </div>`).join('');
+}
+function escapeHtml(s) {
+  return String(s == null ? '' : s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+}
+sheetBody.addEventListener('click', (e) => {
+  const go = e.target.closest('[data-goto]');
+  if (go) { sheet.hidden = true; jump(Number(go.dataset.goto)); return; }
+  const del = e.target.closest('[data-del]');
+  if (del) {
+    S.removeMark(fileId, del.dataset.del);
+    redrawAllMarks();
+    updateNotesBtn();
+    drawSheet();
+    toast(T.deleted);
+  }
+});
+document.querySelector('[data-ex-notes]').addEventListener('click', () => {
+  drawSheet();
+  sheet.hidden = false;
+});
+
+/* ------------------------------ done + study ------------------------------ */
+const doneBtn = document.querySelector('[data-ex-done]');
+function drawDone() {
+  const on = S.isDone(fileId);
+  doneBtn.textContent = on ? T.doneOn : T.done;
+  doneBtn.classList.toggle('is-on', on);
+}
+doneBtn.addEventListener('click', () => {
+  const on = S.toggleDone(fileId);
+  drawDone();
+  toast(on ? T.markedDone : T.unmarked);
+});
+
+const floatEl = document.querySelector('[data-ex-float]');
+const zoomLabel = document.querySelector('[data-ex-zoomlabel]');
+function drawZoom() {
+  zoomLabel.textContent = Math.round(zoom * 100) + '%';
+  document.querySelector('[data-ex-zoomout]').disabled = zoom <= 1;
+  document.querySelector('[data-ex-zoomin]').disabled = zoom >= 2.5;
+}
+function applyZoom(next) {
+  zoom = Math.min(2.5, Math.max(1, Math.round(next * 10) / 10));
+  S.setPref('zoom', zoom);
+  drawZoom();
+  // pages are re-rendered at the new width; anything not yet drawn keeps its frame
+  rendered.clear();
+  textBuilt.clear();
+  pageEls.forEach((el) => { el.style.width = zoom > 1 ? Math.round(pageWidth() * zoom) + 'px' : ''; });
+  pageEls.forEach((el) => { const n = Number(el.dataset.page); if (Math.abs(n - current) < 3) renderPage(n); });
+  const seen = pageEls.filter((el) => el.querySelector('canvas').width > 0).map((el) => Number(el.dataset.page));
+  seen.forEach((n) => renderPage(n));
+  redrawAllMarks();
+}
+document.querySelector('[data-ex-zoomin]').addEventListener('click', () => applyZoom(zoom + 0.25));
+document.querySelector('[data-ex-zoomout]').addEventListener('click', () => applyZoom(zoom - 0.25));
+
+function setStudy(on) {
+  document.body.classList.toggle('is-study', !!on);
+  floatEl.hidden = !on;
+  S.setPref('study', !!on);
+  if (on) { jump(current, false); }
+  setTimeout(updateCount, 300);
+}
+document.querySelector('[data-ex-study]').addEventListener('click', () => setStudy(!document.body.classList.contains('is-study')));
+document.querySelector('[data-ex-exit]').addEventListener('click', () => setStudy(false));
+
+document.querySelector('[data-ex-prev]').addEventListener('click', () => jump(current - 1));
+document.querySelector('[data-ex-next]').addEventListener('click', () => jump(current + 1));
+
+let rt = null;
+window.addEventListener('resize', () => {
+  clearTimeout(rt);
+  rt = setTimeout(() => {
+    // widths changed: redraw the pages already seen so the text stays sharp and full width
+    const seen = Array.from(rendered);
+    rendered.clear();
+    textBuilt.clear();
+    pageEls.forEach((el) => { el.style.width = zoom > 1 ? Math.round(pageWidth() * zoom) + 'px' : ''; });
+    seen.forEach((n) => renderPage(n));
+    redrawAllMarks();
+  }, 250);
+});
+
+/* -------------------------------- boot -------------------------------- */
 (async () => {
-  if (!url) { msgEl.textContent = 'No file was given.'; return; }
+  drawDone();
+  drawZoom();
+  updateNotesBtn();
+  if (S.pref('study', false)) setStudy(true);
+  if (!url) { msgEl.textContent = T.nofile; return; }
   try {
-    const pdfjs = await import('/assets/vendor/pdfjs/pdf.min.mjs');
-    pdfjs.GlobalWorkerOptions.workerSrc = '/assets/vendor/pdfjs/pdf.worker.min.mjs';
-    pdf = await pdfjs.getDocument({ url }).promise;
+    pdfjsMod = await import('/assets/vendor/pdfjs/pdf.min.mjs');
+    pdfjsMod.GlobalWorkerOptions.workerSrc = '/assets/vendor/pdfjs/pdf.worker.min.mjs';
+    pdf = await pdfjsMod.getDocument({ url }).promise;
     pagesEl.innerHTML = Array.from({ length: pdf.numPages }, (_, i) =>
-      `<div class="ex-page" data-page="${i + 1}"><span class="ex-num">Page ${i + 1}</span><canvas></canvas></div>`).join('');
+      `<div class="ex-page" data-page="${i + 1}"><span class="ex-num">${i + 1}</span><canvas></canvas><div class="ex-marks"></div><div class="ex-text"></div></div>`).join('');
     pageEls = Array.from(pagesEl.children);
     // every page keeps its real shape before it is drawn, so scrolling and the
     // page counter stay accurate while pages render lazily
     const firstPage = await pdf.getPage(1);
     const vb = firstPage.getViewport({ scale: 1 });
-    pageEls.forEach((el) => { el.style.aspectRatio = `${vb.width} / ${vb.height}`; });
+    pageEls.forEach((el) => {
+      el.style.aspectRatio = `${vb.width} / ${vb.height}`;
+      if (zoom > 1) el.style.width = Math.round(pageWidth() * zoom) + 'px';
+    });
     msgEl.hidden = true;
-    countEl.textContent = `Page 1 of ${pdf.numPages}`;
+    current = 1;
+    setCount();
+    setReadBar();
     watch();
     renderPage(1);
     window.addEventListener('scroll', updateCount, { passive: true });
+    // straight back to where he stopped last time
+    const saved = S.lastPage(fileId);
+    if (saved > 1 && saved <= pdf.numPages) {
+      setTimeout(() => { jump(saved, false); toast(T.resume(saved)); }, 350);
+    }
   } catch (err) {
-    msgEl.textContent = 'The file could not be opened here. Use Download to read it.';
+    msgEl.textContent = T.failed;
   }
 })();
-
-document.querySelector('[data-ex-prev]').addEventListener('click', () => jump(current - 1));
-document.querySelector('[data-ex-next]').addEventListener('click', () => jump(current + 1));
-let t = null;
-window.addEventListener('resize', () => {
-  clearTimeout(t);
-  t = setTimeout(() => {
-    // widths changed: redraw the pages already seen so the text stays sharp and full width
-    const seen = Array.from(rendered);
-    rendered.clear();
-    seen.forEach((n) => renderPage(n));
-  }, 250);
-});
 </script>
 </body>
 </html>

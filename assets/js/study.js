@@ -21,10 +21,10 @@ const STUDY = (() => {
     en: {
       'study.eyebrow': 'Study',
       'study.h1': 'Practice it, then keep track of it.',
-      'study.lead': 'Flashcards from the lecture files and the study tools work now. The question sets are being written by Abdallah himself and go in here as they arrive, each with its answer key. Your score, your streak and your mistakes stay on this device. No account, nothing paid.',
+      'study.lead': 'The questions are Abdallah\'s own question banks, kept exactly as he wrote them: his numbering, his options and his answer key, with his explanation where the bank has one. Your score, your streak and your mistakes stay on this device. No account, nothing paid.',
       'study.tools': 'Study tools',
       'study.subjects': 'Practice by subject',
-      'study.coverage': 'Question sets: none yet, waiting for his. Flashcards are ready for {n} files.',
+      'study.coverage': 'His own question banks: {q} questions. Flashcards are ready for {n} files.',
       'stat.streak': 'Day streak',
       'stat.answered': 'Questions answered',
       'stat.accuracy': 'Accuracy',
@@ -57,7 +57,7 @@ const STUDY = (() => {
       'quiz.page': 'page {p}',
       'quiz.source': 'From {f}',
       'quiz.result': '{a} of {b} correct',
-      'quiz.practice': 'Practice questions written from the lecture text. They are not official exam questions.',
+      'quiz.practice': 'Abdallah\'s own question banks, with his answer key kept as it is. They are not exam questions set by the doctor.',
       'quiz.none': 'Nothing to practise yet here.',
       'quiz.all': 'Random 10 from every subject',
       'quiz.mistakes': 'My mistakes ({n})',
@@ -97,18 +97,18 @@ const STUDY = (() => {
       'sheet.print': 'Print or save as PDF',
       'sheet.practise': 'Practise these online',
       'sheet.key': 'Answer key',
-      'tool.awaiting': 'Waiting for the question sets he is writing.',
-      'empty.title': 'No question set for this lecture yet',
-      'empty.body': 'The structure is ready: the moment a set arrives it appears here, with the answer key at the end of the sheet, print and online solving. Flashcards and the study tools work now.',
+      'tool.awaiting': 'No question bank for this one yet.',
+      'empty.title': 'No question bank for this lecture yet',
+      'empty.body': 'The questions come from his own question banks. This lecture has flashcards, and the moment a bank covers it the questions appear here with his answer key, the printable sheet and online solving.',
       'empty.subjects': 'Back to the subjects',
     },
     ar: {
       'study.eyebrow': 'المذاكرة',
       'study.h1': 'ذاكر بالأسئلة، وتابع مستواك.',
-      'study.lead': 'الفلاش كاردز وأدوات المذاكرة شغالة دلوقتي. أما الأسئلة فعبدالله بيكتبها بنفسه وهتتحط هنا أول ما توصل، وكل مجموعة معاها مفتاح إجاباتها. درجاتك وسلسلة أيامك وأخطاؤك محفوظة على جهازك. بدون حساب وبدون أي حاجة مدفوعة.',
+      'study.lead': 'الأسئلة من بنوك أسئلة عبدالله نفسه، زي ما كتبها بالظبط: ترقيمه واختياراته ومفتاح إجاباته، ومعاها شرحه لو موجود في البنك. درجاتك وسلسلة أيامك وأخطاؤك محفوظة على جهازك. بدون حساب وبدون أي حاجة مدفوعة.',
       'study.tools': 'أدوات المذاكرة',
       'study.subjects': 'ذاكر حسب المادة',
-      'study.coverage': 'الأسئلة: لسه مفيش، مستنيين بتاعته. الفلاش كاردز جاهزة لـ {n} ملف.',
+      'study.coverage': 'بنوك أسئلته: {q} سؤال. والفلاش كاردز جاهزة لـ {n} ملف.',
       'stat.streak': 'أيام متتالية',
       'stat.answered': 'أسئلة تمت',
       'stat.accuracy': 'نسبة الصح',
@@ -141,7 +141,7 @@ const STUDY = (() => {
       'quiz.page': 'صفحة {p}',
       'quiz.source': 'من {f}',
       'quiz.result': '{a} من {b} صح',
-      'quiz.practice': 'أسئلة تدريبية مكتوبة من نص المحاضرة. مش أسئلة امتحانات رسمية.',
+      'quiz.practice': 'أسئلة من بنوك أسئلة عبدالله نفسه، ومفتاح إجاباته زي ما هو. مش أسئلة من الدكتور.',
       'quiz.none': 'لسه مفيش حاجة تتدرب عليها هنا.',
       'quiz.all': '١٠ أسئلة عشوائية من كل المواد',
       'quiz.mistakes': 'أخطائي ({n})',
@@ -181,9 +181,9 @@ const STUDY = (() => {
       'sheet.print': 'اطبع أو احفظ PDF',
       'sheet.practise': 'حلّها أونلاين',
       'sheet.key': 'الإجابات',
-      'tool.awaiting': 'مستنيين الأسئلة اللي هو بيكتبها.',
-      'empty.title': 'لسه مفيش أسئلة للمحاضرة دي',
-      'empty.body': 'الهيكل جاهز: أول ما توصل الأسئلة هتظهر هنا، والإجابات في آخر الورقة، وتتحل أونلاين وتتطبع. الفلاش كاردز وأدوات المذاكرة شغالة دلوقتي.',
+      'tool.awaiting': 'لسه مفيش بنك أسئلة للمحاضرة دي.',
+      'empty.title': 'لسه مفيش بنك أسئلة للمحاضرة دي',
+      'empty.body': 'الأسئلة بتيجي من بنوك أسئلته هو. المحاضرة دي فيها فلاش كاردز، وأول ما يوصل بنك يغطيها هتظهر هنا بأسئلته ومفتاح إجاباته، مع ورقة تتطبع وحل أونلاين.',
       'empty.subjects': 'رجوع للمواد',
     },
   };
@@ -388,7 +388,7 @@ const STUDY = (() => {
     }).join('');
     $('[data-study-subjects]').innerHTML = subjHtml;
     const cov = $('[data-study-coverage]');
-    if (cov) cov.textContent = t('study.coverage', { n: idx.totals.lectures }) + (files ? ` (${idx.totals.lectures}/${files})` : '');
+    if (cov) cov.textContent = t('study.coverage', { n: idx.totals.lectures, q: idx.totals.questions });
   }
 
   /* ------------------------------ quiz ------------------------------ */
@@ -409,7 +409,7 @@ const STUDY = (() => {
     if (qs.get('d') === 'daily') return runDaily(idx);
     if (qs.get('m')) return runMistakes();
     if (qs.get('f')) return runLecture(qs.get('f'));
-    if (qs.get('s')) return runSubject(qs.get('s'), idx);
+    if (qs.get('s')) return runSubject(qs.get('s'), idx, qs.get('quick') ? 10 : 0);
     return showSetup(idx);
   }
 
@@ -460,11 +460,11 @@ const STUDY = (() => {
     })), { scope: 'lecture', scopeId: slug, title: deck.title, subject: deck.subject, file: deck.file });
   }
 
-  async function runSubject(slug, idx) {
+  async function runSubject(slug, idx, count) {
     const sub = idx.subjects.find((x) => x.slug === slug);
     if (!sub) return showSetup(idx);
     const p = await pool();
-    const items = shuffle(p.filter((q) => q.subjectSlug === slug)).slice(0, 20);
+    const items = shuffle(p.filter((q) => q.subjectSlug === slug)).slice(0, count || 20);
     startRun(items, { scope: 'subject', scopeId: slug, title: sub.name, subject: sub.name, file: '' });
   }
 
