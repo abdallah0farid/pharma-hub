@@ -33,6 +33,15 @@
   .ex-text span{position:absolute;color:transparent;white-space:pre;transform-origin:0 0;cursor:text}
   .ex-text ::selection,.ex-text span::selection{background:rgba(0,229,255,.4)}
   .ex-note{font-size:.82rem;color:#8B97BA;margin-top:12px}
+  /* the first-time hint: how to highlight and write a note */
+  .ex-hint{display:flex;gap:10px;align-items:flex-start;margin:2px 0 14px;padding:12px 14px;border-radius:14px;
+    background:rgba(0,229,255,.07);border:1px solid rgba(0,229,255,.32)}
+  .ex-hint-ico{flex:0 0 auto;width:26px;height:26px;border-radius:9px;display:grid;place-items:center;
+    background:rgba(255,214,10,.16);color:#FFD60A;font-size:.95rem;line-height:1}
+  .ex-hint p{margin:0;font-size:.86rem;line-height:1.55;color:#D8E2FA}
+  .ex-hint b{color:#fff;font-weight:600}
+  .ex-hint-ok{margin-inline-start:auto;flex:0 0 auto;font:inherit;font-size:.8rem;padding:6px 12px;border-radius:999px;
+    border:1px solid rgba(0,229,255,.45);background:rgba(0,229,255,.12);color:#9EEBFF;cursor:pointer}
   .ex-msg{color:#8B97BA;font-size:.9rem;padding:22px 0;text-align:center}
   [data-ex-title]{overflow-wrap:anywhere;word-break:break-word;max-width:100%}
   .breadcrumb{overflow-wrap:anywhere}
@@ -117,6 +126,11 @@
       </div>
       <div class="ex-read" aria-hidden="true"><i data-ex-read></i></div>
     </div>
+    <div class="ex-hint" data-ex-hint hidden>
+      <span class="ex-hint-ico" aria-hidden="true">&#9998;</span>
+      <p data-ex-hint-text></p>
+      <button type="button" class="ex-hint-ok" data-ex-hint-ok>OK</button>
+    </div>
     <div class="ex-pages" data-ex-pages></div>
     <div class="ex-msg" data-ex-msg>Opening the file…</div>
     <p class="ex-note" data-ex-note-text></p>
@@ -167,6 +181,8 @@ const TX = {
     page: (a, b) => `صفحة ${a} من ${b}`, opening: 'بفتح الملف…', nofile: 'مفيش ملف مفتوح.',
     failed: 'الملف مش عارف يفتح هنا. استخدم تحميل الملف واقرأه.',
     note: 'ملفك زي ما هو، صفحة ورا صفحة وبعرض الشاشة. حدد أي سطر واكتب عليه ملاحظة، وارجع لأي صفحة وقت ما تحب.',
+    hint: 'عايز تظلّل أو تكتب ملاحظة؟ دوس مطوّل على أي سطر في الصفحة واسحب إيدك عليه، وهتلاقي تحت زرار <b>«تحديد»</b> يلوّن السطر، وزرار <b>«ملاحظة»</b> يفتحلك خانة تكتب فيها. كل ده بيتحفظ على جهازك، وتلاقيه في زرار «ملاحظات» فوق.',
+    hintOk: 'تمام',
     hl: 'تحديد', noteBtn: 'ملاحظة', cancel: 'إلغاء', save: 'حفظ',
     notePh: 'اكتب ملاحظتك هنا…', myNotes: 'ملاحظاتي',
     noNotes: 'لسه مفيش تحديد ولا ملاحظات في الملف ده. حدد سطر من الصفحة وابدأ.',
@@ -181,6 +197,8 @@ const TX = {
     page: (a, b) => `Page ${a} of ${b}`, opening: 'Opening the file…', nofile: 'No file was given.',
     failed: 'The file could not be opened here. Use Download to read it.',
     note: 'Your own file, one page after another, each page as wide as the screen. Highlight any line and write a note on it, and come back to any page whenever you like.',
+    hint: 'Want to highlight a line or write a note? Press and hold on any line in the page and drag over it, then tap <b>Highlight</b> to colour it or <b>Note</b> to write on it. It is saved on your device, and the Notes button at the top lists it.',
+    hintOk: 'Got it',
     hl: 'Highlight', noteBtn: 'Note', cancel: 'Cancel', save: 'Save',
     notePh: 'Write your note here…', myNotes: 'My notes',
     noNotes: 'No highlights or notes in this file yet. Select a line on the page to start.',
@@ -386,6 +404,25 @@ function updateNotesBtn() {
 }
 
 /* ------------------------------- selection ------------------------------- */
+/* The hint only shows until he highlights something (or taps it away), so a
+   first visit teaches the gesture and every visit after it stays clean. */
+const hintEl = document.querySelector('[data-ex-hint]');
+const HINT_KEY = 'marksHintSeen';
+function drawHint() {
+  if (!hintEl) return;
+  const seen = Number(S.pref(HINT_KEY, 0)) === 1;
+  hintEl.hidden = seen || S.markCount(fileId) > 0;
+}
+if (hintEl) {
+  document.querySelector('[data-ex-hint-text]').innerHTML = T.hint;
+  document.querySelector('[data-ex-hint-ok]').textContent = T.hintOk;
+  document.querySelector('[data-ex-hint-ok]').addEventListener('click', () => {
+    S.setPref(HINT_KEY, 1);
+    drawHint();
+  });
+}
+function hideHintForGood() { S.setPref(HINT_KEY, 1); drawHint(); }
+
 const selBar = document.querySelector('[data-ex-sel]');
 function hideSelBar() { selBar.hidden = true; }
 
@@ -423,6 +460,7 @@ function saveMark(note) {
     ts: Date.now()
   };
   S.addMark(fileId, m);
+  hideHintForGood();
   drawMarks(pageEls[m.page - 1]);
   updateNotesBtn();
   if (!sheet.hidden) drawSheet();
@@ -564,6 +602,7 @@ window.addEventListener('resize', () => {
   drawDone();
   drawZoom();
   updateNotesBtn();
+  drawHint();
   if (S.pref('study', false)) setStudy(true);
   if (!url) { msgEl.textContent = T.nofile; return; }
   try {
