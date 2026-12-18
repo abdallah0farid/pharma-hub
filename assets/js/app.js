@@ -493,7 +493,12 @@ const PH = (() => {
     cards: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.2" y="6.2" width="11.6" height="13.6" rx="2.4"/><path d="M7.6 3.6h9a2.4 2.4 0 0 1 2.4 2.4v10.6"/></svg>',
     math: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 4.5H6.8l5.2 7.5-5.2 7.5h10.7"/></svg>',
     language: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.6"/><path d="M3.6 12h16.8"/><path d="M12 3.4c2.2 2.3 3.4 5.3 3.4 8.6s-1.2 6.3-3.4 8.6c-2.2-2.3-3.4-5.3-3.4-8.6S9.8 5.7 12 3.4z"/></svg>',
-    code: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m8.5 8-4 4 4 4"/><path d="m15.5 8 4 4-4 4"/><path d="m13.4 5.5-2.8 13"/></svg>'
+    code: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m8.5 8-4 4 4 4"/><path d="m15.5 8 4 4-4 4"/><path d="m13.4 5.5-2.8 13"/></svg>',
+    sun: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.6v2.2M12 19.2v2.2M2.6 12h2.2M19.2 12h2.2M5.4 5.4l1.6 1.6M17 17l1.6 1.6M18.6 5.4 17 7M7 17l-1.6 1.6"/></svg>',
+    moon: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.4A8.4 8.4 0 0 1 9.6 4a8.6 8.6 0 1 0 10.4 10.4z"/></svg>',
+    pin: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9.2 3.6h5.6l-.7 5 3.3 3.3H6.6l3.3-3.3z"/><path d="M12 11.9V20.4"/></svg>',
+    qr: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.4" y="3.4" width="6" height="6" rx="1.2"/><rect x="14.6" y="3.4" width="6" height="6" rx="1.2"/><rect x="3.4" y="14.6" width="6" height="6" rx="1.2"/><path d="M14.6 14.6h2.6v2.6h-2.6zM19.4 19.4h1.2M14.6 20.6h1.4M20.6 14.6v1.4"/></svg>',
+    mic: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3.2" width="6" height="10.4" rx="3"/><path d="M5.6 11.4a6.4 6.4 0 0 0 12.8 0"/><path d="M12 17.8v3"/></svg>'
   };
 
   /* ------- what he marks on this device: done, continue, notes, plan ------- */
@@ -828,8 +833,12 @@ const PH = (() => {
 
   function subjectCard(s) {
     const accent = s.color;
-    return `<a class="subject-card" href="/subject?s=${s.slug}"
+    const pinned = isPinned(s.slug);
+    return `<a class="subject-card${pinned ? ' is-pinned' : ''}" href="/subject?s=${s.slug}"
         style="--accent:${accent};--accent-soft:${accent}22;--accent-line:${accent}66" data-subject="${s.slug}">
+        <button class="pin-btn${pinned ? ' is-on' : ''}" type="button" data-pin="${esc(s.slug)}"
+          aria-pressed="${pinned ? 'true' : 'false'}"
+          aria-label="${esc(t(pinned ? 'pin.remove' : 'pin.add'))}" title="${esc(t(pinned ? 'pin.remove' : 'pin.add'))}">${icon('pin')}</button>
         <div class="subject-top">
           <span class="subject-icon">${icon(s.icon)}</span>
           <div>
@@ -1146,7 +1155,7 @@ const PH = (() => {
     const s = lib.stats;
 
     const subjWrap = $('[data-subjects-preview]');
-    if (subjWrap) subjWrap.innerHTML = lib.subjects.map(subjectCard).join('');
+    if (subjWrap) subjWrap.innerHTML = orderedSubjects(lib.subjects).map(subjectCard).join('');
 
     const latest = [...lib.files]
       .sort((a, b) => String(b.modifiedISO || '').localeCompare(String(a.modifiedISO || '')))
@@ -1224,7 +1233,7 @@ const PH = (() => {
     await loadExams();
     const wrap = $('[data-subjects]');
     if (wrap) {
-      wrap.innerHTML = lib.subjects.map(subjectCard).join('');
+      wrap.innerHTML = orderedSubjects(lib.subjects).map(subjectCard).join('');
       startExamChips();
     }
   }
@@ -1261,6 +1270,7 @@ const PH = (() => {
       <div class="plan-card" data-subj-plan></div>
       <div class="toolbar" style="margin-top:20px;margin-bottom:0">
         ${s.folderUrl ? `<a class="btn btn-sm" href="${s.folderUrl}" target="_blank" rel="noopener">${icon('folder')}${t('subject.filesFolder')}</a>` : ''}
+        ${files.length ? `<a class="btn btn-sm btn-primary" href="/review?s=${esc(s.slug)}">${icon('spark')}${t('subject.review')}</a>` : ''}
         ${files.length ? `<a class="btn btn-sm btn-ghost" href="/search?s=${s.slug}">${icon('search')}${t('subject.searchInside')}</a>` : ''}
         ${files.length ? `<a class="btn btn-sm btn-ghost" href="/quiz?s=${s.slug}">${icon('quiz')}${t('subject.exam')}</a>` : ''}
         ${files.length ? `<a class="btn btn-sm btn-ghost" href="/quiz?s=${s.slug}&quick=1">${icon('quiz')}${t('subj.quickQuiz')}</a>` : ''}
@@ -2112,6 +2122,7 @@ const PH = (() => {
     try { saved = localStorage.getItem('ph.lang') || 'ar'; } catch (e) {}
     state.lang = saved === 'ar' ? 'ar' : 'en';
     applyI18n();
+    setupTheme();
 
     // PWA: the service worker makes it installable and keeps it working offline.
     if ('serviceWorker' in navigator && location.protocol === 'https:') {
@@ -2216,6 +2227,9 @@ const PH = (() => {
     }
     items.push(`<button class="chooser-item" data-chooser-view="${f.id}">${icon('open')}<span><b>${t('menu.view')}</b><em>${t('menu.viewSub')}</em></span></button>`);
     items.push(`<a class="chooser-item" href="${f.view}" target="_blank" rel="noopener">${icon('folder')}<span><b>${t('menu.originalFile')}</b><em>${t('menu.originalSub')}</em></span></a>`);
+    if (f.qr) {
+      items.push(`<button class="chooser-item" data-qr="${esc(f.id)}">${icon('qr')}<span><b>${t('menu.qr')}</b><em>${t('menu.qrSub')}</em></span></button>`);
+    }
     items.push(`<a class="chooser-item" href="${f.download}" data-download="${f.id}" rel="noopener"${servedFile(f) ? ` download="${esc(f.name)}"` : ''}>${icon('download')}<span><b>${t('menu.download')}</b><em>${t('menu.downloadSub')}</em></span></a>`);
 
     const wrap = document.createElement('div');
@@ -2233,7 +2247,13 @@ const PH = (() => {
     wrap.addEventListener('click', (e) => {
       if (e.target === wrap || e.target.closest('[data-chooser-close]')) { closeFileMenu(); return; }
       const v = e.target.closest('[data-chooser-view]');
-      if (v) { closeFileMenu(); openPreview(v.dataset.chooserView); }
+      if (v) { closeFileMenu(); openPreview(v.dataset.chooserView); return; }
+      const q = e.target.closest('[data-qr]');
+      if (q) {
+        const file = state.lib && state.lib.files.find((x) => x.id === q.dataset.qr);
+        closeFileMenu();
+        openQr(file);
+      }
     });
   }
 
@@ -2464,6 +2484,169 @@ const PH = (() => {
       }
       console.error(err);
     }
+  }
+
+  /* --------------------------- new words --------------------------- */
+  Object.assign(I18N.en, {
+    'theme.toLight': 'Light mode',
+    'theme.toDark': 'Dark mode',
+    'pin.add': 'Pin this subject to the top',
+    'pin.remove': 'Unpin this subject',
+    'pin.pinned': 'Pinned to the top.',
+    'pin.unpinned': 'Unpinned.',
+    'menu.qr': 'QR code for this file',
+    'menu.qrSub': 'Scan it and the file opens',
+    'qr.hint': 'Point a phone camera at this and the file opens on it, on the page it belongs to.',
+    'qr.copy': 'Copy the link',
+    'qr.copied': 'Link copied.',
+    'qr.close': 'Close',
+    'qr.alt': 'QR code that opens this file',
+    'qr.none': 'This file has no link of its own.',
+    'subject.review': 'Last-hour review'
+  });
+  Object.assign(I18N.ar, {
+    'theme.toLight': 'الوضع النهاري',
+    'theme.toDark': 'الوضع الليلي',
+    'pin.add': 'ثبّت المادة فوق',
+    'pin.remove': 'شيل التثبيت',
+    'pin.pinned': 'اتثبتت فوق.',
+    'pin.unpinned': 'اتشال التثبيت.',
+    'menu.qr': 'QR للملف ده',
+    'menu.qrSub': 'امسحه يفتح على طول',
+    'qr.hint': 'وجّه كاميرا الموبايل عليه، الملف هيفتح على نفس الصفحة اللي هو منها.',
+    'qr.copy': 'انسخ اللينك',
+    'qr.copied': 'اللينك اتنسخ.',
+    'qr.close': 'قفل',
+    'qr.alt': 'QR بيفتح الملف ده',
+    'qr.none': 'الملف ده مالوش لينك لوحده.',
+    'subject.review': 'مراجعة آخر ساعة'
+  });
+
+  /* ------------------------------ theme ------------------------------ */
+  /* Dark is the site, exactly as it is. Light is his own switch: nothing moves
+     until he taps it, and only his choice is remembered. */
+  function themeNow() {
+    try { return localStorage.getItem('ph.theme') === 'light' ? 'light' : 'dark'; } catch (e) { return 'dark'; }
+  }
+  function applyTheme(v) {
+    const light = v === 'light';
+    document.documentElement.setAttribute('data-theme', light ? 'light' : 'dark');
+    const meta = document.querySelector('meta[name="theme-color"]');
+    if (meta) meta.setAttribute('content', light ? '#EEF3FB' : '#080D1B');
+    const btn = $('[data-theme-toggle]');
+    if (btn) {
+      btn.innerHTML = icon(light ? 'moon' : 'sun');
+      btn.setAttribute('aria-pressed', light ? 'true' : 'false');
+      btn.setAttribute('aria-label', t(light ? 'theme.toDark' : 'theme.toLight'));
+      btn.setAttribute('title', t(light ? 'theme.toDark' : 'theme.toLight'));
+    }
+  }
+  function setupTheme() {
+    let host = $('.nav-right');
+    if (!host) {
+      const inner = $('.nav-inner');
+      if (!inner) return;
+      host = document.createElement('div');
+      host.className = 'nav-right';
+      inner.appendChild(host);
+    }
+    let btn = $('[data-theme-toggle]');
+    if (!btn) {
+      btn = document.createElement('button');
+      btn.className = 'icon-btn';
+      btn.type = 'button';
+      btn.setAttribute('data-theme-toggle', '');
+      const langBtn = $('[data-lang-toggle]', host);
+      if (langBtn) host.insertBefore(btn, langBtn); else host.appendChild(btn);
+      btn.addEventListener('click', () => {
+        const next = themeNow() === 'light' ? 'dark' : 'light';
+        try { localStorage.setItem('ph.theme', next); } catch (e) {}
+        applyTheme(next);
+      });
+    }
+    applyTheme(themeNow());
+    document.addEventListener('ph:lang', () => applyTheme(themeNow()));
+  }
+
+  /* --------------------------- pinned subjects --------------------------- */
+  function pins() {
+    const S = store();
+    const list = S ? S.pref('pins', []) : [];
+    return Array.isArray(list) ? list : [];
+  }
+  function isPinned(slug) { return pins().indexOf(slug) >= 0; }
+  function togglePin(slug) {
+    const S = store();
+    if (!S) return false;
+    const list = pins().slice();
+    const i = list.indexOf(slug);
+    if (i >= 0) list.splice(i, 1); else list.unshift(slug);
+    S.setPref('pins', list);
+    return i < 0;
+  }
+  /* pinned first, in the order he pinned them; everything else keeps its order */
+  function orderedSubjects(list) {
+    const p = pins();
+    const rank = (s) => { const i = p.indexOf(s.slug); return i < 0 ? 999 : i; };
+    return (list || []).slice().sort((a, b) => rank(a) - rank(b));
+  }
+  function redrawSubjectGrid() {
+    const grid = $('[data-subjects-preview]') || $('[data-subjects]');
+    if (!grid || !state.lib) return;
+    grid.innerHTML = orderedSubjects(state.lib.subjects).map(subjectCard).join('');
+    startExamChips();
+  }
+  document.addEventListener('click', (e) => {
+    const b = e.target.closest('[data-pin]');
+    if (!b) return;
+    e.preventDefault();
+    e.stopPropagation();
+    const on = togglePin(b.dataset.pin);
+    toast(t(on ? 'pin.pinned' : 'pin.unpinned'));
+    redrawSubjectGrid();
+  });
+
+  /* ------------------------------ a QR per file ------------------------------ */
+  /* The code holds the file's own link, so a classmate scans it and lands on the
+     same page, on the same file, with nothing to install. */
+  function openQr(f) {
+    if (!f || !f.qr) { toast(t('qr.none')); return; }
+    const el = document.createElement('div');
+    el.className = 'modal is-open';
+    el.setAttribute('data-qr-modal', '');
+    el.innerHTML = `<div class="modal-card qr-card" role="dialog" aria-modal="true" aria-label="${esc(f.name)}">
+        <div class="modal-head">
+          <span class="modal-title">${esc(f.name)}</span>
+          <button class="btn btn-sm" data-qr-close>${esc(t('qr.close'))}</button>
+        </div>
+        <div class="qr-body">
+          <img data-qr-img src="${esc(f.qr)}" alt="${esc(t('qr.alt'))}" width="260" height="260" />
+          <p class="qr-hint">${esc(t('qr.hint'))}</p>
+          <code class="qr-link" data-qr-link dir="ltr">${esc(f.qrTarget || '')}</code>
+          <button class="btn btn-sm btn-primary" data-qr-copy>${esc(t('qr.copy'))}</button>
+        </div>
+      </div>`;
+    document.body.appendChild(el);
+    const close = () => el.remove();
+    el.addEventListener('click', (ev) => {
+      if (ev.target === el || ev.target.closest('[data-qr-close]')) close();
+    });
+    const copy = $('[data-qr-copy]', el);
+    copy.addEventListener('click', async () => {
+      const link = f.qrTarget || '';
+      let ok = false;
+      try { await navigator.clipboard.writeText(link); ok = true; } catch (e) { ok = false; }
+      if (!ok) {
+        const r = document.createRange();
+        r.selectNodeContents($('[data-qr-link]', el));
+        const sel = window.getSelection();
+        sel.removeAllRanges();
+        sel.addRange(r);
+        ok = true;
+      }
+      copy.textContent = t('qr.copied');
+      setTimeout(() => { copy.textContent = t('qr.copy'); }, 2200);
+    });
   }
 
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot);

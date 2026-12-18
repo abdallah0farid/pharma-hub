@@ -2,6 +2,7 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8" />
+<script>try{if(localStorage.getItem("ph.theme")==="light")document.documentElement.setAttribute("data-theme","light")}catch(e){}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <title>File · PHARMA HUB</title>
 <meta name="description" content="A file from the batch, page after page exactly as it is, with your notes on it." />
@@ -89,6 +90,54 @@
   body.is-study .ex-page{border-radius:0;border-left:0;border-right:0}
   body.is-study .ex-read{margin:0 12px 10px}
   @media (min-width:900px){ .ex-pages{max-width:900px;margin-left:auto;margin-right:auto} body.is-study .ex-pages{max-width:1100px} }
+  /* the word he tapped: its Arabic meaning from that subject's own glossary */
+  .ex-word{position:fixed;z-index:85;max-width:min(320px,calc(100vw - 28px));background:rgba(12,18,36,.98);
+    border:1px solid rgba(0,229,255,.4);border-radius:14px;padding:12px 14px;box-shadow:0 20px 44px rgba(0,0,0,.55);
+    backdrop-filter:blur(10px)}
+  .ex-word b{display:block;font-size:.82rem;color:#8B97BA;font-weight:600;letter-spacing:.01em}
+  .ex-word .w-ar{display:block;font-family:var(--font-ar);font-size:1.16rem;color:#9EEBFF;margin-top:2px;line-height:1.5}
+  .ex-word .w-d{display:block;font-size:.78rem;color:#B9C6E4;margin-top:6px;line-height:1.5}
+  .ex-word .w-x{position:absolute;top:6px;inset-inline-end:8px;font-size:1.1rem;color:#7D8AAE;background:none;border:0;cursor:pointer;line-height:1}
+  .ex-word.is-miss{border-color:rgba(120,140,190,.4)}
+  .ex-word.is-miss .w-ar{color:#C9D5EE;font-size:.92rem;font-family:inherit}
+  .ex-hl.has-voice{box-shadow:0 0 0 1px rgba(255,107,214,.5) inset}
+  /* voice note recorder */
+  .ex-rec{position:fixed;inset:0;z-index:88;background:rgba(4,7,15,.82);display:flex;align-items:center;justify-content:center;padding:18px}
+  .ex-rec-card{width:100%;max-width:420px;background:#0B1120;border:1px solid rgba(255,107,214,.35);border-radius:16px;padding:18px;text-align:center}
+  .ex-rec-title{margin:0;font-size:1rem;color:#EAF0FF}
+  .ex-rec-sub{margin:2px 0 0;font-size:.8rem;color:#8B97BA}
+  .ex-rec-timer{font-size:2rem;font-weight:700;letter-spacing:.04em;margin:14px 0;color:#FF9EE4;font-variant-numeric:tabular-nums}
+  .ex-rec-actions{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
+  .ex-rec-actions button{font:inherit;font-size:.86rem;padding:9px 16px;border-radius:999px;border:1px solid rgba(120,140,190,.35);
+    background:rgba(255,255,255,.04);color:#E8EEFF;cursor:pointer}
+  .ex-rec-actions button[data-ex-rec-go]{border-color:rgba(255,107,214,.55);color:#FF9EE4}
+  .ex-rec-actions button[data-ex-rec-go].is-rec{background:rgba(255,107,214,.16)}
+  .ex-rec-actions button[data-ex-rec-save]{border-color:rgba(0,229,255,.5);color:#00E5FF}
+  .ex-rec-actions button:disabled{opacity:.45;cursor:not-allowed}
+  .ex-rec audio{width:100%;margin-top:12px}
+  .ex-rec-note{font-size:.78rem;color:#8B97BA;margin:10px 0 0;line-height:1.5}
+  .ex-voice-play{display:flex;align-items:center;gap:8px;margin:6px 0 8px}
+  .ex-voice-play audio{width:100%;height:34px}
+  /* light mode: only when he turns it on himself */
+  html[data-theme="light"] .ex-page{border-color:rgba(30,45,80,.16);background:#fff}
+  html[data-theme="light"] .ex-sheet,html[data-theme="light"] .ex-form,html[data-theme="light"] .ex-rec{background:rgba(20,30,55,.35)}
+  html[data-theme="light"] .ex-sheet-card,html[data-theme="light"] .ex-form-card,html[data-theme="light"] .ex-rec-card{
+    background:#fff;border-color:rgba(30,45,80,.18);box-shadow:0 24px 60px -30px rgba(20,35,70,.4)}
+  html[data-theme="light"] .ex-sel,html[data-theme="light"] .ex-float,html[data-theme="light"] .ex-toast{
+    background:#fff;border-color:rgba(30,45,80,.2);box-shadow:0 18px 40px -22px rgba(20,35,70,.4)}
+  html[data-theme="light"] .ex-sel button,html[data-theme="light"] .ex-float button{
+    background:#F2F5FC;border-color:rgba(30,45,80,.18);color:#1B2540}
+  html[data-theme="light"] .ex-rec-card,html[data-theme="light"] .ex-rec-title{color:#15203A}
+  html[data-theme="light"] .ex-form-card textarea{background:#F7F9FE;color:#15203A;border-color:rgba(30,45,80,.2)}
+  html[data-theme="light"] .ex-mark{background:#F7F9FE;border-color:rgba(30,45,80,.14)}
+  html[data-theme="light"] .ex-mark-q{color:#15203A}
+  html[data-theme="light"] .ex-mark-n{color:#41527A}
+  html[data-theme="light"] .ex-word{background:#fff;border-color:rgba(30,45,80,.2);box-shadow:0 20px 44px -24px rgba(20,35,70,.45)}
+  html[data-theme="light"] .ex-word .w-ar{color:#0B6E8F}
+  html[data-theme="light"] .ex-word .w-d{color:#41527A}
+  html[data-theme="light"] .ex-hint{background:rgba(0,150,190,.07);border-color:rgba(0,150,190,.3)}
+  html[data-theme="light"] .ex-hint p{color:#22304F}
+  html[data-theme="light"] .ex-hint b{color:#0A1730}
 </style>
 </head>
 <body data-page="exam">
@@ -107,6 +156,7 @@
       <a href="/status">Status</a>
       <a href="/about">About</a>
     </nav>
+    <div class="nav-right"><button class="icon-btn" type="button" data-theme-toggle></button></div>
   </div>
 </header>
 <main id="main">
@@ -121,6 +171,7 @@
         <button class="btn btn-sm" data-ex-next>Next</button>
         <button class="btn btn-sm btn-ghost" data-ex-done>Done</button>
         <button class="btn btn-sm btn-ghost" data-ex-notes>Notes</button>
+        <button class="btn btn-sm btn-ghost" data-ex-voice>Voice</button>
         <button class="btn btn-sm btn-ghost" data-ex-study>Study mode</button>
         <a class="btn btn-sm" data-ex-download href="#" download>Download</a>
       </div>
@@ -164,6 +215,20 @@
   <button data-ex-zoomin aria-label="Bigger">A+</button>
   <button data-ex-exit>Exit</button>
 </div>
+<div class="ex-rec" data-ex-rec hidden>
+  <div class="ex-rec-card">
+    <p class="ex-rec-title" data-ex-rec-title></p>
+    <p class="ex-rec-sub" data-ex-rec-sub></p>
+    <div class="ex-rec-timer" data-ex-rec-timer>0:00</div>
+    <div class="ex-rec-actions">
+      <button type="button" data-ex-rec-cancel></button>
+      <button type="button" data-ex-rec-go></button>
+      <button type="button" data-ex-rec-save disabled></button>
+    </div>
+    <audio data-ex-rec-audio controls hidden></audio>
+    <p class="ex-rec-note" data-ex-rec-note></p>
+  </div>
+</div>
 <div class="ex-toast" data-ex-toast hidden></div>
 <script src="assets/js/store.js"></script>
 <script type="module">
@@ -189,7 +254,15 @@ const TX = {
     resume: (n) => `رجّعناك لصفحة ${n}، آخر مكان وقفت عنده.`,
     saved: 'اتحفظت.', deleted: 'اتمسحت.', markPage: (n) => `صفحة ${n}`, open: 'روح للصفحة',
     zoom: 'تكبير', markedDone: 'الملف اتعلّم كـ تم.', unmarked: 'شيلنا علامة تم.',
-    clearAll: 'امسح الكل'
+    clearAll: 'امسح الكل',
+    voice: 'صوت', recTitle: 'ملاحظة صوتية', recStart: 'ابدأ التسجيل', recStop: 'وقّف التسجيل',
+    recSave: 'حفظ المقطع', recCancel: 'إلغاء',
+    recNote: 'سجّل صوتك على الصفحة اللي واقف عندها. المقطع بيتحفظ على جهازك، وتلاقيه في «ملاحظات» وفي مراجعة آخر ساعة.',
+    recDenied: 'المتصفح مش سامح بالميكروفون. اسمح له من إعدادات الموقع وجرّب تاني.',
+    recNoSupport: 'المتصفح ده مش بيسجّل صوت. استخدم كتابة الملاحظة.',
+    recSaved: 'التسجيل اتحفظ.', recFailed: 'التسجيل مش اتحفظ. جرّب تاني.',
+    voiceNote: 'تسجيل صوتي', wordMiss: 'الكلمة دي مش في قاموس المادة.',
+    themeLight: 'الوضع النهاري', themeDark: 'الوضع الليلي'
   },
   en: {
     subjects: 'Subjects', prev: 'Prev', next: 'Next', done: 'Done', doneOn: 'Done ✓',
@@ -205,7 +278,15 @@ const TX = {
     resume: (n) => `Back to page ${n}, where you stopped last time.`,
     saved: 'Saved.', deleted: 'Deleted.', markPage: (n) => `Page ${n}`, open: 'Go to the page',
     zoom: 'Zoom', markedDone: 'Marked as done.', unmarked: 'Done mark removed.',
-    clearAll: 'Clear all'
+    clearAll: 'Clear all',
+    voice: 'Voice', recTitle: 'Voice note', recStart: 'Start recording', recStop: 'Stop',
+    recSave: 'Save the clip', recCancel: 'Cancel',
+    recNote: 'Record your voice on the page you are on. The clip is kept on your device, and it shows in Notes and in the last-hour review.',
+    recDenied: 'The browser did not allow the microphone. Allow it in the site settings and try again.',
+    recNoSupport: 'This browser cannot record audio. Use a written note instead.',
+    recSaved: 'The clip is saved.', recFailed: 'The clip was not saved. Try again.',
+    voiceNote: 'Voice note', wordMiss: 'That word is not in this subject\'s glossary.',
+    themeLight: 'Light mode', themeDark: 'Dark mode'
   }
 };
 const T = TX[isAr ? 'ar' : 'en'];
@@ -243,6 +324,11 @@ $('[data-ex-form-save]').textContent = T.save;
 $('[data-ex-form-cancel]').textContent = T.cancel;
 $('[data-ex-exit]').textContent = T.exit;
 $('[data-ex-study]').textContent = T.study;
+$('[data-ex-voice]').textContent = T.voice;
+$('[data-ex-rec-title]').textContent = T.recTitle;
+$('[data-ex-rec-cancel]').textContent = T.recCancel;
+$('[data-ex-rec-save]').textContent = T.recSave;
+$('[data-ex-rec-go]').textContent = T.recStart;
 
 const dl = $('[data-ex-download]');
 dl.href = url || '/subject?s=' + encodeURIComponent(subjectSlug);
@@ -391,7 +477,7 @@ function drawMarks(pageEl) {
   if (!layer) return;
   const marks = S.marks(fileId).filter((m) => Number(m.page) === n);
   layer.innerHTML = marks.map((m) => (m.rects || []).map((r) =>
-    `<i class="ex-hl${m.note ? ' has-note' : ''}" style="left:${(r.x * 100).toFixed(3)}%;top:${(r.y * 100).toFixed(3)}%;width:${(r.w * 100).toFixed(3)}%;height:${(r.h * 100).toFixed(3)}%"></i>`
+    `<i class="ex-hl${m.note ? ' has-note' : ''}${m.audio ? ' has-voice' : ''}" style="left:${(r.x * 100).toFixed(3)}%;top:${(r.y * 100).toFixed(3)}%;width:${(r.w * 100).toFixed(3)}%;height:${(r.h * 100).toFixed(3)}%"></i>`
   ).join('')).join('');
 }
 
@@ -506,13 +592,23 @@ function drawSheet() {
   }
   sheetBody.innerHTML = marks.map((m) => `
     <div class="ex-mark" data-mark="${m.id}">
-      <p class="ex-mark-q">${escapeHtml(m.text)}</p>
+      ${m.text ? `<p class="ex-mark-q">${escapeHtml(m.text)}</p>`
+        : (m.audio ? `<p class="ex-mark-q">${escapeHtml(T.voiceNote)}</p>` : '')}
       ${m.note ? `<p class="ex-mark-n">${escapeHtml(m.note)}</p>` : ''}
+      ${m.audio ? `<div class="ex-voice-play"><audio controls preload="none" data-clip="${escapeHtml(m.audio)}"></audio><span class="ex-mark-dur">${fmtDur(m.dur)}</span></div>` : ''}
       <div class="ex-mark-foot">
         <button data-goto="${m.page}">${T.markPage(m.page)}</button>
         <button data-del="${m.id}">${isAr ? 'مسح' : 'Delete'}</button>
       </div>
     </div>`).join('');
+  // the clips live in this device's own store; load each one when the sheet opens
+  Array.from(sheetBody.querySelectorAll('audio[data-clip]')).forEach((a) => {
+    getClip(a.dataset.clip).then((blob) => { if (blob) a.src = URL.createObjectURL(blob); }).catch(() => {});
+  });
+}
+function fmtDur(sec) {
+  const s2 = Math.max(0, Math.round(Number(sec) || 0));
+  return Math.floor(s2 / 60) + ':' + String(s2 % 60).padStart(2, '0');
 }
 function escapeHtml(s) {
   return String(s == null ? '' : s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -522,6 +618,8 @@ sheetBody.addEventListener('click', (e) => {
   if (go) { sheet.hidden = true; jump(Number(go.dataset.goto)); return; }
   const del = e.target.closest('[data-del]');
   if (del) {
+    const gone = S.marks(fileId).find((m) => m.id === del.dataset.del);
+    if (gone && gone.audio) delClip(gone.audio);
     S.removeMark(fileId, del.dataset.del);
     redrawAllMarks();
     updateNotesBtn();
@@ -597,6 +695,277 @@ window.addEventListener('resize', () => {
   }, 250);
 });
 
+
+/* -------------------------------- theme -------------------------------- */
+/* Dark is the site. Light only happens when he asks for it, and his answer is
+   the one thing kept: nothing here switches on its own. */
+const themeBtn = document.querySelector('[data-theme-toggle]');
+const SUN = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.6v2.2M12 19.2v2.2M2.6 12h2.2M19.2 12h2.2M5.4 5.4l1.6 1.6M17 17l1.6 1.6M18.6 5.4 17 7M7 17l-1.6 1.6"/></svg>';
+const MOON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.4A8.4 8.4 0 0 1 9.6 4a8.6 8.6 0 1 0 10.4 10.4z"/></svg>';
+function themeNow() { try { return localStorage.getItem('ph.theme') === 'light' ? 'light' : 'dark'; } catch (e) { return 'dark'; } }
+function drawTheme() {
+  const light = themeNow() === 'light';
+  document.documentElement.setAttribute('data-theme', light ? 'light' : 'dark');
+  const meta = document.querySelector('meta[name="theme-color"]');
+  if (meta) meta.setAttribute('content', light ? '#EEF3FB' : '#080D1B');
+  if (themeBtn) {
+    themeBtn.innerHTML = light ? MOON : SUN;
+    themeBtn.setAttribute('aria-pressed', light ? 'true' : 'false');
+    themeBtn.setAttribute('aria-label', light ? T.themeDark : T.themeLight);
+    themeBtn.title = light ? T.themeDark : T.themeLight;
+  }
+}
+if (themeBtn) {
+  themeBtn.addEventListener('click', () => {
+    const next = themeNow() === 'light' ? 'dark' : 'light';
+    try { localStorage.setItem('ph.theme', next); } catch (e) {}
+    drawTheme();
+  });
+}
+drawTheme();
+
+/* --------------------------- the word he tapped --------------------------- */
+/* The meaning comes from that subject's own glossary and nowhere else: if the
+   word is not in it, the card says so instead of inventing a translation. */
+const wordEl = (() => {
+  const el = document.createElement('div');
+  el.className = 'ex-word';
+  el.hidden = true;
+  el.setAttribute('role', 'dialog');
+  document.body.appendChild(el);
+  return el;
+})();
+let GLOSS = null;
+let glossTried = false;
+function normWord(x) {
+  return String(x || '').toLowerCase()
+    .replace(/[\u064B-\u065F\u0670]/g, '')
+    .replace(/[أإآ]/g, 'ا').replace(/ى/g, 'ي').replace(/ة/g, 'ه')
+    .replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
+}
+async function loadGloss() {
+  if (glossTried) return GLOSS;
+  glossTried = true;
+  try {
+    const r = await fetch('/data/glossary/' + encodeURIComponent(subjectSlug) + '.json');
+    if (!r.ok) return null;
+    const j = await r.json();
+    const exact = new Map();
+    const words = new Map();
+    (j.terms || []).forEach((term) => {
+      const n = normWord(term.t);
+      if (!n) return;
+      if (!exact.has(n)) exact.set(n, term);
+      n.split(' ').forEach((w) => { if (w.length > 2 && !words.has(w)) words.set(w, term); });
+    });
+    GLOSS = { exact, words };
+  } catch (e) { GLOSS = null; }
+  return GLOSS;
+}
+function glossLookup(word) {
+  if (!GLOSS) return null;
+  const n = normWord(word);
+  if (!n) return null;
+  return GLOSS.exact.get(n) || GLOSS.words.get(n) || null;
+}
+function hideWord() { wordEl.hidden = true; wordEl.innerHTML = ''; }
+function showWord(word, entry, x, y) {
+  const close = `<button class="w-x" type="button" aria-label="${escapeHtml(isAr ? 'قفل' : 'Close')}">&times;</button>`;
+  wordEl.classList.toggle('is-miss', !entry);
+  wordEl.innerHTML = entry
+    ? `<b dir="auto">${escapeHtml(entry.t)}</b><span class="w-ar" dir="rtl">${escapeHtml(entry.ar)}</span>${entry.d ? `<span class="w-d" dir="ltr">${escapeHtml(entry.d)}</span>` : ''}${close}`
+    : `<b dir="auto">${escapeHtml(word)}</b><span class="w-ar">${escapeHtml(T.wordMiss)}</span>${close}`;
+  wordEl.hidden = false;
+  const r = wordEl.getBoundingClientRect();
+  const left = Math.min(Math.max(10, x - r.width / 2), window.innerWidth - r.width - 10);
+  const top = y - r.height - 14 > 8 ? y - r.height - 14 : Math.min(y + 18, window.innerHeight - r.height - 10);
+  wordEl.style.left = left + 'px';
+  wordEl.style.top = top + 'px';
+  wordEl.querySelector('.w-x').addEventListener('click', hideWord);
+}
+function wordAtPoint(x, y) {
+  let range = null;
+  if (document.caretRangeFromPoint) range = document.caretRangeFromPoint(x, y);
+  else if (document.caretPositionFromPoint) {
+    const p = document.caretPositionFromPoint(x, y);
+    if (p) { range = document.createRange(); range.setStart(p.offsetNode, p.offset); range.collapse(true); }
+  }
+  if (!range) return null;
+  const node = range.startContainer;
+  if (!node || node.nodeType !== 3) return null;
+  if (!node.parentElement || !node.parentElement.closest('.ex-text')) return null;
+  const text = node.textContent || '';
+  const isWordChar = (c) => /[A-Za-z\u0600-\u06FF\u0660-\u0669'’-]/.test(c);
+  let a = Math.min(range.startOffset, text.length);
+  let b = a;
+  while (a > 0 && isWordChar(text[a - 1])) a -= 1;
+  while (b < text.length && isWordChar(text[b])) b += 1;
+  const word = text.slice(a, b).replace(/^[-'’]+|[-'’]+$/g, '');
+  return word.length > 1 ? word : null;
+}
+let tapStart = null;
+document.addEventListener('pointerdown', (e) => {
+  tapStart = { x: e.clientX, y: e.clientY, t: Date.now() };
+  if (!wordEl.hidden && !e.target.closest('.ex-word')) hideWord();
+});
+document.addEventListener('pointerup', (e) => {
+  const start = tapStart;
+  tapStart = null;
+  if (!start) return;
+  const moved = Math.hypot(e.clientX - start.x, e.clientY - start.y);
+  if (moved > 12 || Date.now() - start.t > 700) return;   // a drag is a selection, not a tap
+  setTimeout(async () => {
+    const sel = window.getSelection();
+    if (sel && !sel.isCollapsed) return;                   // the selection bar owns this gesture
+    if (!selBar.hidden || !sheet.hidden || !form.hidden || !recEl.hidden) return;
+    const word = wordAtPoint(e.clientX, e.clientY);
+    if (!word) { hideWord(); return; }
+    await loadGloss();
+    showWord(word, glossLookup(word), e.clientX, e.clientY);
+  }, 30);
+});
+window.addEventListener('scroll', () => { if (!wordEl.hidden) hideWord(); }, { passive: true });
+
+/* ------------------------------ voice notes ------------------------------ */
+/* A clip lives in this device's own store (IndexedDB, because audio does not
+   belong in localStorage), and its page, its selection and its length live with
+   the rest of his marks. Nothing is uploaded anywhere. */
+const recEl = document.querySelector('[data-ex-rec]');
+const recTitleEl = document.querySelector('[data-ex-rec-title]');
+const recSubEl = document.querySelector('[data-ex-rec-sub]');
+const recTimerEl = document.querySelector('[data-ex-rec-timer]');
+const recGoBtn = document.querySelector('[data-ex-rec-go]');
+const recSaveBtn = document.querySelector('[data-ex-rec-save]');
+const recCancelBtn = document.querySelector('[data-ex-rec-cancel]');
+const recAudioEl = document.querySelector('[data-ex-rec-audio]');
+const recNoteEl = document.querySelector('[data-ex-rec-note]');
+const rec = { mr: null, chunks: [], blob: null, t0: 0, timer: null, page: 1, pend: null, dur: 0, stream: null, mime: '' };
+
+function openDb() {
+  return new Promise((res, rej) => {
+    const r = indexedDB.open('ph-voice', 1);
+    r.onupgradeneeded = () => { if (!r.result.objectStoreNames.contains('clips')) r.result.createObjectStore('clips'); };
+    r.onsuccess = () => res(r.result);
+    r.onerror = () => rej(r.error);
+  });
+}
+async function clipOp(mode, id, blob) {
+  const db = await openDb();
+  return new Promise((res, rej) => {
+    const tx = db.transaction('clips', mode);
+    const st = tx.objectStore('clips');
+    const req = mode === 'readwrite' ? (blob === undefined ? st.delete(id) : st.put(blob, id)) : st.get(id);
+    tx.oncomplete = () => res(mode === 'readonly' ? (req.result || null) : true);
+    tx.onerror = () => rej(tx.error);
+  });
+}
+const putClip = (id, blob) => clipOp('readwrite', id, blob);
+const getClip = (id) => clipOp('readonly', id);
+const delClip = (id) => clipOp('readwrite', id, undefined).catch(() => {});
+
+function recTicks() {
+  clearInterval(rec.timer);
+  rec.timer = setInterval(() => {
+    const sec = Math.floor((Date.now() - rec.t0) / 1000);
+    recTimerEl.textContent = fmtDur(sec);
+    if (sec >= 300) stopRec();
+  }, 250);
+}
+function stopTracks() {
+  try { if (rec.stream) rec.stream.getTracks().forEach((tr) => tr.stop()); } catch (e) {}
+  rec.stream = null;
+}
+function openRec() {
+  rec.page = current;
+  rec.pend = pending;
+  rec.blob = null;
+  rec.chunks = [];
+  rec.dur = 0;
+  recAudioEl.hidden = true;
+  recAudioEl.removeAttribute('src');
+  recSaveBtn.disabled = true;
+  recTimerEl.textContent = '0:00';
+  recGoBtn.textContent = T.recStart;
+  recGoBtn.classList.remove('is-rec');
+  recSubEl.textContent = T.page(rec.page, pdf ? pdf.numPages : 0) + (rec.pend ? ' · «' + rec.pend.text.slice(0, 44) + '»' : '');
+  recNoteEl.textContent = T.recNote;
+  recEl.hidden = false;
+}
+function closeRec() {
+  stopTracks();
+  clearInterval(rec.timer);
+  rec.timer = null;
+  recEl.hidden = true;
+}
+async function startRec() {
+  if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia || !window.MediaRecorder) {
+    recNoteEl.textContent = T.recNoSupport;
+    return;
+  }
+  try {
+    const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+    rec.stream = stream;
+    const types = ['audio/webm;codecs=opus', 'audio/webm', 'audio/mp4', 'audio/aac'];
+    const mime = types.find((x) => window.MediaRecorder.isTypeSupported && window.MediaRecorder.isTypeSupported(x)) || '';
+    rec.mr = mime ? new MediaRecorder(stream, { mimeType: mime }) : new MediaRecorder(stream);
+    rec.mime = rec.mr.mimeType || mime || 'audio/webm';
+    rec.chunks = [];
+    rec.mr.ondataavailable = (e) => { if (e.data && e.data.size) rec.chunks.push(e.data); };
+    rec.mr.onstop = () => {
+      rec.blob = new Blob(rec.chunks, { type: rec.mime });
+      rec.dur = Math.max(1, Math.round((Date.now() - rec.t0) / 1000));
+      try { recAudioEl.src = URL.createObjectURL(rec.blob); } catch (e) {}
+      recAudioEl.hidden = false;
+      recSaveBtn.disabled = false;
+      stopTracks();
+    };
+    rec.t0 = Date.now();
+    rec.mr.start();
+    recGoBtn.textContent = T.recStop;
+    recGoBtn.classList.add('is-rec');
+    recTicks();
+  } catch (err) {
+    recNoteEl.textContent = T.recDenied;
+    stopTracks();
+  }
+}
+function stopRec() {
+  clearInterval(rec.timer);
+  rec.timer = null;
+  try { if (rec.mr && rec.mr.state !== 'inactive') rec.mr.stop(); } catch (e) {}
+  recGoBtn.textContent = T.recStart;
+  recGoBtn.classList.remove('is-rec');
+}
+async function saveRec() {
+  if (!rec.blob) return;
+  const clipId = 'v' + Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
+  try { await putClip(clipId, rec.blob); } catch (e) { toast(T.recFailed); return; }
+  const m = {
+    id: 'm' + Date.now().toString(36) + Math.random().toString(36).slice(2, 6),
+    page: rec.page,
+    text: rec.pend ? rec.pend.text : '',
+    rects: rec.pend ? rec.pend.rects : [],
+    note: '',
+    audio: clipId,
+    dur: rec.dur,
+    ts: Date.now()
+  };
+  S.addMark(fileId, m);
+  hideHintForGood();
+  drawMarks(pageEls[m.page - 1]);
+  updateNotesBtn();
+  if (!sheet.hidden) drawSheet();
+  pending = null;
+  hideSelBar();
+  closeRec();
+  toast(T.recSaved);
+}
+document.querySelector('[data-ex-voice]').addEventListener('click', openRec);
+recGoBtn.addEventListener('click', () => { if (rec.timer) stopRec(); else startRec(); });
+recSaveBtn.addEventListener('click', saveRec);
+recCancelBtn.addEventListener('click', closeRec);
+recEl.addEventListener('click', (e) => { if (e.target === recEl) closeRec(); });
+
 /* -------------------------------- boot -------------------------------- */
 (async () => {
   drawDone();
@@ -632,10 +1001,16 @@ window.addEventListener('resize', () => {
     watch();
     renderPage(1);
     window.addEventListener('scroll', updateCount, { passive: true });
-    // straight back to where he stopped last time
-    const saved = S.lastPage(fileId);
-    if (saved > 1 && saved <= pdf.numPages) {
-      setTimeout(() => { jump(saved, false); toast(T.resume(saved)); }, 350);
+    // a link from the review page opens the exact page it was written on;
+    // otherwise straight back to where he stopped last time
+    const wantPage = Number(params.get('p') || 0);
+    if (wantPage > 1 && wantPage <= pdf.numPages) {
+      setTimeout(() => jump(wantPage, false), 350);
+    } else {
+      const saved = S.lastPage(fileId);
+      if (saved > 1 && saved <= pdf.numPages) {
+        setTimeout(() => { jump(saved, false); toast(T.resume(saved)); }, 350);
+      }
     }
   } catch (err) {
     msgEl.textContent = T.failed;
