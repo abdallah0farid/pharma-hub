@@ -762,11 +762,39 @@ async function loadGloss() {
   } catch (e) { GLOSS = null; }
   return GLOSS;
 }
+/* A word on the page is rarely the dictionary form: "alkenes" has to find
+   "alkene". Only ordinary English endings are tried, so a look-alike word is
+   never quietly given another word's meaning. */
+function wordForms(w) {
+  const out = [w];
+  const add = (x) => { if (x.length > 2 && out.indexOf(x) < 0) out.push(x); };
+  if (w.slice(-3) === 'ies') add(w.slice(0, -3) + 'y');
+  if (w.slice(-2) === 'es') add(w.slice(0, -2));
+  if (w.slice(-1) === 's') add(w.slice(0, -1));
+  if (w.slice(-2) === 'ed') { add(w.slice(0, -2)); add(w.slice(0, -1)); }
+  if (w.slice(-3) === 'ing') { add(w.slice(0, -3)); add(w.slice(0, -3) + 'e'); }
+  return out;
+}
+const ENDINGS = ['s', 'es', 'ed', 'ing', 'al', 'ic', 'ity', 'ies', 'ally', 'ically', 'tion', 'tions', 'ive', 'ous'];
 function glossLookup(word) {
   if (!GLOSS) return null;
-  const n = normWord(word);
-  if (!n) return null;
-  return GLOSS.exact.get(n) || GLOSS.words.get(n) || null;
+  const base = normWord(word);
+  if (!base) return null;
+  const forms = wordForms(base);
+  for (let i = 0; i < forms.length; i += 1) {
+    const f = forms[i];
+    if (GLOSS.exact.has(f)) return GLOSS.exact.get(f);
+    if (GLOSS.words.has(f)) return GLOSS.words.get(f);
+  }
+  if (base.length >= 4) {
+    let hit = null;
+    GLOSS.exact.forEach((term, key) => {
+      if (hit || key.length < 4 || base.indexOf(key) !== 0) return;
+      if (ENDINGS.indexOf(base.slice(key.length)) >= 0) hit = term;
+    });
+    if (hit) return hit;
+  }
+  return null;
 }
 function hideWord() { wordEl.hidden = true; wordEl.innerHTML = ''; }
 function showWord(word, entry, x, y) {
