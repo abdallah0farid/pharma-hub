@@ -51,6 +51,15 @@ const STUDY = (() => {
       'tool.grades': 'Grade calculator',
       'tool.gradesText': 'Put your mark in each subject: the weighted average, your percentage in each one, and how many marks you still need to pass.',
       'tool.favs': 'Favourite files',
+      'tool.gloss': 'Subject glossary',
+      'tool.glossText': 'The key terms from that subject\'s own files, English with the Arabic beside it, and a button that reads the word aloud.',
+      'tool.timeline': 'Exam timeline',
+      'tool.timelineText': 'The eight finals in order with the days between them, so the long gaps and the tight ones are clear.',
+      'tool.card': 'Progress card',
+      'tool.cardText': 'A story-size image of your progress in a subject, drawn on your phone, ready to post.',
+      'badges.title': 'Badges',
+      'badges.none': 'No subject finished yet. The first one whose files are all marked finished earns a badge.',
+      'badges.note': 'A day counts towards the streak when you answered a question, reviewed a card, ran the timer, or marked a file finished.',
       'tool.favsText': 'Star any file and find every starred file in one place, on this device.',
       'action.practice': 'Practice',
       'action.cards': 'Cards',
@@ -150,6 +159,15 @@ const STUDY = (() => {
       'tool.grades': 'حاسبة الدرجات',
       'tool.gradesText': 'تدخّل درجة كل مادة وتشوف المعدل الموزون، ونسبتك في كل مادة، ومحتاج كام درجة للنجاح.',
       'tool.favs': 'الملفات المفضلة',
+      'tool.gloss': 'قاموس المصطلحات',
+      'tool.glossText': 'مصطلحات المادة من ملفاتها نفسها، إنجليزي وجنبه العربي، وزرار يسمّعك الكلمة.',
+      'tool.timeline': 'تايم لاين الامتحانات',
+      'tool.timelineText': 'التمان امتحانات بالترتيب وكام يوم بين كل واحد والتاني، تعرف منه الفجوات الطويلة والقصيرة.',
+      'tool.card': 'كارت التقدّم',
+      'tool.cardText': 'صورة بمقاس الستوري لتقدّمك في مادة، بتترسم على موبايلك وجاهزة للنشر.',
+      'badges.title': 'الشارات',
+      'badges.none': 'لسه مفيش مادة خلصتها. أول مادة تخلص ملفاتها كلها بتاخد شارة.',
+      'badges.note': 'اليوم بيتحسب في السلسلة لو جاوبت سؤال، أو راجعت فلاش كارد، أو شغّلت المؤقت، أو علّمت ملف إنه خلص.',
       'tool.favsText': 'تحط نجمة على أي ملف وتلاقي كل الملفات المفضلة في مكان واحد، على الجهاز ده.',
       'action.practice': 'تدريب',
       'action.cards': 'كروت',
@@ -258,18 +276,65 @@ const STUDY = (() => {
     return s.days[key];
   }
 
+  /* every day he did something on this device counts: a question answered, a
+     card reviewed, a pomodoro run, or a file he marked finished (the finish
+     time is stored with the file, so it can be read back as a day). */
+  function activityDays(s) {
+    const days = {};
+    Object.keys(s.days || {}).forEach((k) => {
+      const rec = s.days[k];
+      if (rec && ((rec.answered || 0) > 0 || (rec.cards || 0) > 0 || (rec.pomo || 0) > 0)) days[k] = 1;
+    });
+    const U = window.PH_STORE;
+    if (U) {
+      const raw = U.raw();
+      Object.keys(raw.done || {}).forEach((id) => {
+        const t = raw.done[id];
+        const d = new Date(typeof t === 'number' ? t : 0);
+        if (d.getTime()) days[dayKey(d)] = 1;
+      });
+    }
+    return days;
+  }
+
   function streak(s) {
+    const days = activityDays(s);
     let n = 0;
     const d = new Date();
     for (let i = 0; i < 400; i++) {
-      const k = dayKey(d);
-      const rec = s.days[k];
-      const hit = rec && ((rec.answered || 0) > 0 || (rec.cards || 0) > 0 || (rec.pomo || 0) > 0);
+      const hit = days[dayKey(d)];
       if (hit) n++;
       else if (i > 0) break;
       d.setDate(d.getDate() - 1);
     }
     return n;
+  }
+
+  /* a badge is a subject whose files are all marked finished. Nothing else. */
+  function subjectBadges(lib) {
+    const U = window.PH_STORE;
+    if (!U || !lib) return [];
+    const out = [];
+    (lib.subjects || []).forEach((sub) => {
+      const files = (lib.files || []).filter((f) => f.subject === sub.slug);
+      if (!files.length) return;
+      const done = files.filter((f) => U.isDone(f.id)).length;
+      if (done === files.length) out.push({ sub: sub, done: done, total: files.length });
+    });
+    return out;
+  }
+
+  function badgesHtml(lib) {
+    const got = subjectBadges(lib);
+    const chips = got.map((b) => `<span class="badge-chip">
+        <span class="badge-ico">${ICON.medal}</span>
+        ${esc(isAr() && b.sub.nameAr ? b.sub.nameAr : b.sub.name)}<b>${b.done}/${b.total}</b>
+      </span>`).join('');
+    return `<div class="badge-block">
+        <div class="badge-head"><h3>${esc(t('badges.title'))}</h3><span class="badge-count">${got.length}</span></div>
+        ${got.length ? `<div class="badge-row">${chips}</div>` : `<p class="note-line">${esc(t('badges.none'))}</p>`}
+        <p class="badge-note">${esc(t('badges.note'))}</p>
+      </div>`;
   }
 
   function stats(s) {
@@ -347,6 +412,10 @@ const STUDY = (() => {
     cards: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="12" height="14" rx="2.5"/><path d="M7.5 3.5h9A2.5 2.5 0 0 1 19 6v11"/></svg>',
     chart: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19V5"/><path d="M4 19h16"/><path d="M8 15V9"/><path d="M12.5 15V6.5"/><path d="M17 15v-4"/></svg>',
     tools: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 6.5a3.5 3.5 0 0 0 4.8 4.6L20 10.5 13 3.5l-1 1.2a3.5 3.5 0 0 0 2.5 1.8z"/><path d="M12.5 11.5 4 20l1.5 1.5 8.5-8.5"/></svg>',
+    medal: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="14.5" r="5.5"/><path d="M8.5 9.2 6 3.5h4l2 3.5"/><path d="M15.5 9.2 18 3.5h-4l-2 3.5"/><path d="m12 12.2.9 1.8 2 .3-1.4 1.4.3 2-1.8-1-1.8 1 .3-2-1.4-1.4 2-.3z"/></svg>',
+    book: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5A2 2 0 0 1 6 3.5h5.5V20H6a2 2 0 0 0-2 2z"/><path d="M20 5.5a2 2 0 0 0-2-2h-5.5V20H18a2 2 0 0 1 2 2z"/></svg>',
+    route: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="M6 8.5v3A3.5 3.5 0 0 0 9.5 15h5"/><path d="M18 15.5v-3"/></svg>',
+    image: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="4.5" width="17" height="15" rx="2.6"/><circle cx="9" cy="10" r="1.6"/><path d="m5 17.5 4.6-4.4 3.2 3 2.4-2.2 3.8 3.6"/></svg>',
     star: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.7l2.6 5.2 5.8.8-4.2 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8-4.2-4.1 5.8-.8z"/></svg>',
     sun: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6l1.4 1.4M17 17l1.4 1.4M18.4 5.6 17 7M7 17l-1.4 1.4"/></svg>',
     flame: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3s5 4.5 5 9a5 5 0 0 1-10 0c0-1.6.7-3 1.5-4.2"/><path d="M12 21a3 3 0 0 0 3-3c0-2-3-4-3-4s-3 2-3 4a3 3 0 0 0 3 3z"/></svg>',
@@ -403,12 +472,17 @@ const STUDY = (() => {
 
     drawMyStats(s);
     $('[data-study-stats]').innerHTML = statRow(s);
+    const badgesWrap = $('[data-badges]');
+    if (badgesWrap) badgesWrap.innerHTML = badgesHtml(await library());
     const todayRec = s.days[dayKey()];
     const dailyDone = todayRec && todayRec.answered > 0;
     const nMis = Object.keys(s.mistakes).length;
 
     const noSets = idx.totals.questions === 0;
     const tools = [
+      { href: '/glossary', ic: ICON.book, title: t('tool.gloss'), text: t('tool.glossText'), meta: '' },
+      { href: '/timeline', ic: ICON.route, title: t('tool.timeline'), text: t('tool.timelineText'), meta: '' },
+      { href: '/card', ic: ICON.image, title: t('tool.card'), text: t('tool.cardText'), meta: '' },
       { href: '/grades', ic: ICON.chart, title: t('tool.grades'), text: t('tool.gradesText'), meta: gradeN ? gradeN + '/8' : '' },
       { href: '/favs', ic: ICON.star, title: t('tool.favs'), text: t('tool.favsText'), meta: favN ? String(favN) : '' },
       { href: '/quiz?d=daily', ic: ICON.sun, title: t('tool.daily'), text: noSets ? t('tool.awaiting') : t('tool.dailyText'), meta: dailyDone ? '✓' : '' },

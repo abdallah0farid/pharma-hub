@@ -1029,3 +1029,56 @@ body.share-open{overflow:hidden}
   .grade-tiles div:last-child { grid-column: 1 / -1; }
   .grade-avg b { font-size: 1.7rem; }
 }
+
+/* ---- subject glossary ---- */
+.gl-search { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; margin-top: 18px; }
+.gl-search .field { max-width: 420px; }
+.gl-chips { margin-top: 12px; }
+.gl-list { display: grid; gap: 12px; }
+.gloss-row { padding: 16px 18px; border-radius: var(--radius); border: 1px solid var(--line); background: var(--glass); }
+.gloss-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.gloss-term { font-size: 1rem; }
+.gloss-ar { color: var(--cyan); font-family: var(--font-ar); font-size: 0.95rem; margin: 6px 0 0; }
+.gloss-def { color: var(--muted); font-size: 0.84rem; line-height: 1.6; margin: 8px 0 0; }
+.gloss-say { flex: 0 0 auto; }
+.gloss-say.is-on { color: var(--cyan); border-color: var(--cyan); background: rgba(0, 229, 255, 0.1); }
+
+/* ---- exam timeline ---- */
+.tl { position: relative; margin-top: 18px; }
+.tl-sum { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; margin-top: 18px; }
+.tl-sum div { padding: 12px 14px; border-radius: 12px; border: 1px solid var(--line); background: rgba(10, 16, 34, 0.55); }
+.tl-sum b { display: block; font-size: 1.3rem; margin-bottom: 2px; }
+.tl-sum span { color: var(--muted-2); font-size: 0.74rem; line-height: 1.45; display: block; }
+.tl-item { position: relative; padding-inline-start: 26px; }
+.tl-item:before { content: ""; position: absolute; inset-inline-start: 5px; top: 0; bottom: 0; width: 2px; background: linear-gradient(180deg, rgba(0, 229, 255, 0.45), rgba(168, 85, 247, 0.22)); }
+.tl-dot { position: absolute; inset-inline-start: 0; top: 24px; width: 12px; height: 12px; border-radius: 50%; background: var(--cyan); box-shadow: 0 0 12px rgba(0, 229, 255, 0.7); }
+.tl-item.is-next .tl-dot { background: #FFD166; box-shadow: 0 0 14px rgba(255, 209, 102, 0.85); }
+.tl-card { padding: 16px 18px; border-radius: var(--radius); border: 1px solid var(--line); background: var(--glass); }
+.tl-item.is-next .tl-card { border-color: rgba(255, 209, 102, 0.45); }
+.tl-card-top { display: flex; justify-content: space-between; gap: 10px; align-items: center; flex-wrap: wrap; }
+.tl-date { color: var(--muted-2); font-size: 0.78rem; margin: 0; }
+.tl-card h3 { font-size: 1rem; margin: 8px 0 0; }
+.tl-sub { color: var(--muted); font-size: 0.8rem; margin: 4px 0 0; }
+.tl-chip { font-size: 0.72rem; font-weight: 700; color: #1A1400; background: linear-gradient(135deg, #FFD166, #FFB347); padding: 3px 10px; border-radius: 999px; }
+.tl-when { color: var(--muted-2); font-size: 0.74rem; }
+.tl-gap { padding: 7px 0; position: relative; padding-inline-start: 26px; }
+.tl-gap span { display: inline-block; font-size: 0.74rem; color: var(--muted); border: 1px dashed rgba(120, 150, 210, 0.35); border-radius: 999px; padding: 3px 11px; }
+.tl-gap.is-long span { color: #B8FFE1; border-color: rgba(0, 255, 163, 0.4); background: rgba(0, 255, 163, 0.06); }
+
+/* ---- progress card ---- */
+.card-preview { max-width: 330px; margin: 0 auto; border-radius: 22px; overflow: hidden; border: 1px solid var(--line-2); background: #070C18; box-shadow: 0 18px 50px rgba(0, 0, 0, 0.5); }
+.card-preview canvas { display: block; width: 100%; height: auto; }
+
+/* ---- badges ---- */
+.badge-block { margin-top: 18px; padding: 16px 18px; border-radius: var(--radius); border: 1px solid var(--line); background: var(--glass); }
+.badge-head { display: flex; align-items: baseline; gap: 10px; }
+.badge-head h3 { font-size: 0.95rem; margin: 0; }
+.badge-count { color: var(--muted-2); font-size: 0.76rem; }
+.badge-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.badge-chip { display: inline-flex; align-items: center; gap: 7px; padding: 6px 12px; border-radius: 999px; border: 1px solid rgba(255, 209, 102, 0.45); background: rgba(255, 209, 102, 0.1); color: #FFE7AE; font-size: 0.78rem; font-weight: 600; }
+.badge-chip b { font-size: 0.72rem; opacity: 0.75; }
+.badge-ico svg, .badge-chip svg { width: 15px; height: 15px; }
+.badge-inline { margin-inline-start: 6px; padding: 3px 9px; font-size: 0.72rem; }
+.badge-note { color: var(--muted-2); font-size: 0.76rem; line-height: 1.6; margin: 12px 0 0; }
+.exam-hero-link { display: inline-flex; align-items: center; gap: 8px; margin-top: 14px; font-size: 0.82rem; color: var(--cyan); }
+.exam-hero-link svg { width: 15px; height: 15px; }

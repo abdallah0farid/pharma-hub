@@ -19,6 +19,13 @@ const PH = (() => {
       'nav.about': 'About',
       'nav.grades': 'Grade calculator',
       'nav.favs': 'Favourite files',
+      'nav.glossary': 'Subject glossary',
+      'nav.timeline': 'Exam timeline',
+      'nav.card': 'Progress card',
+      'timeline.link': 'See the exam timeline',
+      'subject.glossary': 'Subject glossary',
+      'subject.card': 'Progress card',
+      'subject.doneAll': 'Every file finished',
       'fav.add': 'Add to favourites',
       'fav.remove': 'Remove from favourites',
       'fav.added': 'Added to favourites',
@@ -242,6 +249,13 @@ const PH = (() => {
       'nav.about': 'عن المنصة',
       'nav.grades': 'حاسبة الدرجات',
       'nav.favs': 'الملفات المفضلة',
+      'nav.glossary': 'قاموس المصطلحات',
+      'nav.timeline': 'تايم لاين الامتحانات',
+      'nav.card': 'كارت التقدّم',
+      'timeline.link': 'شوف تايم لاين الامتحانات',
+      'subject.glossary': 'مصطلحات المادة',
+      'subject.card': 'كارت التقدّم',
+      'subject.doneAll': 'خلصت كل الملفات',
       'fav.add': 'ضيفه للمفضلة',
       'fav.remove': 'شيله من المفضلة',
       'fav.added': 'اتضاف للمفضلة',
@@ -1181,6 +1195,7 @@ const PH = (() => {
             <p class="exam-hero-sub">${esc(fmtExamWhen(e, state.lang))}</p>
             <div data-clock>${clockHtml(clockParts(ms))}</div>
             <p class="exam-hero-note">${t('exam.schedule')}</p>
+            <a class="exam-hero-link" href="/timeline">${t('timeline.link')}${icon('arrow')}</a>
           </div>`;
       } else {
         const c = wrap.querySelector('[data-clock]');
@@ -1257,6 +1272,8 @@ const PH = (() => {
         ${files.length ? `<a class="btn btn-sm btn-ghost" href="/search?s=${s.slug}">${icon('search')}${t('subject.searchInside')}</a>` : ''}
         ${files.length ? `<a class="btn btn-sm btn-ghost" href="/quiz?s=${s.slug}">${icon('quiz')}${t('subject.exam')}</a>` : ''}
         ${files.length ? `<a class="btn btn-sm btn-ghost" href="/quiz?s=${s.slug}&quick=1">${icon('quiz')}${t('subj.quickQuiz')}</a>` : ''}
+        ${files.length ? `<a class="btn btn-sm btn-ghost" href="/glossary?s=${s.slug}">${icon('book')}${t('subject.glossary')}</a>` : ''}
+        ${files.length ? `<a class="btn btn-sm btn-ghost" href="/card?s=${s.slug}">${icon('spark')}${t('subject.card')}</a>` : ''}
       </div>
       <p class="study-note" data-study-note></p>`;
 
@@ -1279,7 +1296,8 @@ const PH = (() => {
     const drawMarks = () => {
       const pl = planOf(slug, files);
       if (progWrap) {
-        progWrap.innerHTML = `<div class="prog-line"><span>${tv('subj.progress', { a: pl.done, b: pl.total })}</span><b>${pl.pct}%</b></div>
+        const allDone = pl.total > 0 && pl.done === pl.total;
+        progWrap.innerHTML = `<div class="prog-line"><span>${tv('subj.progress', { a: pl.done, b: pl.total })}${allDone ? ` <span class="badge-chip badge-inline"><span class="badge-ico">${icon('check')}</span>${t('subject.doneAll')}</span>` : ''}</span><b>${pl.pct}%</b></div>
           <div class="prog-bar" role="progressbar" aria-valuenow="${pl.pct}" aria-valuemin="0" aria-valuemax="100"><i style="width:${pl.pct}%"></i></div>`;
       }
       if (planWrap) {
@@ -1983,6 +2001,9 @@ const PH = (() => {
       { label: t('nav.study'), href: '/study' },
       { label: t('nav.grades'), href: '/grades' },
       { label: t('nav.favs'), href: '/favs' },
+      { label: t('nav.glossary'), href: '/glossary' },
+      { label: t('nav.timeline'), href: '/timeline' },
+      { label: t('nav.card'), href: '/card' },
       { label: t('nav.tools'), href: '/tools' },
       { label: t('nav.search'), href: '/search' },
       { label: t('nav.status'), href: '/status' },

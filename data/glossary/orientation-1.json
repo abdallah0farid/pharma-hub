@@ -1,0 +1,113 @@
+{
+ "slug": "orientation-1",
+ "name": "Orientation 1",
+ "nameAr": "التوجيه الصيدلي 1",
+ "count": 21,
+ "terms": [
+  {
+   "t": "Active ingredient",
+   "ar": "المادة الفعالة",
+   "d": "The component that produces the pharmacological effect."
+  },
+  {
+   "t": "Bioavailability",
+   "ar": "الإتاحة الحيوية",
+   "d": "The fraction of a dose that reaches the general circulation unchanged."
+  },
+  {
+   "t": "Brand name",
+   "ar": "الاسم التجاري",
+   "d": "The manufacturer's trade name for a drug, as opposed to its generic name."
+  },
+  {
+   "t": "Clinical pharmacy",
+   "ar": "الصيدلة الإكلينيكية",
+   "d": "Pharmacy practice centred on the patient and on drug therapy decisions."
+  },
+  {
+   "t": "Community pharmacy",
+   "ar": "صيدلية المجتمع",
+   "d": "The pharmacy on the street that serves the public directly."
+  },
+  {
+   "t": "Compounding",
+   "ar": "تركيب الدواء",
+   "d": "Preparing a medicine for one patient from its ingredients."
+  },
+  {
+   "t": "Dispensing",
+   "ar": "صرف الدواء",
+   "d": "Supplying the prepared medicine to the patient with directions."
+  },
+  {
+   "t": "Dosage form",
+   "ar": "الشكل الصيدلي",
+   "d": "The finished form the drug is given in: tablet, capsule, syrup, injection."
+  },
+  {
+   "t": "Drug utilization",
+   "ar": "تقييم استخدام الأدوية",
+   "d": "Study of how drugs are prescribed, dispensed and used in practice."
+  },
+  {
+   "t": "Excipient",
+   "ar": "مادة مساعدة (سواغ)",
+   "d": "An inactive ingredient that carries, flavours, preserves or shapes the drug."
+  },
+  {
+   "t": "First-pass effect",
+   "ar": "تأثير المرور الأول",
+   "d": "Orally absorbed drug passes through the liver before the general circulation and may lose activity."
+  },
+  {
+   "t": "Generic name",
+   "ar": "الاسم العلمي العام",
+   "d": "The official nonproprietary name listed in compendia, e.g. paracetamol in the BP."
+  },
+  {
+   "t": "Hospital pharmacy",
+   "ar": "صيدلية المستشفى",
+   "d": "The pharmacy inside a hospital that serves wards and clinics."
+  },
+  {
+   "t": "Industrial pharmacy",
+   "ar": "الصيدلة الصناعية",
+   "d": "Large-scale manufacture and quality control of medicines."
+  },
+  {
+   "t": "Medicine",
+   "ar": "دواء جاهز",
+   "d": "A drug mixed with other ingredients, packed, labelled and dispensed."
+  },
+  {
+   "t": "OTC drug",
+   "ar": "دواء بدون وصفة",
+   "d": "Nonprescription drug obtained without a prescription."
+  },
+  {
+   "t": "Parenteral",
+   "ar": "بالحقن",
+   "d": "Administration by injection: subcutaneous, intramuscular, intravenous, intrathecal."
+  },
+  {
+   "t": "Pharmacopoeia",
+   "ar": "دستور الأدوية",
+   "d": "The official book of drug standards a country works to, such as the BP."
+  },
+  {
+   "t": "Pharmakon",
+   "ar": "فارماكون",
+   "d": "Greek word meaning medicine or drug, the root of 'pharmacy'."
+  },
+  {
+   "t": "Prescription",
+   "ar": "الوصفة الطبية",
+   "d": "The prescriber's written order for a medicine."
+  },
+  {
+   "t": "Therapeutic window",
+   "ar": "النافذة العلاجية",
+   "d": "Range between the minimum effective and minimum toxic concentrations."
+  }
+ ]
+}

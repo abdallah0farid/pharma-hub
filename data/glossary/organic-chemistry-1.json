@@ -1,0 +1,88 @@
+{
+ "slug": "organic-chemistry-1",
+ "name": "Organic chemistry 1",
+ "nameAr": "الكيمياء العضوية 1",
+ "count": 16,
+ "terms": [
+  {
+   "t": "Acetylenic hydrogen",
+   "ar": "هيدروجين أسيتيليني",
+   "d": "The acidic hydrogen on a terminal alkyne carbon; removable by NaNH2 to give an alkynide anion."
+  },
+  {
+   "t": "Alkene",
+   "ar": "ألكين",
+   "d": "Unsaturated hydrocarbon with a carbon-carbon double bond; nonpolar, held by London forces."
+  },
+  {
+   "t": "Alkyne",
+   "ar": "ألكاين",
+   "d": "Unsaturated hydrocarbon with a carbon-carbon triple bond; sp hybridised carbons."
+  },
+  {
+   "t": "Anti-Markovnikov addition",
+   "ar": "إضافة عكس ماركوفنيكوف",
+   "d": "HBr with peroxides adds the hydrogen to the carbon carrying fewer hydrogens."
+  },
+  {
+   "t": "Chiral carbon",
+   "ar": "كربون كيرالي",
+   "d": "A carbon bonded to four different groups (stereogenic centre)."
+  },
+  {
+   "t": "Cis / trans isomers",
+   "ar": "متصاوغات مقرونة / مفروقة",
+   "d": "Same or substantial groups on the same side (cis) or opposite sides (trans) of a double bond."
+  },
+  {
+   "t": "Dehydrohalogenation",
+   "ar": "نزع هاليد الهيدروجين",
+   "d": "Elimination of H and a halogen from adjacent carbons to form a double bond (E2)."
+  },
+  {
+   "t": "Diastereomers",
+   "ar": "متخالفلات",
+   "d": "Stereoisomers that are not mirror images; opposite at some stereocentres, same at others."
+  },
+  {
+   "t": "Enantiomers",
+   "ar": "متقابلات ضوئية",
+   "d": "Non-superimposable mirror images with opposite configuration at every stereocentre."
+  },
+  {
+   "t": "Geminal dihalide",
+   "ar": "ثنائي هاليد على كربون واحد",
+   "d": "Two halogens on the same carbon; used to synthesise alkynes."
+  },
+  {
+   "t": "Hydroboration-oxidation",
+   "ar": "هيدروبرة-أكسدة",
+   "d": "BH3:THF then H2O2/base gives the anti-Markovnikov alcohol."
+  },
+  {
+   "t": "Markovnikov's rule",
+   "ar": "قاعدة ماركوفنيكوف",
+   "d": "In HX addition, the hydrogen goes to the double-bond carbon that already carries the most hydrogens."
+  },
+  {
+   "t": "Ozonolysis",
+   "ar": "تحلل بالأوزون",
+   "d": "Cleavage of a multiple bond by ozone: alkenes give aldehydes and ketones, alkynes give carboxylic acids."
+  },
+  {
+   "t": "Polarimeter",
+   "ar": "مقياس الاستقطاب",
+   "d": "Instrument that measures the rotation of plane polarized light by an optically active compound."
+  },
+  {
+   "t": "Vicinal dihalide",
+   "ar": "ثنائي هاليد متجاور",
+   "d": "Halogens on adjacent carbons; double dehydrohalogenation gives an alkyne."
+  },
+  {
+   "t": "Zaitsev's rule",
+   "ar": "قاعدة زايتسيف",
+   "d": "In elimination of HX, the more highly substituted alkene is the major product."
+  }
+ ]
+}

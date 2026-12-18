@@ -1,0 +1,113 @@
+{
+ "slug": "medicinal-plants-1",
+ "name": "Medicinal plants (cogno) 1",
+ "nameAr": "النباتات الطبية 1",
+ "count": 21,
+ "terms": [
+  {
+   "t": "Active constituents",
+   "ar": "المواد الفعالة",
+   "d": "The compounds in a crude drug that carry its pharmacological effect."
+  },
+  {
+   "t": "Admixture",
+   "ar": "خلط",
+   "d": "Addition of another article through ignorance or carelessness, e.g. faulty collection."
+  },
+  {
+   "t": "Adulteration",
+   "ar": "غش الدواء",
+   "d": "Debasement of a crude drug by partial or full substitution with an inferior substance."
+  },
+  {
+   "t": "Alkaloid",
+   "ar": "شبه قلوي",
+   "d": "Nitrogen-containing basic plant compound with a marked pharmacological action."
+  },
+  {
+   "t": "Collection",
+   "ar": "جمع العقار",
+   "d": "Harvesting the plant part at the time its constituents are highest."
+  },
+  {
+   "t": "Crude drug",
+   "ar": "عقار خام",
+   "d": "The dried plant or animal part as collected, before any preparation."
+  },
+  {
+   "t": "Dragendorff's reagent",
+   "ar": "كاشف دراجندورف",
+   "d": "Colour reagent used in chemical evaluation of alkaloids."
+  },
+  {
+   "t": "Drying",
+   "ar": "تجفيف",
+   "d": "Removing water from the collected drug to stop enzymes and mould."
+  },
+  {
+   "t": "Glycoside",
+   "ar": "جليكوسيد",
+   "d": "Plant compound of a sugar joined to a non-sugar part, active after hydrolysis."
+  },
+  {
+   "t": "Moisture content",
+   "ar": "نسبة الرطوبة",
+   "d": "Water held by a crude drug; high values invite spoilage and hydrolysis."
+  },
+  {
+   "t": "Organoleptic evaluation",
+   "ar": "تقييم حسي",
+   "d": "Evaluation by the organs of sense: appearance, taste and touch."
+  },
+  {
+   "t": "Pharmacognosy",
+   "ar": "علم العقاقير",
+   "d": "Study of crude drugs of natural origin: source, constituents and evaluation."
+  },
+  {
+   "t": "Phytopharmacy",
+   "ar": "صيدلة النباتات",
+   "d": "Preparation of natural drugs as teas or tinctures, roughly pharmacognosy."
+  },
+  {
+   "t": "Phytotherapy",
+   "ar": "العلاج بالنباتات",
+   "d": "The potentials and limitations of herbal drugs in treating human diseases."
+  },
+  {
+   "t": "Resin",
+   "ar": "راتنج",
+   "d": "Solid or semi-solid plant exudate, insoluble in water."
+  },
+  {
+   "t": "Silymarin",
+   "ar": "سيليمارين",
+   "d": "Antihepatotoxic herbal product."
+  },
+  {
+   "t": "Sophistication",
+   "ar": "غش حقيقي",
+   "d": "Intentional addition of an inferior material, a partial replacement."
+  },
+  {
+   "t": "Storage",
+   "ar": "تخزين",
+   "d": "Keeping the dried drug away from moisture, light, heat and insects."
+  },
+  {
+   "t": "Substitution",
+   "ar": "استبدال",
+   "d": "Total replacement of the drug by an entirely different article."
+  },
+  {
+   "t": "Tannin",
+   "ar": "تانينات",
+   "d": "Polyphenols that bind proteins and give an astringent taste."
+  },
+  {
+   "t": "Volatile oil",
+   "ar": "زيت طيار",
+   "d": "Aromatic oily plant constituent that evaporates at room temperature."
+  }
+ ]
+}

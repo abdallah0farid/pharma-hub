@@ -1,0 +1,73 @@
+{
+ "slug": "analytical-chemistry-1",
+ "name": "Analytical chemistry 1",
+ "nameAr": "الكيمياء التحليلية 1",
+ "count": 13,
+ "terms": [
+  {
+   "t": "Ampholyte",
+   "ar": "متردد الحمضية",
+   "d": "Hydroxide that acts as a base with strong acids and as an acid with strong bases, e.g. Zn(OH)2."
+  },
+  {
+   "t": "Co-precipitation",
+   "ar": "ترسيب مشترك",
+   "d": "Simultaneous precipitation of normally soluble components with nearly equal Ksp values."
+  },
+  {
+   "t": "Common ion effect",
+   "ar": "تأثير الأيون المشترك",
+   "d": "Adding an ion in common suppresses ionisation, and lowers the solubility of a sparingly soluble salt."
+  },
+  {
+   "t": "Degree of dissociation",
+   "ar": "درجة التفكك",
+   "d": "Fraction of solute molecules dissociated; alpha = 1 for strong electrolytes."
+  },
+  {
+   "t": "Digestion of a precipitate",
+   "ar": "هضم الراسب",
+   "d": "Standing the precipitate with the mother liquor 12-24 hours so fine crystals redeposit on larger ones."
+  },
+  {
+   "t": "Gravimetric analysis",
+   "ar": "التحليل الوزني",
+   "d": "Isolating an element in pure form and weighing the final product; the most accurate but time-consuming method."
+  },
+  {
+   "t": "Ignition",
+   "ar": "تكليس",
+   "d": "Heating above 250 degrees C to convert a precipitate to its weighed form; drying below 250 removes water of hydration."
+  },
+  {
+   "t": "Ksp",
+   "ar": "حاصل إذابة",
+   "d": "Solubility product of a sparingly soluble salt, e.g. [Ag+][Cl-]."
+  },
+  {
+   "t": "Kw (ion product of water)",
+   "ar": "حاصل إيونية الماء",
+   "d": "[H+][OH-] = 1 x 10^-14 at 25 degrees C."
+  },
+  {
+   "t": "Limit of detection",
+   "ar": "حد الكشف",
+   "d": "Least concentration of a substance that a given test can detect."
+  },
+  {
+   "t": "Peptization",
+   "ar": "ببتدة",
+   "d": "Conversion of a precipitate into a colloid, caused by washing with pure water."
+  },
+  {
+   "t": "pH",
+   "ar": "الأس الهيدروجيني",
+   "d": "pH = -log[H+]; pH + pOH = 14 at 25 degrees C."
+  },
+  {
+   "t": "Post-precipitation",
+   "ar": "ترسيب لاحق",
+   "d": "Impurity precipitates on the surface of the pure precipitate during digestion."
+  }
+ ]
+}

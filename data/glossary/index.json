@@ -1,0 +1,32 @@
+[
+ {
+  "slug": "analytical-chemistry-1",
+  "name": "Analytical chemistry 1",
+  "nameAr": "الكيمياء التحليلية 1",
+  "count": 13
+ },
+ {
+  "slug": "medicinal-plants-1",
+  "name": "Medicinal plants (cogno) 1",
+  "nameAr": "النباتات الطبية 1",
+  "count": 21
+ },
+ {
+  "slug": "organic-chemistry-1",
+  "name": "Organic chemistry 1",
+  "nameAr": "الكيمياء العضوية 1",
+  "count": 16
+ },
+ {
+  "slug": "orientation-1",
+  "name": "Orientation 1",
+  "nameAr": "التوجيه الصيدلي 1",
+  "count": 21
+ },
+ {
+  "slug": "terminology-1",
+  "name": "Terminology 1",
+  "nameAr": "المصطلحات الطبية 1",
+  "count": 66
+ }
+]

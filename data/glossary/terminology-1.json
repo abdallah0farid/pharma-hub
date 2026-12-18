@@ -1,0 +1,338 @@
+{
+ "slug": "terminology-1",
+ "name": "Terminology 1",
+ "nameAr": "المصطلحات الطبية 1",
+ "count": 66,
+ "terms": [
+  {
+   "t": "Adipo-",
+   "ar": "دهن",
+   "d": "Fat."
+  },
+  {
+   "t": "Amylo-",
+   "ar": "نشا",
+   "d": "Starch."
+  },
+  {
+   "t": "Angina pectoris",
+   "ar": "الذبحة الصدرية",
+   "d": "Short attack of pain radiating to the shoulder and arms, relieved by rest."
+  },
+  {
+   "t": "Ankylosis",
+   "ar": "تيبس المفصل",
+   "d": "A stiff joint; ankyl/o means stiff, bent or fused."
+  },
+  {
+   "t": "Anosmia",
+   "ar": "فقد الشم",
+   "d": "Absence of the sense of smell."
+  },
+  {
+   "t": "Aphasia",
+   "ar": "حبسة",
+   "d": "Difficulty in the use or understanding of words."
+  },
+  {
+   "t": "Aphonia",
+   "ar": "فقد الصوت",
+   "d": "Loss of voice from local disease or injury to the laryngeal nerve."
+  },
+  {
+   "t": "Aqua",
+   "ar": "ماء",
+   "d": "Water."
+  },
+  {
+   "t": "Arthralgia",
+   "ar": "ألم المفاصل",
+   "d": "Joint pain (also arthrodynia)."
+  },
+  {
+   "t": "Arthrodesis",
+   "ar": "تثبيت المفصل",
+   "d": "Surgical fixation of a joint to immobilise it (artificial ankylosis)."
+  },
+  {
+   "t": "Arthroplasty",
+   "ar": "رأب المفصل",
+   "d": "Surgical repair of a joint."
+  },
+  {
+   "t": "Asystole",
+   "ar": "توقف الانقباض",
+   "d": "No contractions of the heart."
+  },
+  {
+   "t": "Ataxia",
+   "ar": "رنح",
+   "d": "Motor incoordination."
+  },
+  {
+   "t": "Aura",
+   "ar": "هالة",
+   "d": "Symptoms that warn of a pending epileptic seizure or migraine."
+  },
+  {
+   "t": "Bili- / chole-",
+   "ar": "صفراء",
+   "d": "Word elements meaning bile."
+  },
+  {
+   "t": "Bradycardia",
+   "ar": "بطء القلب",
+   "d": "Slow heart action."
+  },
+  {
+   "t": "Cholecystectomy",
+   "ar": "استئصال المرارة",
+   "d": "Removal of the gallbladder."
+  },
+  {
+   "t": "Chondritis",
+   "ar": "التهاب الغضروف",
+   "d": "Inflammation of a cartilage."
+  },
+  {
+   "t": "Colostomy",
+   "ar": "فتح القولون",
+   "d": "Abdominal anus made by bringing a loop of colon to the abdominal surface."
+  },
+  {
+   "t": "Concussion",
+   "ar": "ارتجاج",
+   "d": "Transient unconsciousness after head injury from damage to the brain stem."
+  },
+  {
+   "t": "Cyanosis",
+   "ar": "زرقة",
+   "d": "Bluish skin colour due to deficient oxygenation."
+  },
+  {
+   "t": "Dacryo- / lacri-",
+   "ar": "دموع",
+   "d": "Word elements meaning tears."
+  },
+  {
+   "t": "Delusion",
+   "ar": "ضلال",
+   "d": "False belief the patient cannot separate from reality."
+  },
+  {
+   "t": "Dysphagia",
+   "ar": "صعوبة البلع",
+   "d": "Difficulty in swallowing."
+  },
+  {
+   "t": "Epistaxis",
+   "ar": "رعاف",
+   "d": "Nose bleeding."
+  },
+  {
+   "t": "Erythro- / cyano- / xantho-",
+   "ar": "أحمر / أزرق / أصفر",
+   "d": "Red / blue / yellow."
+  },
+  {
+   "t": "Erythropoiesis",
+   "ar": "تكوين الكريات الحمراء",
+   "d": "Production of red blood cells."
+  },
+  {
+   "t": "Extravasation",
+   "ar": "تسرب",
+   "d": "Escape of fluid and blood into adjacent tissues."
+  },
+  {
+   "t": "Ferrum",
+   "ar": "حديد",
+   "d": "Iron, Fe2+ ferrous and Fe3+ ferric."
+  },
+  {
+   "t": "Gastrectomy",
+   "ar": "استئصال المعدة",
+   "d": "Partial or complete removal of the stomach."
+  },
+  {
+   "t": "Hallucination",
+   "ar": "هلوسة",
+   "d": "False sensory perception without an actual external stimulus."
+  },
+  {
+   "t": "Hematopoiesis",
+   "ar": "تكوين الدم",
+   "d": "Development of the cellular elements of the blood."
+  },
+  {
+   "t": "Hemiplegia",
+   "ar": "شلل نصفي",
+   "d": "Paralysis affecting one side of the body."
+  },
+  {
+   "t": "Hemolysis",
+   "ar": "انحلال الدم",
+   "d": "Destruction of red cells with escape of hemoglobin into plasma."
+  },
+  {
+   "t": "Hemoptysis",
+   "ar": "نفث الدم",
+   "d": "Expectoration of blood."
+  },
+  {
+   "t": "Hidro-",
+   "ar": "عرق",
+   "d": "Word element meaning sweat."
+  },
+  {
+   "t": "Hyperkinesia",
+   "ar": "فرط الحركة",
+   "d": "Purposeless, excessive, involuntary movements."
+  },
+  {
+   "t": "Hypersplenism",
+   "ar": "فرط الطحال",
+   "d": "Excessive splenic activity with increased blood cell destruction, leading to pancytopenia."
+  },
+  {
+   "t": "Hypotonia",
+   "ar": "انخفاض التوتر العضلي",
+   "d": "Reduced muscle tension associated with muscular atrophy."
+  },
+  {
+   "t": "Icterus (jaundice)",
+   "ar": "يرقان",
+   "d": "Yellow discoloration of skin, eyes and secretions from excess bilirubin."
+  },
+  {
+   "t": "Illusion",
+   "ar": "وهم",
+   "d": "Misinterpretation of a real sensory impression."
+  },
+  {
+   "t": "Kalium / natrium",
+   "ar": "بوتاسيوم / صوديوم",
+   "d": "Potassium (K) and sodium (Na)."
+  },
+  {
+   "t": "Kyphosis",
+   "ar": "الحداب",
+   "d": "Hunch back: abnormal posterior curvature of the thoracic spine."
+  },
+  {
+   "t": "Leuco- / melano-",
+   "ar": "أبيض / أسود",
+   "d": "White / black."
+  },
+  {
+   "t": "Leukemia",
+   "ar": "ابيضاض الدم",
+   "d": "Neoplastic disease of bone marrow and lymphatics with overproduction of leukocytes."
+  },
+  {
+   "t": "Lumbago",
+   "ar": "ألم أسفل الظهر",
+   "d": "Aching pain in the lumbar region of the back."
+  },
+  {
+   "t": "Melena",
+   "ar": "تغوط أسود",
+   "d": "Black stool, also black vomit, due to blood."
+  },
+  {
+   "t": "Meningioma",
+   "ar": "ورم سحائي",
+   "d": "Neoplasm arising from the covering membrane of the brain."
+  },
+  {
+   "t": "Myorrhaphy",
+   "ar": "خياطة العضلة",
+   "d": "Suture of a muscle."
+  },
+  {
+   "t": "Myosarcoma",
+   "ar": "ساركوما عضلية",
+   "d": "Malignant tumour of muscle."
+  },
+  {
+   "t": "Neurosis",
+   "ar": "عصاب",
+   "d": "Disorder whose dominant trait is anxiety."
+  },
+  {
+   "t": "Orthopnea",
+   "ar": "ضيق نفس بالاستلقاء",
+   "d": "Breathing possible only when the person sits or stands."
+  },
+  {
+   "t": "Osteoclasis",
+   "ar": "كسر العظم جراحياً",
+   "d": "Surgical refracture of a bone in malunion of the broken parts."
+  },
+  {
+   "t": "Osteomalacia",
+   "ar": "تلين العظام",
+   "d": "Softening of bone caused by calcium and vitamin D deficiency."
+  },
+  {
+   "t": "Osteomyelitis",
+   "ar": "التهاب العظم والنقي",
+   "d": "Inflammation of bone and bone marrow."
+  },
+  {
+   "t": "Osteoporosis",
+   "ar": "هشاشة العظام",
+   "d": "Porous bone due to a decrease in bone density."
+  },
+  {
+   "t": "Osteotomy",
+   "ar": "قطع العظم",
+   "d": "Surgical division or section of a bone."
+  },
+  {
+   "t": "Pancytopenia",
+   "ar": "نقص شامل للخلايا",
+   "d": "Abnormal reduction of all blood cells: erythrocytes, leukocytes and platelets."
+  },
+  {
+   "t": "Paraplegia",
+   "ar": "شلل سفلي",
+   "d": "Paralysis of the lower limbs and lower trunk."
+  },
+  {
+   "t": "Psychosis",
+   "ar": "ذهان",
+   "d": "Major mental illness with impaired intellectual function and disturbed thought content."
+  },
+  {
+   "t": "Purpura",
+   "ar": "فرفرية",
+   "d": "Pinpoint extravasations or petechiae."
+  },
+  {
+   "t": "Pyo-",
+   "ar": "قيح",
+   "d": "Liquid inflammatory product, pus."
+  },
+  {
+   "t": "Syncope",
+   "ar": "إغماء",
+   "d": "Fainting."
+  },
+  {
+   "t": "Tachycardia",
+   "ar": "تسارع القلب",
+   "d": "Rapid heart action."
+  },
+  {
+   "t": "Thrombophlebitis",
+   "ar": "التهاب الوريد الخثاري",
+   "d": "Inflammation of vein walls due to infection with intravascular clotting."
+  },
+  {
+   "t": "Vasoconstriction",
+   "ar": "تضيق الأوعية",
+   "d": "Narrowing of the vascular lumen with decreased blood supply."
+  }
+ ]
+}
