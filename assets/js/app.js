@@ -1140,7 +1140,7 @@ const PH = (() => {
         planWrap.innerHTML = `<div class="exam-card">
             <p class="exam-card-line"><b>${t('exam.subjectDate')}</b> ${esc(fmtExamWhen(e, state.lang))}</p>
             <div data-subj-clock>${clockHtml(clockParts(ms))}</div>
-            <p class="exam-card-note">${ms > 0 ? (pl.left ? tv('subj.planLine', { n: perDay }) : t('plan.none')) : t('exam.started')}</p>
+            ${pl.total ? `<p class="exam-card-note">${ms > 0 ? (pl.left ? tv('subj.planLine', { n: perDay }) : t('plan.none')) : t('exam.started')}</p>` : ''}
           </div>`;
       }
     };
