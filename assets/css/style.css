@@ -818,4 +818,9 @@ p { margin: 0; }
   .subject-hero { padding: 18px; }
   .modal-body iframe { height: calc(100vh - 96px); }
   .deck-stage img { max-height: 62vh; }
+  /* the bar stays, but thin enough that it does not eat the little height there is */
+  .tabbar { padding: 4px 10px calc(4px + env(safe-area-inset-bottom)); }
+  .tab { padding: 4px 2px; gap: 2px; font-size: 0.6rem; }
+  .tab svg { width: 18px; height: 18px; }
+  .toast { bottom: 70px; }
 }
