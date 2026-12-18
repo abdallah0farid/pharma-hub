@@ -3,66 +3,6 @@
  "note": "Abdallah's own question banks, kept exactly as he wrote them: his numbering, his options and his answer key. They are not exam questions set by the doctor.",
  "subjects": [
   {
-   "slug": "analytical-chemistry-1",
-   "name": "Analytical chemistry 1",
-   "lectures": [
-    {
-     "slug": "anl-introduction",
-     "title": "Introduction to qualitative inorganic analysis",
-     "file": "introduction_finalRED1.pdf",
-     "fileId": "1WcoJsdpO95kR81PYGaajnpk0H4vkzxf-",
-     "questions": 0,
-     "cards": 14
-    },
-    {
-     "slug": "anl-gravimetry",
-     "title": "Gravimetric analysis",
-     "file": "gravimetry reduced.pdf",
-     "fileId": "1j5gMQZ4mGxEoDe8VDVy1R27iNVj0WTo-",
-     "questions": 0,
-     "cards": 14
-    },
-    {
-     "slug": "anl-anions",
-     "title": "Qualitative analysis of anions",
-     "file": "Anions متعدل.pdf",
-     "fileId": "1l9LvHvW6WozkI8nNfgyWcMmQPQc_S_lX",
-     "questions": 0,
-     "cards": 12
-    }
-   ]
-  },
-  {
-   "slug": "medicinal-plants-1",
-   "name": "Medicinal plants (cogno) 1",
-   "lectures": [
-    {
-     "slug": "med-adulteration",
-     "title": "Adulteration of crude drugs",
-     "file": "Lecture 5.pdf",
-     "fileId": "1zOdoGJ8KzIy6VoQPr6ZZeMCK7e6kxrWY",
-     "questions": 0,
-     "cards": 15
-    },
-    {
-     "slug": "med-phytotherapy",
-     "title": "Introduction to phytotherapy",
-     "file": "Lecture 7.pdf",
-     "fileId": "1ybVKOmndJKjzhtvaviRIg03eC9vRVnpD",
-     "questions": 0,
-     "cards": 13
-    },
-    {
-     "slug": "med-collection-drying",
-     "title": "Collection and drying of medicinal plants",
-     "file": "collection and drying lect 2 dina.pdf",
-     "fileId": "1rLEMtJ7_jW5eALvJ94N8NU7Toh6tCJZu",
-     "questions": 0,
-     "cards": 13
-    }
-   ]
-  },
-  {
    "slug": "organic-chemistry-1",
    "name": "Organic chemistry 1",
    "lectures": [
@@ -153,6 +93,66 @@
      "fileId": "1jL4UwVIMe3xTypV7NyYAY_a57VTxH6Ep",
      "questions": 0,
      "cards": 12
+    }
+   ]
+  },
+  {
+   "slug": "analytical-chemistry-1",
+   "name": "Analytical chemistry 1",
+   "lectures": [
+    {
+     "slug": "anl-introduction",
+     "title": "Introduction to qualitative inorganic analysis",
+     "file": "introduction_finalRED1.pdf",
+     "fileId": "1WcoJsdpO95kR81PYGaajnpk0H4vkzxf-",
+     "questions": 0,
+     "cards": 14
+    },
+    {
+     "slug": "anl-gravimetry",
+     "title": "Gravimetric analysis",
+     "file": "gravimetry reduced.pdf",
+     "fileId": "1j5gMQZ4mGxEoDe8VDVy1R27iNVj0WTo-",
+     "questions": 0,
+     "cards": 14
+    },
+    {
+     "slug": "anl-anions",
+     "title": "Qualitative analysis of anions",
+     "file": "Anions متعدل.pdf",
+     "fileId": "1l9LvHvW6WozkI8nNfgyWcMmQPQc_S_lX",
+     "questions": 0,
+     "cards": 12
+    }
+   ]
+  },
+  {
+   "slug": "medicinal-plants-1",
+   "name": "Medicinal plants (cogno) 1",
+   "lectures": [
+    {
+     "slug": "med-adulteration",
+     "title": "Adulteration of crude drugs",
+     "file": "Lecture 5.pdf",
+     "fileId": "1zOdoGJ8KzIy6VoQPr6ZZeMCK7e6kxrWY",
+     "questions": 0,
+     "cards": 15
+    },
+    {
+     "slug": "med-phytotherapy",
+     "title": "Introduction to phytotherapy",
+     "file": "Lecture 7.pdf",
+     "fileId": "1ybVKOmndJKjzhtvaviRIg03eC9vRVnpD",
+     "questions": 0,
+     "cards": 13
+    },
+    {
+     "slug": "med-collection-drying",
+     "title": "Collection and drying of medicinal plants",
+     "file": "collection and drying lect 2 dina.pdf",
+     "fileId": "1rLEMtJ7_jW5eALvJ94N8NU7Toh6tCJZu",
+     "questions": 0,
+     "cards": 13
     }
    ]
   },

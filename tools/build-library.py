@@ -32,9 +32,9 @@ OUT_DIR = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__)
 
 # subject order, slug, Arabic name, accent colour and icon for each top folder
 SUBJECT_META = {
+    "Organic chemistry 1": ("organic-chemistry-1", "الكيمياء العضوية 1", "#A855F7", "molecule"),
     "Analytical chemistry 1": ("analytical-chemistry-1", "الكيمياء التحليلية 1", "#00E5FF", "flask"),
     "Medicinal plants (cogno) 1": ("medicinal-plants-1", "النباتات الطبية 1", "#00FFA3", "leaf"),
-    "Organic chemistry 1": ("organic-chemistry-1", "الكيمياء العضوية 1", "#A855F7", "molecule"),
     "Orientation 1": ("orientation-1", "التوجيه الصيدلي 1", "#387BFF", "compass"),
     "Terminology 1": ("terminology-1", "المصطلحات الطبية 1", "#FF6BD6", "book"),
 }
