@@ -1310,3 +1310,9 @@ html[data-theme="light"] .mk-score b { color: #0B6E8F; }
 .mk-miss { border: 1px solid var(--line); border-radius: 14px; padding: 12px 14px; margin-bottom: 12px; background: var(--glass); }
 html[data-theme="light"] .mk-miss { background: #fff; border-color: rgba(30, 45, 80, 0.12); }
 .mk-actions { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 18px; }
+
+.mk-right { display: inline-flex; align-items: center; gap: 8px; }
+.mk-handin { font-size: 0.78rem; font-weight: 600; color: var(--text); border: 1px solid var(--line-2);
+  border-radius: 999px; padding: 4px 12px; background: rgba(120, 160, 255, 0.08); cursor: pointer; }
+.mk-handin:hover { border-color: rgba(0, 229, 255, 0.5); color: var(--cyan); }
+html[data-theme="light"] .mk-handin { background: #F1F5FD; border-color: rgba(30, 45, 80, 0.18); color: #1B2540; }

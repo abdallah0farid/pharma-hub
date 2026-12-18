@@ -97,14 +97,32 @@
     });
   }
 
+  /* A question belongs to a lecture, and a lecture belongs to a subject. The
+     quiz keeps the lecture slug on a mistake and the mock exam keeps both, so
+     the subject is resolved through the study index instead of guessing. */
+  let LECT2SUBJ = null;
+  function lectureMap() {
+    if (LECT2SUBJ) return LECT2SUBJ;
+    LECT2SUBJ = {};
+    try {
+      (STUDY_INDEX.subjects || []).forEach((sub) => {
+        (sub.lectures || []).forEach((l) => { if (l.slug) LECT2SUBJ[l.slug] = sub.slug; });
+      });
+    } catch (e) {}
+    return LECT2SUBJ;
+  }
   function mistakesOf(slug) {
     let st = null;
     try { st = JSON.parse(localStorage.getItem('ph.study.v1') || 'null'); } catch (e) { st = null; }
     const all = (st && st.mistakes) || {};
-    return Object.keys(all).map((k) => all[k]).filter((m) => m && m.slug === slug);
+    const map = lectureMap();
+    return Object.keys(all).map((k) => all[k]).filter((m) => m && (
+      m.slug === slug || m.subjectSlug === slug || map[m.slug] === slug
+    ));
   }
 
   let lib = null;
+  let STUDY_INDEX = {};
   let started = false;
 
   async function boot() {
@@ -113,6 +131,9 @@
     try {
       lib = await fetch('/data/library.json', { cache: 'no-store' }).then((r) => r.json());
     } catch (e) { lib = null; }
+    try {
+      STUDY_INDEX = await fetch('/data/study/index.json', { cache: 'no-store' }).then((r) => r.json());
+    } catch (e) { STUDY_INDEX = {}; }
     started = true;
     render();
   }

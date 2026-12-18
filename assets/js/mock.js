@@ -237,7 +237,10 @@
     const left = run.limitMs - (Date.now() - run.t0);
     wrap.innerHTML = `<div class="mk-bar">
         <span class="mk-count">${esc(t('of', { a: run.i + 1, b: run.items.length }))}</span>
-        <span class="mk-timer" data-mk-timer>${mmss(left)}</span>
+        <span class="mk-right">
+          <span class="mk-timer" data-mk-timer>${mmss(left)}</span>
+          <button class="mk-handin" type="button" data-mk-handin>${esc(t('handIn'))}</button>
+        </span>
       </div>
       <div class="mk-progress"><i style="width:${Math.round(((run.i + 1) / run.items.length) * 100)}%"></i></div>
       <div class="mk-card">
@@ -260,6 +263,7 @@
         wrap.querySelectorAll('[data-opt]').forEach((x) => x.classList.toggle('is-on', x === b));
       });
     });
+    $('[data-mk-handin]', wrap).addEventListener('click', askHandIn);
     const prev = $('[data-mk-prev]', wrap);
     if (prev) prev.addEventListener('click', () => { run.i = Math.max(0, run.i - 1); renderQuestion(); });
     $('[data-mk-next]', wrap).addEventListener('click', () => {
@@ -299,7 +303,7 @@
       if (ok) delete st.mistakes[it.id];
       else {
         st.mistakes[it.id] = {
-          id: it.id, slug: it.slug, chosen, ts: Date.now(),
+          id: it.id, slug: it.slug, subjectSlug: it.subjectSlug, chosen, ts: Date.now(),
           count: ((prev && prev.count) || 0) + 1,
           q: it.q, c: it.c, a: it.a, w: it.w, p: it.p, title: it.title, subject: it.subject
         };
