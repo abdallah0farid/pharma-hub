@@ -2372,11 +2372,30 @@ const PH = (() => {
     document.body.removeChild(ta);
   }
 
+  /* ------------------------- the faculty emblem ------------------------- */
+  /* The file he sent is a JPEG with a white square behind the seal, which reads
+     as a white box on the dark bar. The shipped file is a PNG with the white
+     removed and a circular mask, and the emblem itself is not cropped. It sits
+     inside the wordmark block, on the left of the text, so nothing else in the
+     header has to move for it. */
+  function buildEmblem() {
+    const brand = $('.nav .brand');
+    if (!brand || brand.querySelector('.brand-emblem')) return;
+    const img = document.createElement('img');
+    img.className = 'brand-emblem';
+    img.src = 'assets/img/faculty-emblem.png';
+    img.alt = '';
+    img.setAttribute('aria-hidden', 'true');
+    img.decoding = 'sync';
+    brand.appendChild(img);
+  }
+
   /* ------------------------------ boot ------------------------------ */
   async function boot() {
     wireGlobal();
     await loadSite();
     buildShare();
+    buildEmblem();
     const page = document.body.dataset.page;
     if (page === 'home' || page === 'subject' || page === 'search') await loadStudyIndex();
     try {
