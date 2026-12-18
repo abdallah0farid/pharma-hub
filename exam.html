@@ -39,7 +39,7 @@
   .ex-bar{max-width:100%}
   .btn.is-on{border-color:rgba(0,229,255,.55);color:#00E5FF}
   /* selection bar */
-  .ex-sel{position:fixed;left:50%;transform:translateX(-50%);bottom:18px;z-index:60;display:flex;gap:8px;
+  .ex-sel{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:60;display:flex;gap:8px;
     background:rgba(12,18,36,.96);border:1px solid rgba(0,229,255,.35);border-radius:999px;padding:8px 10px;
     box-shadow:0 18px 40px rgba(0,0,0,.5);backdrop-filter:blur(10px)}
   .ex-sel button{font:inherit;font-size:.86rem;padding:8px 14px;border-radius:999px;border:1px solid rgba(120,140,190,.35);
@@ -48,8 +48,8 @@
   .ex-sel button[data-ex-note]{border-color:rgba(0,229,255,.6);color:#00E5FF}
   /* notes sheet */
   .ex-sheet{position:fixed;inset:0;z-index:70;background:rgba(4,7,15,.72);display:flex;align-items:flex-end;justify-content:center}
-  .ex-sheet-card{width:100%;max-width:640px;max-height:78vh;overflow:auto;background:#0B1120;border:1px solid rgba(120,140,190,.25);
-    border-radius:18px 18px 0 0;padding:16px 16px 24px}
+  .ex-sheet-card{width:100%;max-width:640px;max-height:78vh;max-height:78dvh;overflow:auto;background:#0B1120;border:1px solid rgba(120,140,190,.25);
+    border-radius:18px 18px 0 0;padding:16px 16px calc(24px + env(safe-area-inset-bottom,0px))}
   .ex-sheet-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px}
   .ex-sheet-head b{font-size:1rem}
   .ex-sheet-head button{background:none;border:0;color:#8B97BA;font-size:1.5rem;line-height:1;cursor:pointer}
@@ -64,10 +64,10 @@
   .ex-form-card textarea{width:100%;min-height:110px;resize:vertical;background:rgba(255,255,255,.04);color:#E8EEFF;
     border:1px solid rgba(120,140,190,.3);border-radius:10px;padding:10px;font:inherit;font-size:.92rem}
   .ex-form-actions{display:flex;gap:8px;justify-content:flex-end;margin-top:10px}
-  .ex-toast{position:fixed;left:50%;transform:translateX(-50%);bottom:74px;z-index:90;background:rgba(12,18,36,.96);
+  .ex-toast{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(74px + env(safe-area-inset-bottom,0px));z-index:90;background:rgba(12,18,36,.96);
     border:1px solid rgba(0,229,255,.3);color:#E8EEFF;font-size:.85rem;padding:9px 14px;border-radius:999px;box-shadow:0 14px 30px rgba(0,0,0,.45)}
   /* floating study controls */
-  .ex-float{position:fixed;right:14px;bottom:14px;z-index:60;display:flex;gap:6px;align-items:center;
+  .ex-float{position:fixed;right:calc(14px + env(safe-area-inset-right,0px));bottom:calc(14px + env(safe-area-inset-bottom,0px));z-index:60;display:flex;gap:6px;align-items:center;
     background:rgba(12,18,36,.95);border:1px solid rgba(120,140,190,.3);border-radius:999px;padding:6px 8px}
   .ex-float button{font:inherit;font-size:.82rem;padding:6px 10px;border-radius:999px;border:1px solid rgba(120,140,190,.3);
     background:rgba(255,255,255,.04);color:#E8EEFF;cursor:pointer}
