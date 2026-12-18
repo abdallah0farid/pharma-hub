@@ -881,8 +881,8 @@ p { margin: 0; }
 .v-badge{display:inline-block;font-size:.78rem;font-weight:600;padding:3px 12px;border-radius:999px;line-height:1.5}
 .v-badge.ok{color:#7CFFCB;border:1px solid rgba(0,255,163,.5);background:rgba(0,255,163,.1)}
 .v-badge.bad{color:#FF9EE4;border:1px solid rgba(255,107,214,.5);background:rgba(255,107,214,.1)}
-.fb-line{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px;margin:0 0 6px;font-size:.86rem;line-height:1.55}
-.rl-label{flex:0 0 auto;color:var(--muted-2);font-size:.78rem}
-.rl-text{flex:1 1 auto;min-width:0;color:var(--text);unicode-bidi:isolate;overflow-wrap:anywhere}
+.fb-line{display:block;margin:0 0 6px;font-size:.86rem;line-height:1.6}
+.rl-label{color:var(--muted-2);font-size:.78rem;margin-inline-end:6px}
+.rl-text{color:var(--text);unicode-bidi:isolate;overflow-wrap:anywhere}
 .fb-why{margin:8px 0 0;font-size:.84rem;line-height:1.6;color:var(--muted)}
 .review-q{margin:0 0 8px;unicode-bidi:isolate}
