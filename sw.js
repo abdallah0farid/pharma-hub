@@ -1,8 +1,9 @@
 /* PHARMA HUB service worker.
    Network first for everything on this site, cache as the offline fallback, so a
    new deploy is visible on the next load instead of the load after it.
-   The lecture files are never cached here: they stream from the site. */
-const CACHE = 'pharma-hub-v74';
+   The lecture files are never cached here: they stream from the site, and a
+   shelf of whole PDFs would fill the phone's storage for no gain. */
+const CACHE = 'pharma-hub-v75';
 const SHELL = [
   '/', '/subjects', '/subject', '/search', '/status', '/about', '/deck', '/404',
   '/study', '/quiz', '/cards', '/progress', '/tools', '/sheet', '/grades', '/favs', '/glossary', '/timeline', '/card',
@@ -30,6 +31,9 @@ self.addEventListener('fetch', (event) => {
   if (req.method !== 'GET') return;
   const url = new URL(req.url);
   if (url.origin !== location.origin) return;
+  // a served file goes straight to the network: it is big, it is read once, and
+  // a partial (range) response cannot be stored anyway
+  if (url.pathname.startsWith('/files/')) return;
 
   event.respondWith(
     fetch(req)

@@ -630,6 +630,9 @@ const PH = (() => {
   /* The key a file is remembered under: its own path for the files this site
      serves, its id for the ones that open in the built-in viewer. */
   function fileKey(f) { return f.local && f.view ? f.view : f.id; }
+  /* A file this site holds itself downloads as itself, under the name he sees.
+     A file that still lives elsewhere keeps its plain link. */
+  function servedFile(f) { return !!(f.local || f.served); }
   /* The page in this site that reads a file page by page, when there is one. */
   function readerUrl(f) {
     const sid = fileKey(f);
@@ -990,7 +993,7 @@ const PH = (() => {
         <div class="file-actions">
           <button class="fav-btn${favOn ? ' is-on' : ''}" type="button" data-fav="${f.id}" aria-pressed="${favOn}" aria-label="${esc(favLabel)}" title="${esc(favLabel)}">${icon('star')}</button>
           ${primaryOpen(f, 'btn btn-sm btn-primary')}
-          <a class="btn btn-sm" href="${f.download}" data-download="${f.id}" rel="noopener"${f.local ? ' download' : ''}>${icon('download')}${t('file.download')}</a>
+          <a class="btn btn-sm" href="${f.download}" data-download="${f.id}" rel="noopener"${servedFile(f) ? ` download="${esc(f.name)}"` : ''}>${icon('download')}${t('file.download')}</a>
         </div>
       </div>`;
   }
@@ -1432,7 +1435,7 @@ const PH = (() => {
             ${r.contentHit ? `<div class="snippet">${snippetFor(r.contentHit, terms)}</div>` : ''}
             <div class="file-actions" style="margin-top:12px">
               ${primaryOpen(r.file, 'btn btn-sm btn-primary')}
-              <a class="btn btn-sm" href="${r.file.download}" rel="noopener"${r.file.local ? ' download' : ''}>${icon('download')}${t('file.download')}</a>
+              <a class="btn btn-sm" href="${r.file.download}" rel="noopener"${servedFile(r.file) ? ` download="${esc(r.file.name)}"` : ''}>${icon('download')}${t('file.download')}</a>
             </div>
           </div>`;
       }).join('');
@@ -2213,7 +2216,7 @@ const PH = (() => {
     }
     items.push(`<button class="chooser-item" data-chooser-view="${f.id}">${icon('open')}<span><b>${t('menu.view')}</b><em>${t('menu.viewSub')}</em></span></button>`);
     items.push(`<a class="chooser-item" href="${f.view}" target="_blank" rel="noopener">${icon('folder')}<span><b>${t('menu.originalFile')}</b><em>${t('menu.originalSub')}</em></span></a>`);
-    items.push(`<a class="chooser-item" href="${f.download}" data-download="${f.id}" rel="noopener"${f.local ? ' download' : ''}>${icon('download')}<span><b>${t('menu.download')}</b><em>${t('menu.downloadSub')}</em></span></a>`);
+    items.push(`<a class="chooser-item" href="${f.download}" data-download="${f.id}" rel="noopener"${servedFile(f) ? ` download="${esc(f.name)}"` : ''}>${icon('download')}<span><b>${t('menu.download')}</b><em>${t('menu.downloadSub')}</em></span></a>`);
 
     const wrap = document.createElement('div');
     wrap.className = 'modal is-open';
