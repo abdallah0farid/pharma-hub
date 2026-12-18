@@ -1984,6 +1984,9 @@ const PH = (() => {
     }
 
     window.addEventListener('beforeinstallprompt', (e) => {
+      // An iPhone never fires this: there is no install button in Safari, only
+      // Share -> Add to Home Screen. Keep the iOS steps for iOS.
+      if (isIOS) return;
       e.preventDefault();
       deferred = e;
       setTimeout(() => { if (!card) render('native'); }, 2200);
