@@ -1,0 +1,16 @@
+{
+ "generatedAt": "2026-12-18T05:15:00+02:00",
+ "note": "Level 1 (المستوى الأول) column of the Faculty of Pharmacy final exam schedule, first semester 2026/2027. All times are Cairo wall-clock, pinned with a +02:00 offset so the countdown does not depend on the device timezone.",
+ "timezone": "Africa/Cairo",
+ "source": "جدول اختبارات برنامج فارم دي (صيدلة اكلينيكية) نهائي - فصل اول 2027",
+ "exams": [
+  {"subject":"organic-chemistry-1","short":"Organic","name":"Organic Chem. I","code":"PC102","date":"2026-12-23","start":"10:00","end":"11:30","startISO":"2026-12-23T10:00:00+02:00","endISO":"2026-12-23T11:30:00+02:00"},
+  {"subject":"english","short":"English","name":"English","code":"EN101","date":"2026-12-26","start":"11:30","end":"12:30","startISO":"2026-12-26T11:30:00+02:00","endISO":"2026-12-26T12:30:00+02:00"},
+  {"subject":"computer-science","short":"Computer Science","name":"Computer Science","code":"CS101","date":"2026-12-29","start":"10:00","end":"11:00","startISO":"2026-12-29T10:00:00+02:00","endISO":"2026-12-29T11:00:00+02:00"},
+  {"subject":"terminology-1","short":"Medical Terminology","name":"Medical Terminology","code":"MD101","date":"2027-01-04","start":"11:30","end":"12:30","startISO":"2027-01-04T11:30:00+02:00","endISO":"2027-01-04T12:30:00+02:00"},
+  {"subject":"medicinal-plants-1","short":"Medicinal Plants","name":"Medicinal Plants","code":"PG101","date":"2027-01-09","start":"10:00","end":"11:30","startISO":"2027-01-09T10:00:00+02:00","endISO":"2027-01-09T11:30:00+02:00"},
+  {"subject":"math","short":"Mathematics","name":"Mathematics","code":"MS102","date":"2027-01-12","start":"10:00","end":"11:00","startISO":"2027-01-12T10:00:00+02:00","endISO":"2027-01-12T11:00:00+02:00"},
+  {"subject":"orientation-1","short":"Pharmacy Orientation","name":"Pharmacy Orientation","code":"PT101","date":"2027-01-16","start":"10:00","end":"11:00","startISO":"2027-01-16T10:00:00+02:00","endISO":"2027-01-16T11:00:00+02:00"},
+  {"subject":"analytical-chemistry-1","short":"Analytical Chemistry","name":"Analytical Chem. I","code":"PC101","date":"2027-01-21","start":"10:00","end":"11:30","startISO":"2027-01-21T10:00:00+02:00","endISO":"2027-01-21T11:30:00+02:00"}
+ ]
+}

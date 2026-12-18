@@ -453,7 +453,18 @@ const PH = (() => {
     'plan.perDay': '{n} file(s) a day',
     'plan.none': 'All the files are marked done.',
     'plan.clear': 'Clear the date',
-    'plan.local': 'The date and the marks are stored in this browser only.'
+    'plan.local': 'The date and the marks are stored in this browser only.',
+    'exam.heroEyebrow': 'Final exam · Level 1',
+    'exam.heroTitle': 'Organic exam Final',
+    'exam.subjectDate': 'Exam:',
+    'exam.started': 'It has started. The next exam is on the card below.',
+    'exam.done': 'The exams are over.',
+    'exam.days': 'days',
+    'exam.hours': 'hours',
+    'exam.mins': 'min',
+    'exam.secs': 'sec',
+    'exam.nextUp': 'Next up',
+    'exam.schedule': 'From the faculty schedule, Level 1, first semester 2026/2027.'
   });
   Object.assign(I18N.ar, {
     'file.done': 'علّم كـ تم',
@@ -475,7 +486,18 @@ const PH = (() => {
     'plan.perDay': '{n} ملف في اليوم',
     'plan.none': 'كل الملفات متعلّمة كـ تم.',
     'plan.clear': 'امسح التاريخ',
-    'plan.local': 'التاريخ والعلامات محفوظين في المتصفح ده بس.'
+    'plan.local': 'التاريخ والعلامات محفوظين في المتصفح ده بس.',
+    'exam.heroEyebrow': 'امتحان الفاينال · المستوى الأول',
+    'exam.heroTitle': 'Organic exam Final',
+    'exam.subjectDate': 'الامتحان:',
+    'exam.started': 'الامتحان بدأ. اللي بعده على الكارت تحت.',
+    'exam.done': 'الامتحانات خلصت.',
+    'exam.days': 'يوم',
+    'exam.hours': 'ساعة',
+    'exam.mins': 'دقيقة',
+    'exam.secs': 'ثانية',
+    'exam.nextUp': 'اللي بعده',
+    'exam.schedule': 'من جدول الكلية، المستوى الأول، الفصل الدراسي الأول 2026/2027.'
   });
   const tv = (key, vars) => {
     let out = t(key);
@@ -518,6 +540,44 @@ const PH = (() => {
     const perDay = (days && days > 0) ? Math.ceil(left / days) : left;
     return { date, days, done, total, left, perDay, pct: total ? Math.round((done / total) * 100) : 0 };
   }
+
+  /* -------------------- exam schedule and countdowns -------------------- */
+  /* The eight exams of Level 1, read from the faculty's own schedule and kept
+     in data/exams.json as absolute instants with a +02:00 offset, so the
+     countdown is right whatever timezone the phone is set to. */
+  let examsCache = null;
+  async function loadExams() {
+    if (examsCache) return examsCache;
+    try {
+      const r = await fetch('data/exams.json', { cache: 'no-cache' });
+      examsCache = await r.json();
+    } catch (e) { examsCache = { exams: [] }; }
+    return examsCache;
+  }
+  const examList = () => (examsCache && examsCache.exams) || [];
+  const examFor = (slug) => examList().find((e) => e.subject === slug) || null;
+  const nextExam = (now) => examList().find((e) => new Date(e.startISO).getTime() > (now || Date.now())) || null;
+  function fmtExamWhen(e, lang) {
+    if (!e) return '';
+    const d = new Date(e.startISO);
+    const day = new Intl.DateTimeFormat(lang === 'ar' ? 'ar-EG-u-nu-latn' : 'en-GB',
+      { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Africa/Cairo' }).format(d);
+    return day + ' · ' + e.start + '–' + e.end;
+  }
+  function clockParts(ms) {
+    const s = Math.max(0, Math.floor(ms / 1000));
+    return { d: Math.floor(s / 86400), h: Math.floor((s % 86400) / 3600), m: Math.floor((s % 3600) / 60), s: s % 60 };
+  }
+  function clockHtml(p) {
+    const pad = (n) => String(n).padStart(2, '0');
+    return `<div class="clock-units">
+        <div class="cu"><b>${p.d}</b><span>${t('exam.days')}</span></div>
+        <div class="cu"><b>${pad(p.h)}</b><span>${t('exam.hours')}</span></div>
+        <div class="cu"><b>${pad(p.m)}</b><span>${t('exam.mins')}</span></div>
+        <div class="cu"><b>${pad(p.s)}</b><span>${t('exam.secs')}</span></div>
+      </div>`;
+  }
+  const examTitle = (e) => (e ? e.short + ' exam Final' : '');
 
   const state = {
     lang: 'en',
@@ -944,6 +1004,49 @@ const PH = (() => {
 
     renderRecent();
     document.addEventListener('ph:recent', renderRecent);
+    renderExamHero();
+  }
+
+  /* One big countdown under his name. It counts to the first exam that has not
+     started, and when that one starts it rolls to the next by itself. */
+  async function renderExamHero() {
+    const wrap = $('[data-exam-hero]');
+    if (!wrap) return;
+    await loadExams();
+    let shown = '';
+    const draw = () => {
+      const e = nextExam();
+      if (!e) {
+        if (shown !== 'done') {
+          shown = 'done';
+          wrap.innerHTML = `<div class="exam-hero"><p class="exam-hero-eyebrow">${t('exam.heroEyebrow')}</p>
+              <h2 class="exam-hero-title">${t('exam.done')}</h2></div>`;
+        }
+        return;
+      }
+      const ms = new Date(e.startISO).getTime() - Date.now();
+      const key = e.subject + '|' + e.startISO;
+      if (key !== shown) {
+        shown = key;
+        wrap.innerHTML = `<div class="exam-hero">
+            <p class="exam-hero-eyebrow">${t('exam.heroEyebrow')}</p>
+            <h2 class="exam-hero-title">${esc(examTitle(e))}</h2>
+            <p class="exam-hero-sub">${esc(fmtExamWhen(e, state.lang))}</p>
+            <div data-clock>${clockHtml(clockParts(ms))}</div>
+            <p class="exam-hero-note">${t('exam.schedule')}</p>
+          </div>`;
+      } else {
+        const c = wrap.querySelector('[data-clock]');
+        if (c) c.innerHTML = clockHtml(clockParts(ms));
+      }
+    };
+    draw();
+    clearInterval(renderExamHero._t);
+    renderExamHero._t = setInterval(draw, 1000);
+    if (!renderExamHero._wired) {
+      renderExamHero._wired = true;
+      document.addEventListener('ph:lang', () => { shown = ''; draw(); });
+    }
   }
 
   function renderRecent() {
@@ -1029,19 +1132,30 @@ const PH = (() => {
           <div class="prog-bar" role="progressbar" aria-valuenow="${pl.pct}" aria-valuemin="0" aria-valuemax="100"><i style="width:${pl.pct}%"></i></div>`;
       }
       if (planWrap) {
-        let line;
-        if (pl.days === null) line = t('subj.setDate');
-        else if (pl.days > 0) line = tv('subj.examIn', { n: pl.days }) + (pl.left ? ' · ' + tv('subj.planLine', { n: pl.perDay }) : ' · ' + t('plan.none'));
-        else if (pl.days === 0) line = t('subj.examToday');
-        else line = t('subj.examPast');
-        planWrap.innerHTML = `<label class="plan-label">${t('plan.date')}
-            <input type="date" data-exam-date data-exam-slug="${esc(slug)}" value="${esc(pl.date || '')}"></label>
-          <p class="plan-line">${esc(line)}</p>`;
+        const e = examFor(slug);
+        if (!e) { planWrap.innerHTML = ''; return; }
+        const ms = new Date(e.startISO).getTime() - Date.now();
+        const days = Math.ceil(ms / 86400000);
+        const perDay = days > 0 ? Math.ceil(pl.left / days) : pl.left;
+        planWrap.innerHTML = `<div class="exam-card">
+            <p class="exam-card-line"><b>${t('exam.subjectDate')}</b> ${esc(fmtExamWhen(e, state.lang))}</p>
+            <div data-subj-clock>${clockHtml(clockParts(ms))}</div>
+            <p class="exam-card-note">${ms > 0 ? (pl.left ? tv('subj.planLine', { n: perDay }) : t('plan.none')) : t('exam.started')}</p>
+          </div>`;
       }
     };
+    await loadExams();
     drawMarks();
     document.addEventListener('ph:lang', drawMarks);
     document.addEventListener('ph:data', drawMarks);
+    const tickSubject = () => {
+      const box = $('[data-subj-clock]');
+      const e = examFor(slug);
+      if (!box || !e) return;
+      const ms = new Date(e.startISO).getTime() - Date.now();
+      box.innerHTML = clockHtml(clockParts(ms));
+    };
+    setInterval(tickSubject, 1000);
 
     const listWrap = $('[data-file-list]');
     const chipsWrap = $('[data-filters]');
@@ -1931,22 +2045,24 @@ const PH = (() => {
     const wrap = $('[data-exam-plan]');
     if (!wrap) return;
     const lib = await loadLib();
-    const rows = lib.subjects.filter((s) => (s.fileCount || 0) > 0).map((s) => {
+    await loadExams();
+    const rows = lib.subjects.filter((s) => (s.fileCount || 0) > 0 || examFor(s.slug)).map((s) => {
       const files = lib.files.filter((f) => f.subject === s.slug);
       const pl = planOf(s.slug, files);
+      const e = examFor(s.slug);
+      const ms = e ? new Date(e.startISO).getTime() - Date.now() : 0;
+      const days = e ? Math.ceil(ms / 86400000) : null;
       let line;
-      if (pl.days === null) line = t('subj.setDate');
-      else if (pl.days > 0) line = tv('subj.examIn', { n: pl.days }) + (pl.left ? ' · ' + tv('subj.planLine', { n: pl.perDay }) : ' · ' + t('plan.none'));
-      else if (pl.days === 0) line = t('subj.examToday');
-      else line = t('subj.examPast');
+      if (!e) line = t('subj.noDate');
+      else if (days > 0) line = tv('subj.examIn', { n: days }) + (pl.left ? ' · ' + tv('subj.planLine', { n: Math.ceil(pl.left / days) }) : ' · ' + t('plan.none'));
+      else line = t('exam.started');
       return `<div class="plan-row">
           <div class="plan-row-main">
             <h4>${esc(s.name)}</h4>
+            <p>${e ? esc(fmtExamWhen(e, state.lang)) : ''}</p>
             <p>${tv('plan.done', { a: pl.done, b: pl.total })} · ${esc(line)}</p>
             <div class="prog-bar"><i style="width:${pl.pct}%"></i></div>
           </div>
-          <label class="plan-label">${t('plan.date')}
-            <input type="date" data-exam-date data-exam-slug="${esc(s.slug)}" value="${esc(pl.date || '')}"></label>
         </div>`;
     }).join('');
     wrap.innerHTML = `<h2 class="study-h1" style="font-size:1.15rem;margin-bottom:6px">${t('plan.title')}</h2>

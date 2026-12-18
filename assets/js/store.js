@@ -21,7 +21,7 @@ window.PH_STORE = (function () {
 
   function save() {
     try { localStorage.setItem(KEY, JSON.stringify(db)); } catch (e) {}
-    try { window.dispatchEvent(new CustomEvent('ph:data')); } catch (e) {}
+    try { document.dispatchEvent(new CustomEvent('ph:data')); } catch (e) {}
   }
   const key = (id) => String(id || '');
 
