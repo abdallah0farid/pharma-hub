@@ -956,3 +956,4 @@ body.share-open{overflow:hidden}
   .share-card{padding:18px 16px}
 }
 .empty-actions{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:12px}
+.today-ar{font-family:var(--font-ar);font-size:.82rem;font-weight:600;color:var(--muted);margin-inline-start:8px}

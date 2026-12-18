@@ -838,7 +838,7 @@ const PH = (() => {
     }
     const p = clockParts(ms);
     const pad = (n) => String(n).padStart(2, '0');
-    return t('exam.subjectDate') + ' ' + t('today.daysLeft').replace('{n}', p.d) + ' · ' + pad(p.h) + ':' + pad(p.m);
+    return t('today.daysLeft').replace('{n}', p.d) + ' · ' + pad(p.h) + ':' + pad(p.m);
   }
   function startExamChips() {
     if (startExamChips._t) return;
@@ -2308,7 +2308,7 @@ const PH = (() => {
     const doneCount = p.files.length - p.left.length;
     const head = `<div class="today-card-head">
         <div>
-          <h2>${esc(compact ? t('today.title') : s.name)}</h2>
+          <h2>${esc(compact ? t('today.title') : s.name)}${!compact && s.nameAr ? ` <span class="today-ar" lang="ar" dir="auto">${esc(s.nameAr)}</span>` : ''}</h2>
           <p class="today-exam">${esc(fmtExamWhen(p.exam, state.lang))}</p>
         </div>
         <span class="pill ${p.state === 'passed' ? 'planned' : 'live'}">${esc(examChipText(p.exam))}</span>
@@ -2332,6 +2332,7 @@ const PH = (() => {
   async function renderTodayPlan() {
     const wrap = $('[data-today]');
     if (!wrap) return;
+    await loadLib();
     await loadExams();
     const draw = () => {
       const rows = planSubjects();
@@ -2354,6 +2355,7 @@ const PH = (() => {
   async function renderTodayCard() {
     const wrap = $('[data-today-plan]');
     if (!wrap) return;
+    await loadLib();
     await loadExams();
     const draw = () => {
       const next = planSubjects().filter((p) => p.state === 'today' || p.state === 'upcoming').filter((p) => p.todayFiles.length)[0];
