@@ -1,0 +1,335 @@
+{
+ "slug": "org-stereochemistry",
+ "title": "Stereochemistry",
+ "subject": "Organic chemistry 1",
+ "subjectSlug": "organic-chemistry-1",
+ "file": "Stereo part.pdf",
+ "fileId": "1ukwdmrcC8XMXwpmZSNPHvm-VX7LCeSwh",
+ "cards": [
+  {
+   "n": 1,
+   "f": "Stereochemistry",
+   "b": "The branch of chemistry dealing with the three-dimensional structure of molecules."
+  },
+  {
+   "n": 2,
+   "f": "Isomers",
+   "b": "Compounds with the same molecular formula but different structures."
+  },
+  {
+   "n": 3,
+   "f": "Chain isomerism",
+   "b": "Same formula, different carbon chain (straight or branched), e.g. n-butane and 2-methylpropane."
+  },
+  {
+   "n": 4,
+   "f": "Positional isomerism",
+   "b": "Same formula, different position of the same functional group, e.g. but-1-ene and but-2-ene."
+  },
+  {
+   "n": 5,
+   "f": "Functional isomerism",
+   "b": "Same formula, different functional group, e.g. propanoic acid and methyl ethanoate (C3H6O2)."
+  },
+  {
+   "n": 6,
+   "f": "Ring chain isomerism",
+   "b": "Same formula, open chain versus closed chain, e.g. propene and cyclopropane."
+  },
+  {
+   "n": 7,
+   "f": "Tautomerism",
+   "b": "Isomers in dynamic equilibrium, such as keto and enol forms."
+  },
+  {
+   "n": 8,
+   "f": "Geometrical isomerism",
+   "b": "Different spatial arrangement around a C=C: cis (Z) when similar or higher priority groups are on the same side, trans (E) when opposite."
+  },
+  {
+   "n": 9,
+   "f": "Enantiomers",
+   "b": "Non-superimposable mirror images; opposite configuration at all stereocentres."
+  },
+  {
+   "n": 10,
+   "f": "Diastereomers",
+   "b": "Stereoisomers that are not mirror images; opposite configuration at some stereocentres and the same at others."
+  },
+  {
+   "n": 11,
+   "f": "Chiral carbon",
+   "b": "A carbon bonded to four different groups: asymmetric carbon, stereogenic centre."
+  },
+  {
+   "n": 12,
+   "f": "Polarimeter",
+   "b": "Instrument measuring the rotation of plane polarized light; an achiral compound leaves it unchanged and is optically inactive."
+  },
+  {
+   "n": 13,
+   "f": "Dextrorotatory / levorotatory",
+   "b": "Rotates plane polarized light clockwise (d, +) / anticlockwise (l, -)."
+  },
+  {
+   "n": 14,
+   "f": "R / S",
+   "b": "Clockwise arrangement of ranked groups = R (rectus); anticlockwise = S (sinister)."
+  },
+  {
+   "n": 15,
+   "f": "SN2 / E2 conditions",
+   "b": "SN2: polar aprotic, no heat. E2: polar aprotic with heat. SN1: polar protic, no heat. E1: polar protic with heat."
+  },
+  {
+   "n": 16,
+   "f": "Constitutional (structural) isomers",
+   "b": "Same molecular formula, different connectivity: the atoms are joined in a different order."
+  },
+  {
+   "n": 17,
+   "f": "Stereoisomers",
+   "b": "Same connectivity, different arrangement of the atoms in space."
+  },
+  {
+   "n": 18,
+   "f": "Diad tautomerism",
+   "b": "The equilibrium comes from a 1,2-shift of hydrogen, e.g. the cyanide and iso-cyanide forms."
+  },
+  {
+   "n": 19,
+   "f": "Triad tautomerism",
+   "b": "The equilibrium comes from a 1,3-shift of hydrogen; the two forms are triad tautomers."
+  },
+  {
+   "n": 20,
+   "f": "Keto-enol tautomerism",
+   "b": "The keto form holds C=O, the enol form holds C=C-OH; they interconvert."
+  },
+  {
+   "n": 21,
+   "f": "Why the keto form dominates",
+   "b": "The H-C-C=O bond has a higher dissociation energy than C=C-O-H, so the keto form is more stable: over 99%."
+  },
+  {
+   "n": 22,
+   "f": "Acetone keto/enol ratio",
+   "b": "More than 99% keto, less than 1% enol, and the same for cyclohexanone."
+  },
+  {
+   "n": 23,
+   "f": "What raises the enol percentage",
+   "b": "Conjugation, an intramolecular hydrogen bond, and a more acidic alpha hydrogen."
+  },
+  {
+   "n": 24,
+   "f": "Acetoacetone",
+   "b": "About 80% enol, because conjugation and an intramolecular hydrogen bond stabilise the enol."
+  },
+  {
+   "n": 25,
+   "f": "Imine-enamine tautomerism",
+   "b": "An imine holds C=N; the enamine holds C=C plus NH2; the hydrogen moves between N and C."
+  },
+  {
+   "n": 26,
+   "f": "Oxime-nitroso tautomerism",
+   "b": "The oxime (C=N-OH) is in equilibrium with the nitroso form (CH-N=O)."
+  },
+  {
+   "n": 27,
+   "f": "Alkyne-allene tautomerism",
+   "b": "The acidic alkyne hydrogen moves to give an allene, C=C=CH2."
+  },
+  {
+   "n": 28,
+   "f": "Cause of tautomerism",
+   "b": "A labile acidic hydrogen alpha to an electron-withdrawing group such as C=O, C=N or NO2."
+  },
+  {
+   "n": 29,
+   "f": "cis / Z",
+   "b": "The same or higher priority groups are on the same side of the double bond."
+  },
+  {
+   "n": 30,
+   "f": "trans / E",
+   "b": "Those groups are on opposite sides of the double bond."
+  },
+  {
+   "n": 31,
+   "f": "Why cis and trans do not interconvert",
+   "b": "Rotation about the double bond is blocked by the pi bond, so each form is a separate compound."
+  },
+  {
+   "n": 32,
+   "f": "Optical isomerism",
+   "b": "Isomerism named for the effect of the isomers on plane polarised light."
+  },
+  {
+   "n": 33,
+   "f": "Chirality (handedness)",
+   "b": "An object whose mirror image cannot be superposed on it, like left and right hands."
+  },
+  {
+   "n": 34,
+   "f": "D/L system",
+   "b": "Draw the main carbon chain vertically; principal substituent on the right = D, on the left = L."
+  },
+  {
+   "n": 35,
+   "f": "R/S system",
+   "b": "Rank the four groups on the chiral carbon: clockwise = R (rectus), anticlockwise = S (sinister)."
+  },
+  {
+   "n": 36,
+   "f": "CIP priority order",
+   "b": "I > Br > Cl > S > F > O > N > 13C > 12C > 3H > 2H > 1H."
+  },
+  {
+   "n": 37,
+   "f": "Dextrorotatory",
+   "b": "Rotates plane polarised light clockwise, written d or +."
+  },
+  {
+   "n": 38,
+   "f": "Levorotatory",
+   "b": "Rotates plane polarised light anticlockwise, written l or -."
+  },
+  {
+   "n": 39,
+   "f": "Optically inactive",
+   "b": "A compound that does not rotate the plane: either achiral, or an equal racemic mixture of both enantiomers."
+  },
+  {
+   "n": 40,
+   "f": "d/l versus D/L",
+   "b": "d and l describe the direction the light is rotated; D and L describe the spatial family. They do not always match."
+  },
+  {
+   "n": 41,
+   "f": "Enantiomers with several stereocentres",
+   "b": "Opposite configuration at every stereogenic centre, and mirror images of each other."
+  },
+  {
+   "n": 42,
+   "f": "Thalidomide",
+   "b": "Sold as a mixture: the R form is a sedative, the S form is teratogenic, which is why shape matters."
+  },
+  {
+   "n": 43,
+   "f": "Why enzymes distinguish isomers",
+   "b": "The active site is itself chiral, so only one shape fits and reacts."
+  },
+  {
+   "n": 44,
+   "f": "Pharmacokinetic example: methotrexate",
+   "b": "L-methotrexate is absorbed better than D-methotrexate."
+  },
+  {
+   "n": 45,
+   "f": "Pharmacokinetic example: omeprazole",
+   "b": "Esomeprazole is more bioavailable than racemic omeprazole."
+  },
+  {
+   "n": 46,
+   "f": "Heterolytic bond breaking",
+   "b": "The bonding pair goes to one atom, giving ions such as R+ and X-: the basis of ionic reactions."
+  },
+  {
+   "n": 47,
+   "f": "Homolytic bond breaking",
+   "b": "One electron goes to each atom, giving radicals R. and X.: the basis of radical reactions."
+  },
+  {
+   "n": 48,
+   "f": "Substitution",
+   "b": "Y replaces X on the substrate: Y + R-X gives R-Y + X."
+  },
+  {
+   "n": 49,
+   "f": "Elimination",
+   "b": "X and a hydrogen are removed from adjacent carbons, giving a double bond."
+  },
+  {
+   "n": 50,
+   "f": "Addition",
+   "b": "Groups add across a double bond, as with C=O or C=NH."
+  },
+  {
+   "n": 51,
+   "f": "SN1",
+   "b": "Unimolecular nucleophilic substitution: the leaving group departs first, giving a carbocation; rate depends on the substrate only."
+  },
+  {
+   "n": 52,
+   "f": "SN2",
+   "b": "Bimolecular nucleophilic substitution: nucleophile attacks as the leaving group leaves, in one step, with no carbocation."
+  },
+  {
+   "n": 53,
+   "f": "E1",
+   "b": "Unimolecular elimination: a carbocation forms, then a base removes a beta hydrogen to give the alkene."
+  },
+  {
+   "n": 54,
+   "f": "E2",
+   "b": "Bimolecular elimination: base takes a beta hydrogen while the leaving group departs, with no carbocation."
+  },
+  {
+   "n": 55,
+   "f": "Optimising SN2",
+   "b": "Polar aprotic solvent, no heat, a good nucleophile and a primary substrate."
+  },
+  {
+   "n": 56,
+   "f": "Optimising E2",
+   "b": "Polar aprotic solvent with heat, and a strong bulky base."
+  },
+  {
+   "n": 57,
+   "f": "Optimising SN1",
+   "b": "Polar protic solvent, no heat, and a tertiary substrate that gives a stable carbocation."
+  },
+  {
+   "n": 58,
+   "f": "Optimising E1",
+   "b": "Polar protic solvent with heat."
+  },
+  {
+   "n": 59,
+   "f": "Leaving group order",
+   "b": "I- leaves best, then Br-, then Cl-, then F-: the weaker, longer bond and the more stable anion leave first."
+  },
+  {
+   "n": 60,
+   "f": "Polarizability and nucleophilicity",
+   "b": "More polarizable means a better nucleophile, so I- > Br- > Cl- > F- in a protic solvent."
+  },
+  {
+   "n": 61,
+   "f": "Polar protic solvent",
+   "b": "Has O-H or N-H, so it solvates and steadies anions and cations: favours SN1 and E1."
+  },
+  {
+   "n": 62,
+   "f": "Polar aprotic solvent",
+   "b": "Has no O-H or N-H, so the anion stays bare and reactive: favours SN2 and E2."
+  },
+  {
+   "n": 63,
+   "f": "Carbocation stability",
+   "b": "3o > 2o > 1o > methyl, because alkyl groups donate electron density and spread the positive charge."
+  },
+  {
+   "n": 64,
+   "f": "Rate of SN1 and carbocation stability",
+   "b": "The more stable the carbocation, the faster the SN1 reaction, so tertiary halides react fastest."
+  },
+  {
+   "n": 65,
+   "f": "Synthetic utility of alkyl halides",
+   "b": "The halide is a good leaving group, so it can be swapped for alcohols, ethers, amines, nitriles and alkenes."
+  }
+ ]
+}

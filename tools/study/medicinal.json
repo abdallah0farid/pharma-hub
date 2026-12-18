@@ -1,0 +1,194 @@
+{
+ "subject": "Medicinal plants (cogno) 1",
+ "subjectSlug": "medicinal-plants-1",
+ "lectures": [
+  {
+   "slug": "med-adulteration",
+   "file": "Lecture 5.pdf",
+   "fileId": "1zOdoGJ8KzIy6VoQPr6ZZeMCK7e6kxrWY",
+   "title": "Adulteration of crude drugs",
+   "cards": [
+    {
+     "f": "Adulteration",
+     "b": "Debasement of an article; partial or full substitution with a substance free from or inferior in therapeutic and chemical properties."
+    },
+    {
+     "f": "Adulterant",
+     "b": "A cheap substance available in large amounts, used to debase a drug."
+    },
+    {
+     "f": "Sophistication",
+     "b": "True adulteration: intentional addition of an inferior material (partial replacement). Ginger with wheat flour, honey with invert sugar, beeswax with yellow paraffin."
+    },
+    {
+     "f": "Substitution",
+     "b": "Total replacement by an entirely different article, e.g. Arabian senna for genuine senna, cottonseed oil for olive oil."
+    },
+    {
+     "f": "Admixture",
+     "b": "Addition of one article to another by ignorance or carelessness, e.g. stems collected with leaf drugs."
+    },
+    {
+     "f": "Deterioration (spoilage)",
+     "b": "Destruction of a valuable constituent by improper storage: moisture, heat, fungi or insects."
+    },
+    {
+     "f": "Inferiority",
+     "b": "Drug not conforming to standards, containing less active constituent (natural substandard condition)."
+    },
+    {
+     "f": "Worthless heavy materials",
+     "b": "Lead shot in opium, powdered olive stones in liquorice or gentian."
+    },
+    {
+     "f": "Six evaluation methods",
+     "b": "Organoleptic, microscopic, physical, chemical, chromatographic, biological."
+    },
+    {
+     "f": "Organoleptic evaluation",
+     "b": "By the organs of sense: shape, size, colour, external markings, fracture, taste and touch."
+    },
+    {
+     "f": "Microscopic evaluation",
+     "b": "Histology of powdered drugs, detecting key elements such as fibres, starch, hairs and calcium oxalate crystals."
+    },
+    {
+     "f": "Physical constants used",
+     "b": "Solubility, optical rotation, refractive index, melting point, sometimes specific gravity."
+    },
+    {
+     "f": "Chemical tests",
+     "b": "Dragendorff's reagent for alkaloids; Molisch's and Fehling tests for the reducing effect of sugars."
+    },
+    {
+     "f": "Chromatographic methods",
+     "b": "Sensitive separation and identification techniques: TLC, GC, HPLC."
+    },
+    {
+     "f": "Biological evaluation",
+     "b": "Checking pharmacological activity; assays on living animals indicate the strength of the drug."
+    }
+   ]
+  },
+  {
+   "slug": "med-phytotherapy",
+   "file": "Lecture 7.pdf",
+   "fileId": "1ybVKOmndJKjzhtvaviRIg03eC9vRVnpD",
+   "title": "Introduction to phytotherapy",
+   "cards": [
+    {
+     "f": "Herbal medicine (phytomedicine)",
+     "b": "Uses plants or their crude products; may include animal, fungal or bacterial products."
+    },
+    {
+     "f": "Conventional medicine",
+     "b": "Uses pure chemicals regardless of origin: plant, animal, microbial, synthetic, semi-synthetic, organic or inorganic."
+    },
+    {
+     "f": "Alternative / complementary medicine",
+     "b": "Physical therapy (massage, hydro-, magneto-, thermotherapy), herbal therapy, aromatherapy, cupping."
+    },
+    {
+     "f": "Phytopharmacy",
+     "b": "Preparation of natural drugs: teas in natural form or tinctures as preparations, roughly pharmacognosy."
+    },
+    {
+     "f": "Phytochemistry",
+     "b": "Chemical constituents of plants and plant-specific features with pharmacological interest."
+    },
+    {
+     "f": "Phytopharmacology",
+     "b": "Pharmacological effects of herbal drugs and their constituents."
+    },
+    {
+     "f": "Phytotherapy",
+     "b": "Potentials and limitations of herbal drugs in treating human diseases."
+    },
+    {
+     "f": "Rhubarb example",
+     "b": "Anthraquinones plus tannins show that herbal drugs contain many compounds acting synergistically or antagonistically."
+    },
+    {
+     "f": "Silymarin",
+     "b": "An antihepatotoxic herbal product; herbal drugs also act as antioxidants."
+    },
+    {
+     "f": "Highly potent herbs",
+     "b": "Nux vomica (low therapeutic index), jalap and podophyllum (drastic purgatives), solanaceous herbs (anticholinergic), ephedra (adrenergic)."
+    },
+    {
+     "f": "Gentle / mild herbs",
+     "b": "Highly safe and non-toxic; the majority of herbal medicines; suitable for self-treatment."
+    },
+    {
+     "f": "Causes of herbal toxicity",
+     "b": "Mislabelling or wrong identification, intentional toxic addition, natural toxic contaminants, excessive use, phototoxicity and hypersensitivity."
+    },
+    {
+     "f": "Herbal dosage forms",
+     "b": "Oral (liquids, tablets, powders, capsules, infusions, decoctions, teas), inhalation (volatile oils), topical (baths, pastes, poultices)."
+    }
+   ]
+  },
+  {
+   "slug": "med-collection-drying",
+   "file": "collection and drying lect 2 dina.pdf",
+   "fileId": "1rLEMtJ7_jW5eALvJ94N8NU7Toh6tCJZu",
+   "title": "Collection and drying of medicinal plants",
+   "cards": [
+    {
+     "f": "Two factors in collection",
+     "b": "Time of collection and stage of development of the plant."
+    },
+    {
+     "f": "Time of year example",
+     "b": "Rhubarb contains anthranols in winter, converted to anthraquinones in summer."
+    },
+    {
+     "f": "Time of day example",
+     "b": "Digitalis cardiac glycosides higher in the afternoon; solanaceous leaf alkaloids higher in the morning."
+    },
+    {
+     "f": "Leaves",
+     "b": "Collected at the beginning of flowering, in dry weather, when healthiest and richest in active constituents."
+    },
+    {
+     "f": "Flowers",
+     "b": "Collected in fine dry weather at pollination before fruit forms; cloves as buds, chamomile just after full expansion."
+    },
+    {
+     "f": "Barks",
+     "b": "Spring or early summer when the cambium is active and the bark strips easily."
+    },
+    {
+     "f": "Fruits and seeds",
+     "b": "Fruits near ripening, fully mature but not completely ripened, in dry weather; mature seeds separated from the pericarp."
+    },
+    {
+     "f": "Underground organs",
+     "b": "Roots, rhizomes, bulbs and corms collected in autumn or winter after the aerial parts wither."
+    },
+    {
+     "f": "Unorganized drugs",
+     "b": "Resins, gums and latex collected in dry weather, free of vegetable debris; the drug takes the shape of the incision (ribbon or tear)."
+    },
+    {
+     "f": "Garbling",
+     "b": "Removal of foreign matter such as sand, dirt or other plant parts, by hand or machine."
+    },
+    {
+     "f": "Why dry",
+     "b": "Stop enzymatic action, prevent microbial deterioration, ease grinding, ease packing and storage, lower transport cost by reducing weight."
+    },
+    {
+     "f": "Slow vs fast drying",
+     "b": "Slow when an enzymatic reaction is wanted (vanilla pods, gentian root); fast when it is not (digitalis, volatile oils)."
+    },
+    {
+     "f": "Methods of drying",
+     "b": "Natural: sun and shade. Artificial: direct fire, stoves, drying chambers, vacuum, freeze drying (lyophilization)."
+    }
+   ]
+  }
+ ]
+}

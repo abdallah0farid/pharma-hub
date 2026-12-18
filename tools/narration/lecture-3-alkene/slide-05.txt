@@ -1,0 +1,1 @@
+أول طريقة للتحضير هي الـ elimination. في الـ dehydrohalogenation of alkyl halides، ذرة هيدروجين وذرة هالوجين بيتشالوا من كربونين متجاورين، ويتكوّن C=C. والميكانيزم هنا E2: قاعدة بتشيل β hydrogen من الـ β carbon، والـ double bond بيتكوّن، والـ leaving group بتمشي من الـ α carbon.

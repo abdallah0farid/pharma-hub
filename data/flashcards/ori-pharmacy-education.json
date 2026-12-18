@@ -1,0 +1,60 @@
+{
+ "slug": "ori-pharmacy-education",
+ "title": "Pharmacy education and the departments of the faculty",
+ "subject": "Orientation 1",
+ "subjectSlug": "orientation-1",
+ "file": "2- Orientation to Pharmacy -2.pdf",
+ "fileId": "1J5f5hv7nqPpNfwyK9w4Suek25ERIHXop",
+ "cards": [
+  {
+   "n": 1,
+   "f": "Five degrees in Egypt",
+   "b": "Bachelor degree (PharmD), Diploma, Occupational (professional) master, Academic master, PhD."
+  },
+  {
+   "n": 2,
+   "f": "Bachelor degree",
+   "b": "Five-year course plus one year of training (10 semesters); now PharmD and PharmD (Clinical Pharmacy)."
+  },
+  {
+   "n": 3,
+   "f": "Diploma",
+   "b": "One-year course (2 semesters). Examples: industrial pharmacy, hospital pharmacy, clinical pharmacy, quality control, cosmetics, medicinal plants, pharmacology, biochemistry, microbiology, organic synthesis."
+  },
+  {
+   "n": 4,
+   "f": "Professional master",
+   "b": "Two-year course including one practical year, e.g. PharmD, clinical nutrition, business administration, TQM, quality control of pharmaceuticals."
+  },
+  {
+   "n": 5,
+   "f": "Academic master",
+   "b": "One-year courses plus a minimum of one and a half year thesis in a specialised field."
+  },
+  {
+   "n": 6,
+   "f": "PhD",
+   "b": "A minimum of two years during which the student defines the thesis."
+  },
+  {
+   "n": 7,
+   "f": "Pharmaceutics vs industrial pharmacy",
+   "b": "Pharmaceutics: formulation and performance of dosage forms. Industrial pharmacy: unit operations and unit processes plus regulations such as GMP documentation and validation."
+  },
+  {
+   "n": 8,
+   "f": "Seven departments",
+   "b": "Pharmaceutical technology, pharmacognosy, pharmacology and toxicology, biochemistry, medicinal chemistry, microbiology, pharmacy practice and clinical pharmacy."
+  },
+  {
+   "n": 9,
+   "f": "Medicinal chemistry",
+   "b": "Synthesis, analysis and drug design; includes organic, analytical and pharmaceutical chemistry."
+  },
+  {
+   "n": 10,
+   "f": "Pharmacy practice",
+   "b": "The role of the pharmacist in health care."
+  }
+ ]
+}

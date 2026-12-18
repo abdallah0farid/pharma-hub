@@ -1,0 +1,1 @@
+تالت reaction: إضافة hydrogen halides زي HCl و HBr. مع equivalent واحد تطلع haloalkene، ومع اتنين تطلع geminal dihalide. الإضافتين regioselective وبيتبعوا Markovnikov، يعني الهيدروجين بيروح للكربون اللي عليه هيدروجينات أكتر.

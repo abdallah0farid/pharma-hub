@@ -1,0 +1,70 @@
+{
+ "slug": "term-respiratory-digestive",
+ "title": "Disorders of the respiratory and digestive systems",
+ "subject": "Terminology 1",
+ "subjectSlug": "terminology-1",
+ "file": "05. Disorders Respiratory & Digestive Systems.pdf",
+ "fileId": "1mfHEi9zSZINzqecGT_msNwHv4FSFhEMl",
+ "cards": [
+  {
+   "n": 1,
+   "f": "Rhinoplasty",
+   "b": "Plastic reconstruction of the nose"
+  },
+  {
+   "n": 2,
+   "f": "Septectomy",
+   "b": "Excision of the nasal septum or part of it"
+  },
+  {
+   "n": 3,
+   "f": "Rhinorrhea",
+   "b": "Watery discharge from the nose"
+  },
+  {
+   "n": 4,
+   "f": "Dysphagia / aphagia",
+   "b": "Difficulty in swallowing / inability to swallow"
+  },
+  {
+   "n": 5,
+   "f": "Gastrectomy",
+   "b": "Partial or complete removal of the stomach"
+  },
+  {
+   "n": 6,
+   "f": "Gastritis",
+   "b": "Inflammation of the gastric mucosa"
+  },
+  {
+   "n": 7,
+   "f": "Glossitis",
+   "b": "Inflammation of the tongue"
+  },
+  {
+   "n": 8,
+   "f": "Halitosis",
+   "b": "Offensive odour of breath"
+  },
+  {
+   "n": 9,
+   "f": "Cholecystectomy",
+   "b": "Removal of the gallbladder"
+  },
+  {
+   "n": 10,
+   "f": "Proctoplasty",
+   "b": "Plastic surgery or reconstruction of the rectum or anus"
+  },
+  {
+   "n": 11,
+   "f": "Dyspnea",
+   "b": "Difficulty of breathing"
+  },
+  {
+   "n": 12,
+   "f": "Hypoxia / anoxia",
+   "b": "Decreased oxygen in organs and tissues / absence or severe deficiency of oxygen reaching tissues"
+  }
+ ]
+}

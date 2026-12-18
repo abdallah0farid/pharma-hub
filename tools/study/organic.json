@@ -1,0 +1,5578 @@
+{
+ "subject": "Organic chemistry 1",
+ "subjectSlug": "organic-chemistry-1",
+ "lectures": [
+  {
+   "slug": "org-alkene",
+   "file": "Lecture_3-Alkene.pdf",
+   "fileId": "1ArBoTM8REcFXKIRsC1ier6Yxz4KTdvw-",
+   "title": "Alkenes",
+   "cards": [
+    {
+     "f": "Unsaturated hydrocarbon",
+     "b": "A hydrocarbon containing a double bond (alkene) or a triple bond (alkyne) between carbons. They are nonpolar and held by London forces."
+    },
+    {
+     "f": "cis / trans",
+     "b": "Same or substantial groups on the same side of the double bond = cis; on opposite sides = trans. These are diastereomers (cis-trans isomers)."
+    },
+    {
+     "f": "Dehydrohalogenation",
+     "b": "Elimination of H and a halogen from adjacent carbons to form a C=C. E2 mechanism."
+    },
+    {
+     "f": "Zaitsev's rule",
+     "b": "In elimination of HX, the more highly substituted alkene is the major product."
+    },
+    {
+     "f": "Dehydration of alcohols",
+     "b": "Loss of water with strong acid and heat to form an alkene; ease 3 degrees > 2 degrees > 1 degree."
+    },
+    {
+     "f": "Markovnikov addition",
+     "b": "H adds to the carbon of the double bond that already carries the most hydrogens."
+    },
+    {
+     "f": "Anti-Markovnikov addition",
+     "b": "HBr with peroxides adds the H to the carbon with fewer hydrogens."
+    },
+    {
+     "f": "Hydroboration-oxidation",
+     "b": "Alkene + BH3:THF gives an alkylborane; H2O2 with base gives the anti-Markovnikov alcohol (OH on the less substituted carbon)."
+    },
+    {
+     "f": "Vicinal dihalide",
+     "b": "Halogens attached to adjacent carbons, from addition of Br2 or Cl2 to an alkene."
+    },
+    {
+     "f": "1,2-Dihydroxylation",
+     "b": "OsO4 or KMnO4 adds two OH groups across the double bond to give a 1,2-diol (glycol)."
+    },
+    {
+     "f": "Ozonolysis",
+     "b": "Ozone cleaves the C=C; zinc dust reduces the ozonide. Products: aldehydes and/or ketones."
+    },
+    {
+     "f": "Polarity of unsaturated hydrocarbons",
+     "b": "They are nonpolar molecules, held to one another by London forces."
+    },
+    {
+     "f": "London forces and size",
+     "b": "A bigger molecule gives stronger London attractions, so melting and boiling points rise."
+    },
+    {
+     "f": "IUPAC rule 1 for alkenes",
+     "b": "The parent chain is the longest chain that contains the C=C double bond."
+    },
+    {
+     "f": "IUPAC rule 2 for alkenes",
+     "b": "Number the parent chain from the end nearer the double bond, and end the name in -ene."
+    },
+    {
+     "f": "IUPAC rule 3 for alkenes",
+     "b": "Write the position of the double bond directly in front of the parent name, e.g. but-2-ene."
+    },
+    {
+     "f": "IUPAC rule 4 for alkenes",
+     "b": "Number and name substituents exactly as in alkanes."
+    },
+    {
+     "f": "Classifying alkenes",
+     "b": "Alkenes are classified by how many carbon atoms are bonded to the two carbons of the double bond."
+    },
+    {
+     "f": "cis alkene",
+     "b": "Two identical or substantial groups on the same side of the double bond."
+    },
+    {
+     "f": "trans alkene",
+     "b": "Those groups on opposite sides of the double bond."
+    },
+    {
+     "f": "Alkene diastereomers",
+     "b": "cis and trans forms of the same alkene are diastereomers (cis-trans isomers)."
+    },
+    {
+     "f": "Which alkene is more stable",
+     "b": "trans is generally more stable than cis, because the groups are further apart and steric interaction is smaller."
+    },
+    {
+     "f": "Physical properties of alkenes",
+     "b": "Similar to the corresponding alkanes; C2-C4 alkenes are gases, and they dissolve in nonpolar solvents."
+    },
+    {
+     "f": "E2 elimination mechanism",
+     "b": "A base removes a beta hydrogen while the leaving group departs from the alpha carbon, forming the double bond in one step."
+    },
+    {
+     "f": "Alpha and beta carbon",
+     "b": "The alpha carbon carries the leaving group; the beta carbon next to it carries the hydrogen that is removed."
+    },
+    {
+     "f": "Why mixtures form in elimination",
+     "b": "If there are several adjacent hydrogens that could be removed, more than one alkene product is possible."
+    },
+    {
+     "f": "Which hydrogen leaves in dehydration",
+     "b": "The OH leaves one carbon and the H leaves the adjacent carbon that originally carried fewer hydrogens."
+    },
+    {
+     "f": "Acid and temperature for dehydration",
+     "b": "The acid strength and temperature needed depend on the structure of the alcohol."
+    },
+    {
+     "f": "Hydrogenation of alkynes",
+     "b": "One or two equivalents of hydrogen add across the triple bond, giving an alkene and then an alkane."
+    },
+    {
+     "f": "Hydrogenation of alkenes",
+     "b": "Hydrogen adds to both carbons of the double bond, giving the alkane."
+    },
+    {
+     "f": "Addition of hydrogen halides",
+     "b": "HI, HBr, HCl and HF add across the double bond of an alkene."
+    },
+    {
+     "f": "Markovnikov's rule",
+     "b": "In HX addition, the hydrogen goes to the double-bond carbon that already carried more hydrogens."
+    },
+    {
+     "f": "Regioselective reaction",
+     "b": "A reaction in which one of several possible arrangements of the product is formed preferentially."
+    },
+    {
+     "f": "Peroxide effect",
+     "b": "HBr with peroxides adds anti-Markovnikov: the hydrogen goes to the carbon with fewer hydrogens."
+    },
+    {
+     "f": "Acid-catalysed hydration",
+     "b": "Water adds across the double bond with acid catalysis, giving an alcohol."
+    },
+    {
+     "f": "1,2-dihydroxylation",
+     "b": "OsO4 or KMnO4 add two hydroxyl groups across the double bond, giving a 1,2-diol (glycol)."
+    },
+    {
+     "f": "Ozonide intermediate",
+     "b": "Ozone first adds to give an ozonide, which zinc dust then reduces, removing the oxygen as zinc oxide."
+    },
+    {
+     "f": "Ozonolysis product depends on the alkene",
+     "b": "The products depend on what is attached to each double-bond carbon: a CH gives an aldehyde, a C with no hydrogen gives a ketone."
+    }
+   ],
+   "questions": [
+    {
+     "n": 1,
+     "section": "Unsaturated Hydrocarbons & Physical Properties",
+     "s": "Unsaturated hydrocarbons contain which type of bonds between carbon atoms?",
+     "c": [
+      "Single bonds only",
+      "Double bonds (alkenes) or triple bonds (alkynes)",
+      "Ionic bonds",
+      "Hydrogen bonds"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 2,
+     "section": "Unsaturated Hydrocarbons & Physical Properties",
+     "s": "What type of intermolecular forces hold molecules of alkenes and alkynes together?",
+     "c": [
+      "Hydrogen bonding",
+      "Dipole–dipole attractions",
+      "London forces",
+      "Ionic attractions"
+     ],
+     "a": 2,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 3,
+     "section": "Unsaturated Hydrocarbons & Physical Properties",
+     "s": "As the molecular size of an alkene increases, what happens to London forces and melting/boiling points?",
+     "c": [
+      "Stronger London forces and higher melting/boiling points",
+      "Weaker London forces and lower melting/boiling points",
+      "Stronger London forces and lower boiling points",
+      "No change in melting or boiling points"
+     ],
+     "a": 0,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 4,
+     "section": "Unsaturated Hydrocarbons & Physical Properties",
+     "s": "At room temperature, which group of alkenes exists as gases?",
+     "c": [
+      "C2–C4",
+      "C5–C10",
+      "C11–C18",
+      "Above C20"
+     ],
+     "a": 0,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 5,
+     "section": "Unsaturated Hydrocarbons & Physical Properties",
+     "s": "Being relatively nonpolar molecules themselves, alkenes dissolve best in:",
+     "c": [
+      "Water",
+      "Nonpolar solvents or solvents of low polarity",
+      "Strong aqueous acids only",
+      "Concentrated ionic solutions"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 6,
+     "section": "Nomenclature, Classification & Stability",
+     "s": "According to IUPAC rules for naming alkenes, numbering of the parent chain begins at the end:",
+     "c": [
+      "Nearer to any alkyl substituent",
+      "Nearer to the carbon–carbon double bond",
+      "That gives the highest alphabetical priority",
+      "Furthest from the double bond"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 7,
+     "section": "Nomenclature, Classification & Stability",
+     "s": "What is the correct IUPAC name for CH2=CHCH2CH(CH3)CH3?",
+     "c": [
+      "2-Methyl-4-pentene",
+      "4-Methyl-1-pentene",
+      "4-Methyl-2-pentene",
+      "1-Methyl-4-pentene"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 8,
+     "section": "Nomenclature, Classification & Stability",
+     "s": "What is the correct IUPAC name for CH2=CH–CH(CH2CH2CH3)–CH2CH2CH3?",
+     "c": [
+      "4-Propyl-5-hexene",
+      "3-Propyl-1-hexene",
+      "3-Butyl-1-pentene",
+      "2-Propyl-1-hexene"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 9,
+     "section": "Nomenclature, Classification & Stability",
+     "s": "Alkenes are classified as monosubstituted, disubstituted, trisubstituted, or tetrasubstituted based on:",
+     "c": [
+      "The total number of carbon atoms in the molecule",
+      "The number of carbon atoms (R groups) bonded to the carbons of the double bond",
+      "The number of double bonds present",
+      "The number of halogen substituents"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 10,
+     "section": "Nomenclature, Classification & Stability",
+     "s": "An alkene of the general formula R2C=CHR is classified as:",
+     "c": [
+      "Monosubstituted",
+      "Disubstituted",
+      "Trisubstituted",
+      "Tetrasubstituted"
+     ],
+     "a": 2,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 11,
+     "section": "Nomenclature, Classification & Stability",
+     "s": "When two identical or substantial groups are on opposite sides of the double bond, the isomer is designated as:",
+     "c": [
+      "cis",
+      "trans",
+      "iso",
+      "neo"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 12,
+     "section": "Nomenclature, Classification & Stability",
+     "s": "cis-1,2-Dichloroethene and trans-1,2-dichloroethene are examples of:",
+     "c": [
+      "Alkene diastereomers (cis–trans isomers)",
+      "Constitutional isomers",
+      "Structural polymers",
+      "Identical molecules"
+     ],
+     "a": 0,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 13,
+     "section": "Nomenclature, Classification & Stability",
+     "s": "In general, why are trans alkenes more stable than cis alkenes?",
+     "c": [
+      "They have stronger covalent bonds",
+      "Groups bonded to the double-bond carbons are further apart, reducing steric interactions",
+      "They form stronger hydrogen bonds",
+      "They are more polar molecules"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 14,
+     "section": "Synthesis (Preparation) of Alkenes",
+     "s": "Dehydrohalogenation of alkyl halides to form an alkene involves the elimination of:",
+     "c": [
+      "Two halogen atoms",
+      "A hydrogen atom and a halogen atom (HX) from adjacent carbons",
+      "A water molecule (H2O)",
+      "A hydrogen molecule (H2)"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 15,
+     "section": "Synthesis (Preparation) of Alkenes",
+     "s": "In an E2 elimination mechanism, the base removes a hydrogen atom from which carbon?",
+     "c": [
+      "α-carbon",
+      "β-carbon",
+      "γ-carbon",
+      "Terminal carbon only"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 16,
+     "section": "Synthesis (Preparation) of Alkenes",
+     "s": "According to Zaitsev's rule, in the elimination of HX from an alkyl halide, the major product is the:",
+     "c": [
+      "Least substituted alkene",
+      "Most highly substituted alkene",
+      "Terminal alkene only",
+      "cis-alkene exclusively"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 17,
+     "section": "Synthesis (Preparation) of Alkenes",
+     "s": "When 2-bromobutane is treated with sodium ethoxide (CH3CH2O−Na+) in ethanol, what is the major product?",
+     "c": [
+      "1-Butene (81%)",
+      "2-Butene (81%)",
+      "2-Methylpropene (81%)",
+      "n-Butane (81%)"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 18,
+     "section": "Synthesis (Preparation) of Alkenes",
+     "s": "Dehydrohalogenation of 2-bromo-2-methylbutane with CH3CH2O−Na+ / CH3CH2OH yields as the major product (70%):",
+     "c": [
+      "2-Methyl-1-butene",
+      "2-Methyl-2-butene",
+      "3-Methyl-1-butene",
+      "1-Pentene"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 19,
+     "section": "Synthesis (Preparation) of Alkenes",
+     "s": "Dehydration of alcohols to form alkenes requires heating with:",
+     "c": [
+      "A strong base",
+      "A strong acid",
+      "Sodium metal",
+      "Hydrogen gas"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 20,
+     "section": "Synthesis (Preparation) of Alkenes",
+     "s": "What is the correct order of relative ease with which alcohols undergo acid-catalyzed dehydration?",
+     "c": [
+      "1° > 2° > 3°",
+      "3° > 2° > 1°",
+      "2° > 3° > 1°",
+      "3° > 1° > 2°"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 21,
+     "section": "Synthesis (Preparation) of Alkenes",
+     "s": "Dehydration of 2-butanol (CH3CH2CH(OH)CH3) with H2SO4 yields which major product (80%)?",
+     "c": [
+      "1-Butene",
+      "2-Butene",
+      "Butane",
+      "Isobutene"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 22,
+     "section": "Synthesis (Preparation) of Alkenes",
+     "s": "Hydrogenation of 2-butyne (CH3C≡CCH3) with one molar equivalent of H2 over Pt gives:",
+     "c": [
+      "Butane",
+      "2-Butene",
+      "1-Butene",
+      "2-Butanol"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 23,
+     "section": "Synthesis (Preparation) of Alkenes",
+     "s": "Complete hydrogenation of 2-butyne with two molar equivalents of H2 / Pt produces:",
+     "c": [
+      "1-Butene",
+      "2-Butene",
+      "Butane",
+      "Propene"
+     ],
+     "a": 2,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 24,
+     "section": "Addition Reactions of Alkenes",
+     "s": "Catalytic hydrogenation of an alkene using H2 with Pt, Pd, or Ni at 25 °C converts it into an:",
+     "c": [
+      "Alkyne",
+      "Alkane",
+      "Alcohol",
+      "Alkyl halide"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 25,
+     "section": "Addition Reactions of Alkenes",
+     "s": "According to Markovnikov's rule, when HX adds to an unsymmetrical alkene, the hydrogen atom adds to the double-bonded carbon that:",
+     "c": [
+      "Has the fewest hydrogen atoms",
+      "Originally carried the most hydrogen atoms",
+      "Is more substituted with alkyl groups",
+      "Is closer to the end of the chain"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 26,
+     "section": "Addition Reactions of Alkenes",
+     "s": "Addition of HBr to 2-methylprop-1-ene (in the absence of peroxides) yields as the major product:",
+     "c": [
+      "1-Bromo-2-methylpropane",
+      "2-Bromo-2-methylpropane",
+      "2-Bromobutane",
+      "1,2-Dibromo-2-methylpropane"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 27,
+     "section": "Addition Reactions of Alkenes",
+     "s": "Markovnikov's addition of HBr to propene (CH2=CHCH3) produces:",
+     "c": [
+      "1-Bromopropane",
+      "2-Bromopropane",
+      "1,2-Dibromopropane",
+      "Propane"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 28,
+     "section": "Addition Reactions of Alkenes",
+     "s": "Treating an alkene with HBr in the presence of peroxides leads to:",
+     "c": [
+      "Markovnikov addition",
+      "Anti-Markovnikov addition",
+      "1,2-Dihydroxylation",
+      "Oxidative cleavage"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 29,
+     "section": "Addition Reactions of Alkenes",
+     "s": "What is the product of the reaction: CH3CH=CH2 + HBr (peroxide) → ?",
+     "c": [
+      "CH3CHBrCH3 (2-bromopropane)",
+      "CH3CH2CH2Br (1-bromopropane)",
+      "CH3CH2CH3 (propane)",
+      "CH3CHBrCH2Br (1,2-dibromopropane)"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 30,
+     "section": "Addition Reactions of Alkenes",
+     "s": "Acid-catalyzed hydration (H2O / H+) of propene follows Markovnikov's rule to give as the major product:",
+     "c": [
+      "1-Propanol",
+      "2-Propanol",
+      "1,2-Propanediol",
+      "Acetone"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 31,
+     "section": "Addition Reactions of Alkenes",
+     "s": "Hydroboration–oxidation of alkenes converts an alkene into an alcohol following:",
+     "c": [
+      "Markovnikov's rule",
+      "Anti-Markovnikov's rule",
+      "Zaitsev's rule",
+      "Free-radical substitution"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 32,
+     "section": "Addition Reactions of Alkenes",
+     "s": "Which reagents are used in the two steps of hydroboration–oxidation of alkenes?",
+     "c": [
+      "(1) O3, (2) Zn / H2O",
+      "(1) BH3:THF, (2) H2O2 / OH−",
+      "(1) OsO4, (2) NaHSO3 / H2O",
+      "(1) H2SO4, (2) H2O"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 33,
+     "section": "Addition Reactions of Alkenes",
+     "s": "Hydroboration–oxidation of 2-methylpropene ((CH3)2C=CH2) places the –OH group on:",
+     "c": [
+      "The more-substituted carbon",
+      "The less-substituted carbon",
+      "Both carbons equally",
+      "A methyl carbon"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 34,
+     "section": "Addition Reactions of Alkenes",
+     "s": "Addition of Br2 or Cl2 across a C=C double bond produces:",
+     "c": [
+      "Geminal dihalides",
+      "Vicinal dihalides (halogens on adjacent carbons)",
+      "Monohalides",
+      "Vinyl halides"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 35,
+     "section": "Addition Reactions of Alkenes",
+     "s": "Bromine (Br2) is used as a chemical test to detect a C=C double bond because:",
+     "c": [
+      "A red-brown color appears",
+      "The red-brown color of bromine disappears",
+      "A white precipitate forms",
+      "Hydrogen gas evolves"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 36,
+     "section": "Addition Reactions of Alkenes",
+     "s": "Under what conditions do alkenes react with Br2 while alkanes do NOT react?",
+     "c": [
+      "High temperature and UV light",
+      "Room temperature and in the absence of light (in the dark)",
+      "In the presence of H2SO4",
+      "At 200 °C with Pt catalyst"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 37,
+     "section": "Oxidation & Oxidative Cleavage (Ozonolysis)",
+     "s": "1,2-Dihydroxylation of an alkene adds two hydroxyl (–OH) groups across the double bond to form:",
+     "c": [
+      "Aldehydes",
+      "Ketones",
+      "1,2-Diols (glycols)",
+      "Carboxylic acids"
+     ],
+     "a": 2,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 38,
+     "section": "Oxidation & Oxidative Cleavage (Ozonolysis)",
+     "s": "Which reagents are used for 1,2-dihydroxylation of alkenes?",
+     "c": [
+      "OsO4 or cold dilute KMnO4",
+      "O3 followed by Zn / H2O",
+      "BH3:THF followed by H2O2",
+      "H2 / Pt"
+     ],
+     "a": 0,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 39,
+     "section": "Oxidation & Oxidative Cleavage (Ozonolysis)",
+     "s": "Oxidation of propene with (1) OsO4, pyridine and (2) NaHSO3 / H2O yields:",
+     "c": [
+      "1,2-Ethanediol (ethylene glycol)",
+      "1,2-Propanediol (propylene glycol)",
+      "2-Propanol",
+      "Propanal"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 40,
+     "section": "Oxidation & Oxidative Cleavage (Ozonolysis)",
+     "s": "Oxidation of ethene (CH2=CH2) with cold aqueous KMnO4 in base (HO−) produces:",
+     "c": [
+      "Ethanol",
+      "1,2-Ethanediol (ethylene glycol)",
+      "Ethanoic acid",
+      "1,2-Propanediol"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 41,
+     "section": "Oxidation & Oxidative Cleavage (Ozonolysis)",
+     "s": "Ozonolysis of alkenes (followed by mild reduction) cleaves the C=C double bond to generate:",
+     "c": [
+      "Alkanes",
+      "Alcohols",
+      "Aldehydes and/or ketones",
+      "Vicinal dihalides"
+     ],
+     "a": 2,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 42,
+     "section": "Oxidation & Oxidative Cleavage (Ozonolysis)",
+     "s": "During ozonolysis, ozone (O3) breaks:",
+     "c": [
+      "Only the pi (π) bond",
+      "Only the sigma (σ) bond",
+      "Both the carbon–carbon pi (π) bond and sigma (σ) bond",
+      "Only C–H bonds"
+     ],
+     "a": 2,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 43,
+     "section": "Oxidation & Oxidative Cleavage (Ozonolysis)",
+     "s": "The initial intermediate formed when ozone attacks an alkene is called an:",
+     "c": [
+      "Alkylborane",
+      "Ozonide",
+      "Glycol",
+      "Carbocation"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 44,
+     "section": "Oxidation & Oxidative Cleavage (Ozonolysis)",
+     "s": "What is the role of zinc dust (Zn / H2O) in the second step of ozonolysis?",
+     "c": [
+      "A strong oxidizing agent",
+      "A mild reducing agent to eliminate oxygen as zinc oxide (ZnO)",
+      "A dehydrating agent",
+      "A catalyst for hydrogenation"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 45,
+     "section": "Oxidation & Oxidative Cleavage (Ozonolysis)",
+     "s": "Ozonolysis followed by reduction of (CH3)2C=CHCH3 produces:",
+     "c": [
+      "Two ketones",
+      "Two aldehydes",
+      "One ketone (acetone) and one aldehyde (ethanal)",
+      "One alcohol and one alkane"
+     ],
+     "a": 2,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 46,
+     "section": "True or False Questions",
+     "s": "Unsaturated hydrocarbons are polar molecules that readily dissolve in water.",
+     "c": [
+      "True",
+      "False"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "tf"
+    },
+    {
+     "n": 47,
+     "section": "True or False Questions",
+     "s": "Increasing the molecular size of an alkene leads to stronger London forces and higher boiling points.",
+     "c": [
+      "True",
+      "False"
+     ],
+     "a": 0,
+     "w": "",
+     "type": "tf"
+    },
+    {
+     "n": 48,
+     "section": "True or False Questions",
+     "s": "In IUPAC nomenclature, alkenes end with the suffix “-ene”.",
+     "c": [
+      "True",
+      "False"
+     ],
+     "a": 0,
+     "w": "",
+     "type": "tf"
+    },
+    {
+     "n": 49,
+     "section": "True or False Questions",
+     "s": "In general, cis alkenes are more stable than trans alkenes due to reduced steric interactions.",
+     "c": [
+      "True",
+      "False"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "tf"
+    },
+    {
+     "n": 50,
+     "section": "True or False Questions",
+     "s": "Dehydrohalogenation of an alkyl halide is an example of an elimination reaction.",
+     "c": [
+      "True",
+      "False"
+     ],
+     "a": 0,
+     "w": "",
+     "type": "tf"
+    },
+    {
+     "n": 51,
+     "section": "True or False Questions",
+     "s": "According to Zaitsev's rule, the hydrogen atom is eliminated from the adjacent carbon carrying the greater number of hydrogens.",
+     "c": [
+      "True",
+      "False"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "tf"
+    },
+    {
+     "n": 52,
+     "section": "True or False Questions",
+     "s": "Tertiary (3°) alcohols undergo acid-catalyzed dehydration more easily than primary (1°) alcohols.",
+     "c": [
+      "True",
+      "False"
+     ],
+     "a": 0,
+     "w": "",
+     "type": "tf"
+    },
+    {
+     "n": 53,
+     "section": "True or False Questions",
+     "s": "Hydrogen halides (HI, HBr, HCl, HF) can add across the double bond of alkenes.",
+     "c": [
+      "True",
+      "False"
+     ],
+     "a": 0,
+     "w": "",
+     "type": "tf"
+    },
+    {
+     "n": 54,
+     "section": "True or False Questions",
+     "s": "Markovnikov's addition of HBr to an unsymmetrical alkene is a regioselective reaction.",
+     "c": [
+      "True",
+      "False"
+     ],
+     "a": 0,
+     "w": "",
+     "type": "tf"
+    },
+    {
+     "n": 55,
+     "section": "True or False Questions",
+     "s": "Treating propene with HBr in the presence of peroxides yields 2-bromopropane as the major product.",
+     "c": [
+      "True",
+      "False"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "tf"
+    },
+    {
+     "n": 56,
+     "section": "True or False Questions",
+     "s": "Hydroboration–oxidation of alkenes yields the Markovnikov alcohol product.",
+     "c": [
+      "True",
+      "False"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "tf"
+    },
+    {
+     "n": 57,
+     "section": "True or False Questions",
+     "s": "Alkanes rapidly decolorize bromine (Br2) at room temperature in the dark.",
+     "c": [
+      "True",
+      "False"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "tf"
+    },
+    {
+     "n": 58,
+     "section": "True or False Questions",
+     "s": "Ethene reacts with Cl2 to give 1,2-dichloroethane, a vicinal dihalide.",
+     "c": [
+      "True",
+      "False"
+     ],
+     "a": 0,
+     "w": "",
+     "type": "tf"
+    },
+    {
+     "n": 59,
+     "section": "True or False Questions",
+     "s": "Potassium permanganate (KMnO4) in cold basic aqueous solution converts alkenes to 1,2-diols (glycols).",
+     "c": [
+      "True",
+      "False"
+     ],
+     "a": 0,
+     "w": "",
+     "type": "tf"
+    },
+    {
+     "n": 60,
+     "section": "True or False Questions",
+     "s": "In reductive ozonolysis, the hydrogen atom attached to the double-bond carbon is preserved in the resulting aldehyde product.",
+     "c": [
+      "True",
+      "False"
+     ],
+     "a": 0,
+     "w": "",
+     "type": "tf"
+    }
+   ]
+  },
+  {
+   "slug": "org-alkyne",
+   "file": "Lecture 4-alkyne NINU.pdf",
+   "fileId": "1nbCd75YNlfoG1X3irIoxHZEfxDlb5bzJ",
+   "title": "Alkynes",
+   "cards": [
+    {
+     "f": "Alkyne",
+     "b": "An unsaturated hydrocarbon with a carbon-carbon triple bond; nonpolar, held by London forces."
+    },
+    {
+     "f": "sp hybridization",
+     "b": "The hybridization of each carbon in a triple bond, e.g. acetylene C2H2, giving linear geometry."
+    },
+    {
+     "f": "Terminal alkyne",
+     "b": "A monosubstituted acetylene (1-alkyne) with an acetylenic hydrogen on the triple-bond carbon."
+    },
+    {
+     "f": "Alkynide anion",
+     "b": "The nucleophile formed when NaNH2 removes the acetylenic proton; it displaces halide from primary alkyl halides to lengthen the chain."
+    },
+    {
+     "f": "Vicinal dihalide",
+     "b": "Two halogens on adjacent carbons; double dehydrohalogenation gives an alkyne."
+    },
+    {
+     "f": "Geminal dihalide",
+     "b": "Two halogens on the same carbon; also used to synthesise alkynes."
+    },
+    {
+     "f": "Haloalkene",
+     "b": "Product of adding one equivalent of HCl or HBr to an alkyne."
+    },
+    {
+     "f": "ene before yne",
+     "b": "In a molecule with both bonds, 'ene' is written before 'yne' in the name, and the double bond takes the lower number when positions tie."
+    },
+    {
+     "f": "Hydration of alkynes",
+     "b": "Markovnikov water addition with acid gives a ketone; hydroboration-oxidation gives the anti-Markovnikov product."
+    },
+    {
+     "f": "Ozonolysis of alkynes",
+     "b": "Ozone then acetic acid cleaves the triple bond to give carboxylic acids."
+    },
+    {
+     "f": "General formula of alkynes",
+     "b": "CnH2n-2 for an acyclic alkyne with one triple bond."
+    },
+    {
+     "f": "Hybridization at the triple bond",
+     "b": "sp: one s + one p orbital, giving two hybrid orbitals."
+    },
+    {
+     "f": "Geometry of an sp carbon",
+     "b": "Linear, 180 degrees, with two unhybridized p orbitals at 90 degrees to the axis."
+    },
+    {
+     "f": "Acetylene",
+     "b": "C2H2, the simplest alkyne and the classic example of sp hybridization."
+    },
+    {
+     "f": "Acetylenic hydrogen",
+     "b": "The hydrogen attached to the carbon of the triple bond in a terminal alkyne; it is acidic."
+    },
+    {
+     "f": "Sodium amide and alkynes",
+     "b": "NaNH2, a strong base, removes the acetylenic proton and gives an alkynide anion."
+    },
+    {
+     "f": "Vicinal dihalide to alkyne",
+     "b": "Two halogens on adjacent carbons plus strong base: double dehydrohalogenation gives the alkyne."
+    },
+    {
+     "f": "Geminal dihalide to alkyne",
+     "b": "Two halogens on the same carbon; strong base also converts it to an alkyne."
+    },
+    {
+     "f": "Hydrogenation of an alkyne",
+     "b": "One equivalent of H2 gives an alkene; two equivalents give an alkane."
+    },
+    {
+     "f": "Halogen addition to an alkyne",
+     "b": "Br2 or Cl2 adds once to give a haloalkene, or twice to give the tetrahalide, depending on equivalents."
+    },
+    {
+     "f": "HX with one equivalent",
+     "b": "One molar equivalent of HCl or HBr gives a haloalkene, by Markovnikov addition."
+    },
+    {
+     "f": "HX with two equivalents",
+     "b": "Two molar equivalents of HCl or HBr give a geminal dihalide, both additions Markovnikov."
+    },
+    {
+     "f": "Peroxide effect on alkynes",
+     "b": "HBr with peroxides adds anti-Markovnikov, putting the bromine on the less substituted carbon."
+    },
+    {
+     "f": "Hydration of an alkyne",
+     "b": "Markovnikov addition of water with acid gives an enol that rearranges to a ketone."
+    },
+    {
+     "f": "Hydroboration-oxidation of an alkyne",
+     "b": "BH3:THF then H2O2/base gives the anti-Markovnikov product, which becomes an aldehyde."
+    },
+    {
+     "f": "Ozonolysis of an alkyne",
+     "b": "Ozone then acetic acid cleaves the triple bond; the products are carboxylic acids."
+    },
+    {
+     "f": "Physical state of alkynes",
+     "b": "Alkynes up to four carbons are gases at room temperature."
+    },
+    {
+     "f": "Solubility of alkynes",
+     "b": "Nonpolar, so they dissolve in nonpolar solvents or solvents of low polarity."
+    },
+    {
+     "f": "Effect of chain length",
+     "b": "A bigger molecule means stronger London forces and higher melting and boiling points."
+    },
+    {
+     "f": "Suffix of alkynes",
+     "b": "-yne, with the position of the triple bond written in front of the parent name."
+    },
+    {
+     "f": "Numbering an alkyne",
+     "b": "Number the parent chain from the end nearer the triple bond."
+    },
+    {
+     "f": "Double and triple bond in one molecule",
+     "b": "Equal priority: whichever is nearer the chain end sets the numbering."
+    },
+    {
+     "f": "Tie between double and triple bond",
+     "b": "When the positions are the same number, the double bond takes the lower number."
+    },
+    {
+     "f": "5-bromo-2-pentyne",
+     "b": "A five-carbon chain, triple bond at C2, bromine at C5."
+    },
+    {
+     "f": "2,6-dimethyl-3-heptyne",
+     "b": "A seven-carbon chain, triple bond at C3, methyl groups at C2 and C6."
+    },
+    {
+     "f": "Alkynes vs alkanes and alkenes",
+     "b": "Physical properties are similar to the corresponding alkanes and alkenes."
+    },
+    {
+     "f": "Regioselectivity of HX addition",
+     "b": "The addition of HX to alkynes follows Markovnikov's rule, so the halogen goes to the more substituted carbon."
+    },
+    {
+     "f": "Why alkynes are useful in synthesis",
+     "b": "The acidic hydrogen and the nucleophilic alkynide let you build longer carbon chains."
+    }
+   ],
+   "questions": [
+    {
+     "n": 1,
+     "section": "Physical Properties, Hybridization & Nomenclature",
+     "s": "Alkynes are nonpolar molecules that are held together through which type of intermolecular forces?",
+     "c": [
+      "Hydrogen bonding",
+      "Dipole–dipole",
+      "London forces",
+      "Ionic attractions"
+     ],
+     "a": 2,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 2,
+     "section": "Physical Properties, Hybridization & Nomenclature",
+     "s": "Increasing the molecular size of an alkyne leads to:",
+     "c": [
+      "Weaker London forces and lower boiling points",
+      "Stronger London forces and higher melting/boiling points",
+      "Increased solubility in water",
+      "No change in physical properties"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 3,
+     "section": "Physical Properties, Hybridization & Nomenclature",
+     "s": "Alkynes containing up to how many carbon atoms are gases at room temperature?",
+     "c": [
+      "2 carbons",
+      "4 carbons",
+      "6 carbons",
+      "8 carbons"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 4,
+     "section": "Physical Properties, Hybridization & Nomenclature",
+     "s": "Because alkynes are relatively nonpolar themselves, they dissolve best in:",
+     "c": [
+      "Water",
+      "Nonpolar solvents or solvents of low polarity",
+      "Concentrated aqueous acids",
+      "Ionic salt solutions"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 5,
+     "section": "Physical Properties, Hybridization & Nomenclature",
+     "s": "What is the hybridization of the triply bonded carbon atoms in acetylene (C2H2)?",
+     "c": [
+      "sp3",
+      "sp2",
+      "sp",
+      "dsp2"
+     ],
+     "a": 2,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 6,
+     "section": "Physical Properties, Hybridization & Nomenclature",
+     "s": "According to IUPAC rules for naming alkynes, the suffix used for a carbon–carbon triple bond is:",
+     "c": [
+      "-ane",
+      "-ene",
+      "-yne",
+      "-ol"
+     ],
+     "a": 2,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 7,
+     "section": "Physical Properties, Hybridization & Nomenclature",
+     "s": "What is the correct IUPAC name for CH3–C≡C–CH2–CH2–Br?",
+     "c": [
+      "1-Bromo-3-pentyne",
+      "5-Bromo-2-pentyne",
+      "4-Bromo-2-pentyne",
+      "5-Bromo-3-pentyne"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 8,
+     "section": "Physical Properties, Hybridization & Nomenclature",
+     "s": "What is the correct IUPAC name for CH3–CH(CH3)–CH2–C≡C–CH(CH3)–CH3?",
+     "c": [
+      "2,6-Dimethyl-4-heptyne",
+      "2,6-Dimethyl-3-heptyne",
+      "1,5-Dimethyl-3-heptyne",
+      "2,5-Dimethyl-3-heptyne"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 9,
+     "section": "Physical Properties, Hybridization & Nomenclature",
+     "s": "What is the correct IUPAC name for CH3–CH(CH3)–CH(CH3)–C≡CH?",
+     "c": [
+      "2,3-Dimethyl-4-pentyne",
+      "3,4-Dimethyl-1-pentyne",
+      "3,4-Dimethyl-2-pentyne",
+      "2,3-Dimethyl-1-pentyne"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 10,
+     "section": "Physical Properties, Hybridization & Nomenclature",
+     "s": "What is the correct IUPAC name for F2CH–CH(CH3)–C≡CH?",
+     "c": [
+      "1,1-Difluoro-2-methylbut-3-yne",
+      "4,4-Difluoro-3-methylbut-1-yne",
+      "4,4-Difluoro-2-methylbut-1-yne",
+      "3-Methyl-4,4-difluorobut-1-yne"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 11,
+     "section": "Physical Properties, Hybridization & Nomenclature",
+     "s": "When both a double bond and a triple bond are present in the same molecule and have the same position number from either end:",
+     "c": [
+      "The triple bond takes the lower number",
+      "The double bond takes the lower number",
+      "The molecule cannot be named by IUPAC",
+      "Substituents determine the numbering"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 12,
+     "section": "Physical Properties, Hybridization & Nomenclature",
+     "s": "In naming an enyne (a molecule containing both a double and triple bond), which suffix comes first in the name due to alphabetical order?",
+     "c": [
+      "“ene” before “yne”",
+      "“yne” before “ene”",
+      "Whichever has the higher number",
+      "Either order is accepted"
+     ],
+     "a": 0,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 13,
+     "section": "Physical Properties, Hybridization & Nomenclature",
+     "s": "What is the correct IUPAC name for HC≡C–CH2–CH=CH2?",
+     "c": [
+      "pent-4-en-1-yne",
+      "pent-1-en-4-yne",
+      "pent-1-yn-4-ene",
+      "1,4-pentenyne"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 14,
+     "section": "Acidity of Terminal Alkynes & Synthesis",
+     "s": "Monosubstituted acetylenes or 1-alkynes (R–C≡C–H) are specifically called:",
+     "c": [
+      "Internal alkynes",
+      "Terminal alkynes",
+      "Symmetrical alkynes",
+      "Cyclic alkynes"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 15,
+     "section": "Acidity of Terminal Alkynes & Synthesis",
+     "s": "When a terminal alkyne reacts with a strong base such as NaNH2, the hydrogen is removed to form an:",
+     "c": [
+      "Alkane",
+      "Acetylide (alkynide) anion",
+      "Alkene",
+      "Carbocation"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 16,
+     "section": "Acidity of Terminal Alkynes & Synthesis",
+     "s": "Which starting material undergoes double dehydrohalogenation with 2 equivalents of NaNH2 to yield an alkyne?",
+     "c": [
+      "A vicinal dihalide (vic-dibromide)",
+      "A monohalide",
+      "An alkane",
+      "A primary alcohol"
+     ],
+     "a": 0,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 17,
+     "section": "Acidity of Terminal Alkynes & Synthesis",
+     "s": "A vicinal dibromide can be synthesized directly by the addition of Br2 to an:",
+     "c": [
+      "Alkane",
+      "Alkene",
+      "Alkyne",
+      "Alcohol"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 18,
+     "section": "Acidity of Terminal Alkynes & Synthesis",
+     "s": "A geminal dihalide (gem-dihalide) has two halogen atoms bonded to:",
+     "c": [
+      "Two adjacent carbons",
+      "The same carbon atom",
+      "Two terminal carbons",
+      "Opposite sides of a ring"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 19,
+     "section": "Acidity of Terminal Alkynes & Synthesis",
+     "s": "Treating a gem-dichloride with 3 equivalents of NaNH2 in mineral oil with heat, followed by acid (HA), yields:",
+     "c": [
+      "An alkane",
+      "An alkene",
+      "A terminal alkyne",
+      "A ketone"
+     ],
+     "a": 2,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 20,
+     "section": "Acidity of Terminal Alkynes & Synthesis",
+     "s": "In carbon–carbon bond formation using a sodium alkynide (R–C≡C:−Na+), the alkynide anion acts as a:",
+     "c": [
+      "Electrophile",
+      "Nucleophile",
+      "Oxidizing agent",
+      "Catalyst"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 21,
+     "section": "Acidity of Terminal Alkynes & Synthesis",
+     "s": "To synthesize a longer-chain alkyne, a sodium alkynide reacts with a:",
+     "c": [
+      "Primary alkyl halide (R'CH2–Br)",
+      "Tertiary alcohol",
+      "Ketone",
+      "Carboxylic acid"
+     ],
+     "a": 0,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 22,
+     "section": "Acidity of Terminal Alkynes & Synthesis",
+     "s": "What is the product of the reaction: R–C≡C:−Na+ + R'CH2–Br → ?",
+     "c": [
+      "R–C≡C–CH2R' + NaBr",
+      "R–CH=CH–CH2R' + NaBr",
+      "R–CH2–CH2–R' + NaBr",
+      "R–C≡C–H + R'CH3"
+     ],
+     "a": 0,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 23,
+     "section": "Addition Reactions of Alkynes",
+     "s": "Catalytic hydrogenation of 2-butyne (CH3C≡CCH3) with one molar equivalent of H2 over Pt yields:",
+     "c": [
+      "Butane",
+      "2-Butene",
+      "1-Butene",
+      "2-Butanol"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 24,
+     "section": "Addition Reactions of Alkynes",
+     "s": "Complete hydrogenation of 2-butyne with two molar equivalents of H2 / Pt produces:",
+     "c": [
+      "2-Butene",
+      "Butane",
+      "Propane",
+      "Ethane"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 25,
+     "section": "Addition Reactions of Alkynes",
+     "s": "Addition of one molar equivalent of Br2 across a carbon–carbon triple bond gives a:",
+     "c": [
+      "Dibromoalkene",
+      "Tetrabromoalkane",
+      "Monobromoalkane",
+      "Geminal dibromide"
+     ],
+     "a": 0,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 26,
+     "section": "Addition Reactions of Alkynes",
+     "s": "Addition of two molar equivalents of Br2 (or Cl2) to an alkyne produces a:",
+     "c": [
+      "Dibromoalkene (or dichloroalkene)",
+      "Tetrabromoalkane (or tetrachloroalkane)",
+      "Vicinal dihalide",
+      "Vinyl halide"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 27,
+     "section": "Addition Reactions of Alkynes",
+     "s": "Alkynes react with one molar equivalent of HCl or HBr to form:",
+     "c": [
+      "Alkanes",
+      "Haloalkenes",
+      "gem-Dihalides",
+      "vic-Dihalides"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 28,
+     "section": "Addition Reactions of Alkynes",
+     "s": "Alkynes react with two molar equivalents of HCl or HBr (following Markovnikov's rule) to form:",
+     "c": [
+      "Vicinal dihalides",
+      "Geminal dihalides (gem-dihalides)",
+      "Tetrahaloalkanes",
+      "Monohaloalkanes"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 29,
+     "section": "Addition Reactions of Alkynes",
+     "s": "Both additions of HX (1st and 2nd equivalent) to an unsymmetrical alkyne in the absence of peroxides are:",
+     "c": [
+      "Regioselective and follow Markovnikov's rule",
+      "Non-selective",
+      "Anti-Markovnikov",
+      "Free-radical substitutions"
+     ],
+     "a": 0,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 30,
+     "section": "Addition Reactions of Alkynes",
+     "s": "Addition of HBr to a terminal alkyne in the presence of peroxides occurs via:",
+     "c": [
+      "Markovnikov addition",
+      "Anti-Markovnikov addition giving (E) and (Z) haloalkenes",
+      "Elimination",
+      "Ozonolysis"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 31,
+     "section": "Addition Reactions of Alkynes",
+     "s": "Acid-catalyzed hydration of a terminal alkyne (R–C≡CH) using H2SO4 / H2O and HgSO4 follows Markovnikov's rule to initially form an:",
+     "c": [
+      "Alcohol",
+      "Enol",
+      "Aldehyde",
+      "Ester"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 32,
+     "section": "Addition Reactions of Alkynes",
+     "s": "The unstable enol intermediate formed during acid-catalyzed hydration of a terminal alkyne rapidly undergoes tautomerization to yield a:",
+     "c": [
+      "Ketone",
+      "Aldehyde",
+      "Carboxylic acid",
+      "Alkane"
+     ],
+     "a": 0,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 33,
+     "section": "Addition Reactions of Alkynes",
+     "s": "Which catalyst is used alongside H2SO4 / H2O in the Markovnikov hydration of alkynes?",
+     "c": [
+      "Zn / H2O",
+      "HgSO4",
+      "Pt",
+      "NaNH2"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 34,
+     "section": "Addition Reactions of Alkynes",
+     "s": "Hydroboration–oxidation of a terminal alkyne (using Diborane / H2O2) follows:",
+     "c": [
+      "Markovnikov's rule",
+      "Anti-Markovnikov's rule",
+      "Zaitsev's rule",
+      "No regioselectivity"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 35,
+     "section": "Addition Reactions of Alkynes",
+     "s": "After tautomerization of the enol intermediate, hydroboration–oxidation of a terminal alkyne yields an:",
+     "c": [
+      "Ketone",
+      "Aldehyde",
+      "Carboxylic acid",
+      "Alcohol"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 36,
+     "section": "Addition Reactions of Alkynes",
+     "s": "In hydroboration–oxidation of R–C≡CH, which carbon atom receives the –OH group in the enol intermediate?",
+     "c": [
+      "The internal (more substituted) carbon",
+      "The terminal (less substituted) carbon",
+      "The R group carbon",
+      "Neither carbon"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 37,
+     "section": "Oxidative Cleavage (Ozonolysis) of Alkynes",
+     "s": "Treating an internal alkyne (R–C≡C–R') with ozone (O3) followed by acetic acid (HOAc) cleaves the triple bond to yield:",
+     "c": [
+      "Aldehydes",
+      "Ketones",
+      "Carboxylic acids",
+      "Alcohols"
+     ],
+     "a": 2,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 38,
+     "section": "Oxidative Cleavage (Ozonolysis) of Alkynes",
+     "s": "What is the general product formula of the reaction: R–C≡C–R' + (1) O3, (2) HOAc → ?",
+     "c": [
+      "RCHO + R'CHO",
+      "RCO2H + R'CO2H",
+      "RCH2OH + R'CH2OH",
+      "R–CO–CO–R'"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 39,
+     "section": "Oxidative Cleavage (Ozonolysis) of Alkynes",
+     "s": "In the mechanism of alkyne ozonolysis, the initial ozonide undergoes rearrangement to form an:",
+     "c": [
+      "Enol",
+      "Ozonide",
+      "Alkynide",
+      "Epoxide"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 40,
+     "section": "Oxidative Cleavage (Ozonolysis) of Alkynes",
+     "s": "Treatment of the rearranged ozonide with Zn / H2O removes oxygen as ZnO and yields a:",
+     "c": [
+      "Diketone compound",
+      "Diol",
+      "Alkene",
+      "Haloalkene"
+     ],
+     "a": 0,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 41,
+     "section": "Oxidative Cleavage (Ozonolysis) of Alkynes",
+     "s": "Hydrolysis of the diketone intermediate in alkyne ozonolysis gives:",
+     "c": [
+      "Two alcohols",
+      "Two carboxylic acids",
+      "One aldehyde and one ketone",
+      "Two alkenes"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 42,
+     "section": "Oxidative Cleavage (Ozonolysis) of Alkynes",
+     "s": "Ozonolysis of 2-butyne (CH3–C≡C–CH3) yields:",
+     "c": [
+      "Two equivalents of acetic acid (CH3CO2H)",
+      "Acetaldehyde and acetone",
+      "Ethanol and methanol",
+      "Butane"
+     ],
+     "a": 0,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 43,
+     "section": "Oxidative Cleavage (Ozonolysis) of Alkynes",
+     "s": "Which of the following reagents converts a terminal alkyne into a ketone?",
+     "c": [
+      "Diborane / H2O2",
+      "H2SO4 / H2O / HgSO4",
+      "O3 / HOAc",
+      "2 H2 / Pt"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 44,
+     "section": "Oxidative Cleavage (Ozonolysis) of Alkynes",
+     "s": "Which of the following reagents converts a terminal alkyne into an aldehyde?",
+     "c": [
+      "H2SO4 / H2O / HgSO4",
+      "Diborane / H2O2",
+      "NaNH2",
+      "Br2 (2 equiv.)"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 45,
+     "section": "Oxidative Cleavage (Ozonolysis) of Alkynes",
+     "s": "What is the correct IUPAC name for the compound shown on Slide 6: CH3–CH=CH– C≡C–CH2–CH3?",
+     "c": [
+      "2-Hepten-4-yne",
+      "5-Hepten-3-yne",
+      "4-Heptyn-2-ene",
+      "2-Hepten-5-yne"
+     ],
+     "a": 0,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 46,
+     "section": "True or False Questions",
+     "s": "Alkynes are polar molecules held together by hydrogen bonds.",
+     "c": [
+      "True",
+      "False"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "tf"
+    },
+    {
+     "n": 47,
+     "section": "True or False Questions",
+     "s": "Alkynes up to four carbon atoms are gases at room temperature.",
+     "c": [
+      "True",
+      "False"
+     ],
+     "a": 0,
+     "w": "",
+     "type": "tf"
+    },
+    {
+     "n": 48,
+     "section": "True or False Questions",
+     "s": "When numbering a molecule containing both a double and a triple bond, the triple bond always takes priority even if it is further from the end.",
+     "c": [
+      "True",
+      "False"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "tf"
+    },
+    {
+     "n": 49,
+     "section": "True or False Questions",
+     "s": "In the IUPAC name of an enyne, “ene” is written before “yne” because of alphabetical order.",
+     "c": [
+      "True",
+      "False"
+     ],
+     "a": 0,
+     "w": "",
+     "type": "tf"
+    },
+    {
+     "n": 50,
+     "section": "True or False Questions",
+     "s": "The carbon atoms of the triple bond in acetylene (C2H2) are sp hybridized.",
+     "c": [
+      "True",
+      "False"
+     ],
+     "a": 0,
+     "w": "",
+     "type": "tf"
+    },
+    {
+     "n": 51,
+     "section": "True or False Questions",
+     "s": "The hydrogen attached to the carbon of a triple bond in a terminal alkyne is called the acetylenic hydrogen atom.",
+     "c": [
+      "True",
+      "False"
+     ],
+     "a": 0,
+     "w": "",
+     "type": "tf"
+    },
+    {
+     "n": 52,
+     "section": "True or False Questions",
+     "s": "A geminal dihalide has two halogen atoms bonded to adjacent carbon atoms.",
+     "c": [
+      "True",
+      "False"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "tf"
+    },
+    {
+     "n": 53,
+     "section": "True or False Questions",
+     "s": "Double dehydrohalogenation of a vicinal dibromide using 2 equivalents of NaNH2 yields an alkyne.",
+     "c": [
+      "True",
+      "False"
+     ],
+     "a": 0,
+     "w": "",
+     "type": "tf"
+    },
+    {
+     "n": 54,
+     "section": "True or False Questions",
+     "s": "An alkynide anion acts as a nucleophile when reacting with a primary alkyl halide to extend the carbon chain.",
+     "c": [
+      "True",
+      "False"
+     ],
+     "a": 0,
+     "w": "",
+     "type": "tf"
+    },
+    {
+     "n": 55,
+     "section": "True or False Questions",
+     "s": "Addition of two molar equivalents of Br2 to an alkyne yields a tetrabromoalkane.",
+     "c": [
+      "True",
+      "False"
+     ],
+     "a": 0,
+     "w": "",
+     "type": "tf"
+    },
+    {
+     "n": 56,
+     "section": "True or False Questions",
+     "s": "Addition of two molar equivalents of HCl to an alkyne follows Markovnikov's rule to form a vicinal dihalide.",
+     "c": [
+      "True",
+      "False"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "tf"
+    },
+    {
+     "n": 57,
+     "section": "True or False Questions",
+     "s": "Anti-Markovnikov addition of HBr to alkynes occurs when peroxides are present.",
+     "c": [
+      "True",
+      "False"
+     ],
+     "a": 0,
+     "w": "",
+     "type": "tf"
+    },
+    {
+     "n": 58,
+     "section": "True or False Questions",
+     "s": "Acid-catalyzed hydration of a terminal alkyne (H2SO4 / H2O / HgSO4) gives an aldehyde after tautomerization.",
+     "c": [
+      "True",
+      "False"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "tf"
+    },
+    {
+     "n": 59,
+     "section": "True or False Questions",
+     "s": "Hydroboration–oxidation of a terminal alkyne yields an aldehyde after tautomerization.",
+     "c": [
+      "True",
+      "False"
+     ],
+     "a": 0,
+     "w": "",
+     "type": "tf"
+    },
+    {
+     "n": 60,
+     "section": "True or False Questions",
+     "s": "Ozonolysis of alkynes followed by acetic acid cleaves the triple bond to produce carboxylic acids.",
+     "c": [
+      "True",
+      "False"
+     ],
+     "a": 0,
+     "w": "",
+     "type": "tf"
+    }
+   ]
+  },
+  {
+   "slug": "org-stereochemistry",
+   "file": "Stereo part.pdf",
+   "fileId": "1ukwdmrcC8XMXwpmZSNPHvm-VX7LCeSwh",
+   "title": "Stereochemistry",
+   "cards": [
+    {
+     "f": "Stereochemistry",
+     "b": "The branch of chemistry dealing with the three-dimensional structure of molecules."
+    },
+    {
+     "f": "Isomers",
+     "b": "Compounds with the same molecular formula but different structures."
+    },
+    {
+     "f": "Chain isomerism",
+     "b": "Same formula, different carbon chain (straight or branched), e.g. n-butane and 2-methylpropane."
+    },
+    {
+     "f": "Positional isomerism",
+     "b": "Same formula, different position of the same functional group, e.g. but-1-ene and but-2-ene."
+    },
+    {
+     "f": "Functional isomerism",
+     "b": "Same formula, different functional group, e.g. propanoic acid and methyl ethanoate (C3H6O2)."
+    },
+    {
+     "f": "Ring chain isomerism",
+     "b": "Same formula, open chain versus closed chain, e.g. propene and cyclopropane."
+    },
+    {
+     "f": "Tautomerism",
+     "b": "Isomers in dynamic equilibrium, such as keto and enol forms."
+    },
+    {
+     "f": "Geometrical isomerism",
+     "b": "Different spatial arrangement around a C=C: cis (Z) when similar or higher priority groups are on the same side, trans (E) when opposite."
+    },
+    {
+     "f": "Enantiomers",
+     "b": "Non-superimposable mirror images; opposite configuration at all stereocentres."
+    },
+    {
+     "f": "Diastereomers",
+     "b": "Stereoisomers that are not mirror images; opposite configuration at some stereocentres and the same at others."
+    },
+    {
+     "f": "Chiral carbon",
+     "b": "A carbon bonded to four different groups: asymmetric carbon, stereogenic centre."
+    },
+    {
+     "f": "Polarimeter",
+     "b": "Instrument measuring the rotation of plane polarized light; an achiral compound leaves it unchanged and is optically inactive."
+    },
+    {
+     "f": "Dextrorotatory / levorotatory",
+     "b": "Rotates plane polarized light clockwise (d, +) / anticlockwise (l, -)."
+    },
+    {
+     "f": "R / S",
+     "b": "Clockwise arrangement of ranked groups = R (rectus); anticlockwise = S (sinister)."
+    },
+    {
+     "f": "SN2 / E2 conditions",
+     "b": "SN2: polar aprotic, no heat. E2: polar aprotic with heat. SN1: polar protic, no heat. E1: polar protic with heat."
+    },
+    {
+     "f": "Constitutional (structural) isomers",
+     "b": "Same molecular formula, different connectivity: the atoms are joined in a different order."
+    },
+    {
+     "f": "Stereoisomers",
+     "b": "Same connectivity, different arrangement of the atoms in space."
+    },
+    {
+     "f": "Diad tautomerism",
+     "b": "The equilibrium comes from a 1,2-shift of hydrogen, e.g. the cyanide and iso-cyanide forms."
+    },
+    {
+     "f": "Triad tautomerism",
+     "b": "The equilibrium comes from a 1,3-shift of hydrogen; the two forms are triad tautomers."
+    },
+    {
+     "f": "Keto-enol tautomerism",
+     "b": "The keto form holds C=O, the enol form holds C=C-OH; they interconvert."
+    },
+    {
+     "f": "Why the keto form dominates",
+     "b": "The H-C-C=O bond has a higher dissociation energy than C=C-O-H, so the keto form is more stable: over 99%."
+    },
+    {
+     "f": "Acetone keto/enol ratio",
+     "b": "More than 99% keto, less than 1% enol, and the same for cyclohexanone."
+    },
+    {
+     "f": "What raises the enol percentage",
+     "b": "Conjugation, an intramolecular hydrogen bond, and a more acidic alpha hydrogen."
+    },
+    {
+     "f": "Acetoacetone",
+     "b": "About 80% enol, because conjugation and an intramolecular hydrogen bond stabilise the enol."
+    },
+    {
+     "f": "Imine-enamine tautomerism",
+     "b": "An imine holds C=N; the enamine holds C=C plus NH2; the hydrogen moves between N and C."
+    },
+    {
+     "f": "Oxime-nitroso tautomerism",
+     "b": "The oxime (C=N-OH) is in equilibrium with the nitroso form (CH-N=O)."
+    },
+    {
+     "f": "Alkyne-allene tautomerism",
+     "b": "The acidic alkyne hydrogen moves to give an allene, C=C=CH2."
+    },
+    {
+     "f": "Cause of tautomerism",
+     "b": "A labile acidic hydrogen alpha to an electron-withdrawing group such as C=O, C=N or NO2."
+    },
+    {
+     "f": "cis / Z",
+     "b": "The same or higher priority groups are on the same side of the double bond."
+    },
+    {
+     "f": "trans / E",
+     "b": "Those groups are on opposite sides of the double bond."
+    },
+    {
+     "f": "Why cis and trans do not interconvert",
+     "b": "Rotation about the double bond is blocked by the pi bond, so each form is a separate compound."
+    },
+    {
+     "f": "Optical isomerism",
+     "b": "Isomerism named for the effect of the isomers on plane polarised light."
+    },
+    {
+     "f": "Chirality (handedness)",
+     "b": "An object whose mirror image cannot be superposed on it, like left and right hands."
+    },
+    {
+     "f": "D/L system",
+     "b": "Draw the main carbon chain vertically; principal substituent on the right = D, on the left = L."
+    },
+    {
+     "f": "R/S system",
+     "b": "Rank the four groups on the chiral carbon: clockwise = R (rectus), anticlockwise = S (sinister)."
+    },
+    {
+     "f": "CIP priority order",
+     "b": "I > Br > Cl > S > F > O > N > 13C > 12C > 3H > 2H > 1H."
+    },
+    {
+     "f": "Dextrorotatory",
+     "b": "Rotates plane polarised light clockwise, written d or +."
+    },
+    {
+     "f": "Levorotatory",
+     "b": "Rotates plane polarised light anticlockwise, written l or -."
+    },
+    {
+     "f": "Optically inactive",
+     "b": "A compound that does not rotate the plane: either achiral, or an equal racemic mixture of both enantiomers."
+    },
+    {
+     "f": "d/l versus D/L",
+     "b": "d and l describe the direction the light is rotated; D and L describe the spatial family. They do not always match."
+    },
+    {
+     "f": "Enantiomers with several stereocentres",
+     "b": "Opposite configuration at every stereogenic centre, and mirror images of each other."
+    },
+    {
+     "f": "Thalidomide",
+     "b": "Sold as a mixture: the R form is a sedative, the S form is teratogenic, which is why shape matters."
+    },
+    {
+     "f": "Why enzymes distinguish isomers",
+     "b": "The active site is itself chiral, so only one shape fits and reacts."
+    },
+    {
+     "f": "Pharmacokinetic example: methotrexate",
+     "b": "L-methotrexate is absorbed better than D-methotrexate."
+    },
+    {
+     "f": "Pharmacokinetic example: omeprazole",
+     "b": "Esomeprazole is more bioavailable than racemic omeprazole."
+    },
+    {
+     "f": "Heterolytic bond breaking",
+     "b": "The bonding pair goes to one atom, giving ions such as R+ and X-: the basis of ionic reactions."
+    },
+    {
+     "f": "Homolytic bond breaking",
+     "b": "One electron goes to each atom, giving radicals R. and X.: the basis of radical reactions."
+    },
+    {
+     "f": "Substitution",
+     "b": "Y replaces X on the substrate: Y + R-X gives R-Y + X."
+    },
+    {
+     "f": "Elimination",
+     "b": "X and a hydrogen are removed from adjacent carbons, giving a double bond."
+    },
+    {
+     "f": "Addition",
+     "b": "Groups add across a double bond, as with C=O or C=NH."
+    },
+    {
+     "f": "SN1",
+     "b": "Unimolecular nucleophilic substitution: the leaving group departs first, giving a carbocation; rate depends on the substrate only."
+    },
+    {
+     "f": "SN2",
+     "b": "Bimolecular nucleophilic substitution: nucleophile attacks as the leaving group leaves, in one step, with no carbocation."
+    },
+    {
+     "f": "E1",
+     "b": "Unimolecular elimination: a carbocation forms, then a base removes a beta hydrogen to give the alkene."
+    },
+    {
+     "f": "E2",
+     "b": "Bimolecular elimination: base takes a beta hydrogen while the leaving group departs, with no carbocation."
+    },
+    {
+     "f": "Optimising SN2",
+     "b": "Polar aprotic solvent, no heat, a good nucleophile and a primary substrate."
+    },
+    {
+     "f": "Optimising E2",
+     "b": "Polar aprotic solvent with heat, and a strong bulky base."
+    },
+    {
+     "f": "Optimising SN1",
+     "b": "Polar protic solvent, no heat, and a tertiary substrate that gives a stable carbocation."
+    },
+    {
+     "f": "Optimising E1",
+     "b": "Polar protic solvent with heat."
+    },
+    {
+     "f": "Leaving group order",
+     "b": "I- leaves best, then Br-, then Cl-, then F-: the weaker, longer bond and the more stable anion leave first."
+    },
+    {
+     "f": "Polarizability and nucleophilicity",
+     "b": "More polarizable means a better nucleophile, so I- > Br- > Cl- > F- in a protic solvent."
+    },
+    {
+     "f": "Polar protic solvent",
+     "b": "Has O-H or N-H, so it solvates and steadies anions and cations: favours SN1 and E1."
+    },
+    {
+     "f": "Polar aprotic solvent",
+     "b": "Has no O-H or N-H, so the anion stays bare and reactive: favours SN2 and E2."
+    },
+    {
+     "f": "Carbocation stability",
+     "b": "3o > 2o > 1o > methyl, because alkyl groups donate electron density and spread the positive charge."
+    },
+    {
+     "f": "Rate of SN1 and carbocation stability",
+     "b": "The more stable the carbocation, the faster the SN1 reaction, so tertiary halides react fastest."
+    },
+    {
+     "f": "Synthetic utility of alkyl halides",
+     "b": "The halide is a good leaving group, so it can be swapped for alcohols, ethers, amines, nitriles and alkenes."
+    }
+   ],
+   "questions": [
+    {
+     "n": 1,
+     "section": "Introduction to Stereochemistry & Biological Importance",
+     "s": "Stereochemistry is defined as the branch of chemistry that deals with:",
+     "c": [
+      "The empirical formula of organic compounds",
+      "The three-dimensional structure of molecules",
+      "The nuclear composition of atoms",
+      "The combustion heat of hydrocarbons"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 2,
+     "section": "Introduction to Stereochemistry & Biological Importance",
+     "s": "In the story of thalidomide (C13H10N2O4), what was its primary intended medical use?",
+     "c": [
+      "Antibiotic",
+      "Sedative / hypnotic",
+      "Analgesic",
+      "Antihypertensive"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 3,
+     "section": "Introduction to Stereochemistry & Biological Importance",
+     "s": "In the original thalidomide drug mixture, which enantiomer was therapeutically active (sedative/hypnotic)?",
+     "c": [
+      "(R)-thalidomide",
+      "(S)-thalidomide",
+      "Both R and S equally",
+      "Neither isomer"
+     ],
+     "a": 0,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 4,
+     "section": "Introduction to Stereochemistry & Biological Importance",
+     "s": "Which enantiomer of thalidomide was responsible for the teratogenic effect (birth defects)?",
+     "c": [
+      "(R)-thalidomide",
+      "(S)-thalidomide",
+      "The achiral metabolite",
+      "The cis isomer"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 5,
+     "section": "Introduction to Stereochemistry & Biological Importance",
+     "s": "Why can enzymes and biological receptors distinguish between different stereoisomers?",
+     "c": [
+      "Stereoisomers have different molecular formulas",
+      "Enzymes have specific 3D chiral active/binding sites that fit only one isomer properly",
+      "Stereoisomers have completely different atomic masses",
+      "One isomer is always a gas and the other is a solid"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 6,
+     "section": "Introduction to Stereochemistry & Biological Importance",
+     "s": "Which form of epinephrine is the natural form that fits the enzyme active site to form the enzyme–substrate complex?",
+     "c": [
+      "(S)-(+)-epinephrine",
+      "(R)-(−)-epinephrine",
+      "Racemic epinephrine",
+      "cis-epinephrine"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 7,
+     "section": "Introduction to Stereochemistry & Biological Importance",
+     "s": "Regarding pharmacokinetic (PK) differences in absorption, which statement is correct?",
+     "c": [
+      "D-methotrexate is better absorbed than L-methotrexate",
+      "L-methotrexate is better absorbed than D-methotrexate",
+      "Both D- and L-methotrexate have identical absorption rates",
+      "Methotrexate is not absorbed orally in either form"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 8,
+     "section": "Introduction to Stereochemistry & Biological Importance",
+     "s": "Esomeprazole compared to racemic omeprazole is:",
+     "c": [
+      "Less bioavailable",
+      "More bioavailable",
+      "Inactive",
+      "Teratogenic"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 9,
+     "section": "Classification of Isomerism & Structural (Constitutional) Isomers",
+     "s": "Organic compounds having the same molecular formula but different structures (or arrangement of atoms) are called:",
+     "c": [
+      "Isotopes",
+      "Isomers",
+      "Polymers",
+      "Homologues"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 10,
+     "section": "Classification of Isomerism & Structural (Constitutional) Isomers",
+     "s": "Structural (constitutional) isomers have:",
+     "c": [
+      "Same molecular formula and same connectivity",
+      "Same molecular formula but different connectivity (atoms connected in a different order)",
+      "Different molecular formulas but same connectivity",
+      "Same spatial arrangement around a double bond"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 11,
+     "section": "Classification of Isomerism & Structural (Constitutional) Isomers",
+     "s": "Which of the following is NOT a type of structural isomerism?",
+     "c": [
+      "Chain isomerism",
+      "Positional isomerism",
+      "Optical isomerism",
+      "Ring–chain isomerism"
+     ],
+     "a": 2,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 12,
+     "section": "Classification of Isomerism & Structural (Constitutional) Isomers",
+     "s": "n-Butane and 2-methylpropane (both C4H10) are examples of:",
+     "c": [
+      "Positional isomers",
+      "Chain isomers",
+      "Functional isomers",
+      "Tautomers"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 13,
+     "section": "Classification of Isomerism & Structural (Constitutional) Isomers",
+     "s": "Chain isomerism differs specifically in:",
+     "c": [
+      "The nature of the carbon chain (straight or branched)",
+      "The type of functional group",
+      "The position of a double bond only",
+      "Rotation of plane-polarized light"
+     ],
+     "a": 0,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 14,
+     "section": "Classification of Isomerism & Structural (Constitutional) Isomers",
+     "s": "But-1-ene and but-2-ene (both C4H8) are examples of:",
+     "c": [
+      "Chain isomers",
+      "Positional isomers",
+      "Functional isomers",
+      "Geometrical isomers"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 15,
+     "section": "Classification of Isomerism & Structural (Constitutional) Isomers",
+     "s": "Positional isomers have the same molecular formula and differ in:",
+     "c": [
+      "The position of the same functional group",
+      "The nature of the functional group",
+      "Open chain vs. closed ring structure",
+      "Non-superimposable mirror images"
+     ],
+     "a": 0,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 16,
+     "section": "Classification of Isomerism & Structural (Constitutional) Isomers",
+     "s": "Propanoic acid and methyl ethanoate (both C3H6O2) are examples of:",
+     "c": [
+      "Chain isomers",
+      "Positional isomers",
+      "Functional isomers",
+      "Diastereomers"
+     ],
+     "a": 2,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 17,
+     "section": "Classification of Isomerism & Structural (Constitutional) Isomers",
+     "s": "Propene and cyclopropane (both C3H6) are examples of:",
+     "c": [
+      "Chain isomers",
+      "Ring–chain isomers",
+      "Tautomers",
+      "Optical isomers"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 18,
+     "section": "Classification of Isomerism & Structural (Constitutional) Isomers",
+     "s": "Ring–chain isomers differ in whether the carbon atoms form:",
+     "c": [
+      "An open chain or a closed chain (ring)",
+      "Cis or trans arrangement",
+      "D or L configuration",
+      "A ketone or an ester"
+     ],
+     "a": 0,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 19,
+     "section": "Tautomerism — Types, Ratios & Mechanism",
+     "s": "Tautomerism is a special kind of functional group isomerism characterized by:",
+     "c": [
+      "Dynamic equilibrium involving reversible migration of a hydrogen atom (and a valence bond)",
+      "Permanent non-interconvertible bond breaking",
+      "Non-superimposable mirror images",
+      "Restricted rotation around a C=C double bond"
+     ],
+     "a": 0,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 20,
+     "section": "Tautomerism — Types, Ratios & Mechanism",
+     "s": "In diad tautomerism, the dynamic equilibrium is obtained by:",
+     "c": [
+      "1,2-migration of a hydrogen atom",
+      "1,3-migration of a hydrogen atom",
+      "1,4-migration of a methyl group",
+      "1,5-migration of a halogen atom"
+     ],
+     "a": 0,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 21,
+     "section": "Tautomerism — Types, Ratios & Mechanism",
+     "s": "The equilibrium between the cyanide form (H–C≡N) and the isocyanide form (H–N≡C) is an example of:",
+     "c": [
+      "Diad tautomerism",
+      "Triad tautomerism",
+      "Keto–enol tautomerism",
+      "Ring–chain isomerism"
+     ],
+     "a": 0,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 22,
+     "section": "Tautomerism — Types, Ratios & Mechanism",
+     "s": "In triad tautomerism, the equilibrium is obtained by:",
+     "c": [
+      "1,2-migration of a hydrogen atom",
+      "1,3-migration of a hydrogen atom",
+      "1,2-migration of a hydroxyl group",
+      "Homolytic cleavage"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 23,
+     "section": "Tautomerism — Types, Ratios & Mechanism",
+     "s": "In keto–enol tautomers, the two functional groups in equilibrium are:",
+     "c": [
+      "Ketonic group (C=O) and alkeneol/enol (C=C–OH)",
+      "Aldehyde (–CHO) and ester (–COOR)",
+      "Imine (C=N) and amine (–NH2)",
+      "Oxime (C=N–OH) and nitro (–NO2)"
+     ],
+     "a": 0,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 24,
+     "section": "Tautomerism — Types, Ratios & Mechanism",
+     "s": "In simple ketones like acetone and cyclohexanone, approximately what percentage exists in the keto form?",
+     "c": [
+      "Less than 1%",
+      "About 20%",
+      "About 50%",
+      "More than 99%"
+     ],
+     "a": 3,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 25,
+     "section": "Tautomerism — Types, Ratios & Mechanism",
+     "s": "Why is the keto form generally much more stable than the enol form in simple ketones?",
+     "c": [
+      "The bond dissociation energy of H–C–C=O is higher than that of C=C–O–H",
+      "The enol form cannot exist in liquid phase",
+      "The keto form has more hydrogen bonds",
+      "The enol form has higher molecular weight"
+     ],
+     "a": 0,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 26,
+     "section": "Tautomerism — Types, Ratios & Mechanism",
+     "s": "In acetylacetone (a 1,3-diketone), what is the approximate percentage of the enol form at equilibrium?",
+     "c": [
+      "Less than 1%",
+      "20%",
+      "50%",
+      "80%"
+     ],
+     "a": 3,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 27,
+     "section": "Tautomerism — Types, Ratios & Mechanism",
+     "s": "Which of the following factors increases the percentage of the enol form beyond 1%?",
+     "c": [
+      "Conjugation",
+      "Intramolecular hydrogen bonding (HB)",
+      "Increased acidity of the α-hydrogen",
+      "All of the above"
+     ],
+     "a": 3,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 28,
+     "section": "Tautomerism — Types, Ratios & Mechanism",
+     "s": "In imine–enamine tautomerism, an imine contains which functional group?",
+     "c": [
+      "C=O",
+      "C=N",
+      "C=N–OH",
+      "–N=O"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 29,
+     "section": "Tautomerism — Types, Ratios & Mechanism",
+     "s": "In oxime–nitroso tautomerism, the oxime group (C=N–OH) is in equilibrium with:",
+     "c": [
+      "–CH–N=O (nitroso tautomer)",
+      "–C≡N (nitrile)",
+      "–C=C–NH2 (enamine)",
+      "–C=C=CH2 (allene)"
+     ],
+     "a": 0,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 30,
+     "section": "Tautomerism — Types, Ratios & Mechanism",
+     "s": "The equilibrium between –HC–C≡C–H and –C=C=CH2 represents which type of tautomerism?",
+     "c": [
+      "Keto–enol",
+      "Imine–enamine",
+      "Oxime–nitroso",
+      "Alkyne–allene"
+     ],
+     "a": 3,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 31,
+     "section": "Tautomerism — Types, Ratios & Mechanism",
+     "s": "What is the main requirement/reason for tautomerism to occur in a molecule?",
+     "c": [
+      "The existence of a labile or acidic hydrogen at the α-position to an electron-withdrawing group (e.g., C=O, C=N, NO2)",
+      "The presence of a chiral carbon atom",
+      "The absence of any heteroatoms",
+      "A cyclic ring of at least 6 carbons"
+     ],
+     "a": 0,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 32,
+     "section": "Stereoisomerism — Geometrical (cis/trans) Isomers",
+     "s": "Stereoisomers have the same molecular formula and the same connectivity, but differ in:",
+     "c": [
+      "The spatial arrangement of their atoms in space",
+      "The number of carbon atoms",
+      "The order in which atoms are bonded together",
+      "Their functional groups"
+     ],
+     "a": 0,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 33,
+     "section": "Stereoisomerism — Geometrical (cis/trans) Isomers",
+     "s": "Geometrical isomerism is caused by different spatial arrangements of atoms or groups around a:",
+     "c": [
+      "C–C single bond",
+      "C=C double bond",
+      "C–H bond",
+      "O–H bond"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 34,
+     "section": "Stereoisomerism — Geometrical (cis/trans) Isomers",
+     "s": "When two similar or higher-priority groups are on the same side of the double bond, the isomer is called:",
+     "c": [
+      "cis (Z)",
+      "trans (E)",
+      "R",
+      "D"
+     ],
+     "a": 0,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 35,
+     "section": "Stereoisomerism — Geometrical (cis/trans) Isomers",
+     "s": "When two similar or higher-priority groups are on opposite sides of the double bond, the isomer is called:",
+     "c": [
+      "cis (Z)",
+      "trans (E)",
+      "S",
+      "L"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 36,
+     "section": "Stereoisomerism — Geometrical (cis/trans) Isomers",
+     "s": "According to Slide 26, what are the boiling points listed for cis-2-butene and trans-2-butene?",
+     "c": [
+      "cis-2-butene: 227 K, trans-2-butene: 274 K",
+      "cis-2-butene: 300 K, trans-2-butene: 200 K",
+      "Both have the exact same boiling point",
+      "cis-2-butene: 100 K, trans-2-butene: 150 K"
+     ],
+     "a": 0,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 37,
+     "section": "Optical Isomerism, Chirality & Polarimeter",
+     "s": "Optical isomers are named this way because of their effect on:",
+     "c": [
+      "Infrared heat",
+      "Plane-polarized light",
+      "X-rays",
+      "Magnetic fields"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 38,
+     "section": "Optical Isomerism, Chirality & Polarimeter",
+     "s": "Optical isomers that are non-superimposable mirror images of each other are called:",
+     "c": [
+      "Diastereomers",
+      "Enantiomers",
+      "Tautomers",
+      "Constitutional isomers"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 39,
+     "section": "Optical Isomerism, Chirality & Polarimeter",
+     "s": "A chiral carbon atom (also called an asymmetric carbon or stereogenic center) is bonded to:",
+     "c": [
+      "Four identical groups",
+      "Four different groups",
+      "Two double bonds",
+      "Three hydrogen atoms"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 40,
+     "section": "Optical Isomerism, Chirality & Polarimeter",
+     "s": "A classic everyday analogy for non-superimposable mirror images (chirality or handedness) is:",
+     "c": [
+      "A sphere and its mirror image",
+      "Left and right hands",
+      "Two identical wooden cubes",
+      "A flat circle"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 41,
+     "section": "Optical Isomerism, Chirality & Polarimeter",
+     "s": "D-alanine and L-alanine are examples of:",
+     "c": [
+      "Enantiomers",
+      "Chain isomers",
+      "Positional isomers",
+      "Ring–chain isomers"
+     ],
+     "a": 0,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 42,
+     "section": "Optical Isomerism, Chirality & Polarimeter",
+     "s": "Stereoisomers that are NOT mirror images of each other (opposite at some stereocenters, same at others) are called:",
+     "c": [
+      "Enantiomers",
+      "Diastereomers",
+      "Identical molecules",
+      "Tautomers"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 43,
+     "section": "Optical Isomerism, Chirality & Polarimeter",
+     "s": "In a pair of enantiomers with multiple stereogenic centers, the configurations at ALL stereogenic centers are:",
+     "c": [
+      "Identical",
+      "Opposite",
+      "Opposite at only one center",
+      "Randomly assigned"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 44,
+     "section": "Optical Isomerism, Chirality & Polarimeter",
+     "s": "A compound that rotates plane-polarized light toward the right (clockwise) is called:",
+     "c": [
+      "Dextrorotatory (‘d’ or ‘+’)",
+      "Levorotatory (‘l’ or ‘−’)",
+      "Optically inactive",
+      "Achiral"
+     ],
+     "a": 0,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 45,
+     "section": "Optical Isomerism, Chirality & Polarimeter",
+     "s": "A compound that rotates plane-polarized light toward the left (anti-clockwise) is called:",
+     "c": [
+      "Dextrorotatory (‘d’ or ‘+’)",
+      "Levorotatory (‘l’ or ‘−’)",
+      "Achiral",
+      "Racemic"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 46,
+     "section": "Optical Isomerism, Chirality & Polarimeter",
+     "s": "In a polarimeter, what happens to plane-polarized light when it passes through a sample tube containing an achiral compound?",
+     "c": [
+      "The plane of polarization is rotated clockwise",
+      "The plane of polarization is rotated counterclockwise",
+      "The plane of polarization is NOT changed (optically inactive)",
+      "The light is completely absorbed"
+     ],
+     "a": 2,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 47,
+     "section": "Optical Isomerism, Chirality & Polarimeter",
+     "s": "The angle α measured in degrees (°) by which a chiral compound rotates plane-polarized light is called the:",
+     "c": [
+      "Bond angle",
+      "Observed rotation",
+      "Refractive index",
+      "Melting point"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 48,
+     "section": "D/L and R/S Configuration Systems",
+     "s": "In the D / L system, with the main carbon chain positioned vertically, if the principal substituent is on the RIGHT, it is assigned:",
+     "c": [
+      "D configuration",
+      "L configuration",
+      "R configuration",
+      "S configuration"
+     ],
+     "a": 0,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 49,
+     "section": "D/L and R/S Configuration Systems",
+     "s": "In the D / L system for an amino acid, when the –NH3+ group is positioned on the LEFT side, it is the:",
+     "c": [
+      "D-amino acid",
+      "L-amino acid",
+      "cis-amino acid",
+      "Achiral amino acid"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 50,
+     "section": "D/L and R/S Configuration Systems",
+     "s": "In the R / S system, when the ranked groups (1 → 2 → 3, with 4 pointing away) are oriented clockwise, the configuration is:",
+     "c": [
+      "R (rectus)",
+      "S (sinister)",
+      "D",
+      "L"
+     ],
+     "a": 0,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 51,
+     "section": "D/L and R/S Configuration Systems",
+     "s": "In the R / S system, when the ranked groups (1 → 2 → 3, with 4 pointing away) are oriented counterclockwise (anti-clockwise), the configuration is:",
+     "c": [
+      "R (rectus)",
+      "S (sinister)",
+      "Z",
+      "E"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 52,
+     "section": "D/L and R/S Configuration Systems",
+     "s": "Which of the following shows the correct priority order in the R/S system?",
+     "c": [
+      "I > Br > Cl > S > F > O > N > 13C > 12C > 3H > 2H > 1H",
+      "F > Cl > Br > I > O > N > C > H",
+      "H > C > N > O > F > Cl > Br > I",
+      "1H > 2H > 3H > 12C > 13C"
+     ],
+     "a": 0,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 53,
+     "section": "D/L and R/S Configuration Systems",
+     "s": "Between two molecules with configurations (R,R) and (S,S) at their two stereogenic centers, the relationship is:",
+     "c": [
+      "Enantiomers",
+      "Diastereomers",
+      "Identical",
+      "Constitutional isomers"
+     ],
+     "a": 0,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 54,
+     "section": "D/L and R/S Configuration Systems",
+     "s": "Between two molecules with configurations (R,R) and (R,S) at their two stereogenic centers, the relationship is:",
+     "c": [
+      "Enantiomers",
+      "Diastereomers",
+      "Identical",
+      "Tautomers"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 55,
+     "section": "Reaction Types & Bond Cleavage",
+     "s": "In ionic reactions, bond breaking and bond making take place in a:",
+     "c": [
+      "Homolytic fashion",
+      "Heterolytic fashion",
+      "Free-radical fashion",
+      "Concerted fashion only"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 56,
+     "section": "Reaction Types & Bond Cleavage",
+     "s": "In radical reactions, bond breaking and bond making take place in a:",
+     "c": [
+      "Heterolytic fashion",
+      "Homolytic fashion",
+      "Nucleophilic fashion",
+      "Electrophilic fashion"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 57,
+     "section": "Reaction Types & Bond Cleavage",
+     "s": "Homolytic cleavage of R–X produces:",
+     "c": [
+      "R+ + X−",
+      "R• + X• (free radicals)",
+      "R− + X+",
+      "R=X + H2"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 58,
+     "section": "Reaction Types & Bond Cleavage",
+     "s": "The reaction Y− + R–X → R–Y + X− is an example of an ionic:",
+     "c": [
+      "Addition",
+      "Elimination",
+      "Substitution",
+      "Tautomerization"
+     ],
+     "a": 2,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 59,
+     "section": "Reaction Types & Bond Cleavage",
+     "s": "In elimination reactions, a base (B:−) removes a hydrogen atom from the:",
+     "c": [
+      "α-carbon",
+      "β-carbon",
+      "γ-carbon",
+      "Leaving group"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 60,
+     "section": "SN1, SN2, E1, E2 Mechanisms & Factors",
+     "s": "SN1 stands for:",
+     "c": [
+      "Unimolecular nucleophilic substitution",
+      "Bimolecular nucleophilic substitution",
+      "Unimolecular elimination",
+      "Bimolecular elimination"
+     ],
+     "a": 0,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 61,
+     "section": "SN1, SN2, E1, E2 Mechanisms & Factors",
+     "s": "SN1 reactions proceed through the formation of which intermediate?",
+     "c": [
+      "Carbanion",
+      "Carbocation (C+)",
+      "Free radical",
+      "Ozonide"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 62,
+     "section": "SN1, SN2, E1, E2 Mechanisms & Factors",
+     "s": "SN2 stands for:",
+     "c": [
+      "Unimolecular nucleophilic substitution",
+      "Bimolecular nucleophilic substitution",
+      "Unimolecular elimination",
+      "Bimolecular elimination"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 63,
+     "section": "SN1, SN2, E1, E2 Mechanisms & Factors",
+     "s": "Which mechanism proceeds in a single step with NO carbocation (C+) intermediate?",
+     "c": [
+      "SN1",
+      "SN2",
+      "E1",
+      "Both SN1 and E1"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 64,
+     "section": "SN1, SN2, E1, E2 Mechanisms & Factors",
+     "s": "E1 stands for:",
+     "c": [
+      "Unimolecular elimination (with C+ intermediate)",
+      "Bimolecular elimination (no C+ intermediate)",
+      "Unimolecular substitution",
+      "Electrophilic addition"
+     ],
+     "a": 0,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 65,
+     "section": "SN1, SN2, E1, E2 Mechanisms & Factors",
+     "s": "In E2 (bimolecular β-elimination), the π bond is formed between:",
+     "c": [
+      "α and β carbons",
+      "β and γ carbons",
+      "Two α carbons",
+      "Leaving group and α carbon"
+     ],
+     "a": 0,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 66,
+     "section": "SN1, SN2, E1, E2 Mechanisms & Factors",
+     "s": "Increased polarizability of a halogen anion makes it a better nucleophile. What is the correct nucleophilicity order?",
+     "c": [
+      "I− > Br− > Cl− > F−",
+      "F− > Cl− > Br− > I−",
+      "Cl− > Br− > I− > F−",
+      "Br− > I− > F− > Cl−"
+     ],
+     "a": 0,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 67,
+     "section": "SN1, SN2, E1, E2 Mechanisms & Factors",
+     "s": "To optimize the rate of an SN2 reaction, which solvent and temperature condition is preferred?",
+     "c": [
+      "Polar aprotic solvent, no heat",
+      "Polar protic solvent, heat",
+      "Polar protic solvent, no heat",
+      "Nonpolar solvent, high heat"
+     ],
+     "a": 0,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 68,
+     "section": "SN1, SN2, E1, E2 Mechanisms & Factors",
+     "s": "To optimize the rate of an SN1 reaction, which solvent and temperature condition is preferred?",
+     "c": [
+      "Polar aprotic solvent, heat",
+      "Polar protic solvent, no heat",
+      "Nonpolar solvent, no heat",
+      "Polar aprotic solvent, no heat"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 69,
+     "section": "SN1, SN2, E1, E2 Mechanisms & Factors",
+     "s": "To optimize the rate of an E1 reaction, which condition is preferred?",
+     "c": [
+      "Polar protic solvent, heat",
+      "Polar aprotic solvent, no heat",
+      "Nonpolar solvent, no heat",
+      "Polar protic solvent, no heat"
+     ],
+     "a": 0,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 70,
+     "section": "SN1, SN2, E1, E2 Mechanisms & Factors",
+     "s": "What is the correct order of carbocation stability (and increasing rate of SN1 reactions)?",
+     "c": [
+      "3° > 2° > 1° > methyl",
+      "methyl > 1° > 2° > 3°",
+      "2° > 3° > 1° > methyl",
+      "1° > 2° > 3° > methyl"
+     ],
+     "a": 0,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 71,
+     "section": "Synthetic Utility of Alkyl Halides",
+     "s": "Reaction of CH3CH2Cl with HO− produces:",
+     "c": [
+      "An alcohol (CH3CH2OH)",
+      "A thiol",
+      "An ether",
+      "A nitrile"
+     ],
+     "a": 0,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 72,
+     "section": "Synthetic Utility of Alkyl Halides",
+     "s": "Reaction of CH3CH2Br with HS− produces:",
+     "c": [
+      "An alcohol",
+      "A thiol (CH3CH2SH)",
+      "A thioether",
+      "An amine"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 73,
+     "section": "Synthetic Utility of Alkyl Halides",
+     "s": "Reaction of CH3CH2I with RO− produces:",
+     "c": [
+      "An ether (CH3CH2OR)",
+      "A thioether",
+      "A nitrile",
+      "An alkyne"
+     ],
+     "a": 0,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 74,
+     "section": "Synthetic Utility of Alkyl Halides",
+     "s": "Reaction of CH3CH2Cl with −NH2 produces:",
+     "c": [
+      "A nitrile",
+      "A primary amine (CH3CH2NH2)",
+      "An alkyne",
+      "A thiol"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 75,
+     "section": "Synthetic Utility of Alkyl Halides",
+     "s": "Reaction of CH3CH2I with cyanide ion (−C≡N) produces:",
+     "c": [
+      "An ether",
+      "A thiol",
+      "A nitrile (CH3CH2C≡N)",
+      "An amine"
+     ],
+     "a": 2,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 76,
+     "section": "True or False Questions",
+     "s": "In thalidomide, the (S)-enantiomer is therapeutically active while the (R)-enantiomer is teratogenic.",
+     "c": [
+      "True",
+      "False"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "tf"
+    },
+    {
+     "n": 77,
+     "section": "True or False Questions",
+     "s": "(R)-(−)-epinephrine is the natural isomer that fits the enzyme active site.",
+     "c": [
+      "True",
+      "False"
+     ],
+     "a": 0,
+     "w": "",
+     "type": "tf"
+    },
+    {
+     "n": 78,
+     "section": "True or False Questions",
+     "s": "Esomeprazole is more bioavailable than racemic omeprazole.",
+     "c": [
+      "True",
+      "False"
+     ],
+     "a": 0,
+     "w": "",
+     "type": "tf"
+    },
+    {
+     "n": 79,
+     "section": "True or False Questions",
+     "s": "Structural (constitutional) isomers have the same connectivity of atoms.",
+     "c": [
+      "True",
+      "False"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "tf"
+    },
+    {
+     "n": 80,
+     "section": "True or False Questions",
+     "s": "n-Butane and 2-methylpropane are chain isomers.",
+     "c": [
+      "True",
+      "False"
+     ],
+     "a": 0,
+     "w": "",
+     "type": "tf"
+    },
+    {
+     "n": 81,
+     "section": "True or False Questions",
+     "s": "But-1-ene and but-2-ene are positional isomers.",
+     "c": [
+      "True",
+      "False"
+     ],
+     "a": 0,
+     "w": "",
+     "type": "tf"
+    },
+    {
+     "n": 82,
+     "section": "True or False Questions",
+     "s": "Propanoic acid and methyl ethanoate are functional isomers.",
+     "c": [
+      "True",
+      "False"
+     ],
+     "a": 0,
+     "w": "",
+     "type": "tf"
+    },
+    {
+     "n": 83,
+     "section": "True or False Questions",
+     "s": "Propene and cyclopropane are ring–chain isomers.",
+     "c": [
+      "True",
+      "False"
+     ],
+     "a": 0,
+     "w": "",
+     "type": "tf"
+    },
+    {
+     "n": 84,
+     "section": "True or False Questions",
+     "s": "Diad tautomerism involves a 1,3-migration of a hydrogen atom.",
+     "c": [
+      "True",
+      "False"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "tf"
+    },
+    {
+     "n": 85,
+     "section": "True or False Questions",
+     "s": "In acetone and cyclohexanone, the keto form exists in more than 99% at equilibrium.",
+     "c": [
+      "True",
+      "False"
+     ],
+     "a": 0,
+     "w": "",
+     "type": "tf"
+    },
+    {
+     "n": 86,
+     "section": "True or False Questions",
+     "s": "In acetylacetone, conjugation and intramolecular hydrogen bonding increase the enol form to about 80%.",
+     "c": [
+      "True",
+      "False"
+     ],
+     "a": 0,
+     "w": "",
+     "type": "tf"
+    },
+    {
+     "n": 87,
+     "section": "True or False Questions",
+     "s": "Imine–enamine tautomerism involves C=N and C=C–NH2 structures.",
+     "c": [
+      "True",
+      "False"
+     ],
+     "a": 0,
+     "w": "",
+     "type": "tf"
+    },
+    {
+     "n": 88,
+     "section": "True or False Questions",
+     "s": "In geometrical isomerism, ‘trans’ means similar groups are on the same side of the double bond.",
+     "c": [
+      "True",
+      "False"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "tf"
+    },
+    {
+     "n": 89,
+     "section": "True or False Questions",
+     "s": "Enantiomers are non-superimposable mirror images of each other.",
+     "c": [
+      "True",
+      "False"
+     ],
+     "a": 0,
+     "w": "",
+     "type": "tf"
+    },
+    {
+     "n": 90,
+     "section": "True or False Questions",
+     "s": "Diastereomers are mirror images of each other.",
+     "c": [
+      "True",
+      "False"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "tf"
+    },
+    {
+     "n": 91,
+     "section": "True or False Questions",
+     "s": "A chiral carbon atom is bonded to four different groups.",
+     "c": [
+      "True",
+      "False"
+     ],
+     "a": 0,
+     "w": "",
+     "type": "tf"
+    },
+    {
+     "n": 92,
+     "section": "True or False Questions",
+     "s": "A dextrorotatory compound rotates plane-polarized light toward the right (clockwise).",
+     "c": [
+      "True",
+      "False"
+     ],
+     "a": 0,
+     "w": "",
+     "type": "tf"
+    },
+    {
+     "n": 93,
+     "section": "True or False Questions",
+     "s": "An achiral compound rotates plane-polarized light in a polarimeter.",
+     "c": [
+      "True",
+      "False"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "tf"
+    },
+    {
+     "n": 94,
+     "section": "True or False Questions",
+     "s": "In the R/S system, clockwise orientation of ranked groups (1→2→3) corresponds to the R (rectus) configuration.",
+     "c": [
+      "True",
+      "False"
+     ],
+     "a": 0,
+     "w": "",
+     "type": "tf"
+    },
+    {
+     "n": 95,
+     "section": "True or False Questions",
+     "s": "In ionic reactions, bond breaking and bond making occur homolytically.",
+     "c": [
+      "True",
+      "False"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "tf"
+    },
+    {
+     "n": 96,
+     "section": "True or False Questions",
+     "s": "SN1 and E1 reactions both involve a carbocation (C+) intermediate.",
+     "c": [
+      "True",
+      "False"
+     ],
+     "a": 0,
+     "w": "",
+     "type": "tf"
+    },
+    {
+     "n": 97,
+     "section": "True or False Questions",
+     "s": "Polar aprotic solvents optimize the rate of SN2 reactions.",
+     "c": [
+      "True",
+      "False"
+     ],
+     "a": 0,
+     "w": "",
+     "type": "tf"
+    },
+    {
+     "n": 98,
+     "section": "True or False Questions",
+     "s": "Heat favors elimination (E1/E2) over substitution (SN1/SN2).",
+     "c": [
+      "True",
+      "False"
+     ],
+     "a": 0,
+     "w": "",
+     "type": "tf"
+    },
+    {
+     "n": 99,
+     "section": "True or False Questions",
+     "s": "A methyl carbocation (CH3+) is more stable than a tertiary carbocation (3°).",
+     "c": [
+      "True",
+      "False"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "tf"
+    },
+    {
+     "n": 100,
+     "section": "True or False Questions",
+     "s": "Reaction of CH3CH2Br with RS− produces a thioether (CH3CH2SR).",
+     "c": [
+      "True",
+      "False"
+     ],
+     "a": 0,
+     "w": "",
+     "type": "tf"
+    }
+   ]
+  },
+  {
+   "slug": "org-atomic-structure-alkanes",
+   "file": "ORGANIC CHEMISTRY 1.pdf",
+   "fileId": "1aY9PDF26kkKUL3CcZqH2_wiwuoNz6ut1",
+   "title": "Atomic structure, bonding, hybridization and alkanes",
+   "cards": [
+    {
+     "f": "Atom",
+     "b": "An extremely small positively charged nucleus surrounded by a cloud of negatively charged electrons."
+    },
+    {
+     "f": "Orbital",
+     "b": "A region of space around the nucleus where there is a 95% chance of finding the electron."
+    },
+    {
+     "f": "s orbital",
+     "b": "Spherical space around the nucleus; a 1s orbital holding 2 electrons is written 1s2."
+    },
+    {
+     "f": "p orbitals",
+     "b": "Three equivalent orbitals at right angles to each other at any one energy level: px, py, pz."
+    },
+    {
+     "f": "Third energy level",
+     "b": "Holds 3s, three 3p and five 3d orbitals: nine orbitals altogether."
+    },
+    {
+     "f": "Covalent bond",
+     "b": "Sharing of electrons between atoms; common in organic compounds, e.g. CH4."
+    },
+    {
+     "f": "Ionic bond",
+     "b": "Transfer of electrons: one atom loses an electron (cation) and another gains it (anion)."
+    },
+    {
+     "f": "Coordinate (dative) bond",
+     "b": "Both shared electrons come from one atom, e.g. nitrogen in ammonia donating to H+ to form the ammonium ion."
+    },
+    {
+     "f": "Hydrogen bond",
+     "b": "A weaker polar covalent interaction between O and H, giving H a partial positive charge; explains many properties of water."
+    },
+    {
+     "f": "sp3 / sp2 / sp hybridization",
+     "b": "sp3: tetrahedral. sp2: trigonal planar 120 degrees with one unhybridized p orbital. sp: linear 180 degrees with two unhybridized p orbitals."
+    },
+    {
+     "f": "First ten alkanes",
+     "b": "Methane, ethane, propane, butane, pentane, hexane, heptane, octane, nonane, decane."
+    },
+    {
+     "f": "n-, iso-, neo-",
+     "b": "n-: continuous unbranched chain. iso-: end is (CH3)2CH-. neo-: end is (CH3)3C-."
+    },
+    {
+     "f": "IUPAC naming of alkanes",
+     "b": "Longest chain and its name, number from the end nearest the substituent, give each substituent its number, then state substituents alphabetically."
+    },
+    {
+     "f": "Orbit vs orbital",
+     "b": "An orbit is a definite path like a planet's; an orbital is a region of space where the electron is found 95% of the time."
+    },
+    {
+     "f": "Shape of the s orbital",
+     "b": "Spherical, symmetrical around the nucleus. Written 1s2 when it holds two electrons."
+    },
+    {
+     "f": "Shape of a p orbital",
+     "b": "Two lobes touching at the nucleus, like two tied balloons. Three per level: px, py, pz, at right angles."
+    },
+    {
+     "f": "Why px, py, pz",
+     "b": "The names only record which axis the orbital lies along; the three have the same energy."
+    },
+    {
+     "f": "Shape of d orbitals",
+     "b": "Five orbitals at the third level with complex four-lobed shapes."
+    },
+    {
+     "f": "Orbitals in the third level",
+     "b": "3s (1) + 3p (3) + 3d (5) = 9 orbitals, so the level holds up to 18 electrons."
+    },
+    {
+     "f": "Covalent bond in CH4",
+     "b": "The carbon shares one electron pair with each of four hydrogens; the pairs belong to both nuclei."
+    },
+    {
+     "f": "Ionic bonding",
+     "b": "Electrons are transferred: the atom that loses one becomes a cation, the atom that gains one becomes an anion."
+    },
+    {
+     "f": "Hydrogen bond strength",
+     "b": "Much weaker than ionic or covalent; it acts between molecules and raises boiling points, as in water."
+    },
+    {
+     "f": "Why hydrogen bonding happens",
+     "b": "H bonded to a very electronegative atom (O, N) is left with a partial positive charge and is attracted to a lone pair nearby."
+    },
+    {
+     "f": "Carbon electron configuration",
+     "b": "Atomic number 6, so 1s2 2s2 2p2: only two unpaired electrons before promotion."
+    },
+    {
+     "f": "Why carbon hybridizes",
+     "b": "One 2s electron is promoted to 2p, then the orbitals mix so carbon can form four equal bonds."
+    },
+    {
+     "f": "sp3 hybridization",
+     "b": "One s + three p give four equivalent orbitals, tetrahedral, 109.5 degrees, as in methane."
+    },
+    {
+     "f": "sp2 hybridization",
+     "b": "One s + two p give three orbitals in a trigonal plane at 120 degrees, leaving one p unhybridized."
+    },
+    {
+     "f": "sp hybridization",
+     "b": "One s + one p give two orbitals at 180 degrees, leaving two p unhybridized, as in ethyne."
+    },
+    {
+     "f": "Where the unhybridized p sits in sp2",
+     "b": "Perpendicular to the plane of the three sp2 orbitals, and it forms the pi bond."
+    },
+    {
+     "f": "Sigma bond in ethene",
+     "b": "One sp2 orbital of each carbon overlaps head-on; each carbon also makes two sigma bonds to hydrogen with its other sp2 orbitals."
+    },
+    {
+     "f": "Pi bond",
+     "b": "Side-by-side overlap of two parallel p orbitals, above and below the sigma axis. It blocks rotation about the bond."
+    },
+    {
+     "f": "Bonds in ethyne C2H2",
+     "b": "One sigma from sp-sp overlap plus two pi bonds from the two pairs of p orbitals; the molecule is linear."
+    },
+    {
+     "f": "Aliphatic hydrocarbons",
+     "b": "Alkanes, alkenes and alkynes, plus cyclic aliphatic compounds such as cycloalkanes."
+    },
+    {
+     "f": "Aromatic hydrocarbons",
+     "b": "Rings with a delocalised pi system, benzene being the parent example."
+    },
+    {
+     "f": "Alkane general formula",
+     "b": "CnH2n+2; fully saturated, only single bonds."
+    },
+    {
+     "f": "Cycloalkane general formula",
+     "b": "CnH2n, two hydrogens fewer than the open chain because the ends are joined."
+    },
+    {
+     "f": "First ten alkanes and formulas",
+     "b": "Methane CH4, ethane C2H6, propane C3H8, butane C4H10, pentane C5H12, hexane C6H14, heptane C7H16, octane C8H18, nonane C9H20, decane C10H22."
+    },
+    {
+     "f": "n- prefix",
+     "b": "A continuous, unbranched chain: n-pentane, n-hexane."
+    },
+    {
+     "f": "iso- prefix",
+     "b": "Used for alkanes of six carbons or fewer whose chain ends in (CH3)2CH-, e.g. isobutane, isopentane."
+    },
+    {
+     "f": "neo- prefix",
+     "b": "Two branches on the same carbon at the end of the chain."
+    },
+    {
+     "f": "IUPAC step 1",
+     "b": "Choose the longest continuous carbon chain and name it as the parent."
+    },
+    {
+     "f": "IUPAC step 2",
+     "b": "Number the chain from the end nearest the first substituent."
+    },
+    {
+     "f": "IUPAC step 3",
+     "b": "Give each substituent the number of its carbon and list them alphabetically; use di- and tri- for repeats."
+    },
+    {
+     "f": "2-methylpentane vs 3-methylpentane",
+     "b": "Same formula C6H14, the methyl sits on carbon 2 in one and carbon 3 in the other: they are isomers."
+    },
+    {
+     "f": "4-ethyl-3-methylheptane",
+     "b": "Seven-carbon chain, ethyl on C4 and methyl on C3, ethyl written first because of alphabetical order."
+    },
+    {
+     "f": "2,2-dimethylpropane",
+     "b": "Three-carbon chain with two methyls on the same carbon (C2)."
+    },
+    {
+     "f": "Alkyl group",
+     "b": "An alkane that has lost one hydrogen, written R-."
+    },
+    {
+     "f": "The four butyl groups",
+     "b": "n-butyl, sec-butyl, isobutyl and tert-butyl, all C4H9, differing in where the chain attaches."
+    },
+    {
+     "f": "iso-propyl",
+     "b": "The attachment is on the middle carbon of propane, giving CH3-CH-CH3 with the bond on the central carbon."
+    },
+    {
+     "f": "tert-butyl",
+     "b": "A carbon attached to three methyls; the attachment point is a carbon with no hydrogens."
+    },
+    {
+     "f": "Preparation: reduction of an alkyl halide",
+     "b": "R-X + Zn + H+ gives R-H + Zn2+ + X-. The carbon skeleton does not change."
+    },
+    {
+     "f": "Preparation: hydrogenation of an alkene",
+     "b": "CnH2n + H2 over Pt or Ni gives CnH2n+2, e.g. ethene to ethane."
+    },
+    {
+     "f": "Preparation: Grignard plus water",
+     "b": "R-X + Mg/ether gives RMgX; adding water gives R-H + Mg(OH)X."
+    },
+    {
+     "f": "Preparation: reduction of an alcohol",
+     "b": "R-OH + HI at 150 C gives R-H + H2O, e.g. methanol to methane."
+    },
+    {
+     "f": "Preparation: reduction of a ketone with HI",
+     "b": "R-CO-R + HI at 150 C gives R-CH2-R + H2O, e.g. acetone to propane."
+    },
+    {
+     "f": "Clemmensen reduction",
+     "b": "Ketone reduced to CH2 with Zn/Hg and HCl; a milder route than HI at 150 C."
+    },
+    {
+     "f": "Preparation: decarboxylation",
+     "b": "R-CO2H or R-CO2Na heated with soda lime (NaOH/CaO) gives R-H plus Na2CO3: the chain loses one carbon."
+    },
+    {
+     "f": "Wurtz reaction",
+     "b": "2 R-X + 2 Na gives R-R + 2 NaX, e.g. methyl chloride to ethane. Works best with primary halides."
+    },
+    {
+     "f": "Why Wurtz fails with secondary and tertiary halides",
+     "b": "They undergo elimination instead of coupling, so the alkane yield is poor."
+    },
+    {
+     "f": "Kolbe synthesis",
+     "b": "Electrolysis of the potassium salt of a carboxylic acid: 2 RCO2K gives R-R + 2 CO2 + 2 KOH + H2."
+    },
+    {
+     "f": "Coupling with a Grignard reagent",
+     "b": "RX + R'MgX gives R-R' + MgX2; a clean way to join two carbon groups."
+    },
+    {
+     "f": "Halogenation of alkanes",
+     "b": "In sunlight CH4 + Cl2 goes all the way to CCl4; in diffused light it stops stepwise at CH3Cl, CH2Cl2, CHCl3."
+    },
+    {
+     "f": "Why stepwise halogenation matters",
+     "b": "By controlling light and the amount of halogen you can choose which chlorinated product you get."
+    },
+    {
+     "f": "Nitration of an alkane",
+     "b": "R-H + HNO3 (conc.) with heat gives R-NO2 + H2O, e.g. methane to nitromethane."
+    },
+    {
+     "f": "Isomerisation of alkanes",
+     "b": "n-Butane over anhydrous AlCl3 gives isobutane; the branched isomer is more stable."
+    },
+    {
+     "f": "Cycloalkane structure",
+     "b": "A closed ring of saturated carbons; the ring closes because every carbon is sp3 and bonded to two other carbons."
+    },
+    {
+     "f": "Angle strain",
+     "b": "sp3 carbons want 109.5 degrees, so small rings such as cyclopropane are bent and strained, which makes them more reactive."
+    },
+    {
+     "f": "Naming: which ring is the parent",
+     "b": "The ring is the parent when it has more carbons than the alkyl chain attached; otherwise the chain is the parent and the ring becomes a cycloalkyl substituent."
+    },
+    {
+     "f": "Numbering a cycloalkane",
+     "b": "Start at a substituent and go round in the direction that gives the lowest locants."
+    },
+    {
+     "f": "Lowest set of locants",
+     "b": "When two directions give different numbers, compare the sum: 1,2,4 (sum 7) beats 1,3,4 (sum 8)."
+    },
+    {
+     "f": "Halogen substituents",
+     "b": "Named exactly like alkyl groups: fluoro, chloro, bromo, iodo, with the carbon number, e.g. 2-chloropropane."
+    },
+    {
+     "f": "Boiling point trend in alkanes",
+     "b": "Bigger molecule, stronger London forces, higher melting and boiling point."
+    },
+    {
+     "f": "Solubility of alkanes",
+     "b": "Nonpolar, so they dissolve in nonpolar or low-polarity solvents, not in water."
+    }
+   ],
+   "questions": [
+    {
+     "n": 1,
+     "section": "Atomic Structure & Orbitals",
+     "s": "An atom consists of an extremely small, positively charged nucleus surrounded by:",
+     "c": [
+      "Neutrons only",
+      "A cloud of negatively charged electrons",
+      "Protons moving in fixed orbits",
+      "Positively charged alpha particles"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 2,
+     "section": "Atomic Structure & Orbitals",
+     "s": "What is the maximum number of electrons that can occupy the K shell and L shell, respectively?",
+     "c": [
+      "2 and 6",
+      "2 and 8",
+      "8 and 18",
+      "1 and 4"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 3,
+     "section": "Atomic Structure & Orbitals",
+     "s": "Regions of space around the nucleus where there is a 95% probability of finding a particular electron are called:",
+     "c": [
+      "Orbits",
+      "Shells",
+      "Orbitals",
+      "Nuclei"
+     ],
+     "a": 2,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 4,
+     "section": "Atomic Structure & Orbitals",
+     "s": "The shape of an s orbital is best described as:",
+     "c": [
+      "Dumbbell-shaped (two balloons)",
+      "Spherical",
+      "Cloverleaf",
+      "Linear"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 5,
+     "section": "Atomic Structure & Orbitals",
+     "s": "The shape of a p orbital is best described as:",
+     "c": [
+      "Spherical surrounding the nucleus",
+      "Three identical spheres",
+      "Two identical balloons tied together at the nucleus",
+      "Four lobes in one plane"
+     ],
+     "a": 2,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 6,
+     "section": "Atomic Structure & Orbitals",
+     "s": "At any one energy level (from the second level onward), how many equivalent p orbitals exist, and how are they oriented?",
+     "c": [
+      "2 orbitals at 180° to each other",
+      "3 orbitals mutually at right angles (px, py, pz)",
+      "5 orbitals at 120° to each other",
+      "3 orbitals lying in the same line"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 7,
+     "section": "Atomic Structure & Orbitals",
+     "s": "How many d orbitals are present at the third energy level?",
+     "c": [
+      "1",
+      "3",
+      "5",
+      "9"
+     ],
+     "a": 2,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 8,
+     "section": "Atomic Structure & Orbitals",
+     "s": "What is the total number of orbitals (s, p, and d) in the third energy level?",
+     "c": [
+      "4",
+      "5",
+      "8",
+      "9"
+     ],
+     "a": 3,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 9,
+     "section": "Atomic Structure & Orbitals",
+     "s": "Which of the following correctly lists the orbitals in order of increasing energy?",
+     "c": [
+      "1s < 2s < 2p < 3s < 3p < 3d < 4s",
+      "1s < 2s < 2p < 3s < 3p < 4s < 3d",
+      "1s < 2p < 2s < 3s < 3p < 4s < 3d",
+      "1s < 2s < 3s < 2p < 3p < 3d < 4p"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 10,
+     "section": "Atomic Structure & Orbitals",
+     "s": "The electronic configuration of a ground-state carbon atom (atomic number 6) is:",
+     "c": [
+      "1s2 2s2 2p2",
+      "1s2 2s1 2p3",
+      "1s2 2s2 2p4",
+      "1s2 2s2 3s2"
+     ],
+     "a": 0,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 11,
+     "section": "Chemical Bonds",
+     "s": "Which type of chemical bond involves the sharing of electrons between atoms and is most common in organic compounds?",
+     "c": [
+      "Ionic bond",
+      "Covalent bond",
+      "Metallic bond",
+      "Hydrogen bond"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 12,
+     "section": "Chemical Bonds",
+     "s": "Ionic bonding involves:",
+     "c": [
+      "Equal sharing of electron pairs",
+      "Sharing of an electron pair donated by one atom",
+      "Transfer of electrons from one atom to another",
+      "Electrostatic attraction between partial charges in water"
+     ],
+     "a": 2,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 13,
+     "section": "Chemical Bonds",
+     "s": "In ionic bonding, the atom that gains an electron develops a negative charge and is called a(n):",
+     "c": [
+      "Cation",
+      "Anion",
+      "Radical",
+      "Donor"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 14,
+     "section": "Chemical Bonds",
+     "s": "The greater the charge disparity between the cation and the anion, the ionic bond becomes:",
+     "c": [
+      "Weaker",
+      "Stronger",
+      "Non-polar",
+      "Unchanged"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 15,
+     "section": "Chemical Bonds",
+     "s": "A coordinate (dative covalent) bond is formed when:",
+     "c": [
+      "Both shared electrons are donated by the same atom",
+      "Each atom contributes one electron equally",
+      "One atom completely loses an electron to another",
+      "Hydrogen attracts a lone pair on a neighboring molecule"
+     ],
+     "a": 0,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 16,
+     "section": "Chemical Bonds",
+     "s": "In the formation of the ammonium ion (NH4+) from NH3 and H+, which species acts as the electron-pair donor?",
+     "c": [
+      "H+ ion",
+      "Hydrogen atom of NH3",
+      "Nitrogen atom of NH3",
+      "Both N and H+ equally"
+     ],
+     "a": 2,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 17,
+     "section": "Chemical Bonds",
+     "s": "Compared to ionic and covalent bonds, hydrogen bonding is:",
+     "c": [
+      "Stronger than covalent bonds",
+      "Stronger than ionic bonds",
+      "A weaker form of chemical bonding",
+      "Equal in strength to coordinate bonds"
+     ],
+     "a": 2,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 18,
+     "section": "Chemical Bonds",
+     "s": "In a water molecule, hydrogen bonding occurs because the electrons in the O–H bond are pulled closer to:",
+     "c": [
+      "The hydrogen atom, giving it a partial negative charge",
+      "The more electronegative oxygen atom, giving H a partial positive charge",
+      "Both atoms equally",
+      "An adjacent oxygen nucleus"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 19,
+     "section": "Chemical Bonds",
+     "s": "The bond between carbon and hydrogen in methane (CH4) is a classic example of:",
+     "c": [
+      "Ionic bonding",
+      "Covalent bonding",
+      "Coordinate bonding",
+      "Hydrogen bonding"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 20,
+     "section": "Chemical Bonds",
+     "s": "Coordinate covalent bonds are also known as:",
+     "c": [
+      "Dative or dipolar bonds",
+      "Non-polar bonds",
+      "Electrovalent bonds",
+      "Van der Waals bonds"
+     ],
+     "a": 0,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 21,
+     "section": "Hybridization (sp3, sp2, sp)",
+     "s": "In sp3 hybridization of carbon, which atomic orbitals are mixed?",
+     "c": [
+      "One 2s orbital and one 2p orbital",
+      "One 2s orbital and two 2p orbitals",
+      "One 2s orbital and three 2p orbitals",
+      "Two 2s orbitals and two 2p orbitals"
+     ],
+     "a": 2,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 22,
+     "section": "Hybridization (sp3, sp2, sp)",
+     "s": "What is the hybridization and geometry of the carbon atom in methane (CH4)?",
+     "c": [
+      "sp3, tetrahedral",
+      "sp2, trigonal planar",
+      "sp, linear",
+      "sp3, trigonal pyramidal"
+     ],
+     "a": 0,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 23,
+     "section": "Hybridization (sp3, sp2, sp)",
+     "s": "In methane (CH4), each C–H sigma (σ) bond is formed by the overlap of:",
+     "c": [
+      "sp2 orbital of C and 1s orbital of H",
+      "sp3 orbital of C and 1s orbital of H",
+      "2p orbital of C and 1s orbital of H",
+      "sp orbital of C and 1s orbital of H"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 24,
+     "section": "Hybridization (sp3, sp2, sp)",
+     "s": "In sp2 hybridization, mixing one 2s orbital with two 2p orbitals produces:",
+     "c": [
+      "2 sp2 orbitals + 2 unhybridized p orbitals",
+      "3 sp2 orbitals + 1 unhybridized p orbital",
+      "4 sp2 orbitals + 0 unhybridized p orbitals",
+      "3 sp orbitals + 1 unhybridized p orbital"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 25,
+     "section": "Hybridization (sp3, sp2, sp)",
+     "s": "The three sp2 hybrid orbitals are arranged in what geometry and bond angle?",
+     "c": [
+      "Linear (180°)",
+      "Trigonal planar (120°)",
+      "Tetrahedral (109.5°)",
+      "Pyramidal (107°)"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 26,
+     "section": "Hybridization (sp3, sp2, sp)",
+     "s": "In an sp2 hybridized carbon atom, the unhybridized p orbital is oriented at what angle to the plane of the three sp2 orbitals?",
+     "c": [
+      "60°",
+      "90°",
+      "120°",
+      "180°"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 27,
+     "section": "Hybridization (sp3, sp2, sp)",
+     "s": "In ethylene (C2H4), the carbon-carbon sigma (σ) bond is formed by the overlap of:",
+     "c": [
+      "sp3–sp3 orbitals",
+      "sp2–sp2 orbitals",
+      "sp–sp orbitals",
+      "p–p sideways overlap"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 28,
+     "section": "Hybridization (sp3, sp2, sp)",
+     "s": "In sp hybridization, the excited carbon atom mixes:",
+     "c": [
+      "One 2s orbital and one 2p orbital",
+      "One 2s orbital and two 2p orbitals",
+      "One 2s orbital and three 2p orbitals",
+      "Two 2p orbitals only"
+     ],
+     "a": 0,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 29,
+     "section": "Hybridization (sp3, sp2, sp)",
+     "s": "How many unhybridized 2p orbitals remain on an sp hybridized carbon atom?",
+     "c": [
+      "0",
+      "1",
+      "2",
+      "3"
+     ],
+     "a": 2,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 30,
+     "section": "Hybridization (sp3, sp2, sp)",
+     "s": "What is the geometry and bond angle between the two sp hybrid orbitals?",
+     "c": [
+      "Linear (180°)",
+      "Trigonal planar (120°)",
+      "Tetrahedral (109.5°)",
+      "Bent (104.5°)"
+     ],
+     "a": 0,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 31,
+     "section": "Hybridization (sp3, sp2, sp)",
+     "s": "Which molecule contains sp hybridized carbon atoms with two π bonds formed by sideways overlap of 2py and 2pz orbitals?",
+     "c": [
+      "Methane (CH4)",
+      "Ethane (C2H6)",
+      "Ethylene (C2H4)",
+      "Acetylene (H–C≡C–H)"
+     ],
+     "a": 3,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 32,
+     "section": "Hydrocarbons & Alkanes Nomenclature",
+     "s": "Hydrocarbons are broadly classified into two main categories:",
+     "c": [
+      "Alkanes and alkenes",
+      "Aliphatic and aromatic",
+      "Saturated and cyclic",
+      "Polar and non-polar"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 33,
+     "section": "Hydrocarbons & Alkanes Nomenclature",
+     "s": "Which of the following is NOT classified as an aliphatic hydrocarbon?",
+     "c": [
+      "Alkanes",
+      "Alkenes",
+      "Alkynes",
+      "Aromatic"
+     ],
+     "a": 3,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 34,
+     "section": "Hydrocarbons & Alkanes Nomenclature",
+     "s": "Alkanes are also commonly known as:",
+     "c": [
+      "Olefins",
+      "Paraffins",
+      "Acetylenes",
+      "Arenes"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 35,
+     "section": "Hydrocarbons & Alkanes Nomenclature",
+     "s": "What is the molecular formula of octane and nonane, respectively?",
+     "c": [
+      "C7H16 and C8H18",
+      "C8H18 and C9H20",
+      "C8H16 and C9H18",
+      "C9H20 and C10H22"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 36,
+     "section": "Hydrocarbons & Alkanes Nomenclature",
+     "s": "The prefix n- in common nomenclature (e.g., n-pentane) indicates:",
+     "c": [
+      "A continuous chain with no branching",
+      "One methyl branch at the end",
+      "Two methyl branches on the same terminal carbon",
+      "A cyclic structure"
+     ],
+     "a": 0,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 37,
+     "section": "Hydrocarbons & Alkanes Nomenclature",
+     "s": "The prefix iso- is used for alkanes (6 C atoms or less) that contain which terminal group?",
+     "c": [
+      "(CH3)3C–",
+      "(CH3)2CH–",
+      "CH3CH2–",
+      "–CH2–"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 38,
+     "section": "Hydrocarbons & Alkanes Nomenclature",
+     "s": "The prefix neo- is used for alkanes containing which terminal group?",
+     "c": [
+      "(CH3)2CH–",
+      "CH3CH2CH2–",
+      "(CH3)3C–",
+      "CH3CH(CH3)CH2–"
+     ],
+     "a": 2,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 39,
+     "section": "Hydrocarbons & Alkanes Nomenclature",
+     "s": "What is the IUPAC name of neo-pentane, (CH3)4C?",
+     "c": [
+      "2-Methylbutane",
+      "2,2-Dimethylpropane",
+      "2,2-Dimethylbutane",
+      "1,1,1-Trimethylethane"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 40,
+     "section": "Hydrocarbons & Alkanes Nomenclature",
+     "s": "What is the common name of the alkyl group CH3CH(CH3)–?",
+     "c": [
+      "n-Propyl",
+      "Iso-propyl",
+      "Sec-butyl",
+      "Iso-butyl"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 41,
+     "section": "Hydrocarbons & Alkanes Nomenclature",
+     "s": "Which formula represents the tert-butyl (ter-butyl) group?",
+     "c": [
+      "CH3CH2CH2CH2–",
+      "CH3CH(CH3)CH2–",
+      "CH3CH2CH(CH3)–",
+      "(CH3)3C–"
+     ],
+     "a": 3,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 42,
+     "section": "Hydrocarbons & Alkanes Nomenclature",
+     "s": "According to IUPAC rules, when naming an alkane with multiple different substituents, the substituents are listed in:",
+     "c": [
+      "Increasing order of carbon atoms",
+      "Decreasing order of molecular weight",
+      "Alphabetical order",
+      "Order of highest to lowest position number"
+     ],
+     "a": 2,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 43,
+     "section": "Hydrocarbons & Alkanes Nomenclature",
+     "s": "What is the IUPAC name for CH3CH2CH(CH3)CH2CH3?",
+     "c": [
+      "2-Methylpentane",
+      "3-Methylpentane",
+      "2-Ethylbutane",
+      "3-Methylhexane"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 44,
+     "section": "Hydrocarbons & Alkanes Nomenclature",
+     "s": "What is the IUPAC name for CH3CH2CH(CH3)CH(CH2CH3)CH2CH2CH3?",
+     "c": [
+      "3-Methyl-4-ethylheptane",
+      "4-Ethyl-3-methylheptane",
+      "4-Ethyl-5-methylheptane",
+      "3-Ethyl-4-methylheptane"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 45,
+     "section": "Preparation & Properties of Alkanes",
+     "s": "Reduction of methyl chloride (CH3Cl) with Zn / HCl yields:",
+     "c": [
+      "Ethane + ZnCl2",
+      "Methane + ZnCl2",
+      "Methanol + ZnCl2",
+      "Propane + H2"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 46,
+     "section": "Preparation & Properties of Alkanes",
+     "s": "Catalytic hydrogenation of ethylene (CH2=CH2) using H2 / Pt produces:",
+     "c": [
+      "Methane",
+      "Ethane",
+      "Acetylene",
+      "Ethanol"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 47,
+     "section": "Preparation & Properties of Alkanes",
+     "s": "Decomposition of ethylmagnesium iodide (CH3CH2MgI) with water gives:",
+     "c": [
+      "Ethane + Mg(I)OH",
+      "Methane + Mg(I)OH",
+      "Butane + MgI2",
+      "Ethanol + MgI2"
+     ],
+     "a": 0,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 48,
+     "section": "Preparation & Properties of Alkanes",
+     "s": "Reduction of methanol (CH3OH) with HI at 150°C yields:",
+     "c": [
+      "Ethane",
+      "Methane",
+      "Methyl iodide",
+      "Formaldehyde"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 49,
+     "section": "Preparation & Properties of Alkanes",
+     "s": "Clemmensen reduction converts a ketone (R–CO–R) to an alkane (R–CH2–R) using which reagent?",
+     "c": [
+      "H2 / Pt",
+      "NaOH / CaO",
+      "Zn/Hg / HCl",
+      "Na / dry ether"
+     ],
+     "a": 2,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 50,
+     "section": "Preparation & Properties of Alkanes",
+     "s": "Which alkane is produced by the Clemmensen reduction of butanone (CH3CH2COCH3)?",
+     "c": [
+      "Propane",
+      "n-Butane",
+      "Isobutane",
+      "Pentane"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 51,
+     "section": "Preparation & Properties of Alkanes",
+     "s": "Reduction of acetic acid (CH3CO2H) with HI at 200°C produces:",
+     "c": [
+      "Methane",
+      "Ethane",
+      "Propane",
+      "Ethanol"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 52,
+     "section": "Preparation & Properties of Alkanes",
+     "s": "Decarboxylation of acetic acid (CH3CO2H) with soda lime (NaOH / CaO) yields:",
+     "c": [
+      "Ethane + Na2CO3",
+      "Methane + Na2CO3",
+      "Propane + CO2",
+      "Ethene + Na2CO3"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 53,
+     "section": "Preparation & Properties of Alkanes",
+     "s": "Which method prepares an alkane from a compound containing a larger number of carbon atoms?",
+     "c": [
+      "Wurtz reaction",
+      "Hydrogenation of alkenes",
+      "Decarboxylation with soda lime",
+      "Clemmensen reduction"
+     ],
+     "a": 2,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 54,
+     "section": "Preparation & Properties of Alkanes",
+     "s": "Reaction of ethyl chloride (CH3CH2Cl) with sodium metal (Wurtz reaction) yields:",
+     "c": [
+      "Ethane",
+      "Propane",
+      "n-Butane",
+      "n-Hexane"
+     ],
+     "a": 2,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 55,
+     "section": "Preparation & Properties of Alkanes",
+     "s": "Kolbe's synthesis (electrolysis of potassium acetate, CH3CO2K) produces:",
+     "c": [
+      "Methane + CO2 + KOH + H2",
+      "Ethane + CO2 + KOH + H2",
+      "Propane + CO2 + KOH",
+      "Ethene + H2"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 56,
+     "section": "Preparation & Properties of Alkanes",
+     "s": "Reaction of methyl chloride (CH3Cl) with ethylmagnesium iodide (CH3CH2MgI) yields:",
+     "c": [
+      "Ethane",
+      "Propane",
+      "Butane",
+      "Methane"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 57,
+     "section": "Preparation & Properties of Alkanes",
+     "s": "Complete chlorination of methane (CH4 + 2 Cl2) in direct sunlight gives:",
+     "c": [
+      "CH3Cl + HCl",
+      "CCl4 + 4 HCl",
+      "C + 4 HCl",
+      "CHCl3 + HCl"
+     ],
+     "a": 2,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 58,
+     "section": "Preparation & Properties of Alkanes",
+     "s": "In the stepwise chlorination of propane in diffused light, what is the major product (55%)?",
+     "c": [
+      "n-Propyl chloride",
+      "Isopropyl chloride",
+      "1,2-Dichloropropane",
+      "Carbon tetrachloride"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 59,
+     "section": "Preparation & Properties of Alkanes",
+     "s": "Isomerization of n-butane using anhydrous AlCl3 converts it into:",
+     "c": [
+      "Propane",
+      "Isobutane",
+      "Cyclobutane",
+      "n-Pentane"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 60,
+     "section": "Cycloalkanes",
+     "s": "What is the general formula of cycloalkanes?",
+     "c": [
+      "CnH2n+2",
+      "CnH2n",
+      "CnH2n−2",
+      "CnHn"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 61,
+     "section": "Cycloalkanes",
+     "s": "Which of the following is the smallest cycloalkane?",
+     "c": [
+      "Cyclomethane",
+      "Cycloethane",
+      "Cyclopropane",
+      "Cyclobutane"
+     ],
+     "a": 2,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 62,
+     "section": "Cycloalkanes",
+     "s": "When naming a cycloalkane attached to an alkyl chain that has a greater number of carbons than the ring:",
+     "c": [
+      "The cycloalkane is always the parent chain",
+      "The alkyl chain is the parent and the ring is a cycloalkyl- substituent",
+      "Both are named as separate words",
+      "The ring is ignored"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 63,
+     "section": "Cycloalkanes",
+     "s": "A cyclohexane ring with two methyl groups on carbons 1 and 3 is correctly named:",
+     "c": [
+      "1,5-Dimethylcyclohexane",
+      "1,3-Dimethylcyclohexane",
+      "1,4-Dimethylcyclohexane",
+      "3,1-Dimethylcyclohexane"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 64,
+     "section": "Cycloalkanes",
+     "s": "A cyclohexane ring with three methyl groups should be numbered as 1,2,4- trimethylcyclohexane instead of 1,3,4-trimethylcyclohexane because:",
+     "c": [
+      "1 + 2 + 4 = 7 is lower than 1 + 3 + 4 = 8",
+      "Alphabetical order favors 2 over 3",
+      "Methyl groups prefer even positions",
+      "Rings are always numbered clockwise"
+     ],
+     "a": 0,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 65,
+     "section": "Cycloalkanes",
+     "s": "A cyclobutane ring bearing a chloro group and a methyl group on adjacent carbons is correctly named:",
+     "c": [
+      "2-Chloro-1-methylcyclobutane",
+      "1-Chloro-2-methylcyclobutane",
+      "1-Methyl-2-chlorocyclobutane",
+      "Chloromethylcyclobutane"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "mcq"
+    },
+    {
+     "n": 66,
+     "section": "True or False Questions",
+     "s": "Electrons inhabit definite circular paths around the nucleus known as orbits.",
+     "c": [
+      "True",
+      "False"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "tf"
+    },
+    {
+     "n": 67,
+     "section": "True or False Questions",
+     "s": "The K shell holds a maximum of 8 electrons.",
+     "c": [
+      "True",
+      "False"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "tf"
+    },
+    {
+     "n": 68,
+     "section": "True or False Questions",
+     "s": "An s orbital has a spherical shape surrounding the nucleus.",
+     "c": [
+      "True",
+      "False"
+     ],
+     "a": 0,
+     "w": "",
+     "type": "tf"
+    },
+    {
+     "n": 69,
+     "section": "True or False Questions",
+     "s": "The 3d orbitals are slightly lower in energy than the 4s orbital.",
+     "c": [
+      "True",
+      "False"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "tf"
+    },
+    {
+     "n": 70,
+     "section": "True or False Questions",
+     "s": "In ionic bonding, the atom that loses an electron becomes a positively charged cation.",
+     "c": [
+      "True",
+      "False"
+     ],
+     "a": 0,
+     "w": "",
+     "type": "tf"
+    },
+    {
+     "n": 71,
+     "section": "True or False Questions",
+     "s": "In a coordinate covalent bond, each bonded atom contributes one electron equally.",
+     "c": [
+      "True",
+      "False"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "tf"
+    },
+    {
+     "n": 72,
+     "section": "True or False Questions",
+     "s": "Hydrogen bonding is weaker than both ionic and covalent bonding.",
+     "c": [
+      "True",
+      "False"
+     ],
+     "a": 0,
+     "w": "",
+     "type": "tf"
+    },
+    {
+     "n": 73,
+     "section": "True or False Questions",
+     "s": "In sp2 hybridization, one 2s orbital mixes with two 2p orbitals, leaving one unhybridized p orbital.",
+     "c": [
+      "True",
+      "False"
+     ],
+     "a": 0,
+     "w": "",
+     "type": "tf"
+    },
+    {
+     "n": 74,
+     "section": "True or False Questions",
+     "s": "The bond angle between two sp hybrid orbitals is 120°.",
+     "c": [
+      "True",
+      "False"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "tf"
+    },
+    {
+     "n": 75,
+     "section": "True or False Questions",
+     "s": "In methane (CH4), the carbon atom is sp3 hybridized with a tetrahedral structure.",
+     "c": [
+      "True",
+      "False"
+     ],
+     "a": 0,
+     "w": "",
+     "type": "tf"
+    },
+    {
+     "n": 76,
+     "section": "True or False Questions",
+     "s": "Aromatic compounds are a subclass of aliphatic hydrocarbons.",
+     "c": [
+      "True",
+      "False"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "tf"
+    },
+    {
+     "n": 77,
+     "section": "True or False Questions",
+     "s": "The prefix iso- is used when a compound ends with a (CH3)3C– group.",
+     "c": [
+      "True",
+      "False"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "tf"
+    },
+    {
+     "n": 78,
+     "section": "True or False Questions",
+     "s": "Grignard reagents (RMgX) react with water to produce alkanes.",
+     "c": [
+      "True",
+      "False"
+     ],
+     "a": 0,
+     "w": "",
+     "type": "tf"
+    },
+    {
+     "n": 79,
+     "section": "True or False Questions",
+     "s": "The Wurtz reaction produces an alkane with fewer carbon atoms than the starting alkyl halide.",
+     "c": [
+      "True",
+      "False"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "tf"
+    },
+    {
+     "n": 80,
+     "section": "True or False Questions",
+     "s": "Decarboxylation of sodium acetate with soda lime (NaOH / CaO) yields methane.",
+     "c": [
+      "True",
+      "False"
+     ],
+     "a": 0,
+     "w": "",
+     "type": "tf"
+    },
+    {
+     "n": 81,
+     "section": "True or False Questions",
+     "s": "Halogenation of methane in diffused light occurs stepwise to form CH3Cl, CH2Cl2, CHCl3, and CCl4.",
+     "c": [
+      "True",
+      "False"
+     ],
+     "a": 0,
+     "w": "",
+     "type": "tf"
+    },
+    {
+     "n": 82,
+     "section": "True or False Questions",
+     "s": "Nitration of methane with concentrated HNO3 produces nitromethane (CH3NO2).",
+     "c": [
+      "True",
+      "False"
+     ],
+     "a": 0,
+     "w": "",
+     "type": "tf"
+    },
+    {
+     "n": 83,
+     "section": "True or False Questions",
+     "s": "Cycloalkanes have the same general formula (CnH2n) as alkenes.",
+     "c": [
+      "True",
+      "False"
+     ],
+     "a": 0,
+     "w": "",
+     "type": "tf"
+    },
+    {
+     "n": 84,
+     "section": "True or False Questions",
+     "s": "When two different substituents are on a cycloalkane, numbering follows alphabetical order (e.g., 1-ethyl-2-methylcyclohexane).",
+     "c": [
+      "True",
+      "False"
+     ],
+     "a": 0,
+     "w": "",
+     "type": "tf"
+    },
+    {
+     "n": 85,
+     "section": "True or False Questions",
+     "s": "Halogen substituents (–F, –Cl, –Br, –I) are treated differently from alkyl groups in IUPAC nomenclature.",
+     "c": [
+      "True",
+      "False"
+     ],
+     "a": 1,
+     "w": "",
+     "type": "tf"
+    }
+   ]
+  },
+  {
+   "slug": "org-rec2-isomerism",
+   "file": "Recorded lecture 2 (isomerism)",
+   "fileId": "1u5UpWi4LCIFZd6PEtpovRXaSVk2OF527",
+   "title": "Constitutional isomerism and tautomerism",
+   "cards": [
+    {
+     "f": "Constitutional isomer",
+     "b": "Same molecular formula, different connectivity: the atoms are joined in a different order."
+    },
+    {
+     "f": "Stereoisomer",
+     "b": "Same molecular formula and same connectivity, but a different arrangement of atoms in space."
+    },
+    {
+     "f": "Chain isomerism",
+     "b": "The carbon chain is straight in one isomer and branched in the other, e.g. n-butane and 2-methylpropane."
+    },
+    {
+     "f": "Positional isomerism",
+     "b": "Same functional group placed on a different carbon, e.g. but-1-ene and but-2-ene."
+    },
+    {
+     "f": "Functional isomerism",
+     "b": "A different functional group for the same formula, e.g. propanoic acid and methyl ethanoate, C3H6O2."
+    },
+    {
+     "f": "Ring chain isomerism",
+     "b": "One isomer is an open chain and the other a ring, e.g. propene and cyclopropane, C3H6."
+    },
+    {
+     "f": "Tautomerism",
+     "b": "A special functional isomerism: one molecule exists as a mixture of two forms in dynamic equilibrium."
+    },
+    {
+     "f": "Cause of tautomerism",
+     "b": "A reversible migration of a hydrogen atom, sometimes with a bond, changes the functional group."
+    },
+    {
+     "f": "Diad tautomerism",
+     "b": "The equilibrium comes from a 1,2-shift of hydrogen, e.g. the cyanide and iso-cyanide forms."
+    },
+    {
+     "f": "Triad tautomerism",
+     "b": "The equilibrium comes from a 1,3-shift of hydrogen; the two forms are triad tautomers."
+    },
+    {
+     "f": "Keto-enol tautomers",
+     "b": "The keto form holds C=O; the enol form holds C=C-OH on the same carbon."
+    },
+    {
+     "f": "Why the keto form dominates",
+     "b": "The H-C-C=O bond has a higher dissociation energy than C=C-O-H, so keto is more stable: over 99%."
+    },
+    {
+     "f": "Acetone and cyclohexanone ratios",
+     "b": "Both are over 99% keto and under 1% enol at equilibrium."
+    },
+    {
+     "f": "What raises the enol percentage",
+     "b": "Conjugation, an intramolecular hydrogen bond, and a more acidic alpha hydrogen."
+    },
+    {
+     "f": "Acetoacetone enol content",
+     "b": "About 80% enol, because conjugation and an intramolecular hydrogen bond stabilise it."
+    },
+    {
+     "f": "Imine-enamine tautomerism",
+     "b": "An imine holds C=N; the enamine holds C=C plus NH2; the hydrogen moves between N and C."
+    },
+    {
+     "f": "Oxime-nitroso tautomerism",
+     "b": "The oxime C=N-OH is in equilibrium with the nitroso form CH-N=O."
+    },
+    {
+     "f": "Alkyne-allene tautomerism",
+     "b": "The acidic alkyne hydrogen moves to give an allene, C=C=CH2."
+    },
+    {
+     "f": "When an alpha hydrogen is acidic",
+     "b": "When it sits alpha to an electron-withdrawing group such as C=O, C=N or NO2."
+    },
+    {
+     "f": "Mechanism of tautomerism",
+     "b": "The proton leaves to give an anion (species I), the electron pair is redistributed (species II), then the proton rejoins at the new anionic centre."
+    },
+    {
+     "f": "Why both tautomers are seen together",
+     "b": "Every step of the mechanism is reversible, so the two forms reach an equilibrium."
+    }
+   ]
+  },
+  {
+   "slug": "org-rec3-stereoisomerism",
+   "file": "Recorded lecture 3 (stereoisomerism)",
+   "fileId": "1uuR8DMZpUJJgRbsgvcwn2_vp2fyZydaP",
+   "title": "Stereoisomerism",
+   "cards": [
+    {
+     "f": "Stereoisomerism",
+     "b": "Isomerism that differs in the spatial arrangement of atoms or groups; either geometrical or optical."
+    },
+    {
+     "f": "Geometrical isomerism",
+     "b": "Differs in arrangement around a C=C bond, which cannot rotate freely."
+    },
+    {
+     "f": "cis isomer",
+     "b": "The same, or the higher priority, groups lie on the same side of the double bond."
+    },
+    {
+     "f": "trans isomer",
+     "b": "Those groups lie on opposite sides of the double bond."
+    },
+    {
+     "f": "Z and E",
+     "b": "Priority-based names for cis and trans: Z on the same side, E on opposite sides."
+    },
+    {
+     "f": "Optical isomerism",
+     "b": "Isomerism named for the effect of the isomers on plane polarised light."
+    },
+    {
+     "f": "Enantiomers",
+     "b": "Non-superimposable mirror images, e.g. d- and l-alanine, lactic acid."
+    },
+    {
+     "f": "Chiral carbon",
+     "b": "A carbon bonded to four different groups; also asymmetric carbon or stereogenic centre."
+    },
+    {
+     "f": "Handedness",
+     "b": "The mirror image of a chiral object cannot be superposed on it, as with left and right hands."
+    },
+    {
+     "f": "D configuration",
+     "b": "Main carbon chain drawn vertically, principal substituent on the right."
+    },
+    {
+     "f": "L configuration",
+     "b": "Main carbon chain drawn vertically, principal substituent on the left."
+    },
+    {
+     "f": "Pharmacokinetic example",
+     "b": "L-methotrexate is absorbed better than D-methotrexate; esomeprazole is more bioavailable than racemic omeprazole."
+    },
+    {
+     "f": "Two families of stereoisomerism",
+     "b": "Geometrical isomerism around a double bond, and optical isomerism about a chiral centre."
+    },
+    {
+     "f": "Why cis and trans stay separate",
+     "b": "The pi bond blocks rotation, so cis and trans are separate compounds, not interconverting forms."
+    },
+    {
+     "f": "Chiral versus achiral",
+     "b": "A chiral molecule has a non-superimposable mirror image; an achiral one can be superposed on its mirror image."
+    },
+    {
+     "f": "Stereogenic centre",
+     "b": "Another name for a chiral carbon: a carbon bearing four different groups."
+    },
+    {
+     "f": "Does every molecule with a chiral carbon rotate light",
+     "b": "Not necessarily: a racemic mixture of both enantiomers is optically inactive."
+    },
+    {
+     "f": "Enantiomers in the body",
+     "b": "Enzymes and receptors are chiral themselves, so they distinguish the two enantiomers."
+    },
+    {
+     "f": "Where D/L is still used",
+     "b": "In carbohydrates and amino acids, drawn with the carbon chain vertical."
+    },
+    {
+     "f": "d/l versus D/L",
+     "b": "d and l describe the direction light is rotated; D and L describe the family, and the two do not always agree."
+    },
+    {
+     "f": "Why a single enantiomer drug is preferred",
+     "b": "The other enantiomer may be inactive or harmful, and can differ in absorption and bioavailability."
+    },
+    {
+     "f": "Thalidomide lesson",
+     "b": "One enantiomer was a sedative and the other teratogenic, which is why stereochemistry is a safety matter."
+    },
+    {
+     "f": "How to spot a chiral carbon",
+     "b": "Look for a carbon with four different substituents; two identical groups make it achiral."
+    },
+    {
+     "f": "cis-2-butene versus trans-2-butene",
+     "b": "Same formula C4H8, methyls on the same side in cis and opposite sides in trans: diastereomers."
+    }
+   ]
+  },
+  {
+   "slug": "org-rec4-optical-activity",
+   "file": "Recorded lecture 4 (optical activity)",
+   "fileId": "12Sd6ob7eBTNumx5FbxJbZ71SOF8_ceKJ",
+   "title": "Optical activity, R/S and stereoisomer relationships",
+   "cards": [
+    {
+     "f": "Dextrorotatory",
+     "b": "Rotates plane polarised light clockwise; written d or +."
+    },
+    {
+     "f": "Levorotatory",
+     "b": "Rotates plane polarised light anticlockwise; written l or -."
+    },
+    {
+     "f": "Polarimeter",
+     "b": "The instrument that measures the observed rotation in degrees."
+    },
+    {
+     "f": "Optically inactive",
+     "b": "Leaves the plane unchanged: either achiral, or an equal racemic mixture."
+    },
+    {
+     "f": "Optically active",
+     "b": "Rotates the plane of polarised light through an observed rotation."
+    },
+    {
+     "f": "Enantiomers with several stereocentres",
+     "b": "Opposite configuration at every stereogenic centre."
+    },
+    {
+     "f": "Diastereomers",
+     "b": "Opposite at some stereocentres and the same at others; never mirror images."
+    },
+    {
+     "f": "R configuration",
+     "b": "The four ranked groups read clockwise on the tetrahedral carbon (rectus)."
+    },
+    {
+     "f": "S configuration",
+     "b": "The four ranked groups read anticlockwise (sinister)."
+    },
+    {
+     "f": "CIP priority order",
+     "b": "I > Br > Cl > S > F > O > N > 13C > 12C > 3H > 2H > 1H."
+    },
+    {
+     "f": "Observed rotation",
+     "b": "The angle, in degrees, through which a chiral compound rotates plane polarised light."
+    },
+    {
+     "f": "Specific rotation",
+     "b": "The observed rotation corrected for concentration, path length and temperature, used to identify a compound."
+    },
+    {
+     "f": "Racemic mixture",
+     "b": "An equal mixture of both enantiomers, optically inactive because the rotations cancel."
+    },
+    {
+     "f": "Why diastereomers differ in properties",
+     "b": "They are not mirror images, so melting point, solubility and rotation all differ."
+    },
+    {
+     "f": "Number of stereoisomers",
+     "b": "With n stereocentres the maximum is 2 to the power n stereoisomers."
+    },
+    {
+     "f": "Meso compound",
+     "b": "A molecule with stereocentres but an internal mirror plane, so it is achiral and optically inactive."
+    },
+    {
+     "f": "Assigning R or S, step 1",
+     "b": "Rank the four groups by atomic number, highest first."
+    },
+    {
+     "f": "Assigning R or S, step 2",
+     "b": "Point the lowest priority group away, then read the other three: clockwise is R, anticlockwise is S."
+    },
+    {
+     "f": "What if the lowest group points towards you",
+     "b": "Reverse the result you read: clockwise then means S."
+    },
+    {
+     "f": "Priority when atoms tie",
+     "b": "Move out along the chain to the next atoms until a difference appears; a double bond counts twice."
+    },
+    {
+     "f": "Polarimeter parts",
+     "b": "A light source, a polariser, a sample tube and an analyser that reads the rotation."
+    },
+    {
+     "f": "Why optical activity matters in pharmacy",
+     "b": "It measures enantiomeric purity, which decides potency and safety of a drug."
+    }
+   ]
+  },
+  {
+   "slug": "org-rec5-reactions",
+   "file": "Recorded lecture 5 (reactions)",
+   "fileId": "15R7jFNwnZNH6wDJpUE8WQl13gE-1zOBT",
+   "title": "Reactions of alkyl halides: SN1, SN2, E1, E2",
+   "cards": [
+    {
+     "f": "Heterolytic cleavage",
+     "b": "The bonding pair goes to one atom, producing R+ and X-: ionic reactions."
+    },
+    {
+     "f": "Homolytic cleavage",
+     "b": "One electron goes to each atom, producing radicals R. and X.: radical reactions."
+    },
+    {
+     "f": "Substitution",
+     "b": "Y + R-X gives R-Y + X; happens in aliphatic and aromatic compounds."
+    },
+    {
+     "f": "Elimination",
+     "b": "X leaves with a hydrogen from the beta carbon, giving a double bond."
+    },
+    {
+     "f": "Addition",
+     "b": "Groups add across a multiple bond such as C=O or C=NH."
+    },
+    {
+     "f": "SN1",
+     "b": "Unimolecular nucleophilic substitution: the leaving group leaves first, giving a carbocation."
+    },
+    {
+     "f": "SN2",
+     "b": "Bimolecular nucleophilic substitution: one step, backside attack, no carbocation."
+    },
+    {
+     "f": "E1",
+     "b": "Unimolecular elimination: a carbocation forms, then a base removes a beta hydrogen."
+    },
+    {
+     "f": "E2",
+     "b": "Bimolecular elimination: base takes the beta hydrogen as the leaving group departs."
+    },
+    {
+     "f": "Clue for SN1 or E1",
+     "b": "A carbocation intermediate is involved."
+    },
+    {
+     "f": "Clue for SN2",
+     "b": "No carbocation, and a polar aprotic solvent."
+    },
+    {
+     "f": "Clue for E2",
+     "b": "No carbocation, and the more substituted beta carbon reacts."
+    },
+    {
+     "f": "Why the leaving group leaves first in SN1",
+     "b": "The C-X bond breaks before the nucleophile arrives, so the rate depends only on the substrate."
+    },
+    {
+     "f": "Stereochemistry of SN2",
+     "b": "Backside attack inverts the configuration at the carbon, like an umbrella turning inside out."
+    },
+    {
+     "f": "Stereochemistry of SN1",
+     "b": "The planar carbocation can be attacked from either face, giving a mixture of both configurations."
+    },
+    {
+     "f": "Substrate order for SN2",
+     "b": "Methyl and primary halides react fastest; tertiary halides hardly react at all."
+    },
+    {
+     "f": "Substrate order for SN1",
+     "b": "Tertiary halides react fastest because they give the most stable carbocation."
+    },
+    {
+     "f": "Heat and elimination",
+     "b": "Heat favours elimination over substitution, because elimination is favoured entropically."
+    },
+    {
+     "f": "Strong bulky base",
+     "b": "Favours E2, because the base cannot easily reach the carbon to substitute."
+    },
+    {
+     "f": "Weak nucleophile, polar protic solvent",
+     "b": "Points to SN1 or E1, where the carbocation forms first."
+    },
+    {
+     "f": "Good nucleophile, polar aprotic solvent",
+     "b": "Points to SN2."
+    },
+    {
+     "f": "Why elimination needs a beta hydrogen",
+     "b": "Without a hydrogen on the adjacent carbon there is nothing to remove, so no double bond can form."
+    },
+    {
+     "f": "Zaitsev and E2",
+     "b": "E2 usually gives the more substituted alkene as the major product."
+    },
+    {
+     "f": "Alpha versus beta carbon in elimination",
+     "b": "The leaving group sits on the alpha carbon; the hydrogen comes from the beta carbon next to it."
+    }
+   ]
+  },
+  {
+   "slug": "org-rec6-solvent-carbocation",
+   "file": "Recorded lecture 6 (solvent and carbocation)",
+   "fileId": "1ovYwQwZzH_AzaUBGI-CJfdNYnB5El1zE",
+   "title": "Leaving group, solvent and carbocation stability",
+   "cards": [
+    {
+     "f": "Leaving group order",
+     "b": "I- > Br- > Cl- > F-: the weaker base with the steadier anion leaves fastest."
+    },
+    {
+     "f": "Polarizability and nucleophilicity",
+     "b": "More polarizable means a better nucleophile: I- > Br- > Cl- > F- in a protic solvent."
+    },
+    {
+     "f": "Polar protic solvent",
+     "b": "Has O-H or N-H; hydrogen-bonds the nucleophile and slows SN2."
+    },
+    {
+     "f": "Polar aprotic solvent",
+     "b": "No O-H or N-H; dissolves the cation and leaves the anion free, so SN2 is fast."
+    },
+    {
+     "f": "Nonpolar solvent",
+     "b": "Hexane-like, dissolves nonpolar compounds and does not solvate ions."
+    },
+    {
+     "f": "Optimising SN2",
+     "b": "Polar aprotic solvent, no heat."
+    },
+    {
+     "f": "Optimising E2",
+     "b": "Polar aprotic solvent with heat."
+    },
+    {
+     "f": "Optimising SN1",
+     "b": "Polar protic solvent, no heat."
+    },
+    {
+     "f": "Optimising E1",
+     "b": "Polar protic solvent with heat."
+    },
+    {
+     "f": "Carbocation",
+     "b": "A carbon with a positive charge and only three bonds, so it is electron-poor."
+    },
+    {
+     "f": "Carbocation stability order",
+     "b": "3o > 2o > 1o > methyl, because alkyl groups donate and spread the charge."
+    },
+    {
+     "f": "Rate of SN1",
+     "b": "Follows carbocation stability, so tertiary halides react fastest."
+    },
+    {
+     "f": "Synthetic utility of alkyl halides",
+     "b": "The halide leaves easily, so it can be replaced by alcohols, ethers, amines, nitriles and alkenes."
+    },
+    {
+     "f": "Why I- leaves fastest",
+     "b": "The C-I bond is long and weak, and iodide is a large, stable anion."
+    },
+    {
+     "f": "Why F- leaves slowest",
+     "b": "The C-F bond is short and strong, and fluoride is a poor leaving group."
+    },
+    {
+     "f": "What makes a good leaving group",
+     "b": "A weak base that can carry the negative charge steadily once it leaves."
+    },
+    {
+     "f": "Why protic solvents slow SN2",
+     "b": "They hydrogen-bond the nucleophile and wrap it in solvent, so it cannot attack as freely."
+    },
+    {
+     "f": "Why aprotic solvents speed SN2",
+     "b": "They solvate the cation only, leaving the anion bare and reactive."
+    },
+    {
+     "f": "Solvolysis",
+     "b": "A reaction in which the solvent itself acts as the nucleophile, typical of SN1 in water or alcohol."
+    },
+    {
+     "f": "Hyperconjugation",
+     "b": "Donation of electrons from an adjacent C-H bond into the empty p orbital of the carbocation, which spreads the charge."
+    },
+    {
+     "f": "Why tertiary carbocations are most stable",
+     "b": "Three alkyl groups donate electron density and spread the positive charge."
+    },
+    {
+     "f": "Carbocation rearrangement",
+     "b": "A less stable carbocation can rearrange by a hydride or methyl shift to give a more stable one."
+    },
+    {
+     "f": "Grignard from an alkyl halide",
+     "b": "R-X with magnesium in dry ether gives R-MgX, a carbon nucleophile."
+    },
+    {
+     "f": "Choosing the conditions",
+     "b": "Pick the solvent for the mechanism you want, then the temperature for substitution or elimination."
+    }
+   ]
+  },
+  {
+   "slug": "org-rec7-questions",
+   "file": "Lecture 7.pptx",
+   "fileId": "1jL4UwVIMe3xTypV7NyYAY_a57VTxH6Ep",
+   "title": "Exam questions on stereochemistry and tautomerism",
+   "cards": [
+    {
+     "f": "Q1: definition of stereochemistry",
+     "b": "The branch dealing with the three-dimensional structure of molecules."
+    },
+    {
+     "f": "Q11: propene and cyclopropane",
+     "b": "Same formula C3H6, one open chain and one ring: ring-chain isomerism."
+    },
+    {
+     "f": "Q13: diad tautomerism",
+     "b": "The equilibrium is set up by a 1,2-migration of a hydrogen atom."
+    },
+    {
+     "f": "Q15: triad tautomerism",
+     "b": "Keto-enol interconverts through a 1,3-proton shift."
+    },
+    {
+     "f": "Q52: intermediate in SN1",
+     "b": "A carbocation: the leaving group departs first, then the nucleophile attacks."
+    },
+    {
+     "f": "Reading the exam questions",
+     "b": "The file is a question bank of five MCQs on stereochemistry, tautomerism and SN1, not a lecture."
+    },
+    {
+     "f": "Why Q1's answer is B",
+     "b": "Stereochemistry is defined by the three-dimensional structure of molecules, not by kinetics or thermodynamics."
+    },
+    {
+     "f": "Why Q11's answer is B",
+     "b": "Propene is an open chain and cyclopropane is a ring, which is ring-chain isomerism."
+    },
+    {
+     "f": "Why Q13's answer is A",
+     "b": "Diad tautomerism is a 1,2-migration of hydrogen; the 1,3 shift belongs to the triad type."
+    },
+    {
+     "f": "Why Q15's answer is B",
+     "b": "Keto-enol interconversion moves the proton from position 1 to position 3."
+    },
+    {
+     "f": "Why Q52's answer is B",
+     "b": "SN1 proceeds through a carbocation because the leaving group departs before the nucleophile attacks."
+    },
+    {
+     "f": "How to answer these quickly",
+     "b": "Name the defining feature in the question, then match it to the one option that uses that exact term."
+    }
+   ]
+  }
+ ]
+}

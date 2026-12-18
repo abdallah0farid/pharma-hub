@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1680 1044" width="100%" preserveAspectRatio="xMidYMid meet" style="display:block;background:#080D1B" font-family="Sora, Inter, Segoe UI, sans-serif">
+<defs>
+<linearGradient id="rootGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0E1B33"/><stop offset="100%" stop-color="#10122A"/></linearGradient>
+<radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#00E5FF" stop-opacity="0.22"/><stop offset="100%" stop-color="#00E5FF" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1680" height="1044" fill="#080D1B"/>
+<ellipse cx="840.0" cy="522.0" rx="880" ry="620" fill="url(#glow)"/>
+<rect x="80" y="426.0" width="380" height="192" rx="26" fill="url(#rootGrad)" stroke="#00E5FF" stroke-width="2"/>
+<text x="108" y="484.0" fill="#00E5FF" font-size="15" letter-spacing="3">LECTURE</text>
+<text x="108" y="526.0" fill="#EAF0FF" font-size="30" font-weight="700">Reactions of alkyl</text>
+<text x="108" y="560.0" fill="#EAF0FF" font-size="30" font-weight="700">halides: SN1, SN2,</text>
+<text x="108" y="594.0" fill="#EAF0FF" font-size="30" font-weight="700">E1, E2</text>
+<text x="108" y="642.0" fill="#8B97BA" font-size="15">Organic chemistry 1</text>
+<path d="M 460 522.0 C 520 522.0, 540 164.0, 600 164.0" fill="none" stroke="#00E5FF" stroke-width="2.2" opacity="0.55"/>
+<rect x="600" y="135.0" width="330" height="58" rx="14" fill="#00E5FF" fill-opacity="0.12" stroke="#00E5FF" stroke-opacity="0.65" stroke-width="1.6"/>
+<text x="618" y="163.0" fill="#00E5FF" font-size="19" font-weight="600">Breaking the bond</text>
+<path d="M 930 164.0 L 968 164.0" stroke="#00E5FF" stroke-width="1.4" opacity="0.35"/>
+<text x="986" y="128.0" fill="#EAF0FF" font-size="16" opacity="0.92">Heterolytic: the pair goes to one atom, giving</text>
+<text x="986" y="150.0" fill="#EAF0FF" font-size="16" opacity="0.92">R+ and X-</text>
+<text x="986" y="182.0" fill="#EAF0FF" font-size="16" opacity="0.92">Homolytic: one electron each, giving radicals</text>
+<text x="986" y="204.0" fill="#EAF0FF" font-size="16" opacity="0.92">R. and X.</text>
+<path d="M 460 522.0 C 520 522.0, 540 311.0, 600 311.0" fill="none" stroke="#A855F7" stroke-width="2.2" opacity="0.55"/>
+<rect x="600" y="282.0" width="330" height="58" rx="14" fill="#A855F7" fill-opacity="0.12" stroke="#A855F7" stroke-opacity="0.65" stroke-width="1.6"/>
+<text x="618" y="310.0" fill="#A855F7" font-size="19" font-weight="600">Three ionic reaction types</text>
+<path d="M 930 311.0 L 968 311.0" stroke="#A855F7" stroke-width="1.4" opacity="0.35"/>
+<text x="986" y="270.0" fill="#EAF0FF" font-size="16" opacity="0.92">Substitution: Y + R-X gives R-Y + X</text>
+<text x="986" y="302.0" fill="#EAF0FF" font-size="16" opacity="0.92">Elimination: X and a beta hydrogen leave,</text>
+<text x="986" y="324.0" fill="#EAF0FF" font-size="16" opacity="0.92">giving a double bond</text>
+<text x="986" y="356.0" fill="#EAF0FF" font-size="16" opacity="0.92">Addition: groups add across C=O or C=NH</text>
+<path d="M 460 522.0 C 520 522.0, 540 452.0, 600 452.0" fill="none" stroke="#00FFA3" stroke-width="2.2" opacity="0.55"/>
+<rect x="600" y="423.0" width="330" height="58" rx="14" fill="#00FFA3" fill-opacity="0.12" stroke="#00FFA3" stroke-opacity="0.65" stroke-width="1.6"/>
+<text x="618" y="451.0" fill="#00FFA3" font-size="19" font-weight="600">SN1</text>
+<path d="M 930 452.0 L 968 452.0" stroke="#00FFA3" stroke-width="1.4" opacity="0.35"/>
+<text x="986" y="422.0" fill="#EAF0FF" font-size="16" opacity="0.92">Unimolecular: the leaving group departs first</text>
+<text x="986" y="454.0" fill="#EAF0FF" font-size="16" opacity="0.92">A carbocation intermediate forms</text>
+<text x="986" y="486.0" fill="#EAF0FF" font-size="16" opacity="0.92">Clue: carbocation present</text>
+<path d="M 460 522.0 C 520 522.0, 540 593.0, 600 593.0" fill="none" stroke="#387BFF" stroke-width="2.2" opacity="0.55"/>
+<rect x="600" y="564.0" width="330" height="58" rx="14" fill="#387BFF" fill-opacity="0.12" stroke="#387BFF" stroke-opacity="0.65" stroke-width="1.6"/>
+<text x="618" y="592.0" fill="#387BFF" font-size="19" font-weight="600">SN2</text>
+<path d="M 930 593.0 L 968 593.0" stroke="#387BFF" stroke-width="1.4" opacity="0.35"/>
+<text x="986" y="552.0" fill="#EAF0FF" font-size="16" opacity="0.92">Bimolecular: nucleophile and substrate in the</text>
+<text x="986" y="574.0" fill="#EAF0FF" font-size="16" opacity="0.92">slow step</text>
+<text x="986" y="606.0" fill="#EAF0FF" font-size="16" opacity="0.92">One step, backside attack, no carbocation</text>
+<text x="986" y="638.0" fill="#EAF0FF" font-size="16" opacity="0.92">Clue: no carbocation, polar aprotic solvent</text>
+<path d="M 460 522.0 C 520 522.0, 540 734.0, 600 734.0" fill="none" stroke="#FF6BD6" stroke-width="2.2" opacity="0.55"/>
+<rect x="600" y="705.0" width="330" height="58" rx="14" fill="#FF6BD6" fill-opacity="0.12" stroke="#FF6BD6" stroke-opacity="0.65" stroke-width="1.6"/>
+<text x="618" y="733.0" fill="#FF6BD6" font-size="19" font-weight="600">E1</text>
+<path d="M 930 734.0 L 968 734.0" stroke="#FF6BD6" stroke-width="1.4" opacity="0.35"/>
+<text x="986" y="704.0" fill="#EAF0FF" font-size="16" opacity="0.92">Unimolecular elimination with a carbocation</text>
+<text x="986" y="736.0" fill="#EAF0FF" font-size="16" opacity="0.92">A base then removes a beta hydrogen</text>
+<text x="986" y="768.0" fill="#EAF0FF" font-size="16" opacity="0.92">Clue: C+ plus a beta hydrogen</text>
+<path d="M 460 522.0 C 520 522.0, 540 875.0, 600 875.0" fill="none" stroke="#00E5FF" stroke-width="2.2" opacity="0.55"/>
+<rect x="600" y="846.0" width="330" height="58" rx="14" fill="#00E5FF" fill-opacity="0.12" stroke="#00E5FF" stroke-opacity="0.65" stroke-width="1.6"/>
+<text x="618" y="874.0" fill="#00E5FF" font-size="19" font-weight="600">E2</text>
+<path d="M 930 875.0 L 968 875.0" stroke="#00E5FF" stroke-width="1.4" opacity="0.35"/>
+<text x="986" y="834.0" fill="#EAF0FF" font-size="16" opacity="0.92">Bimolecular elimination, no carbocation</text>
+<text x="986" y="866.0" fill="#EAF0FF" font-size="16" opacity="0.92">Base takes the beta hydrogen as the leaving</text>
+<text x="986" y="888.0" fill="#EAF0FF" font-size="16" opacity="0.92">group goes</text>
+<text x="986" y="920.0" fill="#EAF0FF" font-size="16" opacity="0.92">Clue: the more substituted beta carbon reacts</text>
+<text x="80" y="1010" fill="#8B97BA" font-size="15">PHARMA HUB · created by Abdallah Farid · drawn from Recorded lecture 5 (the original is unchanged)</text>
+</svg>

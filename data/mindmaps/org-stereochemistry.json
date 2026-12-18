@@ -1,0 +1,113 @@
+{
+ "title": "Stereochemistry",
+ "subject": "Organic chemistry 1",
+ "source": "Stereo part.pdf",
+ "branches": [
+  {
+   "label": "Isomerism basics",
+   "leaves": [
+    "Isomers: same molecular formula, different structure",
+    "Constitutional isomers differ in connectivity",
+    "Stereoisomers: same connectivity, different arrangement in space",
+    "Stereochemistry is the chemistry of the 3D shape of the molecule"
+   ]
+  },
+  {
+   "label": "Constitutional isomerism types",
+   "leaves": [
+    "Chain: C4H10 as n-butane or 2-methylpropane",
+    "Positional: but-1-ene and but-2-ene, same group in another place",
+    "Functional: C3H6O2 as propanoic acid or methyl ethanoate",
+    "Ring chain: propene and cyclopropane, C3H6",
+    "Tautomerism: two forms in dynamic equilibrium"
+   ]
+  },
+  {
+   "label": "Tautomerism",
+   "leaves": [
+    "A reversible hydrogen migration changes the functional group",
+    "Diad: 1,2-H shift, e.g. cyanide and iso-cyanide forms",
+    "Triad: 1,3-H shift between the two forms",
+    "Keto-enol: C=O form against C=C-OH form",
+    "Keto form is over 99% because the H-C-C=O bond is stronger",
+    "Enol rises with conjugation, an intramolecular H bond, or an acidic alpha-H",
+    "Acetoacetone is 80% enol; also imine-enamine, oxime-nitroso, alkyne-allene",
+    "Cause: a labile acidic H alpha to C=O, C=N or NO2"
+   ]
+  },
+  {
+   "label": "Geometrical isomerism",
+   "leaves": [
+    "Differs in arrangement around a C=C bond, which cannot rotate",
+    "cis / Z: the same or higher priority groups on one side",
+    "trans / E: those groups on opposite sides",
+    "Example: cis-2-butene and trans-2-butene"
+   ]
+  },
+  {
+   "label": "Optical isomerism and chirality",
+   "leaves": [
+    "Named for the effect on plane polarised light",
+    "Enantiomers are non-superimposable mirror images",
+    "A chiral (asymmetric, stereogenic) carbon carries four different groups",
+    "Chirality is handedness: the mirror image is not superposable, as with hands",
+    "Examples: d- and l-alanine, lactic acid"
+   ]
+  },
+  {
+   "label": "D/L and R/S labels",
+   "leaves": [
+    "D/L: put the carbon chain vertical, main substituent right = D, left = L",
+    "R/S: rank the four groups, clockwise = R (rectus), anticlockwise = S (sinister)",
+    "Priority: I > Br > Cl > S > F > O > N > 13C > 12C > 3H > 2H > 1H"
+   ]
+  },
+  {
+   "label": "Measuring optical activity",
+   "leaves": [
+    "Dextrorotatory (d or +) turns the plane clockwise",
+    "Levorotatory (l or -) turns the plane anticlockwise",
+    "A polarimeter measures the observed rotation in degrees",
+    "Optically inactive: achiral, or an equal mixture of both enantiomers"
+   ]
+  },
+  {
+   "label": "Enantiomers vs diastereomers",
+   "leaves": [
+    "With more than one stereocentre the relationships multiply",
+    "Enantiomers are opposite at every stereocentre",
+    "Diastereomers are opposite at some centres and the same at others",
+    "Diastereomers are not mirror images of each other"
+   ]
+  },
+  {
+   "label": "Why the shape matters",
+   "leaves": [
+    "Thalidomide: R form is sedative, S form is teratogenic",
+    "Enzymes and receptors at the active site tell isomers apart",
+    "L-methotrexate is absorbed better than the D form",
+    "Esomeprazole is more bioavailable than racemic omeprazole"
+   ]
+  },
+  {
+   "label": "Bond breaking and reaction types",
+   "leaves": [
+    "Heterolytic break gives ions (R+ and X-): ionic reactions",
+    "Homolytic break gives radicals (R. and X.): radical reactions",
+    "Ionic reactions: substitution, elimination, addition"
+   ]
+  },
+  {
+   "label": "SN1, SN2, E1, E2",
+   "leaves": [
+    "SN1: carbocation, polar protic solvent, no heat",
+    "SN2: no carbocation, polar aprotic solvent, no heat, one step",
+    "E1: carbocation, a beta hydrogen, polar protic solvent with heat",
+    "E2: no carbocation, more substituted beta carbon, polar aprotic with heat",
+    "Leaving group ability: I- > Br- > Cl- > F-",
+    "Nucleophilicity rises with polarizability: I- > Br- > Cl- > F-",
+    "Carbocation stability 3o > 2o > 1o > methyl, so SN1 rate follows it"
+   ]
+  }
+ ]
+}

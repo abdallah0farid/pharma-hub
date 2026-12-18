@@ -1,0 +1,55 @@
+{
+ "slug": "term-introduction",
+ "title": "Introduction to medical terminology",
+ "subject": "Terminology 1",
+ "subjectSlug": "terminology-1",
+ "file": "MD 101 lec 1 and 2 SCU.pdf",
+ "fileId": "1u_M4xc2sSlOjoO-3P0NQtJ5o822oHiax",
+ "cards": [
+  {
+   "n": 1,
+   "f": "Medical terminology",
+   "b": "The words and terms used to describe anatomical structures, health conditions, processes, procedures, treatments, diagnosis and specialities."
+  },
+  {
+   "n": 2,
+   "f": "Why Latin and Greek",
+   "b": "They were the native languages of the scientists who set the basic principles of life science, so the terms became the universal scientific language."
+  },
+  {
+   "n": 3,
+   "f": "Prefix",
+   "b": "Added to the beginning of a word to change its meaning; usually shows location, direction, type, quality or quantity, e.g. anti-, hyper-."
+  },
+  {
+   "n": 4,
+   "f": "Suffix",
+   "b": "Added to the end of a word; may show a specialty, test, procedure, function, disorder or status, e.g. -itis, -logy."
+  },
+  {
+   "n": 5,
+   "f": "Root",
+   "b": "The fundamental word part that carries the essential meaning, e.g. gastr- (stomach), cyst- (urinary bladder), neur- (nerve)."
+  },
+  {
+   "n": 6,
+   "f": "Combining vowels",
+   "b": "a, e, i, o, u, y used to link word parts, mainly root to suffix, usually when the suffix starts with a consonant: card + o + logy = cardiology."
+  },
+  {
+   "n": 7,
+   "f": "Word analysis example",
+   "b": "Hypothermia = hypo- (below normal) + therm (heat) + -ia (condition)."
+  },
+  {
+   "n": 8,
+   "f": "Why it matters",
+   "b": "Precise communication between healthcare professionals, fewer errors in patient care, essential for documentation and research."
+  },
+  {
+   "n": 9,
+   "f": "Nephritis and neuroalgia",
+   "b": "Kidney inflammation and nerve pain: examples of reading a term as a series of word elements."
+  }
+ ]
+}

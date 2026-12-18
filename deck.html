@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>Narrated deck · PHARMA HUB</title>
+<meta name="description" content="A lecture deck that plays inside the site, with a spoken explanation of every slide." />
+<meta name="theme-color" content="#080D1B" />
+<meta property="og:title" content="Narrated deck · PHARMA HUB" />
+<meta property="og:description" content="A lecture deck that plays inside the site, with a spoken explanation of every slide." />
+<meta property="og:type" content="website" />
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
+<link rel="apple-touch-icon" sizes="180x180" href="assets/img/apple-touch-icon.png" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-title" content="PHARMA HUB" />
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+<link rel="manifest" href="manifest.webmanifest" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&family=Cairo:wght@400;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/css/style.css" />
+<style>
+  /* Full screen works like a video player: the slide is the screen, the controls
+     float over the picture, come back on a tap, and fade after three idle seconds. */
+  .deck.is-fs, .deck:fullscreen, .deck:-webkit-full-screen {
+    position: fixed; inset: 0; z-index: 9000; display: block; margin: 0; padding: 0;
+    width: 100vw; height: 100vh; height: 100dvh; background: #000;
+  }
+  .deck.is-fs .deck-stage, .deck:fullscreen .deck-stage, .deck:-webkit-full-screen .deck-stage {
+    position: absolute; inset: 0; display: flex; align-items: center; justify-content: center;
+    background: #000; border: 0; border-radius: 0; padding: 0; margin: 0;
+  }
+  .deck.is-fs .deck-stage img, .deck:fullscreen .deck-stage img, .deck:-webkit-full-screen .deck-stage img {
+    width: 100%; height: 100%; max-width: none; max-height: none;
+    object-fit: contain; border-radius: 0; cursor: pointer;
+  }
+  /* The full-screen button sits on the picture itself so it is noticed, small
+     and translucent so it never hides what is written under it. */
+  .deck-stage-fs {
+    position: absolute; right: 8px; bottom: 8px; z-index: 3;
+    width: 36px; height: 36px; border-radius: 50%; display: flex; align-items: center; justify-content: center;
+    background: rgba(6, 10, 20, 0.55); border: 1px solid rgba(255, 255, 255, 0.4); color: #fff;
+    font-size: 1rem; line-height: 1; cursor: pointer; backdrop-filter: blur(4px);
+  }
+  .deck-stage-fs:hover, .deck-stage-fs:focus-visible { background: rgba(0, 229, 255, 0.85); color: #05070F; border-color: transparent; }
+  .deck.is-fs .deck-stage-fs, .deck:fullscreen .deck-stage-fs, .deck:-webkit-full-screen .deck-stage-fs { display: none; }
+  /* The play button sits in the middle of the slide so it is the obvious thing
+     to tap when the page opens, and comes back whenever the clip is paused. */
+  .deck-bigplay {
+    position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); z-index: 4;
+    width: 68px; height: 68px; border-radius: 50%; display: flex; align-items: center; justify-content: center;
+    padding: 0; cursor: pointer; color: #05070F; border: 0;
+    background: linear-gradient(135deg, #00E5FF, #6C4DFF);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45), 0 0 0 2px rgba(255, 255, 255, 0.35);
+  }
+  .deck-bigplay svg { width: 30px; height: 30px; margin-left: 3px; }
+  .deck-bigplay[hidden] { display: none !important; }
+  .deck.is-fs .deck-bigplay, .deck:fullscreen .deck-bigplay, .deck:-webkit-full-screen .deck-bigplay { display: none !important; }
+  /* The slide keeps its own shape: it is scaled to the biggest size the screen
+     allows and never cropped, so the space it cannot fill shows a dim blurred
+     copy of the same slide instead of flat black. */
+  .deck.is-fs .deck-stage::before, .deck:fullscreen .deck-stage::before, .deck:-webkit-full-screen .deck-stage::before {
+    content: ''; position: absolute; inset: -20px; z-index: 0;
+    background-image: var(--fs-bg, none); background-size: cover; background-position: center;
+    filter: blur(26px) brightness(0.32) saturate(1.1); opacity: 0.9; pointer-events: none;
+  }
+  .deck.is-fs .deck-stage img, .deck:fullscreen .deck-stage img, .deck:-webkit-full-screen .deck-stage img {
+    position: relative; z-index: 1;
+  }
+  .deck.is-fs .deck-side, .deck:fullscreen .deck-side, .deck:-webkit-full-screen .deck-side { display: none; }
+  .deck-fs { position: absolute; inset: 0; z-index: 2; pointer-events: none; }
+  .deck-fs[hidden] { display: none !important; }
+  .deck-fs-bar {
+    position: absolute; left: 50%; bottom: 20px; transform: translateX(-50%);
+    display: flex; align-items: center; gap: 8px; flex-wrap: wrap; justify-content: center;
+    padding: 8px 12px; border-radius: 16px; max-width: calc(100vw - 20px);
+    background: rgba(6, 10, 20, 0.78); border: 1px solid rgba(120, 140, 190, 0.28);
+    backdrop-filter: blur(10px); pointer-events: auto; transition: opacity 0.22s ease;
+  }
+  .deck-fs-progress {
+    position: absolute; top: 12px; left: 14px; padding: 4px 10px; border-radius: 999px;
+    background: rgba(6, 10, 20, 0.7); color: #dfe7ff; font-size: 0.78rem; letter-spacing: 0.04em;
+    pointer-events: none; transition: opacity 0.22s ease;
+  }
+  .deck-fs-close {
+    position: absolute; top: 10px; right: 12px; width: 40px; height: 40px; border-radius: 50%;
+    display: flex; align-items: center; justify-content: center; font-size: 1rem; line-height: 1;
+    background: rgba(6, 10, 20, 0.78); border: 1px solid rgba(120, 140, 190, 0.32); color: #fff;
+    pointer-events: auto; cursor: pointer; transition: opacity 0.22s ease;
+  }
+  .fsbtn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+    min-width: 44px; height: 44px; padding: 0 12px; border-radius: 12px; cursor: pointer;
+    background: rgba(20, 30, 55, 0.9); border: 1px solid rgba(120, 140, 190, 0.3); color: #eaf1ff;
+    font-size: 1.05rem; line-height: 1; font-family: var(--font-ar);
+  }
+  .fsbtn-play { background: linear-gradient(135deg, #00E5FF, #6C4DFF); border-color: transparent; color: #05070F; font-weight: 700; }
+  .fsbtn-track { font-size: 0.85rem; height: 38px; }
+  .fsbtn-track.is-on { background: rgba(0, 229, 255, 0.18); border-color: #00E5FF; color: #fff; }
+  .deck-fs-tracks { display: inline-flex; gap: 6px; }
+  .deck-fs-tracks[hidden] { display: none !important; }
+  .deck-fs.is-hidden .deck-fs-bar,
+  .deck-fs.is-hidden .deck-fs-progress,
+  .deck-fs.is-hidden .deck-fs-close { opacity: 0; pointer-events: none; }
+  /* The track switch only exists on a deck that carries its own recorded audio;
+     an inline display style used to beat [hidden] and showed it everywhere. */
+  .deck-tracks { display: flex; gap: 6px; margin: 6px 0; }
+  .deck-tracks[hidden] { display: none !important; }
+  /* Phone layout: the slide comes first and fills the screen, the controls sit in
+     one compact bar under it, and nothing is left hanging in the middle. */
+  @media (max-width: 900px) {
+    .deck { display:flex; flex-direction:column; gap:10px; margin-top:10px; }
+    .deck .deck-stage { order: 1; padding:6px; border-radius:14px; }
+    .deck-stage img { max-height: 56vh; }
+    .deck .deck-side { order: 2; padding:10px 12px; gap:8px; border-radius:14px; }
+    .deck-controls .btn { flex:0 1 auto; }
+    .deck-links { gap:6px; }
+    .deck-links .btn { flex:1 1 auto; justify-content:center; }
+    .deck-status { min-height:0; font-size:.78rem; }
+    body[data-page="deck"] .lead { display:none; }
+    body[data-page="deck"] h1 { font-size:1.4rem !important; margin-top:2px; }
+    body[data-page="deck"] .breadcrumb { margin-bottom:2px; }
+  }
+</style>
+</head>
+<body data-page="deck">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/" aria-label="PHARMA HUB">
+      <span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><rect x="3.2" y="8.2" width="17.6" height="7.6" rx="3.8" transform="rotate(-35 12 12)"/><path d="M9.1 14.9 14.9 9.1"/><circle cx="17.4" cy="6.4" r="1.5" fill="currentColor" stroke="none"/></svg></span>
+      <span class="brand-text"><b>PHARMA HUB</b><span data-i18n="brand.sub">Created by Abdallah Farid</span></span>
+    </a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="/" data-i18n="nav.home">Home</a>
+      <a href="/subjects" data-i18n="nav.subjects">Subjects</a>
+      <a href="/study" data-i18n="nav.study">Study</a>
+      <a href="/search" data-i18n="nav.search">Search</a>
+      <a href="/status" data-i18n="nav.status">Status</a>
+      <a href="/about" data-i18n="nav.about">About</a>
+    </nav>
+    <div class="nav-right">
+      <button class="icon-btn" data-open-search data-i18n-label="nav.searchLabel" aria-label="Search materials"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
+      <span class="kbd-hint">Ctrl K</span>
+      <button class="lang-btn" data-lang-toggle aria-label="Switch language"><span data-lang-text>العربية</span></button>
+    </div>
+  </div>
+</header>
+<main id="main">
+
+<section class="section" style="padding-bottom:18px">
+  <div class="wrap">
+    <div class="breadcrumb" data-deck-crumb></div>
+    <h1 style="font-size:clamp(1.7rem,1.2rem+2.2vw,2.4rem)" data-deck-title>Narrated deck</h1>
+    <p class="lead" style="margin-top:10px" data-deck-sub></p>
+    <div class="deck">
+      <div class="deck-stage"><img data-deck-img alt="" /><button class="deck-bigplay" data-deck-bigplay aria-label="Play" title="Play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.2v13.6L19 12z" fill="currentColor"/></svg></button><button class="deck-stage-fs" data-deck-fs-open aria-label="Full screen" title="Full screen">⛶</button></div>
+      <aside class="deck-side">
+        <div class="deck-progress small" data-deck-progress></div>
+        <div class="deck-controls">
+          <button class="btn btn-sm" data-deck-prev aria-label="Previous slide">Prev</button>
+          <button class="btn btn-primary" data-deck-play><span data-deck-play-label>Play narration</span></button>
+          <button class="btn btn-sm" data-deck-next aria-label="Next slide">Next</button>
+          <button class="btn btn-sm" data-deck-full aria-label="Full screen" title="Full screen">⛶</button>
+        </div>
+        <div class="deck-tracks" data-deck-tracks hidden role="group" aria-label="Audio track">
+          <button class="btn btn-sm" data-deck-track="original"></button>
+          <button class="btn btn-sm" data-deck-track="narration"></button>
+        </div>
+        <label class="deck-auto"><input type="checkbox" data-deck-auto checked /> <span>Auto-play the next slide</span></label>
+        <div class="deck-status small" data-deck-status></div>
+        <div class="deck-links" data-deck-links></div>
+        <details class="deck-text"><summary>Slide text</summary><p data-deck-text></p></details>
+      </aside>
+      <div class="deck-fs" data-deck-fs hidden>
+        <div class="deck-fs-progress" data-fs-progress></div>
+        <button class="deck-fs-close" data-fs-close aria-label="Close full screen" title="Close">✕</button>
+        <div class="deck-fs-bar" data-deck-fs-bar>
+          <button class="fsbtn" data-fs-prev aria-label="Previous slide" title="Previous slide">‹</button>
+          <button class="fsbtn fsbtn-play" data-fs-play aria-label="Play" title="Play">▶</button>
+          <button class="fsbtn" data-fs-next aria-label="Next slide" title="Next slide">›</button>
+          <span class="deck-fs-tracks" data-deck-fs-tracks hidden>
+            <button class="fsbtn fsbtn-track" data-fs-track="original"></button>
+            <button class="fsbtn fsbtn-track" data-fs-track="narration"></button>
+          </span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<audio data-deck-audio preload="auto"></audio>
+</main>
+<nav class="tabbar" aria-label="Sections">
+  <div class="tabbar-inner">
+    <a class="tab" href="/"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5.5 9.5V20h13V9.5"/></svg></span><span data-i18n="nav.home">Home</span></a>
+    <a class="tab" href="/subjects"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.6"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.6"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg></span><span data-i18n="nav.subjects">Subjects</span></a>
+    <a class="tab" href="/study"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5A2 2 0 0 1 6 3.5h5.5V20H6a2 2 0 0 0-2 2z"/><path d="M20 5.5a2 2 0 0 0-2-2h-5.5V20H18a2 2 0 0 1 2 2z"/></svg></span><span data-i18n="nav.study">Study</span></a>
+    <a class="tab" href="/search"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></span><span data-i18n="nav.search">Search</span></a>
+    <a class="tab" href="/status"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 17.5 9 12l3.5 3.5L20 7"/><path d="M15.5 7H20v4.5"/></svg></span><span data-i18n="nav.status">Status</span></a>
+  </div>
+</nav>
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <div>
+      <p class="tagline" style="color:var(--cyan);font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;margin-bottom:10px" data-i18n="about.tagline">Study Smarter. Understand Deeper. Achieve More.</p>
+      <p class="sig" data-i18n="footer.made">Designed &amp; Developed by Abdallah Farid</p>
+      <p data-i18n="footer.for">Made for Pharmacy Students.</p>
+      <p style="margin-top:10px;max-width:52ch" data-i18n="footer.source">The files are the batch originals, opened and downloaded exactly as they are.</p>
+      <p style="margin-top:6px" data-i18n="footer.note">A static site with no accounts, no cookies and no tracking.</p>
+    </div>
+    <div class="footer-links">
+      <a href="/subjects" data-i18n="nav.subjects">Subjects</a>
+      <a href="/study" data-i18n="nav.study">Study</a>
+      <a href="/tools" data-i18n="nav.tools">Tools</a>
+      <a href="/search" data-i18n="nav.search">Search</a>
+      <a href="/status" data-i18n="nav.status">Status</a>
+      <a href="/about" data-i18n="nav.about">About</a>
+    </div>
+  </div>
+</footer>
+<script src="assets/js/app.js" defer></script>
+
+</body>
+</html>

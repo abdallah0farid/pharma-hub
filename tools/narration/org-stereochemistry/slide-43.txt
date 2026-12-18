@@ -1,0 +1,1 @@
+السلايد دي SN2، يعني bimolecular nucleophilic substitution. هنا الخطوة البطيئة بتعتمد على جزيئين: الـ nucleophile والـ substrate، فالتفاعل بيحصل في خطوة واحدة. والدليل clues: مفيش carbocation، المذيب polar aprotic، والـ nucleophile بيهجم من ورا الـ leaving group. الرسم بيوضح إن الـ leaving group بيخرج في نفس الوقت اللي الـ nucleophile بيدخل فيه.

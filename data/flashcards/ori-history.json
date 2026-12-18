@@ -1,0 +1,90 @@
+{
+ "slug": "ori-history",
+ "title": "History of pharmacy",
+ "subject": "Orientation 1",
+ "subjectSlug": "orientation-1",
+ "file": "7- History of Pharmacy.pdf",
+ "fileId": "1htd8CYfW12YhYLauWcqIBAInW77-1naJ",
+ "cards": [
+  {
+   "n": 1,
+   "f": "Herbalist (العشاب)",
+   "b": "The name by which the pharmacist, the first of the medical professions, was known in ancient Egypt."
+  },
+  {
+   "n": 2,
+   "f": "Sino and ast",
+   "b": "Priests who prepared drugs (sino) in special places in the temples (ast)."
+  },
+  {
+   "n": 3,
+   "f": "Imhotep",
+   "b": "High priest skilled in magic, architecture, astronomy, chemistry and medicine; worshipped by the Egyptians and called the god of medicine."
+  },
+  {
+   "n": 4,
+   "f": "Thoth (Tut)",
+   "b": "Attributed with the Hermetic books on sciences, especially chemistry, medicine, drugs and materia medica."
+  },
+  {
+   "n": 5,
+   "f": "Ebers papyrus",
+   "b": "Many drugs and dosage forms such as gargles and ointments; mentions the cupping unit 'do' = 15 ml; reference for internal medicine and pharmacy."
+  },
+  {
+   "n": 6,
+   "f": "Edwin Smith papyrus",
+   "b": "48 cases in bone surgery and general surgery."
+  },
+  {
+   "n": 7,
+   "f": "Kahun papyrus",
+   "b": "Two papyri: gynaecology with 35 prescriptions, and veterinary medicine."
+  },
+  {
+   "n": 8,
+   "f": "Berlin papyrus",
+   "b": "Enema prescriptions, pregnancy tests and prescriptions for the neck."
+  },
+  {
+   "n": 9,
+   "f": "London papyrus",
+   "b": "Eye diseases, wounds and ulcers; notes that cedar oil was used in embalming."
+  },
+  {
+   "n": 10,
+   "f": "Sheikh and Zuycheh papyri",
+   "b": "Sheikh: 227 prescriptions for the eyes. Zuycheh: 45 prescriptions for skin diseases."
+  },
+  {
+   "n": 11,
+   "f": "Houses of life",
+   "b": "The schools of ancient Egypt where medicine, treatment, drugs, herbs and compounding were taught."
+  },
+  {
+   "n": 12,
+   "f": "Amun school",
+   "b": "Considered by some historians the first university in the world (Ain Shams); taught medicine, pharmacy, astronomy, philosophy and chemistry."
+  },
+  {
+   "n": 13,
+   "f": "Alexandria school",
+   "b": "Added anatomy and physiology; scholars Euclid, Ptolemy, Serapion, Galen; had a library and gardens of medicinal plants."
+  },
+  {
+   "n": 14,
+   "f": "Muhtasib",
+   "b": "Inspector of drugs, their preparation, purity and adulteration in the Islamic era."
+  },
+  {
+   "n": 15,
+   "f": "Al-Razi (Abu Bakr)",
+   "b": "Father of Arab medicine; first to use gut threads for suturing and mercury in ointments; prepared sulphuric acid and alcohol by distillation; wrote 'في الحصبة والجدرى' and 'سر الأسرار'."
+  },
+  {
+   "n": 16,
+   "f": "Al-Tabari and Al-Biruni",
+   "b": "Al-Tabari wrote Firdaws al-Hikma, the largest comprehensive book of medicine and pharmacy; Al-Biruni wrote Kitab al-Saydana."
+  }
+ ]
+}

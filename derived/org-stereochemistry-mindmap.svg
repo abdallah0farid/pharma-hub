@@ -1,0 +1,151 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1680 3050" width="100%" preserveAspectRatio="xMidYMid meet" style="display:block;background:#080D1B" font-family="Sora, Inter, Segoe UI, sans-serif">
+<defs>
+<linearGradient id="rootGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0E1B33"/><stop offset="100%" stop-color="#10122A"/></linearGradient>
+<radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#00E5FF" stop-opacity="0.22"/><stop offset="100%" stop-color="#00E5FF" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1680" height="3050" fill="#080D1B"/>
+<ellipse cx="840.0" cy="1525.0" rx="880" ry="1485.0" fill="url(#glow)"/>
+<rect x="80" y="1429.0" width="380" height="192" rx="26" fill="url(#rootGrad)" stroke="#00E5FF" stroke-width="2"/>
+<text x="108" y="1487.0" fill="#00E5FF" font-size="15" letter-spacing="3">LECTURE</text>
+<text x="108" y="1529.0" fill="#EAF0FF" font-size="30" font-weight="700">Stereochemistry</text>
+<text x="108" y="1577.0" fill="#8B97BA" font-size="15">Organic chemistry 1</text>
+<path d="M 460 1525.0 C 520 1525.0, 540 207.0, 600 207.0" fill="none" stroke="#00E5FF" stroke-width="2.2" opacity="0.55"/>
+<rect x="600" y="178.0" width="330" height="58" rx="14" fill="#00E5FF" fill-opacity="0.12" stroke="#00E5FF" stroke-opacity="0.65" stroke-width="1.6"/>
+<text x="618" y="206.0" fill="#00E5FF" font-size="19" font-weight="600">Isomerism basics</text>
+<path d="M 930 207.0 L 968 207.0" stroke="#00E5FF" stroke-width="1.4" opacity="0.35"/>
+<text x="986" y="128.0" fill="#EAF0FF" font-size="16" opacity="0.92">Isomers: same molecular formula, different</text>
+<text x="986" y="150.0" fill="#EAF0FF" font-size="16" opacity="0.92">structure</text>
+<text x="986" y="182.0" fill="#EAF0FF" font-size="16" opacity="0.92">Constitutional isomers differ in connectivity</text>
+<text x="986" y="214.0" fill="#EAF0FF" font-size="16" opacity="0.92">Stereoisomers: same connectivity, different</text>
+<text x="986" y="236.0" fill="#EAF0FF" font-size="16" opacity="0.92">arrangement in space</text>
+<text x="986" y="268.0" fill="#EAF0FF" font-size="16" opacity="0.92">Stereochemistry is the chemistry of the 3D</text>
+<text x="986" y="290.0" fill="#EAF0FF" font-size="16" opacity="0.92">shape of the molecule</text>
+<path d="M 460 1525.0 C 520 1525.0, 540 440.0, 600 440.0" fill="none" stroke="#A855F7" stroke-width="2.2" opacity="0.55"/>
+<rect x="600" y="399.0" width="330" height="82" rx="14" fill="#A855F7" fill-opacity="0.12" stroke="#A855F7" stroke-opacity="0.65" stroke-width="1.6"/>
+<text x="618" y="427.0" fill="#A855F7" font-size="19" font-weight="600">Constitutional isomerism</text>
+<text x="618" y="451.0" fill="#A855F7" font-size="19" font-weight="600">types</text>
+<path d="M 930 440.0 L 968 440.0" stroke="#A855F7" stroke-width="1.4" opacity="0.35"/>
+<text x="986" y="356.0" fill="#EAF0FF" font-size="16" opacity="0.92">Chain: C4H10 as n-butane or 2-methylpropane</text>
+<text x="986" y="388.0" fill="#EAF0FF" font-size="16" opacity="0.92">Positional: but-1-ene and but-2-ene, same</text>
+<text x="986" y="410.0" fill="#EAF0FF" font-size="16" opacity="0.92">group in another place</text>
+<text x="986" y="442.0" fill="#EAF0FF" font-size="16" opacity="0.92">Functional: C3H6O2 as propanoic acid or methyl</text>
+<text x="986" y="464.0" fill="#EAF0FF" font-size="16" opacity="0.92">ethanoate</text>
+<text x="986" y="496.0" fill="#EAF0FF" font-size="16" opacity="0.92">Ring chain: propene and cyclopropane, C3H6</text>
+<text x="986" y="528.0" fill="#EAF0FF" font-size="16" opacity="0.92">Tautomerism: two forms in dynamic equilibrium</text>
+<path d="M 460 1525.0 C 520 1525.0, 540 770.0, 600 770.0" fill="none" stroke="#00FFA3" stroke-width="2.2" opacity="0.55"/>
+<rect x="600" y="741.0" width="330" height="58" rx="14" fill="#00FFA3" fill-opacity="0.12" stroke="#00FFA3" stroke-opacity="0.65" stroke-width="1.6"/>
+<text x="618" y="769.0" fill="#00FFA3" font-size="19" font-weight="600">Tautomerism</text>
+<path d="M 930 770.0 L 968 770.0" stroke="#00FFA3" stroke-width="1.4" opacity="0.35"/>
+<text x="986" y="594.0" fill="#EAF0FF" font-size="16" opacity="0.92">A reversible hydrogen migration changes the</text>
+<text x="986" y="616.0" fill="#EAF0FF" font-size="16" opacity="0.92">functional group</text>
+<text x="986" y="648.0" fill="#EAF0FF" font-size="16" opacity="0.92">Diad: 1,2-H shift, e.g. cyanide and iso-</text>
+<text x="986" y="670.0" fill="#EAF0FF" font-size="16" opacity="0.92">cyanide forms</text>
+<text x="986" y="702.0" fill="#EAF0FF" font-size="16" opacity="0.92">Triad: 1,3-H shift between the two forms</text>
+<text x="986" y="734.0" fill="#EAF0FF" font-size="16" opacity="0.92">Keto-enol: C=O form against C=C-OH form</text>
+<text x="986" y="766.0" fill="#EAF0FF" font-size="16" opacity="0.92">Keto form is over 99% because the H-C-C=O bond</text>
+<text x="986" y="788.0" fill="#EAF0FF" font-size="16" opacity="0.92">is stronger</text>
+<text x="986" y="820.0" fill="#EAF0FF" font-size="16" opacity="0.92">Enol rises with conjugation, an intramolecular</text>
+<text x="986" y="842.0" fill="#EAF0FF" font-size="16" opacity="0.92">H bond, or an acidic alpha-H</text>
+<text x="986" y="874.0" fill="#EAF0FF" font-size="16" opacity="0.92">Acetoacetone is 80% enol; also imine-enamine,</text>
+<text x="986" y="896.0" fill="#EAF0FF" font-size="16" opacity="0.92">oxime-nitroso, alkyne-allene</text>
+<text x="986" y="928.0" fill="#EAF0FF" font-size="16" opacity="0.92">Cause: a labile acidic H alpha to C=O, C=N or</text>
+<text x="986" y="950.0" fill="#EAF0FF" font-size="16" opacity="0.92">NO2</text>
+<path d="M 460 1525.0 C 520 1525.0, 540 1084.0, 600 1084.0" fill="none" stroke="#387BFF" stroke-width="2.2" opacity="0.55"/>
+<rect x="600" y="1055.0" width="330" height="58" rx="14" fill="#387BFF" fill-opacity="0.12" stroke="#387BFF" stroke-opacity="0.65" stroke-width="1.6"/>
+<text x="618" y="1083.0" fill="#387BFF" font-size="19" font-weight="600">Geometrical isomerism</text>
+<path d="M 930 1084.0 L 968 1084.0" stroke="#387BFF" stroke-width="1.4" opacity="0.35"/>
+<text x="986" y="1016.0" fill="#EAF0FF" font-size="16" opacity="0.92">Differs in arrangement around a C=C bond,</text>
+<text x="986" y="1038.0" fill="#EAF0FF" font-size="16" opacity="0.92">which cannot rotate</text>
+<text x="986" y="1070.0" fill="#EAF0FF" font-size="16" opacity="0.92">cis / Z: the same or higher priority groups on</text>
+<text x="986" y="1092.0" fill="#EAF0FF" font-size="16" opacity="0.92">one side</text>
+<text x="986" y="1124.0" fill="#EAF0FF" font-size="16" opacity="0.92">trans / E: those groups on opposite sides</text>
+<text x="986" y="1156.0" fill="#EAF0FF" font-size="16" opacity="0.92">Example: cis-2-butene and trans-2-butene</text>
+<path d="M 460 1525.0 C 520 1525.0, 540 1317.0, 600 1317.0" fill="none" stroke="#FF6BD6" stroke-width="2.2" opacity="0.55"/>
+<rect x="600" y="1276.0" width="330" height="82" rx="14" fill="#FF6BD6" fill-opacity="0.12" stroke="#FF6BD6" stroke-opacity="0.65" stroke-width="1.6"/>
+<text x="618" y="1304.0" fill="#FF6BD6" font-size="19" font-weight="600">Optical isomerism and</text>
+<text x="618" y="1328.0" fill="#FF6BD6" font-size="19" font-weight="600">chirality</text>
+<path d="M 930 1317.0 L 968 1317.0" stroke="#FF6BD6" stroke-width="1.4" opacity="0.35"/>
+<text x="986" y="1222.0" fill="#EAF0FF" font-size="16" opacity="0.92">Named for the effect on plane polarised light</text>
+<text x="986" y="1254.0" fill="#EAF0FF" font-size="16" opacity="0.92">Enantiomers are non-superimposable mirror</text>
+<text x="986" y="1276.0" fill="#EAF0FF" font-size="16" opacity="0.92">images</text>
+<text x="986" y="1308.0" fill="#EAF0FF" font-size="16" opacity="0.92">A chiral (asymmetric, stereogenic) carbon</text>
+<text x="986" y="1330.0" fill="#EAF0FF" font-size="16" opacity="0.92">carries four different groups</text>
+<text x="986" y="1362.0" fill="#EAF0FF" font-size="16" opacity="0.92">Chirality is handedness: the mirror image is</text>
+<text x="986" y="1384.0" fill="#EAF0FF" font-size="16" opacity="0.92">not superposable, as with hands</text>
+<text x="986" y="1416.0" fill="#EAF0FF" font-size="16" opacity="0.92">Examples: d- and l-alanine, lactic acid</text>
+<path d="M 460 1525.0 C 520 1525.0, 540 1545.0, 600 1545.0" fill="none" stroke="#00E5FF" stroke-width="2.2" opacity="0.55"/>
+<rect x="600" y="1516.0" width="330" height="58" rx="14" fill="#00E5FF" fill-opacity="0.12" stroke="#00E5FF" stroke-opacity="0.65" stroke-width="1.6"/>
+<text x="618" y="1544.0" fill="#00E5FF" font-size="19" font-weight="600">D/L and R/S labels</text>
+<path d="M 930 1545.0 L 968 1545.0" stroke="#00E5FF" stroke-width="1.4" opacity="0.35"/>
+<text x="986" y="1482.0" fill="#EAF0FF" font-size="16" opacity="0.92">D/L: put the carbon chain vertical, main</text>
+<text x="986" y="1504.0" fill="#EAF0FF" font-size="16" opacity="0.92">substituent right = D, left = L</text>
+<text x="986" y="1536.0" fill="#EAF0FF" font-size="16" opacity="0.92">R/S: rank the four groups, clockwise = R</text>
+<text x="986" y="1558.0" fill="#EAF0FF" font-size="16" opacity="0.92">(rectus), anticlockwise = S (sinister)</text>
+<text x="986" y="1590.0" fill="#EAF0FF" font-size="16" opacity="0.92">Priority: I > Br > Cl > S > F > O > N > 13C ></text>
+<text x="986" y="1612.0" fill="#EAF0FF" font-size="16" opacity="0.92">12C > 3H > 2H > 1H</text>
+<path d="M 460 1525.0 C 520 1525.0, 540 1768.0, 600 1768.0" fill="none" stroke="#00FFA3" stroke-width="2.2" opacity="0.55"/>
+<rect x="600" y="1739.0" width="330" height="58" rx="14" fill="#00FFA3" fill-opacity="0.12" stroke="#00FFA3" stroke-opacity="0.65" stroke-width="1.6"/>
+<text x="618" y="1767.0" fill="#00FFA3" font-size="19" font-weight="600">Measuring optical activity</text>
+<path d="M 930 1768.0 L 968 1768.0" stroke="#00FFA3" stroke-width="1.4" opacity="0.35"/>
+<text x="986" y="1678.0" fill="#EAF0FF" font-size="16" opacity="0.92">Dextrorotatory (d or +) turns the plane</text>
+<text x="986" y="1700.0" fill="#EAF0FF" font-size="16" opacity="0.92">clockwise</text>
+<text x="986" y="1732.0" fill="#EAF0FF" font-size="16" opacity="0.92">Levorotatory (l or -) turns the plane</text>
+<text x="986" y="1754.0" fill="#EAF0FF" font-size="16" opacity="0.92">anticlockwise</text>
+<text x="986" y="1786.0" fill="#EAF0FF" font-size="16" opacity="0.92">A polarimeter measures the observed rotation</text>
+<text x="986" y="1808.0" fill="#EAF0FF" font-size="16" opacity="0.92">in degrees</text>
+<text x="986" y="1840.0" fill="#EAF0FF" font-size="16" opacity="0.92">Optically inactive: achiral, or an equal</text>
+<text x="986" y="1862.0" fill="#EAF0FF" font-size="16" opacity="0.92">mixture of both enantiomers</text>
+<path d="M 460 1525.0 C 520 1525.0, 540 2007.0, 600 2007.0" fill="none" stroke="#A855F7" stroke-width="2.2" opacity="0.55"/>
+<rect x="600" y="1966.0" width="330" height="82" rx="14" fill="#A855F7" fill-opacity="0.12" stroke="#A855F7" stroke-opacity="0.65" stroke-width="1.6"/>
+<text x="618" y="1994.0" fill="#A855F7" font-size="19" font-weight="600">Enantiomers vs</text>
+<text x="618" y="2018.0" fill="#A855F7" font-size="19" font-weight="600">diastereomers</text>
+<path d="M 930 2007.0 L 968 2007.0" stroke="#A855F7" stroke-width="1.4" opacity="0.35"/>
+<text x="986" y="1928.0" fill="#EAF0FF" font-size="16" opacity="0.92">With more than one stereocentre the</text>
+<text x="986" y="1950.0" fill="#EAF0FF" font-size="16" opacity="0.92">relationships multiply</text>
+<text x="986" y="1982.0" fill="#EAF0FF" font-size="16" opacity="0.92">Enantiomers are opposite at every stereocentre</text>
+<text x="986" y="2014.0" fill="#EAF0FF" font-size="16" opacity="0.92">Diastereomers are opposite at some centres and</text>
+<text x="986" y="2036.0" fill="#EAF0FF" font-size="16" opacity="0.92">the same at others</text>
+<text x="986" y="2068.0" fill="#EAF0FF" font-size="16" opacity="0.92">Diastereomers are not mirror images of each</text>
+<text x="986" y="2090.0" fill="#EAF0FF" font-size="16" opacity="0.92">other</text>
+<path d="M 460 1525.0 C 520 1525.0, 540 2246.0, 600 2246.0" fill="none" stroke="#00E5FF" stroke-width="2.2" opacity="0.55"/>
+<rect x="600" y="2217.0" width="330" height="58" rx="14" fill="#00E5FF" fill-opacity="0.12" stroke="#00E5FF" stroke-opacity="0.65" stroke-width="1.6"/>
+<text x="618" y="2245.0" fill="#00E5FF" font-size="19" font-weight="600">Why the shape matters</text>
+<path d="M 930 2246.0 L 968 2246.0" stroke="#00E5FF" stroke-width="1.4" opacity="0.35"/>
+<text x="986" y="2156.0" fill="#EAF0FF" font-size="16" opacity="0.92">Thalidomide: R form is sedative, S form is</text>
+<text x="986" y="2178.0" fill="#EAF0FF" font-size="16" opacity="0.92">teratogenic</text>
+<text x="986" y="2210.0" fill="#EAF0FF" font-size="16" opacity="0.92">Enzymes and receptors at the active site tell</text>
+<text x="986" y="2232.0" fill="#EAF0FF" font-size="16" opacity="0.92">isomers apart</text>
+<text x="986" y="2264.0" fill="#EAF0FF" font-size="16" opacity="0.92">L-methotrexate is absorbed better than the D</text>
+<text x="986" y="2286.0" fill="#EAF0FF" font-size="16" opacity="0.92">form</text>
+<text x="986" y="2318.0" fill="#EAF0FF" font-size="16" opacity="0.92">Esomeprazole is more bioavailable than racemic</text>
+<text x="986" y="2340.0" fill="#EAF0FF" font-size="16" opacity="0.92">omeprazole</text>
+<path d="M 460 1525.0 C 520 1525.0, 540 2469.0, 600 2469.0" fill="none" stroke="#A855F7" stroke-width="2.2" opacity="0.55"/>
+<rect x="600" y="2428.0" width="330" height="82" rx="14" fill="#A855F7" fill-opacity="0.12" stroke="#A855F7" stroke-opacity="0.65" stroke-width="1.6"/>
+<text x="618" y="2456.0" fill="#A855F7" font-size="19" font-weight="600">Bond breaking and reaction</text>
+<text x="618" y="2480.0" fill="#A855F7" font-size="19" font-weight="600">types</text>
+<path d="M 930 2469.0 L 968 2469.0" stroke="#A855F7" stroke-width="1.4" opacity="0.35"/>
+<text x="986" y="2406.0" fill="#EAF0FF" font-size="16" opacity="0.92">Heterolytic break gives ions (R+ and X-):</text>
+<text x="986" y="2428.0" fill="#EAF0FF" font-size="16" opacity="0.92">ionic reactions</text>
+<text x="986" y="2460.0" fill="#EAF0FF" font-size="16" opacity="0.92">Homolytic break gives radicals (R. and X.):</text>
+<text x="986" y="2482.0" fill="#EAF0FF" font-size="16" opacity="0.92">radical reactions</text>
+<text x="986" y="2514.0" fill="#EAF0FF" font-size="16" opacity="0.92">Ionic reactions: substitution, elimination,</text>
+<text x="986" y="2536.0" fill="#EAF0FF" font-size="16" opacity="0.92">addition</text>
+<path d="M 460 1525.0 C 520 1525.0, 540 2762.0, 600 2762.0" fill="none" stroke="#00FFA3" stroke-width="2.2" opacity="0.55"/>
+<rect x="600" y="2733.0" width="330" height="58" rx="14" fill="#00FFA3" fill-opacity="0.12" stroke="#00FFA3" stroke-opacity="0.65" stroke-width="1.6"/>
+<text x="618" y="2761.0" fill="#00FFA3" font-size="19" font-weight="600">SN1, SN2, E1, E2</text>
+<path d="M 930 2762.0 L 968 2762.0" stroke="#00FFA3" stroke-width="1.4" opacity="0.35"/>
+<text x="986" y="2602.0" fill="#EAF0FF" font-size="16" opacity="0.92">SN1: carbocation, polar protic solvent, no</text>
+<text x="986" y="2624.0" fill="#EAF0FF" font-size="16" opacity="0.92">heat</text>
+<text x="986" y="2656.0" fill="#EAF0FF" font-size="16" opacity="0.92">SN2: no carbocation, polar aprotic solvent, no</text>
+<text x="986" y="2678.0" fill="#EAF0FF" font-size="16" opacity="0.92">heat, one step</text>
+<text x="986" y="2710.0" fill="#EAF0FF" font-size="16" opacity="0.92">E1: carbocation, a beta hydrogen, polar protic</text>
+<text x="986" y="2732.0" fill="#EAF0FF" font-size="16" opacity="0.92">solvent with heat</text>
+<text x="986" y="2764.0" fill="#EAF0FF" font-size="16" opacity="0.92">E2: no carbocation, more substituted beta</text>
+<text x="986" y="2786.0" fill="#EAF0FF" font-size="16" opacity="0.92">carbon, polar aprotic with heat</text>
+<text x="986" y="2818.0" fill="#EAF0FF" font-size="16" opacity="0.92">Leaving group ability: I- > Br- > Cl- > F-</text>
+<text x="986" y="2850.0" fill="#EAF0FF" font-size="16" opacity="0.92">Nucleophilicity rises with polarizability: I-</text>
+<text x="986" y="2872.0" fill="#EAF0FF" font-size="16" opacity="0.92">> Br- > Cl- > F-</text>
+<text x="986" y="2904.0" fill="#EAF0FF" font-size="16" opacity="0.92">Carbocation stability 3o > 2o > 1o > methyl,</text>
+<text x="986" y="2926.0" fill="#EAF0FF" font-size="16" opacity="0.92">so SN1 rate follows it</text>
+<text x="80" y="3016" fill="#8B97BA" font-size="15">PHARMA HUB · created by Abdallah Farid · drawn from Stereo part.pdf (the original is unchanged)</text>
+</svg>

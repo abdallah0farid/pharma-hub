@@ -1,0 +1,1331 @@
+{
+ "slug": "org-atomic-structure-alkanes",
+ "title": "Atomic structure, bonding, hybridization and alkanes",
+ "subject": "Organic chemistry 1",
+ "subjectSlug": "organic-chemistry-1",
+ "file": "ORGANIC CHEMISTRY 1.pdf",
+ "fileId": "1aY9PDF26kkKUL3CcZqH2_wiwuoNz6ut1",
+ "note": "Practice questions written from the lecture file itself, one question per idea, with the page it comes from. They are not official exam questions and were not set by the doctor.",
+ "questions": [
+  {
+   "id": "org-atomic-structure-alkanes-q1",
+   "n": 1,
+   "keep": true,
+   "q": "An atom consists of an extremely small, positively charged nucleus surrounded by:",
+   "c": [
+    "Neutrons only",
+    "A cloud of negatively charged electrons",
+    "Protons moving in fixed orbits",
+    "Positively charged alpha particles"
+   ],
+   "a": 1,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-atomic-structure-alkanes-q2",
+   "n": 2,
+   "keep": true,
+   "q": "What is the maximum number of electrons that can occupy the K shell and L shell, respectively?",
+   "c": [
+    "2 and 6",
+    "2 and 8",
+    "8 and 18",
+    "1 and 4"
+   ],
+   "a": 1,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-atomic-structure-alkanes-q3",
+   "n": 3,
+   "keep": true,
+   "q": "Regions of space around the nucleus where there is a 95% probability of finding a particular electron are called:",
+   "c": [
+    "Orbits",
+    "Shells",
+    "Orbitals",
+    "Nuclei"
+   ],
+   "a": 2,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-atomic-structure-alkanes-q4",
+   "n": 4,
+   "keep": true,
+   "q": "The shape of an s orbital is best described as:",
+   "c": [
+    "Dumbbell-shaped (two balloons)",
+    "Spherical",
+    "Cloverleaf",
+    "Linear"
+   ],
+   "a": 1,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-atomic-structure-alkanes-q5",
+   "n": 5,
+   "keep": true,
+   "q": "The shape of a p orbital is best described as:",
+   "c": [
+    "Spherical surrounding the nucleus",
+    "Three identical spheres",
+    "Two identical balloons tied together at the nucleus",
+    "Four lobes in one plane"
+   ],
+   "a": 2,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-atomic-structure-alkanes-q6",
+   "n": 6,
+   "keep": true,
+   "q": "At any one energy level (from the second level onward), how many equivalent p orbitals exist, and how are they oriented?",
+   "c": [
+    "2 orbitals at 180° to each other",
+    "3 orbitals mutually at right angles (px, py, pz)",
+    "5 orbitals at 120° to each other",
+    "3 orbitals lying in the same line"
+   ],
+   "a": 1,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-atomic-structure-alkanes-q7",
+   "n": 7,
+   "keep": true,
+   "q": "How many d orbitals are present at the third energy level?",
+   "c": [
+    "1",
+    "3",
+    "5",
+    "9"
+   ],
+   "a": 2,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-atomic-structure-alkanes-q8",
+   "n": 8,
+   "keep": true,
+   "q": "What is the total number of orbitals (s, p, and d) in the third energy level?",
+   "c": [
+    "4",
+    "5",
+    "8",
+    "9"
+   ],
+   "a": 3,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-atomic-structure-alkanes-q9",
+   "n": 9,
+   "keep": true,
+   "q": "Which of the following correctly lists the orbitals in order of increasing energy?",
+   "c": [
+    "1s < 2s < 2p < 3s < 3p < 3d < 4s",
+    "1s < 2s < 2p < 3s < 3p < 4s < 3d",
+    "1s < 2p < 2s < 3s < 3p < 4s < 3d",
+    "1s < 2s < 3s < 2p < 3p < 3d < 4p"
+   ],
+   "a": 1,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-atomic-structure-alkanes-q10",
+   "n": 10,
+   "keep": true,
+   "q": "The electronic configuration of a ground-state carbon atom (atomic number 6) is:",
+   "c": [
+    "1s2 2s2 2p2",
+    "1s2 2s1 2p3",
+    "1s2 2s2 2p4",
+    "1s2 2s2 3s2"
+   ],
+   "a": 0,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-atomic-structure-alkanes-q11",
+   "n": 11,
+   "keep": true,
+   "q": "Which type of chemical bond involves the sharing of electrons between atoms and is most common in organic compounds?",
+   "c": [
+    "Ionic bond",
+    "Covalent bond",
+    "Metallic bond",
+    "Hydrogen bond"
+   ],
+   "a": 1,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-atomic-structure-alkanes-q12",
+   "n": 12,
+   "keep": true,
+   "q": "Ionic bonding involves:",
+   "c": [
+    "Equal sharing of electron pairs",
+    "Sharing of an electron pair donated by one atom",
+    "Transfer of electrons from one atom to another",
+    "Electrostatic attraction between partial charges in water"
+   ],
+   "a": 2,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-atomic-structure-alkanes-q13",
+   "n": 13,
+   "keep": true,
+   "q": "In ionic bonding, the atom that gains an electron develops a negative charge and is called a(n):",
+   "c": [
+    "Cation",
+    "Anion",
+    "Radical",
+    "Donor"
+   ],
+   "a": 1,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-atomic-structure-alkanes-q14",
+   "n": 14,
+   "keep": true,
+   "q": "The greater the charge disparity between the cation and the anion, the ionic bond becomes:",
+   "c": [
+    "Weaker",
+    "Stronger",
+    "Non-polar",
+    "Unchanged"
+   ],
+   "a": 1,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-atomic-structure-alkanes-q15",
+   "n": 15,
+   "keep": true,
+   "q": "A coordinate (dative covalent) bond is formed when:",
+   "c": [
+    "Both shared electrons are donated by the same atom",
+    "Each atom contributes one electron equally",
+    "One atom completely loses an electron to another",
+    "Hydrogen attracts a lone pair on a neighboring molecule"
+   ],
+   "a": 0,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-atomic-structure-alkanes-q16",
+   "n": 16,
+   "keep": true,
+   "q": "In the formation of the ammonium ion (NH4+) from NH3 and H+, which species acts as the electron-pair donor?",
+   "c": [
+    "H+ ion",
+    "Hydrogen atom of NH3",
+    "Nitrogen atom of NH3",
+    "Both N and H+ equally"
+   ],
+   "a": 2,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-atomic-structure-alkanes-q17",
+   "n": 17,
+   "keep": true,
+   "q": "Compared to ionic and covalent bonds, hydrogen bonding is:",
+   "c": [
+    "Stronger than covalent bonds",
+    "Stronger than ionic bonds",
+    "A weaker form of chemical bonding",
+    "Equal in strength to coordinate bonds"
+   ],
+   "a": 2,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-atomic-structure-alkanes-q18",
+   "n": 18,
+   "keep": true,
+   "q": "In a water molecule, hydrogen bonding occurs because the electrons in the O–H bond are pulled closer to:",
+   "c": [
+    "The hydrogen atom, giving it a partial negative charge",
+    "The more electronegative oxygen atom, giving H a partial positive charge",
+    "Both atoms equally",
+    "An adjacent oxygen nucleus"
+   ],
+   "a": 1,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-atomic-structure-alkanes-q19",
+   "n": 19,
+   "keep": true,
+   "q": "The bond between carbon and hydrogen in methane (CH4) is a classic example of:",
+   "c": [
+    "Ionic bonding",
+    "Covalent bonding",
+    "Coordinate bonding",
+    "Hydrogen bonding"
+   ],
+   "a": 1,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-atomic-structure-alkanes-q20",
+   "n": 20,
+   "keep": true,
+   "q": "Coordinate covalent bonds are also known as:",
+   "c": [
+    "Dative or dipolar bonds",
+    "Non-polar bonds",
+    "Electrovalent bonds",
+    "Van der Waals bonds"
+   ],
+   "a": 0,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-atomic-structure-alkanes-q21",
+   "n": 21,
+   "keep": true,
+   "q": "In sp3 hybridization of carbon, which atomic orbitals are mixed?",
+   "c": [
+    "One 2s orbital and one 2p orbital",
+    "One 2s orbital and two 2p orbitals",
+    "One 2s orbital and three 2p orbitals",
+    "Two 2s orbitals and two 2p orbitals"
+   ],
+   "a": 2,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-atomic-structure-alkanes-q22",
+   "n": 22,
+   "keep": true,
+   "q": "What is the hybridization and geometry of the carbon atom in methane (CH4)?",
+   "c": [
+    "sp3, tetrahedral",
+    "sp2, trigonal planar",
+    "sp, linear",
+    "sp3, trigonal pyramidal"
+   ],
+   "a": 0,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-atomic-structure-alkanes-q23",
+   "n": 23,
+   "keep": true,
+   "q": "In methane (CH4), each C–H sigma (σ) bond is formed by the overlap of:",
+   "c": [
+    "sp2 orbital of C and 1s orbital of H",
+    "sp3 orbital of C and 1s orbital of H",
+    "2p orbital of C and 1s orbital of H",
+    "sp orbital of C and 1s orbital of H"
+   ],
+   "a": 1,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-atomic-structure-alkanes-q24",
+   "n": 24,
+   "keep": true,
+   "q": "In sp2 hybridization, mixing one 2s orbital with two 2p orbitals produces:",
+   "c": [
+    "2 sp2 orbitals + 2 unhybridized p orbitals",
+    "3 sp2 orbitals + 1 unhybridized p orbital",
+    "4 sp2 orbitals + 0 unhybridized p orbitals",
+    "3 sp orbitals + 1 unhybridized p orbital"
+   ],
+   "a": 1,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-atomic-structure-alkanes-q25",
+   "n": 25,
+   "keep": true,
+   "q": "The three sp2 hybrid orbitals are arranged in what geometry and bond angle?",
+   "c": [
+    "Linear (180°)",
+    "Trigonal planar (120°)",
+    "Tetrahedral (109.5°)",
+    "Pyramidal (107°)"
+   ],
+   "a": 1,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-atomic-structure-alkanes-q26",
+   "n": 26,
+   "keep": true,
+   "q": "In an sp2 hybridized carbon atom, the unhybridized p orbital is oriented at what angle to the plane of the three sp2 orbitals?",
+   "c": [
+    "60°",
+    "90°",
+    "120°",
+    "180°"
+   ],
+   "a": 1,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-atomic-structure-alkanes-q27",
+   "n": 27,
+   "keep": true,
+   "q": "In ethylene (C2H4), the carbon-carbon sigma (σ) bond is formed by the overlap of:",
+   "c": [
+    "sp3–sp3 orbitals",
+    "sp2–sp2 orbitals",
+    "sp–sp orbitals",
+    "p–p sideways overlap"
+   ],
+   "a": 1,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-atomic-structure-alkanes-q28",
+   "n": 28,
+   "keep": true,
+   "q": "In sp hybridization, the excited carbon atom mixes:",
+   "c": [
+    "One 2s orbital and one 2p orbital",
+    "One 2s orbital and two 2p orbitals",
+    "One 2s orbital and three 2p orbitals",
+    "Two 2p orbitals only"
+   ],
+   "a": 0,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-atomic-structure-alkanes-q29",
+   "n": 29,
+   "keep": true,
+   "q": "How many unhybridized 2p orbitals remain on an sp hybridized carbon atom?",
+   "c": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "a": 2,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-atomic-structure-alkanes-q30",
+   "n": 30,
+   "keep": true,
+   "q": "What is the geometry and bond angle between the two sp hybrid orbitals?",
+   "c": [
+    "Linear (180°)",
+    "Trigonal planar (120°)",
+    "Tetrahedral (109.5°)",
+    "Bent (104.5°)"
+   ],
+   "a": 0,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-atomic-structure-alkanes-q31",
+   "n": 31,
+   "keep": true,
+   "q": "Which molecule contains sp hybridized carbon atoms with two π bonds formed by sideways overlap of 2py and 2pz orbitals?",
+   "c": [
+    "Methane (CH4)",
+    "Ethane (C2H6)",
+    "Ethylene (C2H4)",
+    "Acetylene (H–C≡C–H)"
+   ],
+   "a": 3,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-atomic-structure-alkanes-q32",
+   "n": 32,
+   "keep": true,
+   "q": "Hydrocarbons are broadly classified into two main categories:",
+   "c": [
+    "Alkanes and alkenes",
+    "Aliphatic and aromatic",
+    "Saturated and cyclic",
+    "Polar and non-polar"
+   ],
+   "a": 1,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-atomic-structure-alkanes-q33",
+   "n": 33,
+   "keep": true,
+   "q": "Which of the following is NOT classified as an aliphatic hydrocarbon?",
+   "c": [
+    "Alkanes",
+    "Alkenes",
+    "Alkynes",
+    "Aromatic"
+   ],
+   "a": 3,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-atomic-structure-alkanes-q34",
+   "n": 34,
+   "keep": true,
+   "q": "Alkanes are also commonly known as:",
+   "c": [
+    "Olefins",
+    "Paraffins",
+    "Acetylenes",
+    "Arenes"
+   ],
+   "a": 1,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-atomic-structure-alkanes-q35",
+   "n": 35,
+   "keep": true,
+   "q": "What is the molecular formula of octane and nonane, respectively?",
+   "c": [
+    "C7H16 and C8H18",
+    "C8H18 and C9H20",
+    "C8H16 and C9H18",
+    "C9H20 and C10H22"
+   ],
+   "a": 1,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-atomic-structure-alkanes-q36",
+   "n": 36,
+   "keep": true,
+   "q": "The prefix n- in common nomenclature (e.g., n-pentane) indicates:",
+   "c": [
+    "A continuous chain with no branching",
+    "One methyl branch at the end",
+    "Two methyl branches on the same terminal carbon",
+    "A cyclic structure"
+   ],
+   "a": 0,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-atomic-structure-alkanes-q37",
+   "n": 37,
+   "keep": true,
+   "q": "The prefix iso- is used for alkanes (6 C atoms or less) that contain which terminal group?",
+   "c": [
+    "(CH3)3C–",
+    "(CH3)2CH–",
+    "CH3CH2–",
+    "–CH2–"
+   ],
+   "a": 1,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-atomic-structure-alkanes-q38",
+   "n": 38,
+   "keep": true,
+   "q": "The prefix neo- is used for alkanes containing which terminal group?",
+   "c": [
+    "(CH3)2CH–",
+    "CH3CH2CH2–",
+    "(CH3)3C–",
+    "CH3CH(CH3)CH2–"
+   ],
+   "a": 2,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-atomic-structure-alkanes-q39",
+   "n": 39,
+   "keep": true,
+   "q": "What is the IUPAC name of neo-pentane, (CH3)4C?",
+   "c": [
+    "2-Methylbutane",
+    "2,2-Dimethylpropane",
+    "2,2-Dimethylbutane",
+    "1,1,1-Trimethylethane"
+   ],
+   "a": 1,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-atomic-structure-alkanes-q40",
+   "n": 40,
+   "keep": true,
+   "q": "What is the common name of the alkyl group CH3CH(CH3)–?",
+   "c": [
+    "n-Propyl",
+    "Iso-propyl",
+    "Sec-butyl",
+    "Iso-butyl"
+   ],
+   "a": 1,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-atomic-structure-alkanes-q41",
+   "n": 41,
+   "keep": true,
+   "q": "Which formula represents the tert-butyl (ter-butyl) group?",
+   "c": [
+    "CH3CH2CH2CH2–",
+    "CH3CH(CH3)CH2–",
+    "CH3CH2CH(CH3)–",
+    "(CH3)3C–"
+   ],
+   "a": 3,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-atomic-structure-alkanes-q42",
+   "n": 42,
+   "keep": true,
+   "q": "According to IUPAC rules, when naming an alkane with multiple different substituents, the substituents are listed in:",
+   "c": [
+    "Increasing order of carbon atoms",
+    "Decreasing order of molecular weight",
+    "Alphabetical order",
+    "Order of highest to lowest position number"
+   ],
+   "a": 2,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-atomic-structure-alkanes-q43",
+   "n": 43,
+   "keep": true,
+   "q": "What is the IUPAC name for CH3CH2CH(CH3)CH2CH3?",
+   "c": [
+    "2-Methylpentane",
+    "3-Methylpentane",
+    "2-Ethylbutane",
+    "3-Methylhexane"
+   ],
+   "a": 1,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-atomic-structure-alkanes-q44",
+   "n": 44,
+   "keep": true,
+   "q": "What is the IUPAC name for CH3CH2CH(CH3)CH(CH2CH3)CH2CH2CH3?",
+   "c": [
+    "3-Methyl-4-ethylheptane",
+    "4-Ethyl-3-methylheptane",
+    "4-Ethyl-5-methylheptane",
+    "3-Ethyl-4-methylheptane"
+   ],
+   "a": 1,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-atomic-structure-alkanes-q45",
+   "n": 45,
+   "keep": true,
+   "q": "Reduction of methyl chloride (CH3Cl) with Zn / HCl yields:",
+   "c": [
+    "Ethane + ZnCl2",
+    "Methane + ZnCl2",
+    "Methanol + ZnCl2",
+    "Propane + H2"
+   ],
+   "a": 1,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-atomic-structure-alkanes-q46",
+   "n": 46,
+   "keep": true,
+   "q": "Catalytic hydrogenation of ethylene (CH2=CH2) using H2 / Pt produces:",
+   "c": [
+    "Methane",
+    "Ethane",
+    "Acetylene",
+    "Ethanol"
+   ],
+   "a": 1,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-atomic-structure-alkanes-q47",
+   "n": 47,
+   "keep": true,
+   "q": "Decomposition of ethylmagnesium iodide (CH3CH2MgI) with water gives:",
+   "c": [
+    "Ethane + Mg(I)OH",
+    "Methane + Mg(I)OH",
+    "Butane + MgI2",
+    "Ethanol + MgI2"
+   ],
+   "a": 0,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-atomic-structure-alkanes-q48",
+   "n": 48,
+   "keep": true,
+   "q": "Reduction of methanol (CH3OH) with HI at 150°C yields:",
+   "c": [
+    "Ethane",
+    "Methane",
+    "Methyl iodide",
+    "Formaldehyde"
+   ],
+   "a": 1,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-atomic-structure-alkanes-q49",
+   "n": 49,
+   "keep": true,
+   "q": "Clemmensen reduction converts a ketone (R–CO–R) to an alkane (R–CH2–R) using which reagent?",
+   "c": [
+    "H2 / Pt",
+    "NaOH / CaO",
+    "Zn/Hg / HCl",
+    "Na / dry ether"
+   ],
+   "a": 2,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-atomic-structure-alkanes-q50",
+   "n": 50,
+   "keep": true,
+   "q": "Which alkane is produced by the Clemmensen reduction of butanone (CH3CH2COCH3)?",
+   "c": [
+    "Propane",
+    "n-Butane",
+    "Isobutane",
+    "Pentane"
+   ],
+   "a": 1,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-atomic-structure-alkanes-q51",
+   "n": 51,
+   "keep": true,
+   "q": "Reduction of acetic acid (CH3CO2H) with HI at 200°C produces:",
+   "c": [
+    "Methane",
+    "Ethane",
+    "Propane",
+    "Ethanol"
+   ],
+   "a": 1,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-atomic-structure-alkanes-q52",
+   "n": 52,
+   "keep": true,
+   "q": "Decarboxylation of acetic acid (CH3CO2H) with soda lime (NaOH / CaO) yields:",
+   "c": [
+    "Ethane + Na2CO3",
+    "Methane + Na2CO3",
+    "Propane + CO2",
+    "Ethene + Na2CO3"
+   ],
+   "a": 1,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-atomic-structure-alkanes-q53",
+   "n": 53,
+   "keep": true,
+   "q": "Which method prepares an alkane from a compound containing a larger number of carbon atoms?",
+   "c": [
+    "Wurtz reaction",
+    "Hydrogenation of alkenes",
+    "Decarboxylation with soda lime",
+    "Clemmensen reduction"
+   ],
+   "a": 2,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-atomic-structure-alkanes-q54",
+   "n": 54,
+   "keep": true,
+   "q": "Reaction of ethyl chloride (CH3CH2Cl) with sodium metal (Wurtz reaction) yields:",
+   "c": [
+    "Ethane",
+    "Propane",
+    "n-Butane",
+    "n-Hexane"
+   ],
+   "a": 2,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-atomic-structure-alkanes-q55",
+   "n": 55,
+   "keep": true,
+   "q": "Kolbe's synthesis (electrolysis of potassium acetate, CH3CO2K) produces:",
+   "c": [
+    "Methane + CO2 + KOH + H2",
+    "Ethane + CO2 + KOH + H2",
+    "Propane + CO2 + KOH",
+    "Ethene + H2"
+   ],
+   "a": 1,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-atomic-structure-alkanes-q56",
+   "n": 56,
+   "keep": true,
+   "q": "Reaction of methyl chloride (CH3Cl) with ethylmagnesium iodide (CH3CH2MgI) yields:",
+   "c": [
+    "Ethane",
+    "Propane",
+    "Butane",
+    "Methane"
+   ],
+   "a": 1,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-atomic-structure-alkanes-q57",
+   "n": 57,
+   "keep": true,
+   "q": "Complete chlorination of methane (CH4 + 2 Cl2) in direct sunlight gives:",
+   "c": [
+    "CH3Cl + HCl",
+    "CCl4 + 4 HCl",
+    "C + 4 HCl",
+    "CHCl3 + HCl"
+   ],
+   "a": 2,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-atomic-structure-alkanes-q58",
+   "n": 58,
+   "keep": true,
+   "q": "In the stepwise chlorination of propane in diffused light, what is the major product (55%)?",
+   "c": [
+    "n-Propyl chloride",
+    "Isopropyl chloride",
+    "1,2-Dichloropropane",
+    "Carbon tetrachloride"
+   ],
+   "a": 1,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-atomic-structure-alkanes-q59",
+   "n": 59,
+   "keep": true,
+   "q": "Isomerization of n-butane using anhydrous AlCl3 converts it into:",
+   "c": [
+    "Propane",
+    "Isobutane",
+    "Cyclobutane",
+    "n-Pentane"
+   ],
+   "a": 1,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-atomic-structure-alkanes-q60",
+   "n": 60,
+   "keep": true,
+   "q": "What is the general formula of cycloalkanes?",
+   "c": [
+    "CnH2n+2",
+    "CnH2n",
+    "CnH2n−2",
+    "CnHn"
+   ],
+   "a": 1,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-atomic-structure-alkanes-q61",
+   "n": 61,
+   "keep": true,
+   "q": "Which of the following is the smallest cycloalkane?",
+   "c": [
+    "Cyclomethane",
+    "Cycloethane",
+    "Cyclopropane",
+    "Cyclobutane"
+   ],
+   "a": 2,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-atomic-structure-alkanes-q62",
+   "n": 62,
+   "keep": true,
+   "q": "When naming a cycloalkane attached to an alkyl chain that has a greater number of carbons than the ring:",
+   "c": [
+    "The cycloalkane is always the parent chain",
+    "The alkyl chain is the parent and the ring is a cycloalkyl- substituent",
+    "Both are named as separate words",
+    "The ring is ignored"
+   ],
+   "a": 1,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-atomic-structure-alkanes-q63",
+   "n": 63,
+   "keep": true,
+   "q": "A cyclohexane ring with two methyl groups on carbons 1 and 3 is correctly named:",
+   "c": [
+    "1,5-Dimethylcyclohexane",
+    "1,3-Dimethylcyclohexane",
+    "1,4-Dimethylcyclohexane",
+    "3,1-Dimethylcyclohexane"
+   ],
+   "a": 1,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-atomic-structure-alkanes-q64",
+   "n": 64,
+   "keep": true,
+   "q": "A cyclohexane ring with three methyl groups should be numbered as 1,2,4- trimethylcyclohexane instead of 1,3,4-trimethylcyclohexane because:",
+   "c": [
+    "1 + 2 + 4 = 7 is lower than 1 + 3 + 4 = 8",
+    "Alphabetical order favors 2 over 3",
+    "Methyl groups prefer even positions",
+    "Rings are always numbered clockwise"
+   ],
+   "a": 0,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-atomic-structure-alkanes-q65",
+   "n": 65,
+   "keep": true,
+   "q": "A cyclobutane ring bearing a chloro group and a methyl group on adjacent carbons is correctly named:",
+   "c": [
+    "2-Chloro-1-methylcyclobutane",
+    "1-Chloro-2-methylcyclobutane",
+    "1-Methyl-2-chlorocyclobutane",
+    "Chloromethylcyclobutane"
+   ],
+   "a": 1,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-atomic-structure-alkanes-q66",
+   "n": 66,
+   "keep": true,
+   "q": "Electrons inhabit definite circular paths around the nucleus known as orbits.",
+   "c": [
+    "True",
+    "False"
+   ],
+   "a": 1,
+   "w": "",
+   "p": null,
+   "t": "tf"
+  },
+  {
+   "id": "org-atomic-structure-alkanes-q67",
+   "n": 67,
+   "keep": true,
+   "q": "The K shell holds a maximum of 8 electrons.",
+   "c": [
+    "True",
+    "False"
+   ],
+   "a": 1,
+   "w": "",
+   "p": null,
+   "t": "tf"
+  },
+  {
+   "id": "org-atomic-structure-alkanes-q68",
+   "n": 68,
+   "keep": true,
+   "q": "An s orbital has a spherical shape surrounding the nucleus.",
+   "c": [
+    "True",
+    "False"
+   ],
+   "a": 0,
+   "w": "",
+   "p": null,
+   "t": "tf"
+  },
+  {
+   "id": "org-atomic-structure-alkanes-q69",
+   "n": 69,
+   "keep": true,
+   "q": "The 3d orbitals are slightly lower in energy than the 4s orbital.",
+   "c": [
+    "True",
+    "False"
+   ],
+   "a": 1,
+   "w": "",
+   "p": null,
+   "t": "tf"
+  },
+  {
+   "id": "org-atomic-structure-alkanes-q70",
+   "n": 70,
+   "keep": true,
+   "q": "In ionic bonding, the atom that loses an electron becomes a positively charged cation.",
+   "c": [
+    "True",
+    "False"
+   ],
+   "a": 0,
+   "w": "",
+   "p": null,
+   "t": "tf"
+  },
+  {
+   "id": "org-atomic-structure-alkanes-q71",
+   "n": 71,
+   "keep": true,
+   "q": "In a coordinate covalent bond, each bonded atom contributes one electron equally.",
+   "c": [
+    "True",
+    "False"
+   ],
+   "a": 1,
+   "w": "",
+   "p": null,
+   "t": "tf"
+  },
+  {
+   "id": "org-atomic-structure-alkanes-q72",
+   "n": 72,
+   "keep": true,
+   "q": "Hydrogen bonding is weaker than both ionic and covalent bonding.",
+   "c": [
+    "True",
+    "False"
+   ],
+   "a": 0,
+   "w": "",
+   "p": null,
+   "t": "tf"
+  },
+  {
+   "id": "org-atomic-structure-alkanes-q73",
+   "n": 73,
+   "keep": true,
+   "q": "In sp2 hybridization, one 2s orbital mixes with two 2p orbitals, leaving one unhybridized p orbital.",
+   "c": [
+    "True",
+    "False"
+   ],
+   "a": 0,
+   "w": "",
+   "p": null,
+   "t": "tf"
+  },
+  {
+   "id": "org-atomic-structure-alkanes-q74",
+   "n": 74,
+   "keep": true,
+   "q": "The bond angle between two sp hybrid orbitals is 120°.",
+   "c": [
+    "True",
+    "False"
+   ],
+   "a": 1,
+   "w": "",
+   "p": null,
+   "t": "tf"
+  },
+  {
+   "id": "org-atomic-structure-alkanes-q75",
+   "n": 75,
+   "keep": true,
+   "q": "In methane (CH4), the carbon atom is sp3 hybridized with a tetrahedral structure.",
+   "c": [
+    "True",
+    "False"
+   ],
+   "a": 0,
+   "w": "",
+   "p": null,
+   "t": "tf"
+  },
+  {
+   "id": "org-atomic-structure-alkanes-q76",
+   "n": 76,
+   "keep": true,
+   "q": "Aromatic compounds are a subclass of aliphatic hydrocarbons.",
+   "c": [
+    "True",
+    "False"
+   ],
+   "a": 1,
+   "w": "",
+   "p": null,
+   "t": "tf"
+  },
+  {
+   "id": "org-atomic-structure-alkanes-q77",
+   "n": 77,
+   "keep": true,
+   "q": "The prefix iso- is used when a compound ends with a (CH3)3C– group.",
+   "c": [
+    "True",
+    "False"
+   ],
+   "a": 1,
+   "w": "",
+   "p": null,
+   "t": "tf"
+  },
+  {
+   "id": "org-atomic-structure-alkanes-q78",
+   "n": 78,
+   "keep": true,
+   "q": "Grignard reagents (RMgX) react with water to produce alkanes.",
+   "c": [
+    "True",
+    "False"
+   ],
+   "a": 0,
+   "w": "",
+   "p": null,
+   "t": "tf"
+  },
+  {
+   "id": "org-atomic-structure-alkanes-q79",
+   "n": 79,
+   "keep": true,
+   "q": "The Wurtz reaction produces an alkane with fewer carbon atoms than the starting alkyl halide.",
+   "c": [
+    "True",
+    "False"
+   ],
+   "a": 1,
+   "w": "",
+   "p": null,
+   "t": "tf"
+  },
+  {
+   "id": "org-atomic-structure-alkanes-q80",
+   "n": 80,
+   "keep": true,
+   "q": "Decarboxylation of sodium acetate with soda lime (NaOH / CaO) yields methane.",
+   "c": [
+    "True",
+    "False"
+   ],
+   "a": 0,
+   "w": "",
+   "p": null,
+   "t": "tf"
+  },
+  {
+   "id": "org-atomic-structure-alkanes-q81",
+   "n": 81,
+   "keep": true,
+   "q": "Halogenation of methane in diffused light occurs stepwise to form CH3Cl, CH2Cl2, CHCl3, and CCl4.",
+   "c": [
+    "True",
+    "False"
+   ],
+   "a": 0,
+   "w": "",
+   "p": null,
+   "t": "tf"
+  },
+  {
+   "id": "org-atomic-structure-alkanes-q82",
+   "n": 82,
+   "keep": true,
+   "q": "Nitration of methane with concentrated HNO3 produces nitromethane (CH3NO2).",
+   "c": [
+    "True",
+    "False"
+   ],
+   "a": 0,
+   "w": "",
+   "p": null,
+   "t": "tf"
+  },
+  {
+   "id": "org-atomic-structure-alkanes-q83",
+   "n": 83,
+   "keep": true,
+   "q": "Cycloalkanes have the same general formula (CnH2n) as alkenes.",
+   "c": [
+    "True",
+    "False"
+   ],
+   "a": 0,
+   "w": "",
+   "p": null,
+   "t": "tf"
+  },
+  {
+   "id": "org-atomic-structure-alkanes-q84",
+   "n": 84,
+   "keep": true,
+   "q": "When two different substituents are on a cycloalkane, numbering follows alphabetical order (e.g., 1-ethyl-2-methylcyclohexane).",
+   "c": [
+    "True",
+    "False"
+   ],
+   "a": 0,
+   "w": "",
+   "p": null,
+   "t": "tf"
+  },
+  {
+   "id": "org-atomic-structure-alkanes-q85",
+   "n": 85,
+   "keep": true,
+   "q": "Halogen substituents (–F, –Cl, –Br, –I) are treated differently from alkyl groups in IUPAC nomenclature.",
+   "c": [
+    "True",
+    "False"
+   ],
+   "a": 1,
+   "w": "",
+   "p": null,
+   "t": "tf"
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1680 1228" width="100%" preserveAspectRatio="xMidYMid meet" style="display:block;background:#080D1B" font-family="Sora, Inter, Segoe UI, sans-serif">
+<defs>
+<linearGradient id="rootGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0E1B33"/><stop offset="100%" stop-color="#10122A"/></linearGradient>
+<radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#00E5FF" stop-opacity="0.22"/><stop offset="100%" stop-color="#00E5FF" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1680" height="1228" fill="#080D1B"/>
+<ellipse cx="840.0" cy="614.0" rx="880" ry="620" fill="url(#glow)"/>
+<rect x="80" y="518.0" width="380" height="192" rx="26" fill="url(#rootGrad)" stroke="#00E5FF" stroke-width="2"/>
+<text x="108" y="576.0" fill="#00E5FF" font-size="15" letter-spacing="3">LECTURE</text>
+<text x="108" y="618.0" fill="#EAF0FF" font-size="30" font-weight="700">Stereoisomerism</text>
+<text x="108" y="666.0" fill="#8B97BA" font-size="15">Organic chemistry 1</text>
+<path d="M 460 614.0 C 520 614.0, 540 169.0, 600 169.0" fill="none" stroke="#00E5FF" stroke-width="2.2" opacity="0.55"/>
+<rect x="600" y="140.0" width="330" height="58" rx="14" fill="#00E5FF" fill-opacity="0.12" stroke="#00E5FF" stroke-opacity="0.65" stroke-width="1.6"/>
+<text x="618" y="168.0" fill="#00E5FF" font-size="19" font-weight="600">Two families</text>
+<path d="M 930 169.0 L 968 169.0" stroke="#00E5FF" stroke-width="1.4" opacity="0.35"/>
+<text x="986" y="128.0" fill="#EAF0FF" font-size="16" opacity="0.92">Stereoisomerism differs in arrangement in</text>
+<text x="986" y="150.0" fill="#EAF0FF" font-size="16" opacity="0.92">space</text>
+<text x="986" y="182.0" fill="#EAF0FF" font-size="16" opacity="0.92">Geometrical isomerism</text>
+<text x="986" y="214.0" fill="#EAF0FF" font-size="16" opacity="0.92">Optical isomerism</text>
+<path d="M 460 614.0 C 520 614.0, 540 337.0, 600 337.0" fill="none" stroke="#A855F7" stroke-width="2.2" opacity="0.55"/>
+<rect x="600" y="308.0" width="330" height="58" rx="14" fill="#A855F7" fill-opacity="0.12" stroke="#A855F7" stroke-opacity="0.65" stroke-width="1.6"/>
+<text x="618" y="336.0" fill="#A855F7" font-size="19" font-weight="600">Geometrical isomerism</text>
+<path d="M 930 337.0 L 968 337.0" stroke="#A855F7" stroke-width="1.4" opacity="0.35"/>
+<text x="986" y="280.0" fill="#EAF0FF" font-size="16" opacity="0.92">Around a C=C bond, which cannot rotate</text>
+<text x="986" y="312.0" fill="#EAF0FF" font-size="16" opacity="0.92">cis: similar or higher priority groups on one</text>
+<text x="986" y="334.0" fill="#EAF0FF" font-size="16" opacity="0.92">side</text>
+<text x="986" y="366.0" fill="#EAF0FF" font-size="16" opacity="0.92">trans: those groups on opposite sides</text>
+<text x="986" y="398.0" fill="#EAF0FF" font-size="16" opacity="0.92">Z and E are the priority-based names</text>
+<path d="M 460 614.0 C 520 614.0, 540 494.0, 600 494.0" fill="none" stroke="#00FFA3" stroke-width="2.2" opacity="0.55"/>
+<rect x="600" y="465.0" width="330" height="58" rx="14" fill="#00FFA3" fill-opacity="0.12" stroke="#00FFA3" stroke-opacity="0.65" stroke-width="1.6"/>
+<text x="618" y="493.0" fill="#00FFA3" font-size="19" font-weight="600">Optical isomerism</text>
+<path d="M 930 494.0 L 968 494.0" stroke="#00FFA3" stroke-width="1.4" opacity="0.35"/>
+<text x="986" y="464.0" fill="#EAF0FF" font-size="16" opacity="0.92">Named for the effect on plane polarised light</text>
+<text x="986" y="496.0" fill="#EAF0FF" font-size="16" opacity="0.92">Enantiomers: non-superimposable mirror images</text>
+<text x="986" y="528.0" fill="#EAF0FF" font-size="16" opacity="0.92">Examples: d- and l-alanine, lactic acid</text>
+<path d="M 460 614.0 C 520 614.0, 540 635.0, 600 635.0" fill="none" stroke="#387BFF" stroke-width="2.2" opacity="0.55"/>
+<rect x="600" y="606.0" width="330" height="58" rx="14" fill="#387BFF" fill-opacity="0.12" stroke="#387BFF" stroke-opacity="0.65" stroke-width="1.6"/>
+<text x="618" y="634.0" fill="#387BFF" font-size="19" font-weight="600">Chiral carbon</text>
+<path d="M 930 635.0 L 968 635.0" stroke="#387BFF" stroke-width="1.4" opacity="0.35"/>
+<text x="986" y="594.0" fill="#EAF0FF" font-size="16" opacity="0.92">Also called asymmetric carbon or stereogenic</text>
+<text x="986" y="616.0" fill="#EAF0FF" font-size="16" opacity="0.92">centre</text>
+<text x="986" y="648.0" fill="#EAF0FF" font-size="16" opacity="0.92">A carbon carrying four different groups</text>
+<text x="986" y="680.0" fill="#EAF0FF" font-size="16" opacity="0.92">Its mirror image is a different compound</text>
+<path d="M 460 614.0 C 520 614.0, 540 787.0, 600 787.0" fill="none" stroke="#FF6BD6" stroke-width="2.2" opacity="0.55"/>
+<rect x="600" y="758.0" width="330" height="58" rx="14" fill="#FF6BD6" fill-opacity="0.12" stroke="#FF6BD6" stroke-opacity="0.65" stroke-width="1.6"/>
+<text x="618" y="786.0" fill="#FF6BD6" font-size="19" font-weight="600">Handedness</text>
+<path d="M 930 787.0 L 968 787.0" stroke="#FF6BD6" stroke-width="1.4" opacity="0.35"/>
+<text x="986" y="746.0" fill="#EAF0FF" font-size="16" opacity="0.92">Mirror images may or may not be superimposable</text>
+<text x="986" y="778.0" fill="#EAF0FF" font-size="16" opacity="0.92">Left and right hands are mirror images but not</text>
+<text x="986" y="800.0" fill="#EAF0FF" font-size="16" opacity="0.92">superposable</text>
+<text x="986" y="832.0" fill="#EAF0FF" font-size="16" opacity="0.92">Chiral molecules behave the same way</text>
+<path d="M 460 614.0 C 520 614.0, 540 928.0, 600 928.0" fill="none" stroke="#00E5FF" stroke-width="2.2" opacity="0.55"/>
+<rect x="600" y="899.0" width="330" height="58" rx="14" fill="#00E5FF" fill-opacity="0.12" stroke="#00E5FF" stroke-opacity="0.65" stroke-width="1.6"/>
+<text x="618" y="927.0" fill="#00E5FF" font-size="19" font-weight="600">D and L</text>
+<path d="M 930 928.0 L 968 928.0" stroke="#00E5FF" stroke-width="1.4" opacity="0.35"/>
+<text x="986" y="898.0" fill="#EAF0FF" font-size="16" opacity="0.92">Draw the main carbon chain vertically</text>
+<text x="986" y="930.0" fill="#EAF0FF" font-size="16" opacity="0.92">Principal substituent on the right = D</text>
+<text x="986" y="962.0" fill="#EAF0FF" font-size="16" opacity="0.92">Principal substituent on the left = L</text>
+<path d="M 460 614.0 C 520 614.0, 540 1064.0, 600 1064.0" fill="none" stroke="#00FFA3" stroke-width="2.2" opacity="0.55"/>
+<rect x="600" y="1035.0" width="330" height="58" rx="14" fill="#00FFA3" fill-opacity="0.12" stroke="#00FFA3" stroke-opacity="0.65" stroke-width="1.6"/>
+<text x="618" y="1063.0" fill="#00FFA3" font-size="19" font-weight="600">Why it matters clinically</text>
+<path d="M 930 1064.0 L 968 1064.0" stroke="#00FFA3" stroke-width="1.4" opacity="0.35"/>
+<text x="986" y="1028.0" fill="#EAF0FF" font-size="16" opacity="0.92">L-methotrexate is absorbed better than the D</text>
+<text x="986" y="1050.0" fill="#EAF0FF" font-size="16" opacity="0.92">form</text>
+<text x="986" y="1082.0" fill="#EAF0FF" font-size="16" opacity="0.92">Esomeprazole is more bioavailable than racemic</text>
+<text x="986" y="1104.0" fill="#EAF0FF" font-size="16" opacity="0.92">omeprazole</text>
+<text x="80" y="1194" fill="#8B97BA" font-size="15">PHARMA HUB · created by Abdallah Farid · drawn from Recorded lecture 3 (the original is unchanged)</text>
+</svg>

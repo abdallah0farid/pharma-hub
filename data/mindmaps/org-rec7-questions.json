@@ -1,0 +1,50 @@
+{
+ "title": "Exam questions on stereochemistry and tautomerism",
+ "subject": "Organic chemistry 1",
+ "source": "Lecture 7",
+ "branches": [
+  {
+   "label": "What the file is",
+   "leaves": [
+    "Five multiple-choice exam questions, not a lecture",
+    "Covers stereochemistry, tautomerism and SN1",
+    "Slide 1 is blank in the original"
+   ]
+  },
+  {
+   "label": "Q1: definition",
+   "leaves": [
+    "Stereochemistry = the three-dimensional structure of molecules",
+    "Not kinetics, radicals or thermodynamics"
+   ]
+  },
+  {
+   "label": "Q11: C3H6 pair",
+   "leaves": [
+    "Propene is open chain, cyclopropane is a ring",
+    "That is ring-chain isomerism"
+   ]
+  },
+  {
+   "label": "Q13: diad tautomerism",
+   "leaves": [
+    "Equilibrium by a 1,2-migration of hydrogen",
+    "Example: cyanide and iso-cyanide forms"
+   ]
+  },
+  {
+   "label": "Q15: triad tautomerism",
+   "leaves": [
+    "Keto-enol runs through a 1,3-proton shift",
+    "The 1,2 shift belongs to the diad type"
+   ]
+  },
+  {
+   "label": "Q52: SN1 intermediate",
+   "leaves": [
+    "A carbocation forms when the leaving group departs",
+    "Radicals belong to radical reactions, not SN1"
+   ]
+  }
+ ]
+}

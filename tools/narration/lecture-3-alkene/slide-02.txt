@@ -1,0 +1,1 @@
+قواعد الـ IUPAC في التسمية: الـ parent chain هو أطول سلسلة كربون فيها الـ carbon-carbon double bond. والترقيم يبدأ من الطرف الأقرب للـ double bond. واسم الـ alkene بينتهي بـ ene، ورقم الـ double bond بيتكتب قبل اسم السلسلة. أما الـ substituents فبتترقم زي الـ alkanes بالظبط.

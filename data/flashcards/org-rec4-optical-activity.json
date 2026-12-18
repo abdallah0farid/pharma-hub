@@ -1,0 +1,120 @@
+{
+ "slug": "org-rec4-optical-activity",
+ "title": "Optical activity, R/S and stereoisomer relationships",
+ "subject": "Organic chemistry 1",
+ "subjectSlug": "organic-chemistry-1",
+ "file": "Recorded lecture 4 (optical activity)",
+ "fileId": "12Sd6ob7eBTNumx5FbxJbZ71SOF8_ceKJ",
+ "cards": [
+  {
+   "n": 1,
+   "f": "Dextrorotatory",
+   "b": "Rotates plane polarised light clockwise; written d or +."
+  },
+  {
+   "n": 2,
+   "f": "Levorotatory",
+   "b": "Rotates plane polarised light anticlockwise; written l or -."
+  },
+  {
+   "n": 3,
+   "f": "Polarimeter",
+   "b": "The instrument that measures the observed rotation in degrees."
+  },
+  {
+   "n": 4,
+   "f": "Optically inactive",
+   "b": "Leaves the plane unchanged: either achiral, or an equal racemic mixture."
+  },
+  {
+   "n": 5,
+   "f": "Optically active",
+   "b": "Rotates the plane of polarised light through an observed rotation."
+  },
+  {
+   "n": 6,
+   "f": "Enantiomers with several stereocentres",
+   "b": "Opposite configuration at every stereogenic centre."
+  },
+  {
+   "n": 7,
+   "f": "Diastereomers",
+   "b": "Opposite at some stereocentres and the same at others; never mirror images."
+  },
+  {
+   "n": 8,
+   "f": "R configuration",
+   "b": "The four ranked groups read clockwise on the tetrahedral carbon (rectus)."
+  },
+  {
+   "n": 9,
+   "f": "S configuration",
+   "b": "The four ranked groups read anticlockwise (sinister)."
+  },
+  {
+   "n": 10,
+   "f": "CIP priority order",
+   "b": "I > Br > Cl > S > F > O > N > 13C > 12C > 3H > 2H > 1H."
+  },
+  {
+   "n": 11,
+   "f": "Observed rotation",
+   "b": "The angle, in degrees, through which a chiral compound rotates plane polarised light."
+  },
+  {
+   "n": 12,
+   "f": "Specific rotation",
+   "b": "The observed rotation corrected for concentration, path length and temperature, used to identify a compound."
+  },
+  {
+   "n": 13,
+   "f": "Racemic mixture",
+   "b": "An equal mixture of both enantiomers, optically inactive because the rotations cancel."
+  },
+  {
+   "n": 14,
+   "f": "Why diastereomers differ in properties",
+   "b": "They are not mirror images, so melting point, solubility and rotation all differ."
+  },
+  {
+   "n": 15,
+   "f": "Number of stereoisomers",
+   "b": "With n stereocentres the maximum is 2 to the power n stereoisomers."
+  },
+  {
+   "n": 16,
+   "f": "Meso compound",
+   "b": "A molecule with stereocentres but an internal mirror plane, so it is achiral and optically inactive."
+  },
+  {
+   "n": 17,
+   "f": "Assigning R or S, step 1",
+   "b": "Rank the four groups by atomic number, highest first."
+  },
+  {
+   "n": 18,
+   "f": "Assigning R or S, step 2",
+   "b": "Point the lowest priority group away, then read the other three: clockwise is R, anticlockwise is S."
+  },
+  {
+   "n": 19,
+   "f": "What if the lowest group points towards you",
+   "b": "Reverse the result you read: clockwise then means S."
+  },
+  {
+   "n": 20,
+   "f": "Priority when atoms tie",
+   "b": "Move out along the chain to the next atoms until a difference appears; a double bond counts twice."
+  },
+  {
+   "n": 21,
+   "f": "Polarimeter parts",
+   "b": "A light source, a polariser, a sample tube and an analyser that reads the rotation."
+  },
+  {
+   "n": 22,
+   "f": "Why optical activity matters in pharmacy",
+   "b": "It measures enantiomeric purity, which decides potency and safety of a drug."
+  }
+ ]
+}

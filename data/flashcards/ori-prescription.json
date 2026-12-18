@@ -1,0 +1,75 @@
+{
+ "slug": "ori-prescription",
+ "title": "The prescription",
+ "subject": "Orientation 1",
+ "subjectSlug": "orientation-1",
+ "file": "6- Prescription -.pdf",
+ "fileId": "1M2PnAVEpgfNhM67bMr4vEeJ669kiBtRf",
+ "cards": [
+  {
+   "n": 1,
+   "f": "Prescription",
+   "b": "An order for a medicine, written as a formula by a practitioner legally entitled to prescribe."
+  },
+  {
+   "n": 2,
+   "f": "Seven parts of a prescription",
+   "b": "Patient name/address/age, date, Rx (superscription), inscription, subscription, transcription (signa), prescriber's name and signature."
+  },
+  {
+   "n": 3,
+   "f": "Superscription (Rx)",
+   "b": "The symbol Rx, from Latin recipe = you take."
+  },
+  {
+   "n": 4,
+   "f": "Inscription",
+   "b": "The list of ingredients and their quantities."
+  },
+  {
+   "n": 5,
+   "f": "Subscription",
+   "b": "Directions to the pharmacist for compounding, with the class of preparation and the number of doses. Fiat = let them be made; Mitte = send."
+  },
+  {
+   "n": 6,
+   "f": "Transcription (signa)",
+   "b": "Directions to the patient for use; signa means write or let be written."
+  },
+  {
+   "n": 7,
+   "f": "Base",
+   "b": "The chief active ingredient, e.g. chloral hydrate (hypnotic)."
+  },
+  {
+   "n": 8,
+   "f": "Adjuvant",
+   "b": "A medicine included to aid or assist the base, e.g. sodium bromide (sedative)."
+  },
+  {
+   "n": 9,
+   "f": "Corrective",
+   "b": "Makes other drugs less irritating or acts as a flavouring agent, e.g. syrup of raspberry."
+  },
+  {
+   "n": 10,
+   "f": "Vehicle",
+   "b": "Dilutes the active constituents to a reasonable dose size, e.g. water."
+  },
+  {
+   "n": 11,
+   "f": "Narcotic prescription",
+   "b": "Must carry the prescriber's name, address and registry number, the date, the patient's name and address; written in ink or typewriter; quantities in words and numbers; kept in a separate file; not refilled."
+  },
+  {
+   "n": 12,
+   "f": "Generic substitution",
+   "b": "Usually allowed, but the patient must be informed; the brand must be dispensed unless substitution is permitted by the prescriber or the law."
+  },
+  {
+   "n": 13,
+   "f": "Receiving the prescription",
+   "b": "Patient hands it to the pharmacist directly; first-time patients may complete a health and medication history."
+  }
+ ]
+}

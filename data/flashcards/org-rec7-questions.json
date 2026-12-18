@@ -1,0 +1,70 @@
+{
+ "slug": "org-rec7-questions",
+ "title": "Exam questions on stereochemistry and tautomerism",
+ "subject": "Organic chemistry 1",
+ "subjectSlug": "organic-chemistry-1",
+ "file": "Lecture 7.pptx",
+ "fileId": "1jL4UwVIMe3xTypV7NyYAY_a57VTxH6Ep",
+ "cards": [
+  {
+   "n": 1,
+   "f": "Q1: definition of stereochemistry",
+   "b": "The branch dealing with the three-dimensional structure of molecules."
+  },
+  {
+   "n": 2,
+   "f": "Q11: propene and cyclopropane",
+   "b": "Same formula C3H6, one open chain and one ring: ring-chain isomerism."
+  },
+  {
+   "n": 3,
+   "f": "Q13: diad tautomerism",
+   "b": "The equilibrium is set up by a 1,2-migration of a hydrogen atom."
+  },
+  {
+   "n": 4,
+   "f": "Q15: triad tautomerism",
+   "b": "Keto-enol interconverts through a 1,3-proton shift."
+  },
+  {
+   "n": 5,
+   "f": "Q52: intermediate in SN1",
+   "b": "A carbocation: the leaving group departs first, then the nucleophile attacks."
+  },
+  {
+   "n": 6,
+   "f": "Reading the exam questions",
+   "b": "The file is a question bank of five MCQs on stereochemistry, tautomerism and SN1, not a lecture."
+  },
+  {
+   "n": 7,
+   "f": "Why Q1's answer is B",
+   "b": "Stereochemistry is defined by the three-dimensional structure of molecules, not by kinetics or thermodynamics."
+  },
+  {
+   "n": 8,
+   "f": "Why Q11's answer is B",
+   "b": "Propene is an open chain and cyclopropane is a ring, which is ring-chain isomerism."
+  },
+  {
+   "n": 9,
+   "f": "Why Q13's answer is A",
+   "b": "Diad tautomerism is a 1,2-migration of hydrogen; the 1,3 shift belongs to the triad type."
+  },
+  {
+   "n": 10,
+   "f": "Why Q15's answer is B",
+   "b": "Keto-enol interconversion moves the proton from position 1 to position 3."
+  },
+  {
+   "n": 11,
+   "f": "Why Q52's answer is B",
+   "b": "SN1 proceeds through a carbocation because the leaving group departs before the nucleophile attacks."
+  },
+  {
+   "n": 12,
+   "f": "How to answer these quickly",
+   "b": "Name the defining feature in the question, then match it to the one option that uses that exact term."
+  }
+ ]
+}

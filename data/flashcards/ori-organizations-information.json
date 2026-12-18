@@ -1,0 +1,60 @@
+{
+ "slug": "ori-organizations-information",
+ "title": "Pharmaceutical organizations and information resources",
+ "subject": "Orientation 1",
+ "subjectSlug": "orientation-1",
+ "file": "3- Orientation to Pharmacy -3.pdf",
+ "fileId": "1-MX1VGGfZmdpVUtXXZKqDpZVCDOFlJiA",
+ "cards": [
+  {
+   "n": 1,
+   "f": "WHO",
+   "b": "World Health Organization: responsible for health care all over the world."
+  },
+  {
+   "n": 2,
+   "f": "FDA",
+   "b": "Food and Drug Administration: responsible for the quality of food and drug in the United States."
+  },
+  {
+   "n": 3,
+   "f": "UN Division of Narcotic Drugs",
+   "b": "Responsible for regulations concerning the use and abuse of narcotic drugs."
+  },
+  {
+   "n": 4,
+   "f": "Egyptian Syndicate of Pharmacists",
+   "b": "Responsible for the pharmacy profession in Egypt and the welfare of enrolled pharmacists."
+  },
+  {
+   "n": 5,
+   "f": "Egyptian Pharmaceutical Society",
+   "b": "Educational: scientific journal, conferences and continuing education."
+  },
+  {
+   "n": 6,
+   "f": "National Pharmacopoeial Committee",
+   "b": "Reviews the pharmacopoeia to cancel or add new drugs."
+  },
+  {
+   "n": 7,
+   "f": "Primary source",
+   "b": "Original material presented by the author without interpretation or condensation: journal articles, patents, conference proceedings, letters, theses, technical reports."
+  },
+  {
+   "n": 8,
+   "f": "Secondary source",
+   "b": "Information from primary sources that has been modified, selected, rearranged or compacted by someone else, e.g. PubMed Central and Scopus."
+  },
+  {
+   "n": 9,
+   "f": "Tertiary source",
+   "b": "A composite derived from primary and secondary sources, e.g. Martindale and the Merck Index."
+  },
+  {
+   "n": 10,
+   "f": "Structure of a published paper",
+   "b": "Abstract, introduction, methodology, results and discussion, conclusions, references."
+  }
+ ]
+}

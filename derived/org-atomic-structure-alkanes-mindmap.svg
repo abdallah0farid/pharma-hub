@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1680 2888" width="100%" preserveAspectRatio="xMidYMid meet" style="display:block;background:#080D1B" font-family="Sora, Inter, Segoe UI, sans-serif">
+<defs>
+<linearGradient id="rootGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0E1B33"/><stop offset="100%" stop-color="#10122A"/></linearGradient>
+<radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#00E5FF" stop-opacity="0.22"/><stop offset="100%" stop-color="#00E5FF" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1680" height="2888" fill="#080D1B"/>
+<ellipse cx="840.0" cy="1444.0" rx="880" ry="1404.0" fill="url(#glow)"/>
+<rect x="80" y="1348.0" width="380" height="192" rx="26" fill="url(#rootGrad)" stroke="#00E5FF" stroke-width="2"/>
+<text x="108" y="1406.0" fill="#00E5FF" font-size="15" letter-spacing="3">LECTURE</text>
+<text x="108" y="1448.0" fill="#EAF0FF" font-size="30" font-weight="700">Atomic structure,</text>
+<text x="108" y="1482.0" fill="#EAF0FF" font-size="30" font-weight="700">bonding and</text>
+<text x="108" y="1516.0" fill="#EAF0FF" font-size="30" font-weight="700">alkanes</text>
+<text x="108" y="1564.0" fill="#8B97BA" font-size="15">Organic chemistry 1</text>
+<path d="M 460 1444.0 C 520 1444.0, 540 272.0, 600 272.0" fill="none" stroke="#00E5FF" stroke-width="2.2" opacity="0.55"/>
+<rect x="600" y="231.0" width="330" height="82" rx="14" fill="#00E5FF" fill-opacity="0.12" stroke="#00E5FF" stroke-opacity="0.65" stroke-width="1.6"/>
+<text x="618" y="259.0" fill="#00E5FF" font-size="19" font-weight="600">Atomic structure and</text>
+<text x="618" y="283.0" fill="#00E5FF" font-size="19" font-weight="600">orbitals</text>
+<path d="M 930 272.0 L 968 272.0" stroke="#00E5FF" stroke-width="1.4" opacity="0.35"/>
+<text x="986" y="128.0" fill="#EAF0FF" font-size="16" opacity="0.92">Atom = tiny positive nucleus + cloud of</text>
+<text x="986" y="150.0" fill="#EAF0FF" font-size="16" opacity="0.92">negative electrons</text>
+<text x="986" y="182.0" fill="#EAF0FF" font-size="16" opacity="0.92">Orbit is a path; an orbital is a region of 95%</text>
+<text x="986" y="204.0" fill="#EAF0FF" font-size="16" opacity="0.92">probability</text>
+<text x="986" y="236.0" fill="#EAF0FF" font-size="16" opacity="0.92">s orbital is spherical, e.g. 1s2 holding two</text>
+<text x="986" y="258.0" fill="#EAF0FF" font-size="16" opacity="0.92">electrons</text>
+<text x="986" y="290.0" fill="#EAF0FF" font-size="16" opacity="0.92">Three p orbitals per level: px, py, pz at 90</text>
+<text x="986" y="312.0" fill="#EAF0FF" font-size="16" opacity="0.92">degrees</text>
+<text x="986" y="344.0" fill="#EAF0FF" font-size="16" opacity="0.92">Third level has five d orbitals of complex</text>
+<text x="986" y="366.0" fill="#EAF0FF" font-size="16" opacity="0.92">shape</text>
+<text x="986" y="398.0" fill="#EAF0FF" font-size="16" opacity="0.92">Third level: 3s + 3p + 5d = nine orbitals, up</text>
+<text x="986" y="420.0" fill="#EAF0FF" font-size="16" opacity="0.92">to 18 electrons</text>
+<path d="M 460 1444.0 C 520 1444.0, 540 576.0, 600 576.0" fill="none" stroke="#A855F7" stroke-width="2.2" opacity="0.55"/>
+<rect x="600" y="547.0" width="330" height="58" rx="14" fill="#A855F7" fill-opacity="0.12" stroke="#A855F7" stroke-opacity="0.65" stroke-width="1.6"/>
+<text x="618" y="575.0" fill="#A855F7" font-size="19" font-weight="600">Chemical bonds</text>
+<path d="M 930 576.0 L 968 576.0" stroke="#A855F7" stroke-width="1.4" opacity="0.35"/>
+<text x="986" y="486.0" fill="#EAF0FF" font-size="16" opacity="0.92">Covalent: a shared electron pair, e.g. the</text>
+<text x="986" y="508.0" fill="#EAF0FF" font-size="16" opacity="0.92">four C-H bonds of CH4</text>
+<text x="986" y="540.0" fill="#EAF0FF" font-size="16" opacity="0.92">Ionic: electrons transferred, giving a cation</text>
+<text x="986" y="562.0" fill="#EAF0FF" font-size="16" opacity="0.92">and an anion</text>
+<text x="986" y="594.0" fill="#EAF0FF" font-size="16" opacity="0.92">Coordinate (dative): one atom donates the</text>
+<text x="986" y="616.0" fill="#EAF0FF" font-size="16" opacity="0.92">whole pair, e.g. NH4+</text>
+<text x="986" y="648.0" fill="#EAF0FF" font-size="16" opacity="0.92">Hydrogen bond: weak attraction between</text>
+<text x="986" y="670.0" fill="#EAF0FF" font-size="16" opacity="0.92">molecules, H on O or N</text>
+<path d="M 460 1444.0 C 520 1444.0, 540 880.0, 600 880.0" fill="none" stroke="#00FFA3" stroke-width="2.2" opacity="0.55"/>
+<rect x="600" y="851.0" width="330" height="58" rx="14" fill="#00FFA3" fill-opacity="0.12" stroke="#00FFA3" stroke-opacity="0.65" stroke-width="1.6"/>
+<text x="618" y="879.0" fill="#00FFA3" font-size="19" font-weight="600">Hybridization of carbon</text>
+<path d="M 930 880.0 L 968 880.0" stroke="#00FFA3" stroke-width="1.4" opacity="0.35"/>
+<text x="986" y="736.0" fill="#EAF0FF" font-size="16" opacity="0.92">Carbon: atomic number 6, configuration 1s2 2s2</text>
+<text x="986" y="758.0" fill="#EAF0FF" font-size="16" opacity="0.92">2p2</text>
+<text x="986" y="790.0" fill="#EAF0FF" font-size="16" opacity="0.92">sp3: one s + three p gives four orbitals,</text>
+<text x="986" y="812.0" fill="#EAF0FF" font-size="16" opacity="0.92">tetrahedral 109.5 degrees</text>
+<text x="986" y="844.0" fill="#EAF0FF" font-size="16" opacity="0.92">sp2: one s + two p gives three orbitals,</text>
+<text x="986" y="866.0" fill="#EAF0FF" font-size="16" opacity="0.92">trigonal planar 120 degrees, one p left</text>
+<text x="986" y="898.0" fill="#EAF0FF" font-size="16" opacity="0.92">sp: one s + one p gives two orbitals, linear</text>
+<text x="986" y="920.0" fill="#EAF0FF" font-size="16" opacity="0.92">180 degrees, two p left</text>
+<text x="986" y="952.0" fill="#EAF0FF" font-size="16" opacity="0.92">Leftover p orbitals make the pi bond: side-by-</text>
+<text x="986" y="974.0" fill="#EAF0FF" font-size="16" opacity="0.92">side overlap</text>
+<text x="986" y="1006.0" fill="#EAF0FF" font-size="16" opacity="0.92">Ethene C2H4: five sigma bonds plus one pi;</text>
+<text x="986" y="1028.0" fill="#EAF0FF" font-size="16" opacity="0.92">ethyne: sigma plus two pi</text>
+<path d="M 460 1444.0 C 520 1444.0, 540 1184.0, 600 1184.0" fill="none" stroke="#387BFF" stroke-width="2.2" opacity="0.55"/>
+<rect x="600" y="1155.0" width="330" height="58" rx="14" fill="#387BFF" fill-opacity="0.12" stroke="#387BFF" stroke-opacity="0.65" stroke-width="1.6"/>
+<text x="618" y="1183.0" fill="#387BFF" font-size="19" font-weight="600">Hydrocarbons</text>
+<path d="M 930 1184.0 L 968 1184.0" stroke="#387BFF" stroke-width="1.4" opacity="0.35"/>
+<text x="986" y="1094.0" fill="#EAF0FF" font-size="16" opacity="0.92">Aliphatic: alkanes, alkenes, alkynes; also</text>
+<text x="986" y="1116.0" fill="#EAF0FF" font-size="16" opacity="0.92">cyclic aliphatic</text>
+<text x="986" y="1148.0" fill="#EAF0FF" font-size="16" opacity="0.92">Aromatic: ring with a delocalised pi system,</text>
+<text x="986" y="1170.0" fill="#EAF0FF" font-size="16" opacity="0.92">e.g. benzene</text>
+<text x="986" y="1202.0" fill="#EAF0FF" font-size="16" opacity="0.92">Alkane general formula CnH2n+2, fully</text>
+<text x="986" y="1224.0" fill="#EAF0FF" font-size="16" opacity="0.92">saturated</text>
+<text x="986" y="1256.0" fill="#EAF0FF" font-size="16" opacity="0.92">Cycloalkane general formula CnH2n, two</text>
+<text x="986" y="1278.0" fill="#EAF0FF" font-size="16" opacity="0.92">hydrogens fewer</text>
+<path d="M 460 1444.0 C 520 1444.0, 540 1450.0, 600 1450.0" fill="none" stroke="#FF6BD6" stroke-width="2.2" opacity="0.55"/>
+<rect x="600" y="1421.0" width="330" height="58" rx="14" fill="#FF6BD6" fill-opacity="0.12" stroke="#FF6BD6" stroke-opacity="0.65" stroke-width="1.6"/>
+<text x="618" y="1449.0" fill="#FF6BD6" font-size="19" font-weight="600">Naming alkanes</text>
+<path d="M 930 1450.0 L 968 1450.0" stroke="#FF6BD6" stroke-width="1.4" opacity="0.35"/>
+<text x="986" y="1344.0" fill="#EAF0FF" font-size="16" opacity="0.92">Common names: methane to decane, C1 to C10</text>
+<text x="986" y="1376.0" fill="#EAF0FF" font-size="16" opacity="0.92">n- straight chain, iso- (CH3)2CH end, neo- two</text>
+<text x="986" y="1398.0" fill="#EAF0FF" font-size="16" opacity="0.92">branches on one end carbon</text>
+<text x="986" y="1430.0" fill="#EAF0FF" font-size="16" opacity="0.92">IUPAC: longest chain first, then number from</text>
+<text x="986" y="1452.0" fill="#EAF0FF" font-size="16" opacity="0.92">the nearer substituent</text>
+<text x="986" y="1484.0" fill="#EAF0FF" font-size="16" opacity="0.92">Substituents alphabetical, di- and tri- for</text>
+<text x="986" y="1506.0" fill="#EAF0FF" font-size="16" opacity="0.92">repeats</text>
+<text x="986" y="1538.0" fill="#EAF0FF" font-size="16" opacity="0.92">Examples: 2-methylpentane,</text>
+<text x="986" y="1560.0" fill="#EAF0FF" font-size="16" opacity="0.92">4-ethyl-3-methylheptane, 2,2-dimethylpropane</text>
+<path d="M 460 1444.0 C 520 1444.0, 540 1672.0, 600 1672.0" fill="none" stroke="#00E5FF" stroke-width="2.2" opacity="0.55"/>
+<rect x="600" y="1643.0" width="330" height="58" rx="14" fill="#00E5FF" fill-opacity="0.12" stroke="#00E5FF" stroke-opacity="0.65" stroke-width="1.6"/>
+<text x="618" y="1671.0" fill="#00E5FF" font-size="19" font-weight="600">Alkyl groups (R)</text>
+<path d="M 930 1672.0 L 968 1672.0" stroke="#00E5FF" stroke-width="1.4" opacity="0.35"/>
+<text x="986" y="1626.0" fill="#EAF0FF" font-size="16" opacity="0.92">An alkane minus one hydrogen is an alkyl group</text>
+<text x="986" y="1658.0" fill="#EAF0FF" font-size="16" opacity="0.92">methyl, ethyl, n-propyl, iso-propyl</text>
+<text x="986" y="1690.0" fill="#EAF0FF" font-size="16" opacity="0.92">n-butyl, sec-butyl, iso-butyl, tert-butyl</text>
+<text x="986" y="1722.0" fill="#EAF0FF" font-size="16" opacity="0.92">All four butyl groups share the formula C4H9</text>
+<path d="M 460 1444.0 C 520 1444.0, 540 1883.0, 600 1883.0" fill="none" stroke="#00FFA3" stroke-width="2.2" opacity="0.55"/>
+<rect x="600" y="1842.0" width="330" height="82" rx="14" fill="#00FFA3" fill-opacity="0.12" stroke="#00FFA3" stroke-opacity="0.65" stroke-width="1.6"/>
+<text x="618" y="1870.0" fill="#00FFA3" font-size="19" font-weight="600">Preparing alkanes, same</text>
+<text x="618" y="1894.0" fill="#00FFA3" font-size="19" font-weight="600">carbon count</text>
+<path d="M 930 1883.0 L 968 1883.0" stroke="#00FFA3" stroke-width="1.4" opacity="0.35"/>
+<text x="986" y="1788.0" fill="#EAF0FF" font-size="16" opacity="0.92">R-X + Zn + H+ gives R-H (reduction of an alkyl</text>
+<text x="986" y="1810.0" fill="#EAF0FF" font-size="16" opacity="0.92">halide)</text>
+<text x="986" y="1842.0" fill="#EAF0FF" font-size="16" opacity="0.92">Alkene + H2 over Pt or Ni gives the alkane</text>
+<text x="986" y="1874.0" fill="#EAF0FF" font-size="16" opacity="0.92">Grignard reagent R-MgX + water gives R-H +</text>
+<text x="986" y="1896.0" fill="#EAF0FF" font-size="16" opacity="0.92">Mg(OH)X</text>
+<text x="986" y="1928.0" fill="#EAF0FF" font-size="16" opacity="0.92">Alcohol + HI at 150 C gives R-H + H2O</text>
+<text x="986" y="1960.0" fill="#EAF0FF" font-size="16" opacity="0.92">Ketone + HI at 150 C, or Clemmensen Zn/Hg/HCl,</text>
+<text x="986" y="1982.0" fill="#EAF0FF" font-size="16" opacity="0.92">gives CH2</text>
+<path d="M 460 1444.0 C 520 1444.0, 540 2138.0, 600 2138.0" fill="none" stroke="#A855F7" stroke-width="2.2" opacity="0.55"/>
+<rect x="600" y="2097.0" width="330" height="82" rx="14" fill="#A855F7" fill-opacity="0.12" stroke="#A855F7" stroke-opacity="0.65" stroke-width="1.6"/>
+<text x="618" y="2125.0" fill="#A855F7" font-size="19" font-weight="600">Preparing alkanes, carbon</text>
+<text x="618" y="2149.0" fill="#A855F7" font-size="19" font-weight="600">count changes</text>
+<path d="M 930 2138.0 L 968 2138.0" stroke="#A855F7" stroke-width="1.4" opacity="0.35"/>
+<text x="986" y="2048.0" fill="#EAF0FF" font-size="16" opacity="0.92">Decarboxylation: R-CO2Na + NaOH/CaO gives R-H,</text>
+<text x="986" y="2070.0" fill="#EAF0FF" font-size="16" opacity="0.92">one carbon fewer</text>
+<text x="986" y="2102.0" fill="#EAF0FF" font-size="16" opacity="0.92">Wurtz: 2 R-X + 2 Na gives R-R, best with</text>
+<text x="986" y="2124.0" fill="#EAF0FF" font-size="16" opacity="0.92">primary halides</text>
+<text x="986" y="2156.0" fill="#EAF0FF" font-size="16" opacity="0.92">Kolbe: electrolysis of 2 RCO2K gives R-R + 2</text>
+<text x="986" y="2178.0" fill="#EAF0FF" font-size="16" opacity="0.92">CO2 + H2</text>
+<text x="986" y="2210.0" fill="#EAF0FF" font-size="16" opacity="0.92">RX + RMgX gives R-R, a clean way to lengthen</text>
+<text x="986" y="2232.0" fill="#EAF0FF" font-size="16" opacity="0.92">the chain</text>
+<path d="M 460 1444.0 C 520 1444.0, 540 2388.0, 600 2388.0" fill="none" stroke="#00E5FF" stroke-width="2.2" opacity="0.55"/>
+<rect x="600" y="2359.0" width="330" height="58" rx="14" fill="#00E5FF" fill-opacity="0.12" stroke="#00E5FF" stroke-opacity="0.65" stroke-width="1.6"/>
+<text x="618" y="2387.0" fill="#00E5FF" font-size="19" font-weight="600">Properties of alkanes</text>
+<path d="M 930 2388.0 L 968 2388.0" stroke="#00E5FF" stroke-width="1.4" opacity="0.35"/>
+<text x="986" y="2298.0" fill="#EAF0FF" font-size="16" opacity="0.92">Halogenation in sunlight: CH4 to CH3Cl to</text>
+<text x="986" y="2320.0" fill="#EAF0FF" font-size="16" opacity="0.92">CH2Cl2 to CHCl3 to CCl4</text>
+<text x="986" y="2352.0" fill="#EAF0FF" font-size="16" opacity="0.92">In diffused light the chlorination stops at</text>
+<text x="986" y="2374.0" fill="#EAF0FF" font-size="16" opacity="0.92">each step, so it can be controlled</text>
+<text x="986" y="2406.0" fill="#EAF0FF" font-size="16" opacity="0.92">Nitration: R-H + HNO3 (conc., heat) gives</text>
+<text x="986" y="2428.0" fill="#EAF0FF" font-size="16" opacity="0.92">R-NO2 + H2O</text>
+<text x="986" y="2460.0" fill="#EAF0FF" font-size="16" opacity="0.92">Isomerisation: n-butane over anhydrous AlCl3</text>
+<text x="986" y="2482.0" fill="#EAF0FF" font-size="16" opacity="0.92">gives isobutane</text>
+<path d="M 460 1444.0 C 520 1444.0, 540 2654.0, 600 2654.0" fill="none" stroke="#A855F7" stroke-width="2.2" opacity="0.55"/>
+<rect x="600" y="2625.0" width="330" height="58" rx="14" fill="#A855F7" fill-opacity="0.12" stroke="#A855F7" stroke-opacity="0.65" stroke-width="1.6"/>
+<text x="618" y="2653.0" fill="#A855F7" font-size="19" font-weight="600">Cycloalkanes</text>
+<path d="M 930 2654.0 L 968 2654.0" stroke="#A855F7" stroke-width="1.4" opacity="0.35"/>
+<text x="986" y="2548.0" fill="#EAF0FF" font-size="16" opacity="0.92">Ring of saturated carbons, formula CnH2n</text>
+<text x="986" y="2580.0" fill="#EAF0FF" font-size="16" opacity="0.92">Cyclopropane, cyclobutane, cyclopentane; small</text>
+<text x="986" y="2602.0" fill="#EAF0FF" font-size="16" opacity="0.92">rings carry angle strain</text>
+<text x="986" y="2634.0" fill="#EAF0FF" font-size="16" opacity="0.92">Ring is the parent if it has more carbons than</text>
+<text x="986" y="2656.0" fill="#EAF0FF" font-size="16" opacity="0.92">the alkyl chain</text>
+<text x="986" y="2688.0" fill="#EAF0FF" font-size="16" opacity="0.92">Number to give the lowest locants, lowest sum</text>
+<text x="986" y="2710.0" fill="#EAF0FF" font-size="16" opacity="0.92">wins (1,2,4 = 7 beats 1,3,4 = 8)</text>
+<text x="986" y="2742.0" fill="#EAF0FF" font-size="16" opacity="0.92">Halogens named like alkyls: fluoro, chloro,</text>
+<text x="986" y="2764.0" fill="#EAF0FF" font-size="16" opacity="0.92">bromo, iodo</text>
+<text x="80" y="2854" fill="#8B97BA" font-size="15">PHARMA HUB · created by Abdallah Farid · drawn from ORGANIC CHEMISTRY 1.pdf (the original is unchanged)</text>
+</svg>

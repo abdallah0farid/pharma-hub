@@ -1,0 +1,341 @@
+{
+ "slug": "org-stereochemistry",
+ "title": "Stereochemistry",
+ "subject": "Organic chemistry 1",
+ "subjectSlug": "organic-chemistry-1",
+ "original": {
+  "name": "Stereo part.pdf",
+  "id": "1ukwdmrcC8XMXwpmZSNPHvm-VX7LCeSwh",
+  "view": "https://drive.google.com/file/d/1ukwdmrcC8XMXwpmZSNPHvm-VX7LCeSwh/view",
+  "download": "https://drive.google.com/uc?export=download&id=1ukwdmrcC8XMXwpmZSNPHvm-VX7LCeSwh"
+ },
+ "deckUrl": "/derived/org-stereochemistry.pptx",
+ "mindmapUrl": "/mindmap.html?f=org-stereochemistry",
+ "narration": {
+  "lang": "ar",
+  "note": "Arabic explanation with the scientific terms kept in English, the way he studies.",
+  "voiceStatus": "ready",
+  "scripts": "tools/narration/org-stereochemistry/",
+  "totalSeconds": 1265.6
+ },
+ "slides": [
+  {
+   "n": 1,
+   "image": "/derived/org-stereochemistry/slide-01.jpg",
+   "audio": "/derived/org-stereochemistry/slide-01.mp3",
+   "text": "Stereochemistry The branch of chemistry which deals with three dimensional structure of molecule"
+  },
+  {
+   "n": 2,
+   "image": "/derived/org-stereochemistry/slide-02.jpg",
+   "audio": "/derived/org-stereochemistry/slide-02.mp3",
+   "text": "The story of Thalidomide • • Primarily a sedative/hypnotic Original drug – mixture of 2 forms = isomers • R forms – therapeutically active (sedative/hypnotic effect) • S forms → teratogenic C13H10N2O4 7"
+  },
+  {
+   "n": 3,
+   "image": "/derived/org-stereochemistry/slide-03.jpg",
+   "audio": "/derived/org-stereochemistry/slide-03.mp3",
+   "text": "Stereochemistry Enzymes are capable of distinguishing between stereoisomers:"
+  },
+  {
+   "n": 4,
+   "image": "/derived/org-stereochemistry/slide-04.jpg",
+   "audio": "/derived/org-stereochemistry/slide-04.mp3",
+   "text": "Enzymes and receptors at the active site are capable of distinguishing between isomers"
+  },
+  {
+   "n": 5,
+   "image": "/derived/org-stereochemistry/slide-05.jpg",
+   "audio": "/derived/org-stereochemistry/slide-05.mp3",
+   "text": "What is Isomerism? The organic compounds having the same molecular formula but different structures are known as Isomers. This phenomenon is known as Isomerism. In other words, the organic compounds having the same molecular formula but different arrangement of atoms, are known as Isomers."
+  },
+  {
+   "n": 6,
+   "image": "/derived/org-stereochemistry/slide-06.jpg",
+   "audio": "/derived/org-stereochemistry/slide-06.mp3",
+   "text": "Molecular formulae (empirical formulae) indicate the numbers of each type of atom in a molecule Water molecular formula H2O"
+  },
+  {
+   "n": 7,
+   "image": "/derived/org-stereochemistry/slide-07.jpg",
+   "audio": "/derived/org-stereochemistry/slide-07.mp3",
+   "text": "Stereoisomers are not constitutional isomer Structural (constitutional ) isomers have the same molecular formula but different connectivity, meaning that their atoms are connected in a different order Stereoisomers have the same connectivity but that differ in the arrangement of their atoms in space"
+  },
+  {
+   "n": 8,
+   "image": "/derived/org-stereochemistry/slide-08.jpg",
+   "audio": "/derived/org-stereochemistry/slide-08.mp3",
+   "text": "1. CHAIN ISOMERISM • The same molecular formula represents two or more compounds. • It differs in the nature of carbon chain(straight or branched) • Example, C4H10 has two isomers namely n-butane and 2methylpropane. n-BUTANE 2-METHYLPROPANE"
+  },
+  {
+   "n": 9,
+   "image": "/derived/org-stereochemistry/slide-09.jpg",
+   "audio": "/derived/org-stereochemistry/slide-09.mp3",
+   "text": "2. POSITIONAL ISOMERISM • The same molecular formula represents two or more compounds. • It differs in the position of the same functional group • Example, Butene has the isomers namely But-1-ene and But-2-ene C4H8. BUT-1-ENE In organic chemistry, a functional group is a specific group of atoms or bonds that is responsible for characteristic chemical reactions. BUT-2-ENE"
+  },
+  {
+   "n": 10,
+   "image": "/derived/org-stereochemistry/slide-10.jpg",
+   "audio": "/derived/org-stereochemistry/slide-10.mp3",
+   "text": "3. FUNCTIONAL ISOMERISM • The same molecular formula represents two or more compounds. • It differs in the nature of the functional group. • Example, C3H602 has two isomers namely Propanoic acid and Methyl ethanoate. PROPANOIC ACD In organic chemistry, a functional group is a specific group of atoms or bonds that is responsible for characteristic chemical reactions. METHYL ETHANOATE"
+  },
+  {
+   "n": 11,
+   "image": "/derived/org-stereochemistry/slide-11.jpg",
+   "audio": "/derived/org-stereochemistry/slide-11.mp3",
+   "text": "4. RING CHAIN ISOMERISM • The same molecular formula represents two or more compounds. • It differs in the mode of linkage of carbon atoms. • The isomers have either open chain or closed chain. • Example, Propene and cyclopropane are ring chain isomers C3H6. PROPENE CYCLOPROPANE"
+  },
+  {
+   "n": 12,
+   "image": "/derived/org-stereochemistry/slide-12.jpg",
+   "audio": "/derived/org-stereochemistry/slide-12.mp3",
+   "text": "5. TAUTOMERISM ISOMERISM • The same molecular formula represents two or more compounds. • The forms exist in dynamic equilibrium with each other such as Ketoform and Enolic forms etc."
+  },
+  {
+   "n": 13,
+   "image": "/derived/org-stereochemistry/slide-13.jpg",
+   "audio": "/derived/org-stereochemistry/slide-13.mp3",
+   "text": ""
+  },
+  {
+   "n": 14,
+   "image": "/derived/org-stereochemistry/slide-14.jpg",
+   "audio": "/derived/org-stereochemistry/slide-14.mp3",
+   "text": ""
+  },
+  {
+   "n": 15,
+   "image": "/derived/org-stereochemistry/slide-15.jpg",
+   "audio": "/derived/org-stereochemistry/slide-15.mp3",
+   "text": ""
+  },
+  {
+   "n": 16,
+   "image": "/derived/org-stereochemistry/slide-16.jpg",
+   "audio": "/derived/org-stereochemistry/slide-16.mp3",
+   "text": ""
+  },
+  {
+   "n": 17,
+   "image": "/derived/org-stereochemistry/slide-17.jpg",
+   "audio": "/derived/org-stereochemistry/slide-17.mp3",
+   "text": ""
+  },
+  {
+   "n": 18,
+   "image": "/derived/org-stereochemistry/slide-18.jpg",
+   "audio": "/derived/org-stereochemistry/slide-18.mp3",
+   "text": ""
+  },
+  {
+   "n": 19,
+   "image": "/derived/org-stereochemistry/slide-19.jpg",
+   "audio": "/derived/org-stereochemistry/slide-19.mp3",
+   "text": ""
+  },
+  {
+   "n": 20,
+   "image": "/derived/org-stereochemistry/slide-20.jpg",
+   "audio": "/derived/org-stereochemistry/slide-20.mp3",
+   "text": ""
+  },
+  {
+   "n": 21,
+   "image": "/derived/org-stereochemistry/slide-21.jpg",
+   "audio": "/derived/org-stereochemistry/slide-21.mp3",
+   "text": ""
+  },
+  {
+   "n": 22,
+   "image": "/derived/org-stereochemistry/slide-22.jpg",
+   "audio": "/derived/org-stereochemistry/slide-22.mp3",
+   "text": ""
+  },
+  {
+   "n": 23,
+   "image": "/derived/org-stereochemistry/slide-23.jpg",
+   "audio": "/derived/org-stereochemistry/slide-23.mp3",
+   "text": ""
+  },
+  {
+   "n": 24,
+   "image": "/derived/org-stereochemistry/slide-24.jpg",
+   "audio": "/derived/org-stereochemistry/slide-24.mp3",
+   "text": "STEREOISOMERISM This type of Isomerism differs in the spatial arrangement of atoms or groups. It is of two types – Geometrical Isomerism. Optical Isomerism."
+  },
+  {
+   "n": 25,
+   "image": "/derived/org-stereochemistry/slide-25.jpg",
+   "audio": "/derived/org-stereochemistry/slide-25.mp3",
+   "text": "• • • • GEOMETRICAL ISOMERISM The same molecular formula represents two or more compounds. It differs in the spatial arrangement of atoms or groups around carboncarbon double bond. It is of two types-If same group are on same side then, it is called ‘cis’ isomers Z and if it is on opposite sides, then it is called ‘trans’ isomers E. Example, cis-2-butene and trans-2-butene are ‘cis’ and ‘trans’isomers."
+  },
+  {
+   "n": 26,
+   "image": "/derived/org-stereochemistry/slide-26.jpg",
+   "audio": "/derived/org-stereochemistry/slide-26.mp3",
+   "text": "Cis-/ Trans-isomer • 2 similar / higher priority groups attached the carbon on the same side = Cis isomer on the opposite side = Trans isomer 17"
+  },
+  {
+   "n": 27,
+   "image": "/derived/org-stereochemistry/slide-27.jpg",
+   "audio": "/derived/org-stereochemistry/slide-27.mp3",
+   "text": "OPTICAL ISOMERISM • Optical Isomers are named like this because of their effect on plane polarized light. • Optical Isomers, which are non-superimposable mirror images of each other, are called Enantiomers. • Example, d-Alanine and l-Alanine, lactic acid etc."
+  },
+  {
+   "n": 28,
+   "image": "/derived/org-stereochemistry/slide-28.jpg",
+   "audio": "/derived/org-stereochemistry/slide-28.mp3",
+   "text": "Chiral Carbon Atom Also called asymmetric carbon atom, STEREOGENIC CENTER. Carbon atom that is bonded to four different groups is chiral. Its mirror image will be a different compound Chapter 5 29"
+  },
+  {
+   "n": 29,
+   "image": "/derived/org-stereochemistry/slide-29.jpg",
+   "audio": "/derived/org-stereochemistry/slide-29.mp3",
+   "text": "Chirality or Handedness • Although everything has a mirror image, mirror images may or may not be superimposable. • Some molecules are like hands. Left and right hands are mirror images, but they are not identical, or superimposable."
+  },
+  {
+   "n": 30,
+   "image": "/derived/org-stereochemistry/slide-30.jpg",
+   "audio": "/derived/org-stereochemistry/slide-30.mp3",
+   "text": "The mirror image of a right hand is a left hand. Left and right hands are not superposable."
+  },
+  {
+   "n": 31,
+   "image": "/derived/org-stereochemistry/slide-31.jpg",
+   "audio": "/derived/org-stereochemistry/slide-31.mp3",
+   "text": "D / L system • Placement of group on the right or left. • Projection such that main C chain is positioned vertically • Position of principal substituent relative to C chain identified: to the right → D configuration to the left → L configuration. 15"
+  },
+  {
+   "n": 32,
+   "image": "/derived/org-stereochemistry/slide-32.jpg",
+   "audio": "/derived/org-stereochemistry/slide-32.mp3",
+   "text": "Chapter 5 37"
+  },
+  {
+   "n": 33,
+   "image": "/derived/org-stereochemistry/slide-33.jpg",
+   "audio": "/derived/org-stereochemistry/slide-33.mp3",
+   "text": "Examples of PK differences 1. Absorption: ➢L methotrexate is better absorbed than D Methotrexate ➢Esomeprazole is more bioavailable than racemic Omeprazole. 23"
+  },
+  {
+   "n": 34,
+   "image": "/derived/org-stereochemistry/slide-34.jpg",
+   "audio": "/derived/org-stereochemistry/slide-34.mp3",
+   "text": "With more than one stereocenter, there are other relationships Enantiomers are non-superimposible mirror images of each other. No matter how many stereogenic centers (chiral carbons), all are opposite in enantiomers They have opposite configurations at all the stereogenic centers. Diasteriomers are stereoisomers that are not mirror images of each other. They have opposite configurations at some stereogenic centers, but have the same configurations at others."
+  },
+  {
+   "n": 35,
+   "image": "/derived/org-stereochemistry/slide-35.jpg",
+   "audio": "/derived/org-stereochemistry/slide-35.mp3",
+   "text": "Based on the optical activity – 1. Dextrorotatory - Rotates plane polarized light towards right (clock-wise) ‘d’ or ‘+’ 2. Levorotatory - Rotates plane polarized light towards left (anti-clockwise) ‘l’ or ‘–’ 13"
+  },
+  {
+   "n": 36,
+   "image": "/derived/org-stereochemistry/slide-36.jpg",
+   "audio": "/derived/org-stereochemistry/slide-36.mp3",
+   "text": "Polarimeter • With achiral compounds, the light that exits the sample tube remains unchanged. A compound that does not change the plane of polarized light is said to be optically inactive."
+  },
+  {
+   "n": 37,
+   "image": "/derived/org-stereochemistry/slide-37.jpg",
+   "audio": "/derived/org-stereochemistry/slide-37.mp3",
+   "text": "Optically Active Compounds • With chiral compounds, the plane of the polarized light is rotated through an angle . The angle  is measured in degrees (0), and is called the observed rotation. A compound that rotates polarized light is said to be optically active."
+  },
+  {
+   "n": 38,
+   "image": "/derived/org-stereochemistry/slide-38.jpg",
+   "audio": "/derived/org-stereochemistry/slide-38.mp3",
+   "text": "R and S system: • 4 grps bound to tetrahedral asymmetric C • atoms, which are ranked. Grps oriented in clockwise fashion = R isomer (‘rectus’) oriented anti-clockwise = S isomer. (‘sinister’) • eg, S- & R-Glyceraldehyde I > Br > Cl > S > F > O > N > 13C > 12C > 3H > 2H > 1H 18"
+  },
+  {
+   "n": 39,
+   "image": "/derived/org-stereochemistry/slide-39.jpg",
+   "audio": "/derived/org-stereochemistry/slide-39.mp3",
+   "text": ""
+  },
+  {
+   "n": 40,
+   "image": "/derived/org-stereochemistry/slide-40.jpg",
+   "audio": "/derived/org-stereochemistry/slide-40.mp3",
+   "text": "Reactions Ionic reactions: Radical reactions: Bond breaking and bond making take place in a heterolytic fashion Bond breaking and bond making take place in a homolytic fashion R X R+ + X- R X R. + X."
+  },
+  {
+   "n": 41,
+   "image": "/derived/org-stereochemistry/slide-41.jpg",
+   "audio": "/derived/org-stereochemistry/slide-41.mp3",
+   "text": "Ionic Reactions : 1) substitution : Y + R X R Y + X R = aliphatic as well as aromatic 2) elimination : 3) addition : R1 X R + 2 X = O , NH R1 X R2 Y H R1 XH R2 Y Y"
+  },
+  {
+   "n": 42,
+   "image": "/derived/org-stereochemistry/slide-42.jpg",
+   "audio": "/derived/org-stereochemistry/slide-42.mp3",
+   "text": ""
+  },
+  {
+   "n": 43,
+   "image": "/derived/org-stereochemistry/slide-43.jpg",
+   "audio": "/derived/org-stereochemistry/slide-43.mp3",
+   "text": ""
+  },
+  {
+   "n": 44,
+   "image": "/derived/org-stereochemistry/slide-44.jpg",
+   "audio": "/derived/org-stereochemistry/slide-44.mp3",
+   "text": ""
+  },
+  {
+   "n": 45,
+   "image": "/derived/org-stereochemistry/slide-45.jpg",
+   "audio": "/derived/org-stereochemistry/slide-45.mp3",
+   "text": ""
+  },
+  {
+   "n": 46,
+   "image": "/derived/org-stereochemistry/slide-46.jpg",
+   "audio": "/derived/org-stereochemistry/slide-46.mp3",
+   "text": "E ffe ct of le a ving group"
+  },
+  {
+   "n": 47,
+   "image": "/derived/org-stereochemistry/slide-47.jpg",
+   "audio": "/derived/org-stereochemistry/slide-47.mp3",
+   "text": "Polarizability and nucleophilicity - increased polarizability makes for a better nucleophile I- > Br- > Cl- >F-"
+  },
+  {
+   "n": 48,
+   "image": "/derived/org-stereochemistry/slide-48.jpg",
+   "audio": "/derived/org-stereochemistry/slide-48.mp3",
+   "text": "Effect of Solvent"
+  },
+  {
+   "n": 49,
+   "image": "/derived/org-stereochemistry/slide-49.jpg",
+   "audio": "/derived/org-stereochemistry/slide-49.mp3",
+   "text": " S olve nt nonpolar Solvent Polar Solvent Polar protic Solvent Polar aprotic Solvent"
+  },
+  {
+   "n": 50,
+   "image": "/derived/org-stereochemistry/slide-50.jpg",
+   "audio": "/derived/org-stereochemistry/slide-50.mp3",
+   "text": "Optimize SN2 rate: • Polar aprotic solvent • No heat Optimize E2 rate: • Factor 4: Polar aprotic solvent • heat Optimize SN1 rate: • Polar protic solvent • No heat Optimize E1 rate: • Polar protic solvent • heat"
+  },
+  {
+   "n": 51,
+   "image": "/derived/org-stereochemistry/slide-51.jpg",
+   "audio": "/derived/org-stereochemistry/slide-51.mp3",
+   "text": "Stability of carbocation"
+  },
+  {
+   "n": 52,
+   "image": "/derived/org-stereochemistry/slide-52.jpg",
+   "audio": "/derived/org-stereochemistry/slide-52.mp3",
+   "text": "increasing rate of SN1 reactions more stable less stable CH3 CH3 H3C C+ H3C C+ H H CH3 tertiary 3º CH3 > secondary 2º H C+ H H > primary 1º C+ H > methyl 54"
+  },
+  {
+   "n": 53,
+   "image": "/derived/org-stereochemistry/slide-53.jpg",
+   "audio": "/derived/org-stereochemistry/slide-53.mp3",
+   "text": "Synthetic Utility of alkyl halides A variety of functional groups can be prepared"
+  }
+ ]
+}

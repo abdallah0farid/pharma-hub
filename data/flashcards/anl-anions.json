@@ -1,0 +1,70 @@
+{
+ "slug": "anl-anions",
+ "title": "Qualitative analysis of anions",
+ "subject": "Analytical chemistry 1",
+ "subjectSlug": "analytical-chemistry-1",
+ "file": "Anions متعدل.pdf",
+ "fileId": "1l9LvHvW6WozkI8nNfgyWcMmQPQc_S_lX",
+ "cards": [
+  {
+   "n": 1,
+   "f": "Anion",
+   "b": "A negatively charged fragment of a salt (the cation is the positive fragment)."
+  },
+  {
+   "n": 2,
+   "f": "Three bases of anion classification",
+   "b": "Dry reactions (volatile product with acid), wet reactions (colour, precipitation, redox), and specific or selective reactions."
+  },
+  {
+   "n": 3,
+   "f": "Carbonate and bicarbonate with dilute HCl",
+   "b": "Effervescence of CO2 by displacement. Very dilute acid gives bicarbonate instead, so no effervescence."
+  },
+  {
+   "n": 4,
+   "f": "Neutral carbonates",
+   "b": "FeCO3, CaCO3 and MgCO3 do not react with cold dilute acid; they need heating."
+  },
+  {
+   "n": 5,
+   "f": "Turbidity test",
+   "b": "CO2 and SO2 turn lime water or baryta water turbid. Prolonged CO2 clears it as soluble bicarbonate forms; boiling reverses that."
+  },
+  {
+   "n": 6,
+   "f": "Carbonate vs bicarbonate with BaCl2",
+   "b": "Carbonate gives a white precipitate cold; bicarbonate gives none cold but a precipitate on boiling."
+  },
+  {
+   "n": 7,
+   "f": "Sulphide detection",
+   "b": "H2S with dilute HCl: rotten egg odour, black PbS on lead acetate paper, yellow CdS on cadmium acetate paper."
+  },
+  {
+   "n": 8,
+   "f": "Reducing properties of H2S and SO2",
+   "b": "Both bleach acid KMnO4 (pink), bleach iodine (brown), and turn acid K2Cr2O7 from orange to green."
+  },
+  {
+   "n": 9,
+   "f": "Sulphite",
+   "b": "Gives SO2 with dilute HCl: burnt sulphur odour, turbid lime water as insoluble CaSO3 that dissolves in excess SO2."
+  },
+  {
+   "n": 10,
+   "f": "Thiosulphate",
+   "b": "No immediate change cold; on warming, colloidal sulphur and SO2 make the solution turbid."
+  },
+  {
+   "n": 11,
+   "f": "Sulphate",
+   "b": "No reaction with dilute HCl; with BaCl2 a white BaSO4 precipitate insoluble in dilute HCl even on boiling."
+  },
+  {
+   "n": 12,
+   "f": "Persulphate",
+   "b": "No effect cold; on boiling it decomposes giving oxygen and ozone, detected by KI-starch paper turning blue."
+  }
+ ]
+}

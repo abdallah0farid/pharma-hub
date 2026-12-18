@@ -1,0 +1,289 @@
+{
+ "generatedAt": "2026-12-18T01:31:01+02:00",
+ "note": "Practice questions written from the lecture file itself, one question per idea, with the page it comes from. They are not official exam questions and were not set by the doctor.",
+ "subjects": [
+  {
+   "slug": "analytical-chemistry-1",
+   "name": "Analytical chemistry 1",
+   "lectures": [
+    {
+     "slug": "anl-introduction",
+     "title": "Introduction to qualitative inorganic analysis",
+     "file": "introduction_finalRED1.pdf",
+     "fileId": "1WcoJsdpO95kR81PYGaajnpk0H4vkzxf-",
+     "questions": 0,
+     "cards": 14
+    },
+    {
+     "slug": "anl-gravimetry",
+     "title": "Gravimetric analysis",
+     "file": "gravimetry reduced.pdf",
+     "fileId": "1j5gMQZ4mGxEoDe8VDVy1R27iNVj0WTo-",
+     "questions": 0,
+     "cards": 14
+    },
+    {
+     "slug": "anl-anions",
+     "title": "Qualitative analysis of anions",
+     "file": "Anions متعدل.pdf",
+     "fileId": "1l9LvHvW6WozkI8nNfgyWcMmQPQc_S_lX",
+     "questions": 0,
+     "cards": 12
+    }
+   ]
+  },
+  {
+   "slug": "medicinal-plants-1",
+   "name": "Medicinal plants (cogno) 1",
+   "lectures": [
+    {
+     "slug": "med-adulteration",
+     "title": "Adulteration of crude drugs",
+     "file": "Lecture 5.pdf",
+     "fileId": "1zOdoGJ8KzIy6VoQPr6ZZeMCK7e6kxrWY",
+     "questions": 0,
+     "cards": 15
+    },
+    {
+     "slug": "med-phytotherapy",
+     "title": "Introduction to phytotherapy",
+     "file": "Lecture 7.pdf",
+     "fileId": "1ybVKOmndJKjzhtvaviRIg03eC9vRVnpD",
+     "questions": 0,
+     "cards": 13
+    },
+    {
+     "slug": "med-collection-drying",
+     "title": "Collection and drying of medicinal plants",
+     "file": "collection and drying lect 2 dina.pdf",
+     "fileId": "1rLEMtJ7_jW5eALvJ94N8NU7Toh6tCJZu",
+     "questions": 0,
+     "cards": 13
+    }
+   ]
+  },
+  {
+   "slug": "organic-chemistry-1",
+   "name": "Organic chemistry 1",
+   "lectures": [
+    {
+     "slug": "org-alkene",
+     "title": "Alkenes",
+     "file": "Lecture_3-Alkene.pdf",
+     "fileId": "1ArBoTM8REcFXKIRsC1ier6Yxz4KTdvw-",
+     "questions": 60,
+     "cards": 38
+    },
+    {
+     "slug": "org-alkyne",
+     "title": "Alkynes",
+     "file": "Lecture 4-alkyne NINU.pdf",
+     "fileId": "1nbCd75YNlfoG1X3irIoxHZEfxDlb5bzJ",
+     "questions": 60,
+     "cards": 38
+    },
+    {
+     "slug": "org-stereochemistry",
+     "title": "Stereochemistry",
+     "file": "Stereo part.pdf",
+     "fileId": "1ukwdmrcC8XMXwpmZSNPHvm-VX7LCeSwh",
+     "questions": 100,
+     "cards": 65
+    },
+    {
+     "slug": "org-atomic-structure-alkanes",
+     "title": "Atomic structure, bonding, hybridization and alkanes",
+     "file": "ORGANIC CHEMISTRY 1.pdf",
+     "fileId": "1aY9PDF26kkKUL3CcZqH2_wiwuoNz6ut1",
+     "questions": 85,
+     "cards": 73
+    },
+    {
+     "slug": "org-rec2-isomerism",
+     "title": "Constitutional isomerism and tautomerism",
+     "file": "Recorded lecture 2 (isomerism)",
+     "fileId": "1u5UpWi4LCIFZd6PEtpovRXaSVk2OF527",
+     "questions": 0,
+     "cards": 21
+    },
+    {
+     "slug": "org-rec3-stereoisomerism",
+     "title": "Stereoisomerism",
+     "file": "Recorded lecture 3 (stereoisomerism)",
+     "fileId": "1uuR8DMZpUJJgRbsgvcwn2_vp2fyZydaP",
+     "questions": 0,
+     "cards": 24
+    },
+    {
+     "slug": "org-rec4-optical-activity",
+     "title": "Optical activity, R/S and stereoisomer relationships",
+     "file": "Recorded lecture 4 (optical activity)",
+     "fileId": "12Sd6ob7eBTNumx5FbxJbZ71SOF8_ceKJ",
+     "questions": 0,
+     "cards": 22
+    },
+    {
+     "slug": "org-rec5-reactions",
+     "title": "Reactions of alkyl halides: SN1, SN2, E1, E2",
+     "file": "Recorded lecture 5 (reactions)",
+     "fileId": "15R7jFNwnZNH6wDJpUE8WQl13gE-1zOBT",
+     "questions": 0,
+     "cards": 24
+    },
+    {
+     "slug": "org-rec6-solvent-carbocation",
+     "title": "Leaving group, solvent and carbocation stability",
+     "file": "Recorded lecture 6 (solvent and carbocation)",
+     "fileId": "1ovYwQwZzH_AzaUBGI-CJfdNYnB5El1zE",
+     "questions": 0,
+     "cards": 24
+    },
+    {
+     "slug": "org-rec7-questions",
+     "title": "Exam questions on stereochemistry and tautomerism",
+     "file": "Lecture 7.pptx",
+     "fileId": "1jL4UwVIMe3xTypV7NyYAY_a57VTxH6Ep",
+     "questions": 0,
+     "cards": 12
+    }
+   ]
+  },
+  {
+   "slug": "orientation-1",
+   "name": "Orientation 1",
+   "lectures": [
+    {
+     "slug": "ori-what-is-pharmacy",
+     "title": "What is pharmacy",
+     "file": "1- Orientation to Pharmacy -1.pdf",
+     "fileId": "1LidrUu2cYHez8I7OYdR1rlPoAH3G1HJN",
+     "questions": 0,
+     "cards": 11
+    },
+    {
+     "slug": "ori-routes",
+     "title": "Routes of drug administration",
+     "file": "5- Routes of drug administrations.pdf",
+     "fileId": "1m686WnJOWROVTrpbxLTTxZEzLSocxK6b",
+     "questions": 0,
+     "cards": 11
+    },
+    {
+     "slug": "ori-history",
+     "title": "History of pharmacy",
+     "file": "7- History of Pharmacy.pdf",
+     "fileId": "1htd8CYfW12YhYLauWcqIBAInW77-1naJ",
+     "questions": 0,
+     "cards": 16
+    },
+    {
+     "slug": "ori-pharmacy-education",
+     "title": "Pharmacy education and the departments of the faculty",
+     "file": "2- Orientation to Pharmacy -2.pdf",
+     "fileId": "1J5f5hv7nqPpNfwyK9w4Suek25ERIHXop",
+     "questions": 0,
+     "cards": 10
+    },
+    {
+     "slug": "ori-organizations-information",
+     "title": "Pharmaceutical organizations and information resources",
+     "file": "3- Orientation to Pharmacy -3.pdf",
+     "fileId": "1-MX1VGGfZmdpVUtXXZKqDpZVCDOFlJiA",
+     "questions": 0,
+     "cards": 10
+    },
+    {
+     "slug": "ori-pharmacopoeias-scope",
+     "title": "Pharmacopoeias, formularies and the scope of pharmacy",
+     "file": "4- Orientation to Pharmacy -4.pdf",
+     "fileId": "1R88kR_jYd49tAHqA9bHdlSnQKCWPTuZv",
+     "questions": 0,
+     "cards": 9
+    },
+    {
+     "slug": "ori-prescription",
+     "title": "The prescription",
+     "file": "6- Prescription -.pdf",
+     "fileId": "1M2PnAVEpgfNhM67bMr4vEeJ669kiBtRf",
+     "questions": 0,
+     "cards": 13
+    }
+   ]
+  },
+  {
+   "slug": "terminology-1",
+   "name": "Terminology 1",
+   "lectures": [
+    {
+     "slug": "term-musculoskeletal",
+     "title": "Disorders of the musculoskeletal system",
+     "file": "01. Disorders of Musculoskeletal system.pdf",
+     "fileId": "1bdf4IRm7BP4pXi7TAl7qWcGL1gsYT8KT",
+     "questions": 0,
+     "cards": 15
+    },
+    {
+     "slug": "term-nervous-system",
+     "title": "Disorders of the nervous system",
+     "file": "02. Disorders of Nervous system.pdf",
+     "fileId": "1IaE6tMiqD4PwgI4vWoXMYBbXioNPTlBl",
+     "questions": 0,
+     "cards": 15
+    },
+    {
+     "slug": "term-cardiovascular",
+     "title": "Disorders of the cardiovascular system",
+     "file": "03. Disorders of Cardiovascular System.pdf",
+     "fileId": "1-5KoNV9AWgzaUq-mCXAy19Umz4mH7CqH",
+     "questions": 0,
+     "cards": 13
+    },
+    {
+     "slug": "term-blood",
+     "title": "Disorders of the blood and blood forming organs",
+     "file": "04. Disorders of Blood and Blood Forming Organs.pdf",
+     "fileId": "11Rq6wjc2BxmsjB9ggTiy5PzVjGstM48U",
+     "questions": 0,
+     "cards": 11
+    },
+    {
+     "slug": "term-respiratory-digestive",
+     "title": "Disorders of the respiratory and digestive systems",
+     "file": "05. Disorders Respiratory & Digestive Systems.pdf",
+     "fileId": "1mfHEi9zSZINzqecGT_msNwHv4FSFhEMl",
+     "questions": 0,
+     "cards": 12
+    },
+    {
+     "slug": "term-body-fluids-numbers",
+     "title": "Body fluids, substances, colours, numbers and abbreviations",
+     "file": "MD 101 lec 5 body fluids +substances+numbers.pdf",
+     "fileId": "1JwfKfj4BPS8Z4Rb2wdkKrF2v2DgK0gpV",
+     "questions": 0,
+     "cards": 16
+    },
+    {
+     "slug": "term-introduction",
+     "title": "Introduction to medical terminology",
+     "file": "MD 101 lec 1 and 2 SCU.pdf",
+     "fileId": "1u_M4xc2sSlOjoO-3P0NQtJ5o822oHiax",
+     "questions": 0,
+     "cards": 9
+    },
+    {
+     "slug": "term-specialists",
+     "title": "Medical specialists and their specialities",
+     "file": "Lecture 6 Misc.pdf",
+     "fileId": "15Eox2nB7M4F7ao2nUPxyDcOv1SSzpH88",
+     "questions": 0,
+     "cards": 15
+    }
+   ]
+  }
+ ],
+ "totals": {
+  "lectures": 31,
+  "questions": 305,
+  "cards": 608
+ }
+}

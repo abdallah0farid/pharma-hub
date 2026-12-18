@@ -1,0 +1,1 @@
+وفي طريقة تانية للمياه: الـ hydroboration–oxidation، ودي anti-Markovnikov، فالـ hydroxyl بتروح للكربون الأقل substitution. الـ alkene بيتفاعل مع BH3 في THF فيطلع alkylborane، وبعدين oxidation بـ hydrogen peroxide وقاعدة تدينا alcohol. وأخيراً إضافة Br2 أو Cl2 بتدينا vicinal dihalides، ولون البروم الأحمر البني بيختفي، فبنستخدمه كاختبار للـ C=C.

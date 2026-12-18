@@ -1,0 +1,79 @@
+{
+ "slug": "org-rec7-questions",
+ "title": "Exam questions on stereochemistry and tautomerism",
+ "subject": "Organic chemistry 1",
+ "subjectSlug": "organic-chemistry-1",
+ "original": {
+  "name": "Lecture 7.pptx",
+  "id": "1jL4UwVIMe3xTypV7NyYAY_a57VTxH6Ep",
+  "view": "https://drive.google.com/file/d/1jL4UwVIMe3xTypV7NyYAY_a57VTxH6Ep/view",
+  "download": "https://drive.google.com/uc?export=download&id=1jL4UwVIMe3xTypV7NyYAY_a57VTxH6Ep"
+ },
+ "deckUrl": "/derived/org-rec7-questions.pptx",
+ "mindmapUrl": "/mindmap.html?f=org-rec7-questions",
+ "narration": {
+  "lang": "ar",
+  "note": "Arabic explanation with the scientific terms kept in English, the way he studies.",
+  "voiceStatus": "ready",
+  "scripts": "tools/narration/org-rec7-questions/",
+  "totalSeconds": 194.6
+ },
+ "slides": [
+  {
+   "n": 1,
+   "image": "/derived/org-rec7-questions/slide-01.jpg",
+   "audio": "/derived/org-rec7-questions/slide-01.mp3",
+   "text": "Lecture 7",
+   "audioOriginal": "/derived/org-rec7-questions/original/slide-01.m4a",
+   "audioOriginalSeconds": 39.9
+  },
+  {
+   "n": 2,
+   "image": "/derived/org-rec7-questions/slide-02.jpg",
+   "audio": "/derived/org-rec7-questions/slide-02.mp3",
+   "text": "1. Stereochemistry is defined as the branch of chemistry dealing with: (A) Chemical kinetics of gaseous reactions (B) Three-dimensional structure of molecules (C) Electronic configurations of free radicals (D) Thermodynamic enthalpy of synthesis",
+   "audioOriginal": "/derived/org-rec7-questions/original/slide-02.m4a",
+   "audioOriginalSeconds": 21.3
+  },
+  {
+   "n": 3,
+   "image": "/derived/org-rec7-questions/slide-03.jpg",
+   "audio": "/derived/org-rec7-questions/slide-03.mp3",
+   "text": "11. Propene and Cyclopropane share the molecular formula C3H6. They represent: (A) Chain isomerism (B) Ring-chain isomerism (C) Optical isomerism (D) Tautomerism",
+   "audioOriginal": "/derived/org-rec7-questions/original/slide-03.m4a",
+   "audioOriginalSeconds": 36.1
+  },
+  {
+   "n": 4,
+   "image": "/derived/org-rec7-questions/slide-04.jpg",
+   "audio": "/derived/org-rec7-questions/slide-04.mp3",
+   "text": "13. Diad tautomerism involves the equilibrium established by a: (A) 1,2-migration of a hydrogen atom (B) 1,3-migration of a hydrogen atom (C) 1,4-migration of a methyl group (D) 1,5-migration of a hydroxyl group",
+   "audioOriginal": "/derived/org-rec7-questions/original/slide-04.m4a",
+   "audioOriginalSeconds": 40.9
+  },
+  {
+   "n": 5,
+   "image": "/derived/org-rec7-questions/slide-05.jpg",
+   "audio": "/derived/org-rec7-questions/slide-05.mp3",
+   "text": "15. Triad tautomerism (such as Keto-Enol tautomerism) occurs via a: (A) 1,2-proton shift (B) 1,3-proton shift (C) 1,4-electron shift (D) 1,2-alkyl shift",
+   "audioOriginal": "/derived/org-rec7-questions/original/slide-05.m4a",
+   "audioOriginalSeconds": 20.1
+  },
+  {
+   "n": 6,
+   "image": "/derived/org-rec7-questions/slide-06.jpg",
+   "audio": "/derived/org-rec7-questions/slide-06.mp3",
+   "text": "52. Which intermediate is formed during an SN1 reaction pathway? (A) Free radical (B) Carbocation (C+) (C) Carbanion (D) Carbene",
+   "audioOriginal": "/derived/org-rec7-questions/original/slide-06.m4a",
+   "audioOriginalSeconds": 31.1
+  }
+ ],
+ "originalAudio": {
+  "status": "embedded",
+  "note": "The narration recorded inside his own PowerPoint file, one clip per slide, copied byte for byte.",
+  "clips": 6,
+  "seconds": 189.4,
+  "folder": "/derived/org-rec7-questions/original/",
+  "source": "Lecture 7.pptx"
+ }
+}

@@ -1,0 +1,1 @@
+قاعدة Zaitsev: الـ elimination محتاجة hydrogen جنب الـ leaving group. ولو فيه أكتر من احتمال، بيطلع mixture من المنتجات. وفي إزالة HX من alkyl halide، الـ alkene الأكثر substitution هو الـ major product، يعني الهيدروجين بيتشال من الكربون اللي عليه هيدروجينات أقل.

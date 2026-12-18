@@ -1,0 +1,79 @@
+{
+ "slug": "org-rec4-optical-activity",
+ "title": "Optical activity, R/S and stereoisomer relationships",
+ "subject": "Organic chemistry 1",
+ "subjectSlug": "organic-chemistry-1",
+ "original": {
+  "name": "Recorded lecture 4 (optical activity).pptx",
+  "id": "12Sd6ob7eBTNumx5FbxJbZ71SOF8_ceKJ",
+  "view": "https://drive.google.com/file/d/12Sd6ob7eBTNumx5FbxJbZ71SOF8_ceKJ/view",
+  "download": "https://drive.google.com/uc?export=download&id=12Sd6ob7eBTNumx5FbxJbZ71SOF8_ceKJ"
+ },
+ "deckUrl": "/derived/org-rec4-optical-activity.pptx",
+ "mindmapUrl": "/mindmap.html?f=org-rec4-optical-activity",
+ "narration": {
+  "lang": "ar",
+  "note": "Arabic explanation with the scientific terms kept in English, the way he studies.",
+  "voiceStatus": "ready",
+  "scripts": "tools/narration/org-rec4-optical-activity/",
+  "totalSeconds": 141.6
+ },
+ "slides": [
+  {
+   "n": 1,
+   "image": "/derived/org-rec4-optical-activity/slide-01.jpg",
+   "audio": "/derived/org-rec4-optical-activity/slide-01.mp3",
+   "text": "Based on the optical activity – 1. Dextrorotatory - Rotates plane polarized light towards right (clock-wise) ‘d’ or ‘+’ 2. Levorotatory - Rotates plane polarized light towards left (anti-clockwise) ‘l’ or ‘–’ 1 3",
+   "audioOriginal": "/derived/org-rec4-optical-activity/original/slide-01.m4a",
+   "audioOriginalSeconds": 111.9
+  },
+  {
+   "n": 2,
+   "image": "/derived/org-rec4-optical-activity/slide-02.jpg",
+   "audio": "/derived/org-rec4-optical-activity/slide-02.mp3",
+   "text": "Polarimeter • With achiral compounds, the light that exits the sample tube remains unchanged. A compound that does not change the plane of polarized light is said to be optically inactive.",
+   "audioOriginal": "/derived/org-rec4-optical-activity/original/slide-02.m4a",
+   "audioOriginalSeconds": 77.2
+  },
+  {
+   "n": 3,
+   "image": "/derived/org-rec4-optical-activity/slide-03.jpg",
+   "audio": "/derived/org-rec4-optical-activity/slide-03.mp3",
+   "text": "Optically Active Compounds • With chiral compounds, the plane of the polarized light is rotated through an angle  . The angle is measured in degrees (0), and is called the observed rotation. A compound that rotates polarized light is said to be optically active.",
+   "audioOriginal": "/derived/org-rec4-optical-activity/original/slide-03.m4a",
+   "audioOriginalSeconds": 40.8
+  },
+  {
+   "n": 4,
+   "image": "/derived/org-rec4-optical-activity/slide-04.jpg",
+   "audio": "/derived/org-rec4-optical-activity/slide-04.mp3",
+   "text": "With more than one stereocenter, there are other relationships Enantiomers are non-superimposible mirror images of each other. No matter how many stereogenic centers (chiral carbons), all are opposite in enantiomers They have opposite configurations at all the stereogenic centers. Diasteriomers are stereoisomers that are not mirror images of each other. They have opposite configurations at some stereogenic centers, but have the same configurations at others.",
+   "audioOriginal": "/derived/org-rec4-optical-activity/original/slide-04.m4a",
+   "audioOriginalSeconds": 64.0
+  },
+  {
+   "n": 5,
+   "image": "/derived/org-rec4-optical-activity/slide-05.jpg",
+   "audio": "/derived/org-rec4-optical-activity/slide-05.mp3",
+   "text": "R and S system: • 4 grps bound to tetrahedral asymmetric C • atoms, which are ranked. Grps oriented in clockwise fashion = R isomer (‘rectus’) oriented anti-clockwise = S isomer. (‘sinister’ ) • eg, S- & R-Glyceraldehyde I > Br > Cl > S > F > O > N > 13C > 12C > 3H > 2H > 1H 1 8",
+   "audioOriginal": "/derived/org-rec4-optical-activity/original/slide-05.m4a",
+   "audioOriginalSeconds": 63.0
+  },
+  {
+   "n": 6,
+   "image": "/derived/org-rec4-optical-activity/slide-06.jpg",
+   "audio": "/derived/org-rec4-optical-activity/slide-06.mp3",
+   "text": "This slide is blank in the original file.",
+   "audioOriginal": "/derived/org-rec4-optical-activity/original/slide-06.m4a",
+   "audioOriginalSeconds": 191.9
+  }
+ ],
+ "originalAudio": {
+  "status": "embedded",
+  "note": "The narration recorded inside his own PowerPoint file, one clip per slide, copied byte for byte.",
+  "clips": 6,
+  "seconds": 548.8,
+  "folder": "/derived/org-rec4-optical-activity/original/",
+  "source": "Recorded lecture 4 (optical activity).pptx"
+ }
+}

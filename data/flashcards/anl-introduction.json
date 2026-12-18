@@ -1,0 +1,80 @@
+{
+ "slug": "anl-introduction",
+ "title": "Introduction to qualitative inorganic analysis",
+ "subject": "Analytical chemistry 1",
+ "subjectSlug": "analytical-chemistry-1",
+ "file": "introduction_finalRED1.pdf",
+ "fileId": "1WcoJsdpO95kR81PYGaajnpk0H4vkzxf-",
+ "cards": [
+  {
+   "n": 1,
+   "f": "Autoionization of water",
+   "b": "Two water molecules react to form H3O+ and OH-. The equilibrium constant is Kw = [H+][OH-] = 1 x 10^-14 at 25 degrees C."
+  },
+  {
+   "n": 2,
+   "f": "Kw",
+   "b": "The ion product of water, also called the ionization or dissociation constant of water."
+  },
+  {
+   "n": 3,
+   "f": "pH",
+   "b": "pH = -log[H+] = log(1/[H+]). Neutral pH 7; acidic below 7; basic above 7 at 25 degrees C."
+  },
+  {
+   "n": 4,
+   "f": "pKw",
+   "b": "pH + pOH = 14 at 25 degrees C."
+  },
+  {
+   "n": 5,
+   "f": "Degree of dissociation (alpha)",
+   "b": "Molecules dissociated divided by molecules before dissociation. Strong electrolytes alpha = 1; weak electrolytes alpha far from unity."
+  },
+  {
+   "n": 6,
+   "f": "Law of mass action",
+   "b": "The velocity of a reaction is proportional to the product of the active masses (concentrations in mol/L) of the reacting substances."
+  },
+  {
+   "n": 7,
+   "f": "Le Chatelier's principle",
+   "b": "If a stress is applied to a system at equilibrium, the equilibrium shifts in a direction that absorbs the stress."
+  },
+  {
+   "n": 8,
+   "f": "Common ion effect",
+   "b": "Adding a strong electrolyte with an ion in common with a weak electrolyte suppresses its ionization. It also lowers the solubility of a sparingly soluble salt."
+  },
+  {
+   "n": 9,
+   "f": "Ksp",
+   "b": "The solubility product of a sparingly soluble salt, e.g. Ksp = [Ag+][Cl-]. It changes with temperature."
+  },
+  {
+   "n": 10,
+   "f": "Ion product vs Ksp",
+   "b": "Below Ksp unsaturated, above Ksp supersaturated so it precipitates, equal to Ksp saturated."
+  },
+  {
+   "n": 11,
+   "f": "Complex ion",
+   "b": "A species such as [Ag(CN)2]- or [Ag(NH3)2]+ whose formation raises the solubility of a precipitate in excess reagent."
+  },
+  {
+   "n": 12,
+   "f": "Ampholyte",
+   "b": "A hydroxide that behaves as a base with strong acids and as an acid with strong bases, e.g. Zn(OH)2 giving the zincate ion."
+  },
+  {
+   "n": 13,
+   "f": "Specific vs selective reaction",
+   "b": "Specific detects one ion in the presence of others. Selective gives a similar effect with a limited number of ions, e.g. Ni2+ with DMG."
+  },
+  {
+   "n": 14,
+   "f": "Zero-order reaction",
+   "b": "Rate independent of concentration, r = k."
+  }
+ ]
+}

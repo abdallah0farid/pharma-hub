@@ -1,0 +1,130 @@
+{
+ "slug": "org-rec5-reactions",
+ "title": "Reactions of alkyl halides: SN1, SN2, E1, E2",
+ "subject": "Organic chemistry 1",
+ "subjectSlug": "organic-chemistry-1",
+ "file": "Recorded lecture 5 (reactions)",
+ "fileId": "15R7jFNwnZNH6wDJpUE8WQl13gE-1zOBT",
+ "cards": [
+  {
+   "n": 1,
+   "f": "Heterolytic cleavage",
+   "b": "The bonding pair goes to one atom, producing R+ and X-: ionic reactions."
+  },
+  {
+   "n": 2,
+   "f": "Homolytic cleavage",
+   "b": "One electron goes to each atom, producing radicals R. and X.: radical reactions."
+  },
+  {
+   "n": 3,
+   "f": "Substitution",
+   "b": "Y + R-X gives R-Y + X; happens in aliphatic and aromatic compounds."
+  },
+  {
+   "n": 4,
+   "f": "Elimination",
+   "b": "X leaves with a hydrogen from the beta carbon, giving a double bond."
+  },
+  {
+   "n": 5,
+   "f": "Addition",
+   "b": "Groups add across a multiple bond such as C=O or C=NH."
+  },
+  {
+   "n": 6,
+   "f": "SN1",
+   "b": "Unimolecular nucleophilic substitution: the leaving group leaves first, giving a carbocation."
+  },
+  {
+   "n": 7,
+   "f": "SN2",
+   "b": "Bimolecular nucleophilic substitution: one step, backside attack, no carbocation."
+  },
+  {
+   "n": 8,
+   "f": "E1",
+   "b": "Unimolecular elimination: a carbocation forms, then a base removes a beta hydrogen."
+  },
+  {
+   "n": 9,
+   "f": "E2",
+   "b": "Bimolecular elimination: base takes the beta hydrogen as the leaving group departs."
+  },
+  {
+   "n": 10,
+   "f": "Clue for SN1 or E1",
+   "b": "A carbocation intermediate is involved."
+  },
+  {
+   "n": 11,
+   "f": "Clue for SN2",
+   "b": "No carbocation, and a polar aprotic solvent."
+  },
+  {
+   "n": 12,
+   "f": "Clue for E2",
+   "b": "No carbocation, and the more substituted beta carbon reacts."
+  },
+  {
+   "n": 13,
+   "f": "Why the leaving group leaves first in SN1",
+   "b": "The C-X bond breaks before the nucleophile arrives, so the rate depends only on the substrate."
+  },
+  {
+   "n": 14,
+   "f": "Stereochemistry of SN2",
+   "b": "Backside attack inverts the configuration at the carbon, like an umbrella turning inside out."
+  },
+  {
+   "n": 15,
+   "f": "Stereochemistry of SN1",
+   "b": "The planar carbocation can be attacked from either face, giving a mixture of both configurations."
+  },
+  {
+   "n": 16,
+   "f": "Substrate order for SN2",
+   "b": "Methyl and primary halides react fastest; tertiary halides hardly react at all."
+  },
+  {
+   "n": 17,
+   "f": "Substrate order for SN1",
+   "b": "Tertiary halides react fastest because they give the most stable carbocation."
+  },
+  {
+   "n": 18,
+   "f": "Heat and elimination",
+   "b": "Heat favours elimination over substitution, because elimination is favoured entropically."
+  },
+  {
+   "n": 19,
+   "f": "Strong bulky base",
+   "b": "Favours E2, because the base cannot easily reach the carbon to substitute."
+  },
+  {
+   "n": 20,
+   "f": "Weak nucleophile, polar protic solvent",
+   "b": "Points to SN1 or E1, where the carbocation forms first."
+  },
+  {
+   "n": 21,
+   "f": "Good nucleophile, polar aprotic solvent",
+   "b": "Points to SN2."
+  },
+  {
+   "n": 22,
+   "f": "Why elimination needs a beta hydrogen",
+   "b": "Without a hydrogen on the adjacent carbon there is nothing to remove, so no double bond can form."
+  },
+  {
+   "n": 23,
+   "f": "Zaitsev and E2",
+   "b": "E2 usually gives the more substituted alkene as the major product."
+  },
+  {
+   "n": 24,
+   "f": "Alpha versus beta carbon in elimination",
+   "b": "The leaving group sits on the alpha carbon; the hydrogen comes from the beta carbon next to it."
+  }
+ ]
+}

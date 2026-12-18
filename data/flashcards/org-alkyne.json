@@ -1,0 +1,200 @@
+{
+ "slug": "org-alkyne",
+ "title": "Alkynes",
+ "subject": "Organic chemistry 1",
+ "subjectSlug": "organic-chemistry-1",
+ "file": "Lecture 4-alkyne NINU.pdf",
+ "fileId": "1nbCd75YNlfoG1X3irIoxHZEfxDlb5bzJ",
+ "cards": [
+  {
+   "n": 1,
+   "f": "Alkyne",
+   "b": "An unsaturated hydrocarbon with a carbon-carbon triple bond; nonpolar, held by London forces."
+  },
+  {
+   "n": 2,
+   "f": "sp hybridization",
+   "b": "The hybridization of each carbon in a triple bond, e.g. acetylene C2H2, giving linear geometry."
+  },
+  {
+   "n": 3,
+   "f": "Terminal alkyne",
+   "b": "A monosubstituted acetylene (1-alkyne) with an acetylenic hydrogen on the triple-bond carbon."
+  },
+  {
+   "n": 4,
+   "f": "Alkynide anion",
+   "b": "The nucleophile formed when NaNH2 removes the acetylenic proton; it displaces halide from primary alkyl halides to lengthen the chain."
+  },
+  {
+   "n": 5,
+   "f": "Vicinal dihalide",
+   "b": "Two halogens on adjacent carbons; double dehydrohalogenation gives an alkyne."
+  },
+  {
+   "n": 6,
+   "f": "Geminal dihalide",
+   "b": "Two halogens on the same carbon; also used to synthesise alkynes."
+  },
+  {
+   "n": 7,
+   "f": "Haloalkene",
+   "b": "Product of adding one equivalent of HCl or HBr to an alkyne."
+  },
+  {
+   "n": 8,
+   "f": "ene before yne",
+   "b": "In a molecule with both bonds, 'ene' is written before 'yne' in the name, and the double bond takes the lower number when positions tie."
+  },
+  {
+   "n": 9,
+   "f": "Hydration of alkynes",
+   "b": "Markovnikov water addition with acid gives a ketone; hydroboration-oxidation gives the anti-Markovnikov product."
+  },
+  {
+   "n": 10,
+   "f": "Ozonolysis of alkynes",
+   "b": "Ozone then acetic acid cleaves the triple bond to give carboxylic acids."
+  },
+  {
+   "n": 11,
+   "f": "General formula of alkynes",
+   "b": "CnH2n-2 for an acyclic alkyne with one triple bond."
+  },
+  {
+   "n": 12,
+   "f": "Hybridization at the triple bond",
+   "b": "sp: one s + one p orbital, giving two hybrid orbitals."
+  },
+  {
+   "n": 13,
+   "f": "Geometry of an sp carbon",
+   "b": "Linear, 180 degrees, with two unhybridized p orbitals at 90 degrees to the axis."
+  },
+  {
+   "n": 14,
+   "f": "Acetylene",
+   "b": "C2H2, the simplest alkyne and the classic example of sp hybridization."
+  },
+  {
+   "n": 15,
+   "f": "Acetylenic hydrogen",
+   "b": "The hydrogen attached to the carbon of the triple bond in a terminal alkyne; it is acidic."
+  },
+  {
+   "n": 16,
+   "f": "Sodium amide and alkynes",
+   "b": "NaNH2, a strong base, removes the acetylenic proton and gives an alkynide anion."
+  },
+  {
+   "n": 17,
+   "f": "Vicinal dihalide to alkyne",
+   "b": "Two halogens on adjacent carbons plus strong base: double dehydrohalogenation gives the alkyne."
+  },
+  {
+   "n": 18,
+   "f": "Geminal dihalide to alkyne",
+   "b": "Two halogens on the same carbon; strong base also converts it to an alkyne."
+  },
+  {
+   "n": 19,
+   "f": "Hydrogenation of an alkyne",
+   "b": "One equivalent of H2 gives an alkene; two equivalents give an alkane."
+  },
+  {
+   "n": 20,
+   "f": "Halogen addition to an alkyne",
+   "b": "Br2 or Cl2 adds once to give a haloalkene, or twice to give the tetrahalide, depending on equivalents."
+  },
+  {
+   "n": 21,
+   "f": "HX with one equivalent",
+   "b": "One molar equivalent of HCl or HBr gives a haloalkene, by Markovnikov addition."
+  },
+  {
+   "n": 22,
+   "f": "HX with two equivalents",
+   "b": "Two molar equivalents of HCl or HBr give a geminal dihalide, both additions Markovnikov."
+  },
+  {
+   "n": 23,
+   "f": "Peroxide effect on alkynes",
+   "b": "HBr with peroxides adds anti-Markovnikov, putting the bromine on the less substituted carbon."
+  },
+  {
+   "n": 24,
+   "f": "Hydration of an alkyne",
+   "b": "Markovnikov addition of water with acid gives an enol that rearranges to a ketone."
+  },
+  {
+   "n": 25,
+   "f": "Hydroboration-oxidation of an alkyne",
+   "b": "BH3:THF then H2O2/base gives the anti-Markovnikov product, which becomes an aldehyde."
+  },
+  {
+   "n": 26,
+   "f": "Ozonolysis of an alkyne",
+   "b": "Ozone then acetic acid cleaves the triple bond; the products are carboxylic acids."
+  },
+  {
+   "n": 27,
+   "f": "Physical state of alkynes",
+   "b": "Alkynes up to four carbons are gases at room temperature."
+  },
+  {
+   "n": 28,
+   "f": "Solubility of alkynes",
+   "b": "Nonpolar, so they dissolve in nonpolar solvents or solvents of low polarity."
+  },
+  {
+   "n": 29,
+   "f": "Effect of chain length",
+   "b": "A bigger molecule means stronger London forces and higher melting and boiling points."
+  },
+  {
+   "n": 30,
+   "f": "Suffix of alkynes",
+   "b": "-yne, with the position of the triple bond written in front of the parent name."
+  },
+  {
+   "n": 31,
+   "f": "Numbering an alkyne",
+   "b": "Number the parent chain from the end nearer the triple bond."
+  },
+  {
+   "n": 32,
+   "f": "Double and triple bond in one molecule",
+   "b": "Equal priority: whichever is nearer the chain end sets the numbering."
+  },
+  {
+   "n": 33,
+   "f": "Tie between double and triple bond",
+   "b": "When the positions are the same number, the double bond takes the lower number."
+  },
+  {
+   "n": 34,
+   "f": "5-bromo-2-pentyne",
+   "b": "A five-carbon chain, triple bond at C2, bromine at C5."
+  },
+  {
+   "n": 35,
+   "f": "2,6-dimethyl-3-heptyne",
+   "b": "A seven-carbon chain, triple bond at C3, methyl groups at C2 and C6."
+  },
+  {
+   "n": 36,
+   "f": "Alkynes vs alkanes and alkenes",
+   "b": "Physical properties are similar to the corresponding alkanes and alkenes."
+  },
+  {
+   "n": 37,
+   "f": "Regioselectivity of HX addition",
+   "b": "The addition of HX to alkynes follows Markovnikov's rule, so the halogen goes to the more substituted carbon."
+  },
+  {
+   "n": 38,
+   "f": "Why alkynes are useful in synthesis",
+   "b": "The acidic hydrogen and the nucleophilic alkynide let you build longer carbon chains."
+  }
+ ]
+}

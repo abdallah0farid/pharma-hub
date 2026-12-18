@@ -1,0 +1,85 @@
+{
+ "slug": "med-adulteration",
+ "title": "Adulteration of crude drugs",
+ "subject": "Medicinal plants (cogno) 1",
+ "subjectSlug": "medicinal-plants-1",
+ "file": "Lecture 5.pdf",
+ "fileId": "1zOdoGJ8KzIy6VoQPr6ZZeMCK7e6kxrWY",
+ "cards": [
+  {
+   "n": 1,
+   "f": "Adulteration",
+   "b": "Debasement of an article; partial or full substitution with a substance free from or inferior in therapeutic and chemical properties."
+  },
+  {
+   "n": 2,
+   "f": "Adulterant",
+   "b": "A cheap substance available in large amounts, used to debase a drug."
+  },
+  {
+   "n": 3,
+   "f": "Sophistication",
+   "b": "True adulteration: intentional addition of an inferior material (partial replacement). Ginger with wheat flour, honey with invert sugar, beeswax with yellow paraffin."
+  },
+  {
+   "n": 4,
+   "f": "Substitution",
+   "b": "Total replacement by an entirely different article, e.g. Arabian senna for genuine senna, cottonseed oil for olive oil."
+  },
+  {
+   "n": 5,
+   "f": "Admixture",
+   "b": "Addition of one article to another by ignorance or carelessness, e.g. stems collected with leaf drugs."
+  },
+  {
+   "n": 6,
+   "f": "Deterioration (spoilage)",
+   "b": "Destruction of a valuable constituent by improper storage: moisture, heat, fungi or insects."
+  },
+  {
+   "n": 7,
+   "f": "Inferiority",
+   "b": "Drug not conforming to standards, containing less active constituent (natural substandard condition)."
+  },
+  {
+   "n": 8,
+   "f": "Worthless heavy materials",
+   "b": "Lead shot in opium, powdered olive stones in liquorice or gentian."
+  },
+  {
+   "n": 9,
+   "f": "Six evaluation methods",
+   "b": "Organoleptic, microscopic, physical, chemical, chromatographic, biological."
+  },
+  {
+   "n": 10,
+   "f": "Organoleptic evaluation",
+   "b": "By the organs of sense: shape, size, colour, external markings, fracture, taste and touch."
+  },
+  {
+   "n": 11,
+   "f": "Microscopic evaluation",
+   "b": "Histology of powdered drugs, detecting key elements such as fibres, starch, hairs and calcium oxalate crystals."
+  },
+  {
+   "n": 12,
+   "f": "Physical constants used",
+   "b": "Solubility, optical rotation, refractive index, melting point, sometimes specific gravity."
+  },
+  {
+   "n": 13,
+   "f": "Chemical tests",
+   "b": "Dragendorff's reagent for alkaloids; Molisch's and Fehling tests for the reducing effect of sugars."
+  },
+  {
+   "n": 14,
+   "f": "Chromatographic methods",
+   "b": "Sensitive separation and identification techniques: TLC, GC, HPLC."
+  },
+  {
+   "n": 15,
+   "f": "Biological evaluation",
+   "b": "Checking pharmacological activity; assays on living animals indicate the strength of the drug."
+  }
+ ]
+}

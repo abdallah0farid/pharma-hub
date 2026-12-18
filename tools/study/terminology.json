@@ -1,0 +1,495 @@
+{
+ "subject": "Terminology 1",
+ "subjectSlug": "terminology-1",
+ "lectures": [
+  {
+   "slug": "term-musculoskeletal",
+   "file": "01. Disorders of Musculoskeletal system.pdf",
+   "fileId": "1bdf4IRm7BP4pXi7TAl7qWcGL1gsYT8KT",
+   "title": "Disorders of the musculoskeletal system",
+   "cards": [
+    {
+     "f": "Prefix, root, suffix",
+     "b": "Prefix comes at the beginning and modifies meaning. Root is the core of the word and names the body part or system. Suffix comes at the end and describes a procedure, condition or disease."
+    },
+    {
+     "f": "Osteo-",
+     "b": "Bone"
+    },
+    {
+     "f": "Arthro-",
+     "b": "Joint"
+    },
+    {
+     "f": "Chondro-",
+     "b": "Cartilage"
+    },
+    {
+     "f": "Myo- / musculo-",
+     "b": "Muscle"
+    },
+    {
+     "f": "Myel-",
+     "b": "Bone marrow (also spinal cord in other contexts)"
+    },
+    {
+     "f": "Spondyl-",
+     "b": "Vertebra"
+    },
+    {
+     "f": "Osteomalacia",
+     "b": "Softening of bone caused by calcium and vitamin D deficiency"
+    },
+    {
+     "f": "Osteoporosis",
+     "b": "Porous bone due to decreased bone density"
+    },
+    {
+     "f": "Arthrodesis",
+     "b": "Surgical fixation of a joint to immobilise it (artificial ankylosis)"
+    },
+    {
+     "f": "Arthroplasty",
+     "b": "Surgical repair of a joint"
+    },
+    {
+     "f": "Osteotomy",
+     "b": "Surgical division or section of a bone"
+    },
+    {
+     "f": "Kyphosis",
+     "b": "Hunch back: abnormal posterior curvature of the thoracic spine"
+    },
+    {
+     "f": "Myorrhaphy",
+     "b": "Suture of a muscle"
+    },
+    {
+     "f": "Hyperkinesia",
+     "b": "Purposeless, excessive, involuntary movements"
+    }
+   ]
+  },
+  {
+   "slug": "term-nervous-system",
+   "file": "02. Disorders of Nervous system.pdf",
+   "fileId": "1IaE6tMiqD4PwgI4vWoXMYBbXioNPTlBl",
+   "title": "Disorders of the nervous system",
+   "cards": [
+    {
+     "f": "Neuron",
+     "b": "The anatomical unit of the central nervous system"
+    },
+    {
+     "f": "Nerve",
+     "b": "A collection of many nerve fibres"
+    },
+    {
+     "f": "Neurorrhaphy",
+     "b": "Suture of an injured nerve"
+    },
+    {
+     "f": "Neurolysis",
+     "b": "Freeing a nerve from adhesions"
+    },
+    {
+     "f": "Vagotomy",
+     "b": "Transection of the vagus nerve"
+    },
+    {
+     "f": "Anencephaly",
+     "b": "Absence of brain"
+    },
+    {
+     "f": "Craniotomy",
+     "b": "Opening of the skull"
+    },
+    {
+     "f": "Hemiplegia",
+     "b": "Paralysis affecting one side of the body"
+    },
+    {
+     "f": "Syncope",
+     "b": "Fainting"
+    },
+    {
+     "f": "Ataxia",
+     "b": "Motor incoordination"
+    },
+    {
+     "f": "Euphoria",
+     "b": "A sense of well-being"
+    },
+    {
+     "f": "Delirium",
+     "b": "Clouding of consciousness with confusion and disorientation for time and place"
+    },
+    {
+     "f": "Delusion",
+     "b": "False belief resulting from unconscious needs; the patient cannot separate it from reality"
+    },
+    {
+     "f": "Illusion",
+     "b": "Falsely interpreted sensory perception: a misinterpretation of a real impression"
+    },
+    {
+     "f": "Phobia",
+     "b": "Any morbid fear; a symptom of anxiety"
+    }
+   ]
+  },
+  {
+   "slug": "term-cardiovascular",
+   "file": "03. Disorders of Cardiovascular System.pdf",
+   "fileId": "1-5KoNV9AWgzaUq-mCXAy19Umz4mH7CqH",
+   "title": "Disorders of the cardiovascular system",
+   "cards": [
+    {
+     "f": "Cardiac arrhythmias",
+     "b": "Irregularities in heart beats including disturbances of rhythm"
+    },
+    {
+     "f": "Coronary atherosclerosis",
+     "b": "Chronic disorder with lipid deposits on the inner media of the coronary arteries"
+    },
+    {
+     "f": "Ischemic heart disease",
+     "b": "Markedly reduced blood supply to the heart muscle"
+    },
+    {
+     "f": "Endocarditis",
+     "b": "Acute or subacute disease of the lining of the heart caused by an infective organism"
+    },
+    {
+     "f": "Valvotomy",
+     "b": "Incision into a valve"
+    },
+    {
+     "f": "Cardiac resuscitation",
+     "b": "Restoration of heart beats by drugs, electrical stimulation or other means"
+    },
+    {
+     "f": "Cardiac massage",
+     "b": "Emergency thoracotomy with manual compression of the heart"
+    },
+    {
+     "f": "Palpitation",
+     "b": "Subjective awareness of racing heart beats"
+    },
+    {
+     "f": "Hypertension",
+     "b": "A pathological elevation of blood pressure"
+    },
+    {
+     "f": "Varicose vein",
+     "b": "Distended veins, most commonly in the lower extremities"
+    },
+    {
+     "f": "Embolectomy",
+     "b": "Excision of an embolus, directly or by balloon catheter"
+    },
+    {
+     "f": "Vasodilatation",
+     "b": "A widening of the vascular lumen"
+    },
+    {
+     "f": "Cardiac catheterization",
+     "b": "A diagnostic or treatment procedure carried out by catheter"
+    }
+   ]
+  },
+  {
+   "slug": "term-blood",
+   "file": "04. Disorders of Blood and Blood Forming Organs.pdf",
+   "fileId": "11Rq6wjc2BxmsjB9ggTiy5PzVjGstM48U",
+   "title": "Disorders of the blood and blood forming organs",
+   "cards": [
+    {
+     "f": "Erythropoiesis",
+     "b": "The production of red blood cells"
+    },
+    {
+     "f": "Hemoglobin",
+     "b": "A chemical component of erythrocytes responsible for the transport of oxygen"
+    },
+    {
+     "f": "Leukocytes",
+     "b": "White blood cells"
+    },
+    {
+     "f": "Plasma",
+     "b": "The liquid portion of blood without cellular elements"
+    },
+    {
+     "f": "Erythrocytosis / erythropenia",
+     "b": "Abnormal increase / abnormal decrease in red blood cells"
+    },
+    {
+     "f": "Leukocytosis / leucopenia",
+     "b": "Abnormally high / abnormally low white cell count"
+    },
+    {
+     "f": "Lymphadenitis",
+     "b": "Inflammation of the lymph glands"
+    },
+    {
+     "f": "Lymphoma",
+     "b": "Tumour composed of lymph tissue"
+    },
+    {
+     "f": "Lymphadenectomy",
+     "b": "Excision of lymph nodes"
+    },
+    {
+     "f": "Asplenia",
+     "b": "Absence of spleen"
+    },
+    {
+     "f": "Splenectomy",
+     "b": "Removal of the spleen"
+    }
+   ]
+  },
+  {
+   "slug": "term-respiratory-digestive",
+   "file": "05. Disorders Respiratory & Digestive Systems.pdf",
+   "fileId": "1mfHEi9zSZINzqecGT_msNwHv4FSFhEMl",
+   "title": "Disorders of the respiratory and digestive systems",
+   "cards": [
+    {
+     "f": "Rhinoplasty",
+     "b": "Plastic reconstruction of the nose"
+    },
+    {
+     "f": "Septectomy",
+     "b": "Excision of the nasal septum or part of it"
+    },
+    {
+     "f": "Rhinorrhea",
+     "b": "Watery discharge from the nose"
+    },
+    {
+     "f": "Dysphagia / aphagia",
+     "b": "Difficulty in swallowing / inability to swallow"
+    },
+    {
+     "f": "Gastrectomy",
+     "b": "Partial or complete removal of the stomach"
+    },
+    {
+     "f": "Gastritis",
+     "b": "Inflammation of the gastric mucosa"
+    },
+    {
+     "f": "Glossitis",
+     "b": "Inflammation of the tongue"
+    },
+    {
+     "f": "Halitosis",
+     "b": "Offensive odour of breath"
+    },
+    {
+     "f": "Cholecystectomy",
+     "b": "Removal of the gallbladder"
+    },
+    {
+     "f": "Proctoplasty",
+     "b": "Plastic surgery or reconstruction of the rectum or anus"
+    },
+    {
+     "f": "Dyspnea",
+     "b": "Difficulty of breathing"
+    },
+    {
+     "f": "Hypoxia / anoxia",
+     "b": "Decreased oxygen in organs and tissues / absence or severe deficiency of oxygen reaching tissues"
+    }
+   ]
+  },
+  {
+   "slug": "term-body-fluids-numbers",
+   "file": "MD 101 lec 5 body fluids +substances+numbers.pdf",
+   "fileId": "1JwfKfj4BPS8Z4Rb2wdkKrF2v2DgK0gpV",
+   "title": "Body fluids, substances, colours, numbers and abbreviations",
+   "cards": [
+    {
+     "f": "Aqua",
+     "b": "Water"
+    },
+    {
+     "f": "Dacryo- / lacri-",
+     "b": "Tears"
+    },
+    {
+     "f": "Hidro-",
+     "b": "Sweat"
+    },
+    {
+     "f": "Lympho-",
+     "b": "Lymph"
+    },
+    {
+     "f": "Plasma",
+     "b": "The fluid component of blood in which blood cells are suspended"
+    },
+    {
+     "f": "Adipo- / amylo-",
+     "b": "Fat / starch"
+    },
+    {
+     "f": "Ferrum",
+     "b": "Iron (Fe2+ ferrous, Fe3+ ferric)"
+    },
+    {
+     "f": "Melano- / erythro-",
+     "b": "Black / red"
+    },
+    {
+     "f": "Cyano- / xantho-",
+     "b": "Blue / yellow"
+    },
+    {
+     "f": "Porphyro- / purpur-",
+     "b": "Purple"
+    },
+    {
+     "f": "Poli(o)- / glauc(o)-",
+     "b": "Grey / grey-silver"
+    },
+    {
+     "f": "HS (hora somni)",
+     "b": "At bedtime"
+    },
+    {
+     "f": "PRN (pro re nata)",
+     "b": "As needed"
+    },
+    {
+     "f": "PO (per os)",
+     "b": "By mouth, orally"
+    },
+    {
+     "f": "OD / OS / OU",
+     "b": "Right eye / left eye / both eyes"
+    },
+    {
+     "f": "Rx",
+     "b": "Prescription / the treatment"
+    }
+   ]
+  },
+  {
+   "subject": "Terminology 1",
+   "slug": "term-introduction",
+   "file": "MD 101 lec 1 and 2 SCU.pdf",
+   "fileId": "1u_M4xc2sSlOjoO-3P0NQtJ5o822oHiax",
+   "title": "Introduction to medical terminology",
+   "cards": [
+    {
+     "f": "Medical terminology",
+     "b": "The words and terms used to describe anatomical structures, health conditions, processes, procedures, treatments, diagnosis and specialities."
+    },
+    {
+     "f": "Why Latin and Greek",
+     "b": "They were the native languages of the scientists who set the basic principles of life science, so the terms became the universal scientific language."
+    },
+    {
+     "f": "Prefix",
+     "b": "Added to the beginning of a word to change its meaning; usually shows location, direction, type, quality or quantity, e.g. anti-, hyper-."
+    },
+    {
+     "f": "Suffix",
+     "b": "Added to the end of a word; may show a specialty, test, procedure, function, disorder or status, e.g. -itis, -logy."
+    },
+    {
+     "f": "Root",
+     "b": "The fundamental word part that carries the essential meaning, e.g. gastr- (stomach), cyst- (urinary bladder), neur- (nerve)."
+    },
+    {
+     "f": "Combining vowels",
+     "b": "a, e, i, o, u, y used to link word parts, mainly root to suffix, usually when the suffix starts with a consonant: card + o + logy = cardiology."
+    },
+    {
+     "f": "Word analysis example",
+     "b": "Hypothermia = hypo- (below normal) + therm (heat) + -ia (condition)."
+    },
+    {
+     "f": "Why it matters",
+     "b": "Precise communication between healthcare professionals, fewer errors in patient care, essential for documentation and research."
+    },
+    {
+     "f": "Nephritis and neuroalgia",
+     "b": "Kidney inflammation and nerve pain: examples of reading a term as a series of word elements."
+    }
+   ]
+  },
+  {
+   "slug": "term-specialists",
+   "file": "Lecture 6 Misc.pdf",
+   "fileId": "15Eox2nB7M4F7ao2nUPxyDcOv1SSzpH88",
+   "title": "Medical specialists and their specialities",
+   "cards": [
+    {
+     "f": "Addiction psychiatrist",
+     "b": "Treats addiction to alcohol, medicines or illegal drugs."
+    },
+    {
+     "f": "Allergist / immunologist",
+     "b": "Allergic disorders and diseases of the immune system."
+    },
+    {
+     "f": "Anesthesiologist",
+     "b": "Anaesthesia and vital functions during surgery: breathing, heartbeat, circulation, temperature, consciousness, plus pain relief."
+    },
+    {
+     "f": "Audiologist",
+     "b": "Hearing disorders and balance problems."
+    },
+    {
+     "f": "Cardiologist vs cardiovascular surgeon",
+     "b": "Cardiologist: diagnoses and treats heart and vessel diseases. Cardiovascular surgeon: operates on them."
+    },
+    {
+     "f": "Hepatologist",
+     "b": "A GI doctor who further specialises in liver diseases such as hepatitis or cirrhosis."
+    },
+    {
+     "f": "General practitioner",
+     "b": "Treats most conditions, no speciality, mostly refers to specialists."
+    },
+    {
+     "f": "Obstetrician vs gynecologist",
+     "b": "Obstetrician: pregnancy, delivery and postpartum. Gynecologist: diseases of the female reproductive system."
+    },
+    {
+     "f": "Nephrologist",
+     "b": "Kidney and urinary system diseases."
+    },
+    {
+     "f": "Neurologist vs neurosurgeon",
+     "b": "Neurologist: diagnoses and treats nervous system diseases. Neurosurgeon: operates on the nervous system."
+    },
+    {
+     "f": "Pathologist vs clinical pathologist",
+     "b": "Pathologist: tissue samples and autopsies. Clinical pathologist: blood samples."
+    },
+    {
+     "f": "Pediatrician vs neonatologist",
+     "b": "Pediatrician: toddlers, children, adolescents and young adults. Neonatologist: newborns."
+    },
+    {
+     "f": "Physical vs occupational therapist",
+     "b": "Physical therapist: evaluates injuries and provides rehabilitation after surgery, stroke or injury. Occupational therapist: builds skills for independent functioning."
+    },
+    {
+     "f": "Forensic pathologist",
+     "b": "Examines tissue samples and performs autopsies to find the cause of death when crimes are suspected."
+    },
+    {
+     "f": "Otorhinolaryngologist",
+     "b": "Ear, nose and throat (ENT) specialist."
+    }
+   ]
+  }
+ ]
+}

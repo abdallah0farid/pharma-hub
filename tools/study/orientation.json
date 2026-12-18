@@ -1,0 +1,382 @@
+{
+ "subject": "Orientation 1",
+ "subjectSlug": "orientation-1",
+ "lectures": [
+  {
+   "slug": "ori-what-is-pharmacy",
+   "file": "1- Orientation to Pharmacy -1.pdf",
+   "fileId": "1LidrUu2cYHez8I7OYdR1rlPoAH3G1HJN",
+   "title": "What is pharmacy",
+   "cards": [
+    {
+     "f": "Pharmacy",
+     "b": "The profession concerned with the art and science of preparing suitable and convenient materials from natural and synthetic sources for the treatment and prevention of diseases."
+    },
+    {
+     "f": "Pharmakon",
+     "b": "The Greek word meaning medicine or drug, from which 'pharmacy' is derived."
+    },
+    {
+     "f": "Pharmacy orientation",
+     "b": "Being familiar with all aspects of the pharmacy profession and pharmacy education."
+    },
+    {
+     "f": "Drug",
+     "b": "A material that has a pharmacological effect; natural, synthetic or semisynthetic in origin."
+    },
+    {
+     "f": "Medicine",
+     "b": "A drug mixed with other ingredients, packed, labelled and dispensed."
+    },
+    {
+     "f": "Drug sources",
+     "b": "Plant (castor oil), animal (insulin from pancreas, heparin from liver or lung), mineral (magnesium sulphate, iodine), microorganisms (penicillin), synthetic (aspirin, sulphonamide), semisynthetic (amoxicillin), biotechnology (human insulin, vaccines, interferon)."
+    },
+    {
+     "f": "OTC drugs",
+     "b": "Nonprescription drugs the patient can obtain without a prescription, by choice or on the pharmacist's advice."
+    },
+    {
+     "f": "Chemical name",
+     "b": "The name of the drug as a chemical entity, following IUPAC rules; most meaningful to the medicinal chemist."
+    },
+    {
+     "f": "Generic (official) name",
+     "b": "The nonproprietary name chosen by an official body and listed in official compendia, e.g. paracetamol in the BP, acetaminophen in the USP."
+    },
+    {
+     "f": "Brand (trade) name",
+     "b": "The name chosen by the manufacturer, easy to pronounce and remember, e.g. Abimol, Paramol, Pyral, Cetal."
+    },
+    {
+     "f": "Drug characteristics",
+     "b": "Used to treat a disease, pure with a defined chemical structure, known physical, chemical and biological properties, available from a known source, and most drugs have adverse reactions."
+    }
+   ]
+  },
+  {
+   "slug": "ori-routes",
+   "file": "5- Routes of drug administrations.pdf",
+   "fileId": "1m686WnJOWROVTrpbxLTTxZEzLSocxK6b",
+   "title": "Routes of drug administration",
+   "cards": [
+    {
+     "f": "Maximum safe concentration",
+     "b": "The plasma concentration above which side effects occur."
+    },
+    {
+     "f": "Minimum effective concentration",
+     "b": "The plasma concentration above which the drug produces its action."
+    },
+    {
+     "f": "Therapeutic window",
+     "b": "The difference between the minimum toxic concentration and the minimum effective concentration (therapeutic index)."
+    },
+    {
+     "f": "Oral route advantages",
+     "b": "Convenient, portable, no pain, easy to take, cheap (no sterilisation, compact, automated production), variety of forms."
+    },
+    {
+     "f": "Oral route disadvantages",
+     "b": "Irritation of the digestive tract (aspirin, NSAIDs), poor absorption, destruction by acid and enzymes, first-pass effect (propranolol)."
+    },
+    {
+     "f": "First-pass effect",
+     "b": "Orally absorbed drugs pass through the liver before the general circulation and may lose activity."
+    },
+    {
+     "f": "Sublingual and buccal routes",
+     "b": "Drug placed under the tongue or between gums and teeth dissolves and is absorbed into small blood vessels, avoiding the intestinal wall and liver; suits nitroglycerin."
+    },
+    {
+     "f": "Parenteral routes",
+     "b": "Subcutaneous, intramuscular, intravenous, intrathecal."
+    },
+    {
+     "f": "Subcutaneous route",
+     "b": "Needle into fatty tissue just beneath the skin; the drug moves into capillaries. Large protein drugs such as insulin reach blood through lymphatics."
+    },
+    {
+     "f": "Local-effect dosage forms",
+     "b": "Designed to act on skin or mucous membranes (eye, nose, stomach, rectum, vagina, respiratory tract) with minimal systemic absorption."
+    },
+    {
+     "f": "Griseofulvin",
+     "b": "A low solubility drug used as the example of poor oral availability."
+    }
+   ]
+  },
+  {
+   "slug": "ori-history",
+   "file": "7- History of Pharmacy.pdf",
+   "fileId": "1htd8CYfW12YhYLauWcqIBAInW77-1naJ",
+   "title": "History of pharmacy",
+   "cards": [
+    {
+     "f": "Herbalist (العشاب)",
+     "b": "The name by which the pharmacist, the first of the medical professions, was known in ancient Egypt."
+    },
+    {
+     "f": "Sino and ast",
+     "b": "Priests who prepared drugs (sino) in special places in the temples (ast)."
+    },
+    {
+     "f": "Imhotep",
+     "b": "High priest skilled in magic, architecture, astronomy, chemistry and medicine; worshipped by the Egyptians and called the god of medicine."
+    },
+    {
+     "f": "Thoth (Tut)",
+     "b": "Attributed with the Hermetic books on sciences, especially chemistry, medicine, drugs and materia medica."
+    },
+    {
+     "f": "Ebers papyrus",
+     "b": "Many drugs and dosage forms such as gargles and ointments; mentions the cupping unit 'do' = 15 ml; reference for internal medicine and pharmacy."
+    },
+    {
+     "f": "Edwin Smith papyrus",
+     "b": "48 cases in bone surgery and general surgery."
+    },
+    {
+     "f": "Kahun papyrus",
+     "b": "Two papyri: gynaecology with 35 prescriptions, and veterinary medicine."
+    },
+    {
+     "f": "Berlin papyrus",
+     "b": "Enema prescriptions, pregnancy tests and prescriptions for the neck."
+    },
+    {
+     "f": "London papyrus",
+     "b": "Eye diseases, wounds and ulcers; notes that cedar oil was used in embalming."
+    },
+    {
+     "f": "Sheikh and Zuycheh papyri",
+     "b": "Sheikh: 227 prescriptions for the eyes. Zuycheh: 45 prescriptions for skin diseases."
+    },
+    {
+     "f": "Houses of life",
+     "b": "The schools of ancient Egypt where medicine, treatment, drugs, herbs and compounding were taught."
+    },
+    {
+     "f": "Amun school",
+     "b": "Considered by some historians the first university in the world (Ain Shams); taught medicine, pharmacy, astronomy, philosophy and chemistry."
+    },
+    {
+     "f": "Alexandria school",
+     "b": "Added anatomy and physiology; scholars Euclid, Ptolemy, Serapion, Galen; had a library and gardens of medicinal plants."
+    },
+    {
+     "f": "Muhtasib",
+     "b": "Inspector of drugs, their preparation, purity and adulteration in the Islamic era."
+    },
+    {
+     "f": "Al-Razi (Abu Bakr)",
+     "b": "Father of Arab medicine; first to use gut threads for suturing and mercury in ointments; prepared sulphuric acid and alcohol by distillation; wrote 'في الحصبة والجدرى' and 'سر الأسرار'."
+    },
+    {
+     "f": "Al-Tabari and Al-Biruni",
+     "b": "Al-Tabari wrote Firdaws al-Hikma, the largest comprehensive book of medicine and pharmacy; Al-Biruni wrote Kitab al-Saydana."
+    }
+   ]
+  },
+  {
+   "slug": "ori-pharmacy-education",
+   "file": "2- Orientation to Pharmacy -2.pdf",
+   "fileId": "1J5f5hv7nqPpNfwyK9w4Suek25ERIHXop",
+   "title": "Pharmacy education and the departments of the faculty",
+   "cards": [
+    {
+     "f": "Five degrees in Egypt",
+     "b": "Bachelor degree (PharmD), Diploma, Occupational (professional) master, Academic master, PhD."
+    },
+    {
+     "f": "Bachelor degree",
+     "b": "Five-year course plus one year of training (10 semesters); now PharmD and PharmD (Clinical Pharmacy)."
+    },
+    {
+     "f": "Diploma",
+     "b": "One-year course (2 semesters). Examples: industrial pharmacy, hospital pharmacy, clinical pharmacy, quality control, cosmetics, medicinal plants, pharmacology, biochemistry, microbiology, organic synthesis."
+    },
+    {
+     "f": "Professional master",
+     "b": "Two-year course including one practical year, e.g. PharmD, clinical nutrition, business administration, TQM, quality control of pharmaceuticals."
+    },
+    {
+     "f": "Academic master",
+     "b": "One-year courses plus a minimum of one and a half year thesis in a specialised field."
+    },
+    {
+     "f": "PhD",
+     "b": "A minimum of two years during which the student defines the thesis."
+    },
+    {
+     "f": "Pharmaceutics vs industrial pharmacy",
+     "b": "Pharmaceutics: formulation and performance of dosage forms. Industrial pharmacy: unit operations and unit processes plus regulations such as GMP documentation and validation."
+    },
+    {
+     "f": "Seven departments",
+     "b": "Pharmaceutical technology, pharmacognosy, pharmacology and toxicology, biochemistry, medicinal chemistry, microbiology, pharmacy practice and clinical pharmacy."
+    },
+    {
+     "f": "Medicinal chemistry",
+     "b": "Synthesis, analysis and drug design; includes organic, analytical and pharmaceutical chemistry."
+    },
+    {
+     "f": "Pharmacy practice",
+     "b": "The role of the pharmacist in health care."
+    }
+   ]
+  },
+  {
+   "slug": "ori-organizations-information",
+   "file": "3- Orientation to Pharmacy -3.pdf",
+   "fileId": "1-MX1VGGfZmdpVUtXXZKqDpZVCDOFlJiA",
+   "title": "Pharmaceutical organizations and information resources",
+   "cards": [
+    {
+     "f": "WHO",
+     "b": "World Health Organization: responsible for health care all over the world."
+    },
+    {
+     "f": "FDA",
+     "b": "Food and Drug Administration: responsible for the quality of food and drug in the United States."
+    },
+    {
+     "f": "UN Division of Narcotic Drugs",
+     "b": "Responsible for regulations concerning the use and abuse of narcotic drugs."
+    },
+    {
+     "f": "Egyptian Syndicate of Pharmacists",
+     "b": "Responsible for the pharmacy profession in Egypt and the welfare of enrolled pharmacists."
+    },
+    {
+     "f": "Egyptian Pharmaceutical Society",
+     "b": "Educational: scientific journal, conferences and continuing education."
+    },
+    {
+     "f": "National Pharmacopoeial Committee",
+     "b": "Reviews the pharmacopoeia to cancel or add new drugs."
+    },
+    {
+     "f": "Primary source",
+     "b": "Original material presented by the author without interpretation or condensation: journal articles, patents, conference proceedings, letters, theses, technical reports."
+    },
+    {
+     "f": "Secondary source",
+     "b": "Information from primary sources that has been modified, selected, rearranged or compacted by someone else, e.g. PubMed Central and Scopus."
+    },
+    {
+     "f": "Tertiary source",
+     "b": "A composite derived from primary and secondary sources, e.g. Martindale and the Merck Index."
+    },
+    {
+     "f": "Structure of a published paper",
+     "b": "Abstract, introduction, methodology, results and discussion, conclusions, references."
+    }
+   ]
+  },
+  {
+   "slug": "ori-pharmacopoeias-scope",
+   "file": "4- Orientation to Pharmacy -4.pdf",
+   "fileId": "1R88kR_jYd49tAHqA9bHdlSnQKCWPTuZv",
+   "title": "Pharmacopoeias, formularies and the scope of pharmacy",
+   "cards": [
+    {
+     "f": "Drug compendia",
+     "b": "Pharmacopoeias and formularies together: books of standards for drugs and devices."
+    },
+    {
+     "f": "Pharmacopoeia / formulary",
+     "b": "A book listing medicinal substances and/or articles with descriptions, tests and formulas, selected by an organised authority."
+    },
+    {
+     "f": "Official compendia",
+     "b": "Compilations recognised as legal standards of purity, quality and strength by a governmental agency of the country of origin."
+    },
+    {
+     "f": "USP/NF",
+     "b": "Published in one volume with two titles: USP (larger part, drugs and therapeutic substances) and NF (smaller part, excipients). Standards are accepted by the USP Convention."
+    },
+    {
+     "f": "British Pharmacopoeia",
+     "b": "Two volumes, authorised by the British government."
+    },
+    {
+     "f": "Martindale",
+     "b": "The Extra Pharmacopoeia: not a true pharmacopoeia but an excellent drug information compendium, including proprietary products and manufacturers."
+    },
+    {
+     "f": "Scope of pharmacy",
+     "b": "Regulatory control and drug management, community pharmacy, hospital pharmacy, industrial pharmacy, military pharmacy, family planning, academic activity, training of other health care workers."
+    },
+    {
+     "f": "Community pharmacist",
+     "b": "The health professional most accessible to the public: dispensing, advice on minor problems and OTC medicine, monitoring drug utilisation, compounding, pharmaceutical care."
+    },
+    {
+     "f": "Regulatory pharmacist",
+     "b": "Government-employed: health and drug policy, registration and quality control of drug products, cosmetics and devices, procurement and distribution, essential drug selection, inspection."
+    }
+   ]
+  },
+  {
+   "slug": "ori-prescription",
+   "file": "6- Prescription -.pdf",
+   "fileId": "1M2PnAVEpgfNhM67bMr4vEeJ669kiBtRf",
+   "title": "The prescription",
+   "cards": [
+    {
+     "f": "Prescription",
+     "b": "An order for a medicine, written as a formula by a practitioner legally entitled to prescribe."
+    },
+    {
+     "f": "Seven parts of a prescription",
+     "b": "Patient name/address/age, date, Rx (superscription), inscription, subscription, transcription (signa), prescriber's name and signature."
+    },
+    {
+     "f": "Superscription (Rx)",
+     "b": "The symbol Rx, from Latin recipe = you take."
+    },
+    {
+     "f": "Inscription",
+     "b": "The list of ingredients and their quantities."
+    },
+    {
+     "f": "Subscription",
+     "b": "Directions to the pharmacist for compounding, with the class of preparation and the number of doses. Fiat = let them be made; Mitte = send."
+    },
+    {
+     "f": "Transcription (signa)",
+     "b": "Directions to the patient for use; signa means write or let be written."
+    },
+    {
+     "f": "Base",
+     "b": "The chief active ingredient, e.g. chloral hydrate (hypnotic)."
+    },
+    {
+     "f": "Adjuvant",
+     "b": "A medicine included to aid or assist the base, e.g. sodium bromide (sedative)."
+    },
+    {
+     "f": "Corrective",
+     "b": "Makes other drugs less irritating or acts as a flavouring agent, e.g. syrup of raspberry."
+    },
+    {
+     "f": "Vehicle",
+     "b": "Dilutes the active constituents to a reasonable dose size, e.g. water."
+    },
+    {
+     "f": "Narcotic prescription",
+     "b": "Must carry the prescriber's name, address and registry number, the date, the patient's name and address; written in ink or typewriter; quantities in words and numbers; kept in a separate file; not refilled."
+    },
+    {
+     "f": "Generic substitution",
+     "b": "Usually allowed, but the patient must be informed; the brand must be dispensed unless substitution is permitted by the prescriber or the law."
+    },
+    {
+     "f": "Receiving the prescription",
+     "b": "Patient hands it to the pharmacist directly; first-time patients may complete a health and medication history."
+    }
+   ]
+  }
+ ]
+}

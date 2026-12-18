@@ -1,0 +1,689 @@
+{
+"count": 114,
+"terms": [
+{
+"t": "Acetylenic hydrogen",
+"ar": "هيدروجين أسيتيليني",
+"d": "The acidic hydrogen on a terminal alkyne carbon; removable by NaNH2 to give an alkynide anion.",
+"s": "Organic chemistry 1"
+},
+{
+"t": "Adipo-",
+"ar": "دهن",
+"d": "Fat.",
+"s": "Terminology 1"
+},
+{
+"t": "Admixture",
+"ar": "خلط",
+"d": "Addition of another article through ignorance or carelessness, e.g. faulty collection.",
+"s": "Medicinal plants (cogno) 1"
+},
+{
+"t": "Adulteration",
+"ar": "غش الدواء",
+"d": "Debasement of a crude drug by partial or full substitution with an inferior substance.",
+"s": "Medicinal plants (cogno) 1"
+},
+{
+"t": "Alkene",
+"ar": "ألكين",
+"d": "Unsaturated hydrocarbon with a carbon-carbon double bond; nonpolar, held by London forces.",
+"s": "Organic chemistry 1"
+},
+{
+"t": "Alkyne",
+"ar": "ألكاين",
+"d": "Unsaturated hydrocarbon with a carbon-carbon triple bond; sp hybridised carbons.",
+"s": "Organic chemistry 1"
+},
+{
+"t": "Ampholyte",
+"ar": "متردد الحمضية",
+"d": "Hydroxide that acts as a base with strong acids and as an acid with strong bases, e.g. Zn(OH)2.",
+"s": "Analytical chemistry 1"
+},
+{
+"t": "Amylo-",
+"ar": "نشا",
+"d": "Starch.",
+"s": "Terminology 1"
+},
+{
+"t": "Angina pectoris",
+"ar": "الذبحة الصدرية",
+"d": "Short attack of pain radiating to the shoulder and arms, relieved by rest.",
+"s": "Terminology 1"
+},
+{
+"t": "Ankylosis",
+"ar": "تيبس المفصل",
+"d": "A stiff joint; ankyl/o means stiff, bent or fused.",
+"s": "Terminology 1"
+},
+{
+"t": "Anosmia",
+"ar": "فقد الشم",
+"d": "Absence of the sense of smell.",
+"s": "Terminology 1"
+},
+{
+"t": "Anti-Markovnikov addition",
+"ar": "إضافة عكس ماركوفنيكوف",
+"d": "HBr with peroxides adds the hydrogen to the carbon carrying fewer hydrogens.",
+"s": "Organic chemistry 1"
+},
+{
+"t": "Aphasia",
+"ar": "حبسة",
+"d": "Difficulty in the use or understanding of words.",
+"s": "Terminology 1"
+},
+{
+"t": "Aphonia",
+"ar": "فقد الصوت",
+"d": "Loss of voice from local disease or injury to the laryngeal nerve.",
+"s": "Terminology 1"
+},
+{
+"t": "Aqua",
+"ar": "ماء",
+"d": "Water.",
+"s": "Terminology 1"
+},
+{
+"t": "Arthralgia",
+"ar": "ألم المفاصل",
+"d": "Joint pain (also arthrodynia).",
+"s": "Terminology 1"
+},
+{
+"t": "Arthrodesis",
+"ar": "تثبيت المفصل",
+"d": "Surgical fixation of a joint to immobilise it (artificial ankylosis).",
+"s": "Terminology 1"
+},
+{
+"t": "Arthroplasty",
+"ar": "رأب المفصل",
+"d": "Surgical repair of a joint.",
+"s": "Terminology 1"
+},
+{
+"t": "Asystole",
+"ar": "توقف الانقباض",
+"d": "No contractions of the heart.",
+"s": "Terminology 1"
+},
+{
+"t": "Ataxia",
+"ar": "رنح",
+"d": "Motor incoordination.",
+"s": "Terminology 1"
+},
+{
+"t": "Aura",
+"ar": "هالة",
+"d": "Symptoms that warn of a pending epileptic seizure or migraine.",
+"s": "Terminology 1"
+},
+{
+"t": "Bili- / chole-",
+"ar": "صفراء",
+"d": "Word elements meaning bile.",
+"s": "Terminology 1"
+},
+{
+"t": "Bradycardia",
+"ar": "بطء القلب",
+"d": "Slow heart action.",
+"s": "Terminology 1"
+},
+{
+"t": "Chiral carbon",
+"ar": "كربون كيرالي",
+"d": "A carbon bonded to four different groups (stereogenic centre).",
+"s": "Organic chemistry 1"
+},
+{
+"t": "Cholecystectomy",
+"ar": "استئصال المرارة",
+"d": "Removal of the gallbladder.",
+"s": "Terminology 1"
+},
+{
+"t": "Chondritis",
+"ar": "التهاب الغضروف",
+"d": "Inflammation of a cartilage.",
+"s": "Terminology 1"
+},
+{
+"t": "Cis / trans isomers",
+"ar": "متصاوغات مقرونة / مفروقة",
+"d": "Same or substantial groups on the same side (cis) or opposite sides (trans) of a double bond.",
+"s": "Organic chemistry 1"
+},
+{
+"t": "Co-precipitation",
+"ar": "ترسيب مشترك",
+"d": "Simultaneous precipitation of normally soluble components with nearly equal Ksp values.",
+"s": "Analytical chemistry 1"
+},
+{
+"t": "Colostomy",
+"ar": "فتح القولون",
+"d": "Abdominal anus made by bringing a loop of colon to the abdominal surface.",
+"s": "Terminology 1"
+},
+{
+"t": "Common ion effect",
+"ar": "تأثير الأيون المشترك",
+"d": "Adding an ion in common suppresses ionisation, and lowers the solubility of a sparingly soluble salt.",
+"s": "Analytical chemistry 1"
+},
+{
+"t": "Concussion",
+"ar": "ارتجاج",
+"d": "Transient unconsciousness after head injury from damage to the brain stem.",
+"s": "Terminology 1"
+},
+{
+"t": "Cyanosis",
+"ar": "زرقة",
+"d": "Bluish skin colour due to deficient oxygenation.",
+"s": "Terminology 1"
+},
+{
+"t": "Dacryo- / lacri-",
+"ar": "دموع",
+"d": "Word elements meaning tears.",
+"s": "Terminology 1"
+},
+{
+"t": "Degree of dissociation",
+"ar": "درجة التفكك",
+"d": "Fraction of solute molecules dissociated; alpha = 1 for strong electrolytes.",
+"s": "Analytical chemistry 1"
+},
+{
+"t": "Dehydrohalogenation",
+"ar": "نزع هاليد الهيدروجين",
+"d": "Elimination of H and a halogen from adjacent carbons to form a double bond (E2).",
+"s": "Organic chemistry 1"
+},
+{
+"t": "Delusion",
+"ar": "ضلال",
+"d": "False belief the patient cannot separate from reality.",
+"s": "Terminology 1"
+},
+{
+"t": "Diastereomers",
+"ar": "متخالفلات",
+"d": "Stereoisomers that are not mirror images; opposite at some stereocentres, same at others.",
+"s": "Organic chemistry 1"
+},
+{
+"t": "Digestion of a precipitate",
+"ar": "هضم الراسب",
+"d": "Standing the precipitate with the mother liquor 12-24 hours so fine crystals redeposit on larger ones.",
+"s": "Analytical chemistry 1"
+},
+{
+"t": "Dragendorff's reagent",
+"ar": "كاشف دراجندورف",
+"d": "Colour reagent used in chemical evaluation of alkaloids.",
+"s": "Medicinal plants (cogno) 1"
+},
+{
+"t": "Dysphagia",
+"ar": "صعوبة البلع",
+"d": "Difficulty in swallowing.",
+"s": "Terminology 1"
+},
+{
+"t": "Enantiomers",
+"ar": "متقابلات ضوئية",
+"d": "Non-superimposable mirror images with opposite configuration at every stereocentre.",
+"s": "Organic chemistry 1"
+},
+{
+"t": "Epistaxis",
+"ar": "رعاف",
+"d": "Nose bleeding.",
+"s": "Terminology 1"
+},
+{
+"t": "Erythro- / cyano- / xantho-",
+"ar": "أحمر / أزرق / أصفر",
+"d": "Red / blue / yellow.",
+"s": "Terminology 1"
+},
+{
+"t": "Erythropoiesis",
+"ar": "تكوين الكريات الحمراء",
+"d": "Production of red blood cells.",
+"s": "Terminology 1"
+},
+{
+"t": "Extravasation",
+"ar": "تسرب",
+"d": "Escape of fluid and blood into adjacent tissues.",
+"s": "Terminology 1"
+},
+{
+"t": "Ferrum",
+"ar": "حديد",
+"d": "Iron, Fe2+ ferrous and Fe3+ ferric.",
+"s": "Terminology 1"
+},
+{
+"t": "First-pass effect",
+"ar": "تأثير المرور الأول",
+"d": "Orally absorbed drug passes through the liver before the general circulation and may lose activity.",
+"s": "Orientation 1"
+},
+{
+"t": "Gastrectomy",
+"ar": "استئصال المعدة",
+"d": "Partial or complete removal of the stomach.",
+"s": "Terminology 1"
+},
+{
+"t": "Geminal dihalide",
+"ar": "ثنائي هاليد على كربون واحد",
+"d": "Two halogens on the same carbon; used to synthesise alkynes.",
+"s": "Organic chemistry 1"
+},
+{
+"t": "Generic name",
+"ar": "الاسم العلمي العام",
+"d": "The official nonproprietary name listed in compendia, e.g. paracetamol in the BP.",
+"s": "Orientation 1"
+},
+{
+"t": "Gravimetric analysis",
+"ar": "التحليل الوزني",
+"d": "Isolating an element in pure form and weighing the final product; the most accurate but time-consuming method.",
+"s": "Analytical chemistry 1"
+},
+{
+"t": "Hallucination",
+"ar": "هلوسة",
+"d": "False sensory perception without an actual external stimulus.",
+"s": "Terminology 1"
+},
+{
+"t": "Hematopoiesis",
+"ar": "تكوين الدم",
+"d": "Development of the cellular elements of the blood.",
+"s": "Terminology 1"
+},
+{
+"t": "Hemiplegia",
+"ar": "شلل نصفي",
+"d": "Paralysis affecting one side of the body.",
+"s": "Terminology 1"
+},
+{
+"t": "Hemolysis",
+"ar": "انحلال الدم",
+"d": "Destruction of red cells with escape of hemoglobin into plasma.",
+"s": "Terminology 1"
+},
+{
+"t": "Hemoptysis",
+"ar": "نفث الدم",
+"d": "Expectoration of blood.",
+"s": "Terminology 1"
+},
+{
+"t": "Hidro-",
+"ar": "عرق",
+"d": "Word element meaning sweat.",
+"s": "Terminology 1"
+},
+{
+"t": "Houses of life",
+"ar": "بيوت الحياة",
+"d": "Schools of ancient Egypt where medicine, drugs and compounding were taught.",
+"s": "Orientation 1"
+},
+{
+"t": "Hydroboration-oxidation",
+"ar": "هيدروبرة-أكسدة",
+"d": "BH3:THF then H2O2/base gives the anti-Markovnikov alcohol.",
+"s": "Organic chemistry 1"
+},
+{
+"t": "Hyperkinesia",
+"ar": "فرط الحركة",
+"d": "Purposeless, excessive, involuntary movements.",
+"s": "Terminology 1"
+},
+{
+"t": "Hypersplenism",
+"ar": "فرط الطحال",
+"d": "Excessive splenic activity with increased blood cell destruction, leading to pancytopenia.",
+"s": "Terminology 1"
+},
+{
+"t": "Hypotonia",
+"ar": "انخفاض التوتر العضلي",
+"d": "Reduced muscle tension associated with muscular atrophy.",
+"s": "Terminology 1"
+},
+{
+"t": "Icterus (jaundice)",
+"ar": "يرقان",
+"d": "Yellow discoloration of skin, eyes and secretions from excess bilirubin.",
+"s": "Terminology 1"
+},
+{
+"t": "Ignition",
+"ar": "تكليس",
+"d": "Heating above 250 degrees C to convert a precipitate to its weighed form; drying below 250 removes water of hydration.",
+"s": "Analytical chemistry 1"
+},
+{
+"t": "Illusion",
+"ar": "وهم",
+"d": "Misinterpretation of a real sensory impression.",
+"s": "Terminology 1"
+},
+{
+"t": "Kalium / natrium",
+"ar": "بوتاسيوم / صوديوم",
+"d": "Potassium (K) and sodium (Na).",
+"s": "Terminology 1"
+},
+{
+"t": "Ksp",
+"ar": "حاصل إذابة",
+"d": "Solubility product of a sparingly soluble salt, e.g. [Ag+][Cl-].",
+"s": "Analytical chemistry 1"
+},
+{
+"t": "Kw (ion product of water)",
+"ar": "حاصل إيونية الماء",
+"d": "[H+][OH-] = 1 x 10^-14 at 25 degrees C.",
+"s": "Analytical chemistry 1"
+},
+{
+"t": "Kyphosis",
+"ar": "الحداب",
+"d": "Hunch back: abnormal posterior curvature of the thoracic spine.",
+"s": "Terminology 1"
+},
+{
+"t": "Leuco- / melano-",
+"ar": "أبيض / أسود",
+"d": "White / black.",
+"s": "Terminology 1"
+},
+{
+"t": "Leukemia",
+"ar": "ابيضاض الدم",
+"d": "Neoplastic disease of bone marrow and lymphatics with overproduction of leukocytes.",
+"s": "Terminology 1"
+},
+{
+"t": "Limit of detection",
+"ar": "حد الكشف",
+"d": "Least concentration of a substance that a given test can detect.",
+"s": "Analytical chemistry 1"
+},
+{
+"t": "Lumbago",
+"ar": "ألم أسفل الظهر",
+"d": "Aching pain in the lumbar region of the back.",
+"s": "Terminology 1"
+},
+{
+"t": "Markovnikov's rule",
+"ar": "قاعدة ماركوفنيكوف",
+"d": "In HX addition, the hydrogen goes to the double-bond carbon that already carries the most hydrogens.",
+"s": "Organic chemistry 1"
+},
+{
+"t": "Medicine",
+"ar": "دواء جاهز",
+"d": "A drug mixed with other ingredients, packed, labelled and dispensed.",
+"s": "Orientation 1"
+},
+{
+"t": "Melena",
+"ar": "تغوط أسود",
+"d": "Black stool, also black vomit, due to blood.",
+"s": "Terminology 1"
+},
+{
+"t": "Meningioma",
+"ar": "ورم سحائي",
+"d": "Neoplasm arising from the covering membrane of the brain.",
+"s": "Terminology 1"
+},
+{
+"t": "Muhtasib",
+"ar": "محتسب",
+"d": "Islamic-era inspector of drugs, their preparation, purity and adulteration.",
+"s": "Orientation 1"
+},
+{
+"t": "Myorrhaphy",
+"ar": "خياطة العضلة",
+"d": "Suture of a muscle.",
+"s": "Terminology 1"
+},
+{
+"t": "Myosarcoma",
+"ar": "ساركوما عضلية",
+"d": "Malignant tumour of muscle.",
+"s": "Terminology 1"
+},
+{
+"t": "Neurosis",
+"ar": "عصاب",
+"d": "Disorder whose dominant trait is anxiety.",
+"s": "Terminology 1"
+},
+{
+"t": "Organoleptic evaluation",
+"ar": "تقييم حسي",
+"d": "Evaluation by the organs of sense: appearance, taste and touch.",
+"s": "Medicinal plants (cogno) 1"
+},
+{
+"t": "Orthopnea",
+"ar": "ضيق نفس بالاستلقاء",
+"d": "Breathing possible only when the person sits or stands.",
+"s": "Terminology 1"
+},
+{
+"t": "Osteoclasis",
+"ar": "كسر العظم جراحياً",
+"d": "Surgical refracture of a bone in malunion of the broken parts.",
+"s": "Terminology 1"
+},
+{
+"t": "Osteomalacia",
+"ar": "تلين العظام",
+"d": "Softening of bone caused by calcium and vitamin D deficiency.",
+"s": "Terminology 1"
+},
+{
+"t": "Osteomyelitis",
+"ar": "التهاب العظم والنقي",
+"d": "Inflammation of bone and bone marrow.",
+"s": "Terminology 1"
+},
+{
+"t": "Osteoporosis",
+"ar": "هشاشة العظام",
+"d": "Porous bone due to a decrease in bone density.",
+"s": "Terminology 1"
+},
+{
+"t": "Osteotomy",
+"ar": "قطع العظم",
+"d": "Surgical division or section of a bone.",
+"s": "Terminology 1"
+},
+{
+"t": "OTC drug",
+"ar": "دواء بدون وصفة",
+"d": "Nonprescription drug obtained without a prescription.",
+"s": "Orientation 1"
+},
+{
+"t": "Ozonolysis",
+"ar": "تحلل بالأوزون",
+"d": "Cleavage of a multiple bond by ozone: alkenes give aldehydes and ketones, alkynes give carboxylic acids.",
+"s": "Organic chemistry 1"
+},
+{
+"t": "Pancytopenia",
+"ar": "نقص شامل للخلايا",
+"d": "Abnormal reduction of all blood cells: erythrocytes, leukocytes and platelets.",
+"s": "Terminology 1"
+},
+{
+"t": "Paraplegia",
+"ar": "شلل سفلي",
+"d": "Paralysis of the lower limbs and lower trunk.",
+"s": "Terminology 1"
+},
+{
+"t": "Parenteral",
+"ar": "بالحقن",
+"d": "Administration by injection: subcutaneous, intramuscular, intravenous, intrathecal.",
+"s": "Orientation 1"
+},
+{
+"t": "Peptization",
+"ar": "ببتدة",
+"d": "Conversion of a precipitate into a colloid, caused by washing with pure water.",
+"s": "Analytical chemistry 1"
+},
+{
+"t": "pH",
+"ar": "الأس الهيدروجيني",
+"d": "pH = -log[H+]; pH + pOH = 14 at 25 degrees C.",
+"s": "Analytical chemistry 1"
+},
+{
+"t": "Pharmakon",
+"ar": "فارماكون",
+"d": "Greek word meaning medicine or drug, the root of 'pharmacy'.",
+"s": "Orientation 1"
+},
+{
+"t": "Phytopharmacy",
+"ar": "صيدلة النباتات",
+"d": "Preparation of natural drugs as teas or tinctures, roughly pharmacognosy.",
+"s": "Medicinal plants (cogno) 1"
+},
+{
+"t": "Phytotherapy",
+"ar": "العلاج بالنباتات",
+"d": "The potentials and limitations of herbal drugs in treating human diseases.",
+"s": "Medicinal plants (cogno) 1"
+},
+{
+"t": "Polarimeter",
+"ar": "مقياس الاستقطاب",
+"d": "Instrument that measures the rotation of plane polarized light by an optically active compound.",
+"s": "Organic chemistry 1"
+},
+{
+"t": "Post-precipitation",
+"ar": "ترسيب لاحق",
+"d": "Impurity precipitates on the surface of the pure precipitate during digestion.",
+"s": "Analytical chemistry 1"
+},
+{
+"t": "Psychosis",
+"ar": "ذهان",
+"d": "Major mental illness with impaired intellectual function and disturbed thought content.",
+"s": "Terminology 1"
+},
+{
+"t": "Purpura",
+"ar": "فرفرية",
+"d": "Pinpoint extravasations or petechiae.",
+"s": "Terminology 1"
+},
+{
+"t": "Pyo-",
+"ar": "قيح",
+"d": "Liquid inflammatory product, pus.",
+"s": "Terminology 1"
+},
+{
+"t": "Silymarin",
+"ar": "سيليمارين",
+"d": "Antihepatotoxic herbal product.",
+"s": "Medicinal plants (cogno) 1"
+},
+{
+"t": "SN2 and E2 conditions",
+"ar": "ظروف SN2 و E2",
+"d": "SN2: polar aprotic solvent, no heat. E2: polar aprotic solvent with heat. SN1/E1 use polar protic solvents.",
+"s": "Organic chemistry 1"
+},
+{
+"t": "Sophistication",
+"ar": "غش حقيقي",
+"d": "Intentional addition of an inferior material, a partial replacement.",
+"s": "Medicinal plants (cogno) 1"
+},
+{
+"t": "Substitution",
+"ar": "استبدال",
+"d": "Total replacement of the drug by an entirely different article.",
+"s": "Medicinal plants (cogno) 1"
+},
+{
+"t": "Syncope",
+"ar": "إغماء",
+"d": "Fainting.",
+"s": "Terminology 1"
+},
+{
+"t": "Tachycardia",
+"ar": "تسارع القلب",
+"d": "Rapid heart action.",
+"s": "Terminology 1"
+},
+{
+"t": "Therapeutic window",
+"ar": "النافذة العلاجية",
+"d": "Range between the minimum effective and minimum toxic concentrations.",
+"s": "Orientation 1"
+},
+{
+"t": "Thrombophlebitis",
+"ar": "التهاب الوريد الخثاري",
+"d": "Inflammation of vein walls due to infection with intravascular clotting.",
+"s": "Terminology 1"
+},
+{
+"t": "Vasoconstriction",
+"ar": "تضيق الأوعية",
+"d": "Narrowing of the vascular lumen with decreased blood supply.",
+"s": "Terminology 1"
+},
+{
+"t": "Vicinal dihalide",
+"ar": "ثنائي هاليد متجاور",
+"d": "Halogens on adjacent carbons; double dehydrohalogenation gives an alkyne.",
+"s": "Organic chemistry 1"
+},
+{
+"t": "Zaitsev's rule",
+"ar": "قاعدة زايتسيف",
+"d": "In elimination of HX, the more highly substituted alkene is the major product.",
+"s": "Organic chemistry 1"
+}
+]
+}

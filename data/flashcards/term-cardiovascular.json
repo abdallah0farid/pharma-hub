@@ -1,0 +1,75 @@
+{
+ "slug": "term-cardiovascular",
+ "title": "Disorders of the cardiovascular system",
+ "subject": "Terminology 1",
+ "subjectSlug": "terminology-1",
+ "file": "03. Disorders of Cardiovascular System.pdf",
+ "fileId": "1-5KoNV9AWgzaUq-mCXAy19Umz4mH7CqH",
+ "cards": [
+  {
+   "n": 1,
+   "f": "Cardiac arrhythmias",
+   "b": "Irregularities in heart beats including disturbances of rhythm"
+  },
+  {
+   "n": 2,
+   "f": "Coronary atherosclerosis",
+   "b": "Chronic disorder with lipid deposits on the inner media of the coronary arteries"
+  },
+  {
+   "n": 3,
+   "f": "Ischemic heart disease",
+   "b": "Markedly reduced blood supply to the heart muscle"
+  },
+  {
+   "n": 4,
+   "f": "Endocarditis",
+   "b": "Acute or subacute disease of the lining of the heart caused by an infective organism"
+  },
+  {
+   "n": 5,
+   "f": "Valvotomy",
+   "b": "Incision into a valve"
+  },
+  {
+   "n": 6,
+   "f": "Cardiac resuscitation",
+   "b": "Restoration of heart beats by drugs, electrical stimulation or other means"
+  },
+  {
+   "n": 7,
+   "f": "Cardiac massage",
+   "b": "Emergency thoracotomy with manual compression of the heart"
+  },
+  {
+   "n": 8,
+   "f": "Palpitation",
+   "b": "Subjective awareness of racing heart beats"
+  },
+  {
+   "n": 9,
+   "f": "Hypertension",
+   "b": "A pathological elevation of blood pressure"
+  },
+  {
+   "n": 10,
+   "f": "Varicose vein",
+   "b": "Distended veins, most commonly in the lower extremities"
+  },
+  {
+   "n": 11,
+   "f": "Embolectomy",
+   "b": "Excision of an embolus, directly or by balloon catheter"
+  },
+  {
+   "n": 12,
+   "f": "Vasodilatation",
+   "b": "A widening of the vascular lumen"
+  },
+  {
+   "n": 13,
+   "f": "Cardiac catheterization",
+   "b": "A diagnostic or treatment procedure carried out by catheter"
+  }
+ ]
+}

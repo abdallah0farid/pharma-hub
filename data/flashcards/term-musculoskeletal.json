@@ -1,0 +1,85 @@
+{
+ "slug": "term-musculoskeletal",
+ "title": "Disorders of the musculoskeletal system",
+ "subject": "Terminology 1",
+ "subjectSlug": "terminology-1",
+ "file": "01. Disorders of Musculoskeletal system.pdf",
+ "fileId": "1bdf4IRm7BP4pXi7TAl7qWcGL1gsYT8KT",
+ "cards": [
+  {
+   "n": 1,
+   "f": "Prefix, root, suffix",
+   "b": "Prefix comes at the beginning and modifies meaning. Root is the core of the word and names the body part or system. Suffix comes at the end and describes a procedure, condition or disease."
+  },
+  {
+   "n": 2,
+   "f": "Osteo-",
+   "b": "Bone"
+  },
+  {
+   "n": 3,
+   "f": "Arthro-",
+   "b": "Joint"
+  },
+  {
+   "n": 4,
+   "f": "Chondro-",
+   "b": "Cartilage"
+  },
+  {
+   "n": 5,
+   "f": "Myo- / musculo-",
+   "b": "Muscle"
+  },
+  {
+   "n": 6,
+   "f": "Myel-",
+   "b": "Bone marrow (also spinal cord in other contexts)"
+  },
+  {
+   "n": 7,
+   "f": "Spondyl-",
+   "b": "Vertebra"
+  },
+  {
+   "n": 8,
+   "f": "Osteomalacia",
+   "b": "Softening of bone caused by calcium and vitamin D deficiency"
+  },
+  {
+   "n": 9,
+   "f": "Osteoporosis",
+   "b": "Porous bone due to decreased bone density"
+  },
+  {
+   "n": 10,
+   "f": "Arthrodesis",
+   "b": "Surgical fixation of a joint to immobilise it (artificial ankylosis)"
+  },
+  {
+   "n": 11,
+   "f": "Arthroplasty",
+   "b": "Surgical repair of a joint"
+  },
+  {
+   "n": 12,
+   "f": "Osteotomy",
+   "b": "Surgical division or section of a bone"
+  },
+  {
+   "n": 13,
+   "f": "Kyphosis",
+   "b": "Hunch back: abnormal posterior curvature of the thoracic spine"
+  },
+  {
+   "n": 14,
+   "f": "Myorrhaphy",
+   "b": "Suture of a muscle"
+  },
+  {
+   "n": 15,
+   "f": "Hyperkinesia",
+   "b": "Purposeless, excessive, involuntary movements"
+  }
+ ]
+}

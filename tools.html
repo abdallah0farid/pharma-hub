@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>Study tools · PHARMA HUB</title>
+<meta name="description" content="Scientific dictionary, molarity and dilution calculators, unit converter and a Pomodoro timer." />
+<meta name="theme-color" content="#080D1B" />
+<meta property="og:title" content="Study tools · PHARMA HUB" />
+<meta property="og:description" content="Scientific dictionary, molarity and dilution calculators, unit converter and a Pomodoro timer." />
+<meta property="og:type" content="website" />
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
+<link rel="apple-touch-icon" sizes="180x180" href="assets/img/apple-touch-icon.png" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-title" content="PHARMA HUB" />
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+<link rel="manifest" href="manifest.webmanifest" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&family=Cairo:wght@400;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body data-page="tools">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/" aria-label="PHARMA HUB">
+      <span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><rect x="3.2" y="8.2" width="17.6" height="7.6" rx="3.8" transform="rotate(-35 12 12)"/><path d="M9.1 14.9 14.9 9.1"/><circle cx="17.4" cy="6.4" r="1.5" fill="currentColor" stroke="none"/></svg></span>
+      <span class="brand-text"><b>PHARMA HUB</b><span data-i18n="brand.sub">Created by Abdallah Farid</span></span>
+    </a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="/" data-i18n="nav.home">Home</a>
+      <a href="/subjects" data-i18n="nav.subjects">Subjects</a>
+      <a href="/study" data-i18n="nav.study">Study</a>
+      <a href="/search" data-i18n="nav.search">Search</a>
+      <a href="/status" data-i18n="nav.status">Status</a>
+      <a href="/about" data-i18n="nav.about">About</a>
+    </nav>
+    <div class="nav-right">
+      <button class="icon-btn" data-open-search data-i18n-label="nav.searchLabel" aria-label="Search materials"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
+      <span class="kbd-hint">Ctrl K</span>
+      <button class="lang-btn" data-lang-toggle aria-label="Switch language"><span data-lang-text>العربية</span></button>
+    </div>
+  </div>
+</header>
+<main id="main">
+
+<section class="section" style="padding-bottom:8px">
+  <div class="wrap">
+    <p class="eyebrow" data-s="study.eyebrow"></p>
+    <h1 class="study-h1" data-s="tool.tools"></h1>
+  </div>
+</section>
+<section class="section" style="padding-top:6px">
+  <div class="wrap" data-tools>
+    <div class="tabs" role="tablist">
+      <button class="tab-btn" data-tab="dict" role="tab" aria-selected="true" data-s="tools.dict"></button>
+      <button class="tab-btn" data-tab="calc" role="tab" aria-selected="false" data-s="tools.calc"></button>
+      <button class="tab-btn" data-tab="pomo" role="tab" aria-selected="false" data-s="tools.pomo"></button>
+    </div>
+
+    <div data-pane="dict" class="pane">
+      <div class="dict-top">
+        <input class="field" type="search" data-glossary-search placeholder="Search a term in English or Arabic" />
+        <span class="small" data-glossary-count></span>
+      </div>
+      <ul class="gloss-list" data-glossary-list></ul>
+    </div>
+
+    <div data-pane="calc" class="pane" hidden>
+      <div class="grid-2">
+        <div class="card">
+          <h3 data-s="tools.molarity"></h3>
+          <div class="calc" data-mol>
+            <label>Mass (g) / الكتلة <input class="field" type="number" step="any" inputmode="decimal" data-mol-mass /></label>
+            <label>Molar mass (g/mol) / الكتلة المولية <input class="field" type="number" step="any" inputmode="decimal" data-mol-mm /></label>
+            <label>Volume (mL) / الحجم <input class="field" type="number" step="any" inputmode="decimal" data-mol-vol /></label>
+            <output class="calc-out" data-mol-out>—</output>
+          </div>
+        </div>
+        <div class="card">
+          <h3 data-s="tools.dilution"></h3>
+          <div class="calc" data-dil>
+            <label>C1 (mol/L) <input class="field" type="number" step="any" inputmode="decimal" data-dil-c1 /></label>
+            <label>V1 (mL) <input class="field" type="number" step="any" inputmode="decimal" data-dil-v1 /></label>
+            <label>C2 (mol/L) <input class="field" type="number" step="any" inputmode="decimal" data-dil-c2 /></label>
+            <output class="calc-out" data-dil-out>—</output>
+          </div>
+        </div>
+        <div class="card">
+          <h3 data-s="tools.percent"></h3>
+          <div class="calc" data-pct>
+            <label>Solute (mg) / المادة <input class="field" type="number" step="any" inputmode="decimal" data-pct-mass /></label>
+            <label>Volume (mL) / الحجم <input class="field" type="number" step="any" inputmode="decimal" data-pct-vol /></label>
+            <output class="calc-out" data-pct-out>—</output>
+          </div>
+        </div>
+        <div class="card">
+          <h3 data-s="tools.convert"></h3>
+          <div class="calc" data-conv>
+            <label>Category <select class="field" data-conv-cat>
+              <option value="mass">Mass</option><option value="volume">Volume</option><option value="amount">Amount of substance</option><option value="conc">Concentration</option>
+            </select></label>
+            <label>Value <input class="field" type="number" step="any" inputmode="decimal" value="1" data-conv-val /></label>
+            <div class="conv-row">
+              <select class="field" data-conv-from></select>
+              <span class="conv-arrow">→</span>
+              <select class="field" data-conv-to></select>
+            </div>
+            <output class="calc-out" data-conv-out>—</output>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div data-pane="pomo" class="pane" hidden>
+      <div class="pomo">
+        <div class="pomo-ring">
+          <svg viewBox="0 0 120 120" aria-hidden="true">
+            <circle class="ring-bg" cx="60" cy="60" r="54" />
+            <circle class="ring-fg" cx="60" cy="60" r="54" data-pomo-ring />
+          </svg>
+          <div class="pomo-time" data-pomo-time>25:00</div>
+        </div>
+        <div class="pomo-side">
+          <p class="pomo-mode" data-pomo-mode></p>
+          <div class="pomo-lens">
+            <button class="btn btn-sm" data-pomo-len="focus" data-min="25">25</button>
+            <button class="btn btn-sm" data-pomo-len="focus" data-min="45">45</button>
+            <button class="btn btn-sm" data-pomo-len="break" data-min="5">5</button>
+            <button class="btn btn-sm" data-pomo-len="break" data-min="15">15</button>
+          </div>
+          <div class="hero-cta">
+            <button class="btn btn-primary" data-pomo-start data-s="tools.start"></button>
+            <button class="btn" data-pomo-reset data-s="tools.reset"></button>
+          </div>
+          <p class="small"><span data-s="tools.sessions"></span>: <b data-pomo-sessions>0</b></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+<nav class="tabbar" aria-label="Sections">
+  <div class="tabbar-inner">
+    <a class="tab" href="/"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5.5 9.5V20h13V9.5"/></svg></span><span data-i18n="nav.home">Home</span></a>
+    <a class="tab" href="/subjects"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.6"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.6"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg></span><span data-i18n="nav.subjects">Subjects</span></a>
+    <a class="tab" href="/study"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5A2 2 0 0 1 6 3.5h5.5V20H6a2 2 0 0 0-2 2z"/><path d="M20 5.5a2 2 0 0 0-2-2h-5.5V20H18a2 2 0 0 1 2 2z"/></svg></span><span data-i18n="nav.study">Study</span></a>
+    <a class="tab" href="/search"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></span><span data-i18n="nav.search">Search</span></a>
+    <a class="tab" href="/status"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 17.5 9 12l3.5 3.5L20 7"/><path d="M15.5 7H20v4.5"/></svg></span><span data-i18n="nav.status">Status</span></a>
+  </div>
+</nav>
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <div>
+      <p class="tagline" style="color:var(--cyan);font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;margin-bottom:10px" data-i18n="about.tagline">Study Smarter. Understand Deeper. Achieve More.</p>
+      <p class="sig" data-i18n="footer.made">Designed &amp; Developed by Abdallah Farid</p>
+      <p data-i18n="footer.for">Made for Pharmacy Students.</p>
+      <p style="margin-top:10px;max-width:52ch" data-i18n="footer.source">The files are the batch originals, opened and downloaded exactly as they are.</p>
+      <p style="margin-top:6px" data-i18n="footer.note">A static site with no accounts, no cookies and no tracking.</p>
+    </div>
+    <div class="footer-links">
+      <a href="/subjects" data-i18n="nav.subjects">Subjects</a>
+      <a href="/study" data-i18n="nav.study">Study</a>
+      <a href="/tools" data-i18n="nav.tools">Tools</a>
+      <a href="/search" data-i18n="nav.search">Search</a>
+      <a href="/status" data-i18n="nav.status">Status</a>
+      <a href="/about" data-i18n="nav.about">About</a>
+    </div>
+  </div>
+</footer>
+<script src="assets/js/app.js" defer></script>
+<script src="assets/js/study.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,61 @@
+{
+  "title": "Alkynes",
+  "subject": "Organic chemistry 1 · Lecture 4",
+  "source": "Lecture 4-alkyne NINU.pdf",
+  "branches": [
+    {
+      "label": "Nomenclature",
+      "leaves": [
+        "Parent chain = longest chain containing the C≡C, ending in -yne",
+        "Number from the end nearer the triple bond",
+        "Double and triple bonds have equal priority; the nearer one decides numbering",
+        "If the positions tie, the double bond takes the lower number",
+        "“ene” is written before “yne”: 5-bromo-2-pentyne, 2,6-dimethyl-3-heptyne"
+      ]
+    },
+    {
+      "label": "Hybridization and properties",
+      "leaves": [
+        "sp hybridization: one s + one p → two orbitals, linear 180°, e.g. acetylene C2H2",
+        "Two unhybridized p orbitals sit at 90° to the axis",
+        "Alkynes up to four carbons are gases at room temperature",
+        "Nonpolar, held by London forces; bigger molecule, higher melting and boiling point",
+        "Dissolve in nonpolar or low polarity solvents"
+      ]
+    },
+    {
+      "label": "Acidity of terminal alkynes",
+      "leaves": [
+        "1-alkynes are terminal alkynes; the triple-bond hydrogen is the acetylenic hydrogen",
+        "Strong base such as NaNH2 removes it, giving an alkynide anion",
+        "The alkynide is a nucleophile: displaces halide from a primary alkyl halide, lengthening the chain"
+      ]
+    },
+    {
+      "label": "Synthesis",
+      "leaves": [
+        "Vicinal dihalide (from Br2 + alkene) + strong base → double dehydrohalogenation → alkyne",
+        "Geminal dihalide, two halogens on the same carbon, also gives an alkyne",
+        "Terminal alkyne + NaNH2 then primary alkyl halide → longer chain alkyne"
+      ]
+    },
+    {
+      "label": "Reactions: addition",
+      "leaves": [
+        "Hydrogenation: one or two equivalents of H2 add across the triple bond",
+        "Br2 or Cl2 adds once or twice, depending on equivalents",
+        "HCl or HBr: one equivalent gives a haloalkene, two give a geminal dihalide, both Markovnikov",
+        "HBr with peroxides adds anti-Markovnikov",
+        "Markovnikov water with acid gives a ketone (via the enol)",
+        "Hydroboration–oxidation gives the anti-Markovnikov product"
+      ]
+    },
+    {
+      "label": "Oxidative cleavage",
+      "leaves": [
+        "Ozone then acetic acid cleaves the triple bond",
+        "Products are carboxylic acids"
+      ]
+    }
+  ]
+}

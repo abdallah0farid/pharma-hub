@@ -1,0 +1,111 @@
+{
+ "slug": "lecture-3-alkene",
+ "title": "Alkenes",
+ "subject": "Organic chemistry 1 · Lecture 3",
+ "subjectSlug": "organic-chemistry-1",
+ "original": {
+  "name": "Lecture_3-Alkene.pdf",
+  "id": "1ArBoTM8REcFXKIRsC1ier6Yxz4KTdvw-",
+  "view": "https://drive.google.com/file/d/1ArBoTM8REcFXKIRsC1ier6Yxz4KTdvw-/view",
+  "download": "https://drive.google.com/uc?export=download&id=1ArBoTM8REcFXKIRsC1ier6Yxz4KTdvw-"
+ },
+ "deckUrl": "/derived/lecture-3-alkene.pptx",
+ "mindmapUrl": "/mindmap.html?f=lecture-3-alkene",
+ "narration": {
+  "lang": "ar",
+  "note": "Arabic explanation with the scientific terms kept in English, the way he studies.",
+  "voiceStatus": "ready"
+ },
+ "slides": [
+  {
+   "n": 1,
+   "image": "/derived/lecture-3-alkene/slide-01.jpg",
+   "audio": "/derived/lecture-3-alkene/slide-01.mp3",
+   "text": "المحاضرة الثالثة في الـ Organic Chemistry، وموضوعها الـ Alkenes. الـ Unsaturated hydrocarbons هي الهيدروكربونات اللي فيها double bond زي الـ alkenes، أو triple bond زي الـ alkynes. وهي molecules غير قطبية nonpolar، وبتتمسك ببعضها بقوى London forces. وكل ما حجم الـ molecule يكبر، قوى London تقوى، فترتفع melting و boiling points."
+  },
+  {
+   "n": 2,
+   "image": "/derived/lecture-3-alkene/slide-02.jpg",
+   "audio": "/derived/lecture-3-alkene/slide-02.mp3",
+   "text": "قواعد الـ IUPAC في التسمية: الـ parent chain هو أطول سلسلة كربون فيها الـ carbon-carbon double bond. والترقيم يبدأ من الطرف الأقرب للـ double bond. واسم الـ alkene بينتهي بـ ene، ورقم الـ double bond بيتكتب قبل اسم السلسلة. أما الـ substituents فبتترقم زي الـ alkanes بالظبط."
+  },
+  {
+   "n": 3,
+   "image": "/derived/lecture-3-alkene/slide-03.jpg",
+   "audio": "/derived/lecture-3-alkene/slide-03.mp3",
+   "text": "الـ Alkenes بتتصنف حسب عدد ذرات الكربون المرتبطة بكربونات الـ double bond. والـ geometry بيتحدد بالـ cis و trans: لو مجموعتين متشابهتين على نفس الناحية يبقى cis، ولو على ناحيتين متعاكستين يبقى trans. والاتنين اسمهم alkene diastereomers، أو cis–trans isomers."
+  },
+  {
+   "n": 4,
+   "image": "/derived/lecture-3-alkene/slide-04.jpg",
+   "audio": "/derived/lecture-3-alkene/slide-04.mp3",
+   "text": "في الـ stability، الـ trans alkene عادةً أكثر ثباتاً من الـ cis، لأن المجموعات بعيدة عن بعضها فبتقل الـ steric interactions. وفي الـ physical properties، الـ alkenes شبه الـ alkanes: من C2 لـ C4 غازات، والأعلى بيتغير حسب طول السلسلة، وبما إنها nonpolar فبتذوب في solvents غير قطبية أو قليلة القطبية."
+  },
+  {
+   "n": 5,
+   "image": "/derived/lecture-3-alkene/slide-05.jpg",
+   "audio": "/derived/lecture-3-alkene/slide-05.mp3",
+   "text": "أول طريقة للتحضير هي الـ elimination. في الـ dehydrohalogenation of alkyl halides، ذرة هيدروجين وذرة هالوجين بيتشالوا من كربونين متجاورين، ويتكوّن C=C. والميكانيزم هنا E2: قاعدة بتشيل β hydrogen من الـ β carbon، والـ double bond بيتكوّن، والـ leaving group بتمشي من الـ α carbon."
+  },
+  {
+   "n": 6,
+   "image": "/derived/lecture-3-alkene/slide-06.jpg",
+   "audio": "/derived/lecture-3-alkene/slide-06.mp3",
+   "text": "قاعدة Zaitsev: الـ elimination محتاجة hydrogen جنب الـ leaving group. ولو فيه أكتر من احتمال، بيطلع mixture من المنتجات. وفي إزالة HX من alkyl halide، الـ alkene الأكثر substitution هو الـ major product، يعني الهيدروجين بيتشال من الكربون اللي عليه هيدروجينات أقل."
+  },
+  {
+   "n": 7,
+   "image": "/derived/lecture-3-alkene/slide-07.jpg",
+   "audio": "/derived/lecture-3-alkene/slide-07.mp3",
+   "text": "تاني طريقة: الـ dehydration of alcohols. أغلب الـ alcohols لما تتسخن مع strong acid بتفقد molecule مياه وتكوّن alkene. ودرجة الحرارة وتركيز الحمض بيعتمدوا على تركيب الـ alcohol، وسهولة الـ dehydration بترتيب: tertiary أكبر من secondary أكبر من primary."
+  },
+  {
+   "n": 8,
+   "image": "/derived/lecture-3-alkene/slide-08.jpg",
+   "audio": "/derived/lecture-3-alkene/slide-08.mp3",
+   "text": "في الـ dehydration، مجموعة الـ OH بتتمشي من كربون، والهيدروجين من الكربون المجاور اللي كان عليه هيدروجينات أقل. وكمان ممكن نعمل alkenes بالـ hydrogenation of alkynes: مكافئ أو مكافئين من الهيدروجين بيتضافوا للـ triple bond، فيطلع alkene، ولو زاد الهيدروجين يطلع alkane."
+  },
+  {
+   "n": 9,
+   "image": "/derived/lecture-3-alkene/slide-09.jpg",
+   "audio": "/derived/lecture-3-alkene/slide-09.mp3",
+   "text": "بعد كده بنتكلم عن الـ reactions، وأولها الـ addition reactions على الـ double bond. الـ hydrogenation: هيدروجين بيتضاف لكل كربون في الـ double bond، والناتج alkane. والـ addition of hydrogen halides: HI و HBr و HCl و HF بيتضافوا على الـ double bond."
+  },
+  {
+   "n": 10,
+   "image": "/derived/lecture-3-alkene/slide-10.jpg",
+   "audio": "/derived/lecture-3-alkene/slide-10.mp3",
+   "text": "إضافة HX على unsymmetrical alkene ممكن تحصل بطريقتين. في Markovnikov's addition، الهيدروجين بيروح للكربون اللي كان عليه هيدروجينات أكتر، وده reaction regioselective، يعني بيطلع منتج واحد أساسي."
+  },
+  {
+   "n": 11,
+   "image": "/derived/lecture-3-alkene/slide-11.jpg",
+   "audio": "/derived/lecture-3-alkene/slide-11.mp3",
+   "text": "وفي الـ anti-Markovnikov's addition، لو عالجنا الـ alkene بـ HBr في وجود peroxides، الهيدروجين بيروح للكربون اللي عليه هيدروجينات أقل. وبعدها الـ addition of water: في الـ acid-catalysed hydration الهيدروجين بيتضاف بقاعدة Markovnikov."
+  },
+  {
+   "n": 12,
+   "image": "/derived/lecture-3-alkene/slide-12.jpg",
+   "audio": "/derived/lecture-3-alkene/slide-12.mp3",
+   "text": "وفي طريقة تانية للمياه: الـ hydroboration–oxidation، ودي anti-Markovnikov، فالـ hydroxyl بتروح للكربون الأقل substitution. الـ alkene بيتفاعل مع BH3 في THF فيطلع alkylborane، وبعدين oxidation بـ hydrogen peroxide وقاعدة تدينا alcohol. وأخيراً إضافة Br2 أو Cl2 بتدينا vicinal dihalides، ولون البروم الأحمر البني بيختفي، فبنستخدمه كاختبار للـ C=C."
+  },
+  {
+   "n": 13,
+   "image": "/derived/lecture-3-alkene/slide-13.jpg",
+   "audio": "/derived/lecture-3-alkene/slide-13.mp3",
+   "text": "القسم التاني من الـ reactions هو الـ oxidation. الـ 1,2-Dihydroxylation باستخدام OsO4 أو KMnO4 بيضيف مجموعتي hydroxyl على الـ double bond، فيطلع 1,2-diol، واللي بنسميه كمان glycol. وبعدها الـ oxidative cleavage، وأشهرها الـ ozonolysis."
+  },
+  {
+   "n": 14,
+   "image": "/derived/lecture-3-alkene/slide-14.jpg",
+   "audio": "/derived/lecture-3-alkene/slide-14.mp3",
+   "text": "في الـ ozonolysis، الأوزون بيكسر الـ pi bond والـ sigma bond بين الكربونين. الهجوم بيبدأ بـ ozonide كـ intermediate، وبعدين zinc dust كـ mild reducing agent بيشيل الأكسجين في صورة zinc oxide. والمنتج النهائي بيتوقف على نوع الـ reactant: aldehydes و/أو ketones."
+  },
+  {
+   "n": 15,
+   "image": "/derived/lecture-3-alkene/slide-15.jpg",
+   "audio": "/derived/lecture-3-alkene/slide-15.mp3",
+   "text": "مراجعة سريعة قبل ما تقفل المحاضرة: التسمية والـ cis/trans، ثم الـ stability والـ physical properties، ثم التحضير بالـ elimination وقاعدة Zaitsev، وأخيراً الـ addition والـ oxidation. لو حفظت الأربع محاور دول، تقدر تحل أسئلة المحاضرة كلها."
+  }
+ ]
+}

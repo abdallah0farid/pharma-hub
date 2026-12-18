@@ -1,0 +1,65 @@
+{
+ "slug": "term-blood",
+ "title": "Disorders of the blood and blood forming organs",
+ "subject": "Terminology 1",
+ "subjectSlug": "terminology-1",
+ "file": "04. Disorders of Blood and Blood Forming Organs.pdf",
+ "fileId": "11Rq6wjc2BxmsjB9ggTiy5PzVjGstM48U",
+ "cards": [
+  {
+   "n": 1,
+   "f": "Erythropoiesis",
+   "b": "The production of red blood cells"
+  },
+  {
+   "n": 2,
+   "f": "Hemoglobin",
+   "b": "A chemical component of erythrocytes responsible for the transport of oxygen"
+  },
+  {
+   "n": 3,
+   "f": "Leukocytes",
+   "b": "White blood cells"
+  },
+  {
+   "n": 4,
+   "f": "Plasma",
+   "b": "The liquid portion of blood without cellular elements"
+  },
+  {
+   "n": 5,
+   "f": "Erythrocytosis / erythropenia",
+   "b": "Abnormal increase / abnormal decrease in red blood cells"
+  },
+  {
+   "n": 6,
+   "f": "Leukocytosis / leucopenia",
+   "b": "Abnormally high / abnormally low white cell count"
+  },
+  {
+   "n": 7,
+   "f": "Lymphadenitis",
+   "b": "Inflammation of the lymph glands"
+  },
+  {
+   "n": 8,
+   "f": "Lymphoma",
+   "b": "Tumour composed of lymph tissue"
+  },
+  {
+   "n": 9,
+   "f": "Lymphadenectomy",
+   "b": "Excision of lymph nodes"
+  },
+  {
+   "n": 10,
+   "f": "Asplenia",
+   "b": "Absence of spleen"
+  },
+  {
+   "n": 11,
+   "f": "Splenectomy",
+   "b": "Removal of the spleen"
+  }
+ ]
+}

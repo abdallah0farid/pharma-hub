@@ -1,0 +1,1800 @@
+/* PHARMA HUB — app logic
+   Created by Abdallah Farid
+   Static site: reads data/library.json and data/search-index.json, both built
+   from the batch's own files. No backend, no tracking, no accounts. */
+
+const PH = (() => {
+  'use strict';
+
+  /* ------------------------------ i18n ------------------------------ */
+  const I18N = {
+    en: {
+      'brand.sub': 'Created by Abdallah Farid',
+      'nav.home': 'Home',
+      'nav.subjects': 'Subjects',
+      'nav.study': 'Study',
+      'nav.tools': 'Tools',
+      'nav.search': 'Search',
+      'nav.status': 'Status',
+      'nav.about': 'About',
+      'nav.menu': 'Menu',
+      'nav.lang': 'العربية',
+      'nav.langLabel': 'Switch language to Arabic',
+      'nav.searchLabel': 'Search materials',
+
+      'hero.eyebrow': 'Pharmacy 1 · Finals library',
+      'hero.h1a': 'Your Pharmacy',
+      'hero.h1b': 'Journey Starts Here.',
+      'hero.sub': 'Every lecture, slide deck and PDF of your batch in one place. Open any file inside the site, or download it, on any device.',
+      'hero.subAr': 'كل محتوى دفعتك في مكان واحد — محاضرات وسلايدات وملفات، تفتحها جوه الموقع على أي جهاز أو تحمّلها.',
+      'hero.cta1': 'Explore subjects',
+      'hero.cta2': 'Search materials',
+      'hero.cta3': 'AI assistant',
+      'hero.soon': 'Not active yet',
+      'hero.badge': 'Live library · always up to date',
+      'hero.meta1': 'Works on phone, tablet and desktop',
+      'hero.meta2': 'Files open inside the site',
+      'hero.meta3': 'Free, no account needed',
+
+      'stats.subjects': 'Subjects',
+      'stats.files': 'Files',
+      'stats.pages': 'Pages & slides',
+      'stats.size': 'Library size',
+      'stats.filesNote': 'Files, not links',
+      'stats.pagesNote': 'Counted from every file',
+      'stats.subjectsNote': 'Semester 1',
+
+      'home.subjects.title': 'Semester 1 subjects',
+      'home.subjects.lead': 'Five subjects, each with its own page and every file under its original name.',
+      'home.subjects.all': 'All subjects',
+      'home.latest.eyebrow': 'New',
+      'home.latest.title': 'Latest uploads',
+      'home.latest.lead': 'Newest first, ready to open.',
+      'home.recent.title': 'Recently opened',
+      'home.recent.lead': 'Saved in this browser only. Nothing is sent anywhere.',
+      'home.recent.empty': 'Files you open will show up here.',
+
+      'subjects.title': 'Subjects',
+      'subjects.lead': 'Semester 1. Every file keeps its own name, inside its subject.',
+      'subjects.open': 'Open subject',
+      'subjects.folder': 'Files folder',
+      'subjects.lectures': 'lectures',
+      'subjects.pages': 'pages',
+      'subjects.files': 'files',
+
+      'filter.all': 'All',
+      'filter.pdf': 'PDF',
+      'filter.pptx': 'Presentations',
+      'filter.video': 'Video',
+      'filter.image': 'Images',
+      'filter.exam': 'Exams',
+      'filter.summary': 'Summaries',
+      'filter.lecture': 'Lecture',
+      'filter.empty.hint': 'No files of this type in this subject yet.',
+
+      'file.open': 'Open',
+      'file.deckOriginal': 'Original explanation + ai',
+      'file.deckNarration': 'Explain AI',
+      'file.orig': 'original',
+      'install.title': 'Install PHARMA HUB',
+      'install.body': 'Put the library on your home screen: it opens like an app, keeps working when the connection drops, and your progress stays on this device.',
+      'install.cta': 'Install',
+      'install.later': 'Not now',
+      'install.by': 'Abdallah Farid',
+      'install.iosSteps': 'On iPhone: open this page in Safari, tap Share, then “Add to Home Screen”.',
+      'deck.trackOriginal': 'Original audio',
+      'deck.trackNarration': 'AI explanation',
+      'file.download': 'Download',
+      'file.originalOne': 'Original',
+      'file.pages': 'pages',
+      'file.slides': 'slides',
+      'file.lecture': 'Lecture',
+      'file.added': 'Added',
+      'file.copy': 'copy',
+      'file.original': 'PDF',
+      'file.options': 'Options',
+      'comp.eyebrow': 'Comprehensive questions',
+      'comp.title': 'The whole course, question by question',
+      'comp.lead': 'The questions file, and its answers right under it. Open either one inside the site, or download it exactly as it is.',
+      'comp.questions': 'Questions',
+      'comp.answers': 'Answers',
+      'subject.empty.title': 'No files here yet',
+      'subject.empty.body': 'This subject is on the platform and its files are on the way. Nothing is missing on your side.',
+      'subject.empty.back': 'Back to the subjects',
+      'file.questions': 'Questions',
+      'file.cards': 'Flashcards',
+      'file.sheet': 'Sheet + answers',
+      'menu.solve': 'Solve the questions online',
+      'menu.solveSub': '{n} questions, marked as you go',
+      'menu.sheet': 'Open the study sheet',
+      'menu.sheetSub': 'Questions with the answer key at the end',
+      'menu.print': 'Print it or save as PDF',
+      'menu.printSub': 'Opens the print dialog',
+      'menu.cards': 'Flashcards for this lecture',
+      'menu.cardsSub': '{n} cards',
+      'menu.view': 'View the file inside the site',
+      'menu.viewSub': 'Opens the original PDF right here',
+      'menu.originalFile': 'Open the PDF file',
+      'menu.originalSub': 'The untouched original',
+      'menu.download': 'Download the original',
+      'menu.downloadSub': 'Same file, same bytes',
+      'menu.close': 'Close',
+      'file.studyNote': 'Practice questions and flashcards are ready for {a} of {b} files.',
+      'subject.exam': 'Subject exam',
+
+      'subject.back': 'All subjects',
+      'subject.filesFolder': 'Open the files folder',
+      'subject.searchInside': 'Search inside this subject',
+      'subject.count': 'files',
+
+      'search.title': 'Search',
+      'search.lead': 'Searches file names and the text inside every PDF and slide deck.',
+      'search.placeholder': 'Try "acids and bases", "alkene", "gravimetry"…',
+      'search.hint': 'Type at least 2 letters.',
+      'search.results': 'results',
+      'search.result': 'result',
+      'search.none.title': 'Nothing matched',
+      'search.none.body': 'No file name or page text contains that. Try a shorter word, or browse the subject pages.',
+      'search.inName': 'in the file name',
+      'search.inContent': 'inside the document',
+      'search.loading': 'Searching the library…',
+      'search.recent': 'Recent searches',
+      'search.suggest': 'Try one of these',
+
+      'pitch.eyebrow': 'YOUR LIBRARY',
+      'pitch.title': 'Your whole batch, in one place.',
+      'pitch.lead': 'Five subjects, thirty-eight files, and ten lectures explained slide by slide out loud. Open, listen, revise. No account, no digging through links.',
+      'pitch.c1.t': 'Every lecture of the batch',
+      'pitch.c1.b': 'Five subjects, every file under its own name, and a page for each subject. Open a file inside the site or download it.',
+      'pitch.c2.t': 'Slides that talk',
+      'pitch.c2.b': 'Ten lectures narrated slide by slide. Press play and listen, and every slide starts on its own as you flip.',
+      'pitch.c3.t': 'Mind maps',
+      'pitch.c3.b': 'A map for every lecture, readable whole on a phone without dragging sideways.',
+      'pitch.c4.t': 'Questions and flashcards',
+      'pitch.c4.b': 'Four question banks written from the lectures and 608 flashcards, with a mistake notebook and progress kept on your device.',
+      'pitch.c5.t': 'Search inside the files',
+      'pitch.c5.b': 'Type a word and find it inside the PDFs and slides, not just in titles. Ctrl+K from any page.',
+      'pitch.c6.t': 'Opens on any device',
+      'pitch.c6.b': 'Phone, tablet and desktop, and you can add it to your home screen so it opens like an app.',
+      'pitch.close': 'Start with your subjects. Everything else is two taps away.',
+      'lock.title': 'Private page',
+      'lock.body': 'This status board is private. Enter the username and password to open it.',
+      'lock.user': 'Username',
+      'lock.pass': 'Password',
+      'lock.cta': 'Open the board',
+      'lock.error': 'Wrong username or password.',
+      'lock.out': 'Log out',
+      'status.title': 'Status board',
+      'status.lead': 'Every feature from both briefs, with its real status. Nothing is marked as working unless it is working right now.',
+      'status.legend.live': 'Working now',
+      'status.legend.backend': 'Needs a backend',
+      'status.legend.key': 'Needs an API key',
+      'status.legend.planned': 'Planned',
+      'status.needs.title': 'What the next phases need from you',
+      'status.summary.live': 'Working now',
+      'status.summary.backend': 'Needs a backend',
+      'status.summary.key': 'Needs an API key',
+      'status.summary.planned': 'Planned',
+
+      'about.title': 'About PHARMA HUB',
+      'about.lead': 'PHARMA HUB was created to bring pharmacy students together through knowledge, technology, and smarter learning experiences.',
+      'about.creator': 'Founder & Creator',
+      'about.name': 'Abdallah Farid',
+      'about.tagline': 'Study Smarter. Understand Deeper. Achieve More.',
+
+      'modal.download': 'Download',
+      'modal.original': 'Open the original',
+      'modal.close': 'Close',
+      'modal.loading': 'Loading preview…',
+      'modal.blocked': 'If the preview stays empty, open the original file instead.',
+
+      'toast.download': 'Download started',
+      'toast.copied': 'Link copied',
+
+      'footer.made': 'Designed & Developed by Abdallah Farid',
+      'footer.for': 'Made for Pharmacy Students.',
+      'footer.source': 'The files are the batch originals, opened and downloaded exactly as they are.',
+      'footer.note': 'A static site with no accounts, no cookies and no tracking.',
+
+      'error.title': 'Could not load the library',
+      'error.body': 'The data file did not load. Reload the page.',
+
+      'palette.placeholder': 'Search files, subjects, pages…',
+      'palette.files': 'Files',
+      'palette.pages': 'Pages',
+      'palette.go': 'Go to',
+      'palette.none': 'No matches',
+      'lang.name': 'English'
+    },
+    ar: {
+      'brand.sub': 'من تصميم Abdallah Farid',
+      'nav.home': 'الرئيسية',
+      'nav.subjects': 'المواد',
+      'nav.study': 'المذاكرة',
+      'nav.tools': 'الأدوات',
+      'nav.search': 'بحث',
+      'nav.status': 'حالة الميزات',
+      'nav.about': 'عن المنصة',
+      'nav.menu': 'القائمة',
+      'nav.lang': 'English',
+      'nav.langLabel': 'تغيير اللغة إلى الإنجليزية',
+      'nav.searchLabel': 'ابحث في الملفات',
+
+      'hero.eyebrow': 'فارما ١ · مكتبة الفاينل',
+      'hero.h1a': 'رحلتك في الصيدلة',
+      'hero.h1b': 'تبدأ من هنا.',
+      'hero.sub': 'كل محاضرة وسلايد وملف PDF لدفعتك في مكان واحد. تفتح أي ملف جوه الموقع، أو تحمّله، على أي جهاز.',
+      'hero.subAr': 'Every lecture, slide deck and PDF of your batch in one place. Open any file inside the site, or download it, on any device.',
+      'hero.cta1': 'استكشف المواد',
+      'hero.cta2': 'ابحث في الملفات',
+      'hero.cta3': 'المساعد الذكي',
+      'hero.soon': 'لسه مش شغال',
+      'hero.badge': 'المكتبة شغالة · محدّثة على طول',
+      'hero.meta1': 'شغال على الموبايل والتابلت والكمبيوتر',
+      'hero.meta2': 'الملفات تفتح جوه الموقع',
+      'hero.meta3': 'مجاني، ومن غير حساب',
+
+      'stats.subjects': 'المواد',
+      'stats.files': 'الملفات',
+      'stats.pages': 'الصفحات والسلايدات',
+      'stats.size': 'حجم المكتبة',
+      'stats.filesNote': 'ملفات مش لينكات',
+      'stats.pagesNote': 'محسوبة من كل ملف',
+      'stats.subjectsNote': 'الفصل الأول',
+
+      'home.subjects.title': 'مواد الفصل الأول',
+      'home.subjects.lead': 'خمس مواد، كل مادة بصفحتها، وكل ملف باسمه الأصلي.',
+      'home.subjects.all': 'كل المواد',
+      'home.latest.eyebrow': 'جديد',
+      'home.latest.title': 'آخر ما اتضاف',
+      'home.latest.lead': 'الأحدث الأول، جاهز تفتحه على طول.',
+      'home.recent.title': 'اتفتح قريب',
+      'home.recent.lead': 'محفوظ في المتصفح ده بس. مفيش حاجة بتتبعت لأي مكان.',
+      'home.recent.empty': 'أي ملف تفتحه هيظهر هنا.',
+
+      'subjects.title': 'المواد',
+      'subjects.lead': 'الفصل الأول. كل ملف محتفظ باسمه الأصلي، جوه مادته.',
+      'subjects.open': 'افتح المادة',
+      'subjects.folder': 'فولدر الملفات',
+      'subjects.lectures': 'محاضرة',
+      'subjects.pages': 'صفحة',
+      'subjects.files': 'ملف',
+
+      'filter.all': 'الكل',
+      'filter.pdf': 'PDF',
+      'filter.pptx': 'عروض',
+      'filter.video': 'فيديو',
+      'filter.image': 'صور',
+      'filter.exam': 'امتحانات',
+      'filter.summary': 'ملخصات',
+      'filter.lecture': 'محاضرة',
+      'filter.empty.hint': 'مفيش ملفات من النوع ده في المادة دي لحد دلوقتي.',
+
+      'file.open': 'افتح',
+      'file.deckOriginal': 'شرح أصلي + AI',
+      'file.deckNarration': 'شرح AI',
+      'file.orig': 'الأصل',
+      'install.title': 'ثبّت PHARMA HUB',
+      'install.body': 'خلّي المكتبة على شاشتك الرئيسية: تفتح زي أي تطبيق، وتشتغل من غير نت، وتقدمك محفوظ على جهازك.',
+      'install.cta': 'ثبّت',
+      'install.later': 'مش دلوقتي',
+      'install.by': 'Abdallah Farid',
+      'install.iosSteps': 'على الآيفون: افتح الصفحة دي في سفاري، دوس زر المشاركة، وبعدين «إضافة إلى الشاشة الرئيسية».',
+      'deck.trackOriginal': 'الصوت الأصلي',
+      'deck.trackNarration': 'شرح AI',
+      'file.download': 'تحميل',
+      'file.originalOne': 'الأصل',
+      'file.pages': 'صفحة',
+      'file.slides': 'سلايد',
+      'file.lecture': 'محاضرة',
+      'file.added': 'اتضاف',
+      'file.copy': 'نسخة',
+      'file.original': 'PDF',
+      'file.options': 'خيارات',
+      'comp.eyebrow': 'الأسئلة الشاملة',
+      'comp.title': 'المنهج كله أسئلة',
+      'comp.lead': 'ملف الأسئلة، وتحته الحل بتاعه على طول. تفتح أي واحد فيهم جوه الموقع، أو تنزّله زي ما هو بالظبط.',
+      'comp.questions': 'الأسئلة',
+      'comp.answers': 'الحل',
+      'subject.empty.title': 'لسه مفيش ملفات هنا',
+      'subject.empty.body': 'المادة موجودة على المنصة وملفاتها في الطريق. مفيش حاجة ناقصة عندك.',
+      'subject.empty.back': 'ارجع للمواد',
+      'file.questions': 'أسئلة',
+      'file.cards': 'فلاش كاردز',
+      'file.sheet': 'ورقة وإجابات',
+      'menu.solve': 'حل الأسئلة أونلاين',
+      'menu.solveSub': '{n} سؤال، وتصحح أول بأول',
+      'menu.sheet': 'افتح ورقة المذاكرة',
+      'menu.sheetSub': 'الأسئلة والإجابات في آخرها',
+      'menu.print': 'اطبعها أو احفظها PDF',
+      'menu.printSub': 'بتفتح نافذة الطباعة',
+      'menu.cards': 'فلاش كاردز المحاضرة',
+      'menu.cardsSub': '{n} كارت',
+      'menu.view': 'اعرض الملف جوه الموقع',
+      'menu.viewSub': 'الأصل بيفتح هنا على طول',
+      'menu.originalFile': 'افتح ملف الـPDF',
+      'menu.originalSub': 'الأصل زي ما هو',
+      'menu.download': 'حمّل الأصل',
+      'menu.downloadSub': 'نفس الملف ونفس البايتات',
+      'menu.close': 'قفل',
+      'file.studyNote': 'الأسئلة والفلاش كاردز جاهزة لـ {a} من {b} ملف.',
+      'subject.exam': 'امتحان المادة',
+
+      'subject.back': 'كل المواد',
+      'subject.filesFolder': 'افتح فولدر الملفات',
+      'subject.searchInside': 'ابحث جوه المادة دي',
+      'subject.count': 'ملف',
+
+      'search.title': 'بحث',
+      'search.lead': 'بيدور في أسماء الملفات وفي النص اللي جوه كل PDF وكل عرض.',
+      'search.placeholder': 'جرّب "acids and bases" أو "alkene" أو "gravimetry"…',
+      'search.hint': 'اكتب حرفين على الأقل.',
+      'search.results': 'نتيجة',
+      'search.result': 'نتيجة',
+      'search.none.title': 'مفيش نتيجة',
+      'search.none.body': 'مفيش اسم ملف أو نص صفحة فيه الكلمة دي. جرّب كلمة أقصر، أو اتفرج على صفحات المواد.',
+      'search.inName': 'في اسم الملف',
+      'search.inContent': 'جوه الملف',
+      'search.loading': 'بيدور في المكتبة…',
+      'search.recent': 'بحث سابق',
+      'search.suggest': 'جرّب واحدة من دول',
+
+      'pitch.eyebrow': 'مكتبتك',
+      'pitch.title': 'دفعتك كلها في مكان واحد.',
+      'pitch.lead': 'خمس مواد وتمانية وتلاتين ملف، وعشر محاضرات مشروحة سلايد سلايد بالصوت. تفتح، تسمع، وتذاكر، من غير حساب ومن غير ما تدور في لينكات كتير.',
+      'pitch.c1.t': 'كل محاضرات الدفعة',
+      'pitch.c1.b': 'خمس مواد، وكل ملف باسمه الأصلي، وصفحة لوحدها لكل مادة. تفتح الملف جوه الموقع أو تنزّله.',
+      'pitch.c2.t': 'سلايدات بالصوت',
+      'pitch.c2.b': 'عشر محاضرات مشروحة سلايد سلايد. تشغّل وتسمع، وكل سلايد بيشتغل لوحده أول ما تقلب عليه.',
+      'pitch.c3.t': 'خرائط ذهنية',
+      'pitch.c3.b': 'خريطة لكل محاضرة، تشوفها كاملة على الموبايل من غير ما تسحب يمين وشمال.',
+      'pitch.c4.t': 'أسئلة وفلاش كاردز',
+      'pitch.c4.b': 'أربع بنوك أسئلة من نص المحاضرات و٦٠٨ فلاش كارد، مع سجل أخطاء وتقدّم بيتحفظ على جهازك.',
+      'pitch.c5.t': 'بحث جوه الملفات',
+      'pitch.c5.b': 'تكتب كلمة وتلاقيها جوه الـPDF والسلايدات مش في العنوان بس، وCtrl+K من أي صفحة.',
+      'pitch.c6.t': 'تفتح على أي جهاز',
+      'pitch.c6.b': 'موبايل وتابلت وكمبيوتر، وتقدر تنزّلها على الشاشة الرئيسية وتفتح زي أي تطبيق.',
+      'pitch.close': 'ابدأ من موادك، والباقي خطوتين.',
+      'lock.title': 'صفحة خاصة',
+      'lock.body': 'لوحة حالة الميزات دي خاصة. اكتب اسم المستخدم وكلمة السر عشان تفتحها.',
+      'lock.user': 'اسم المستخدم',
+      'lock.pass': 'كلمة السر',
+      'lock.cta': 'دخول',
+      'lock.error': 'اسم المستخدم أو كلمة السر غلط.',
+      'lock.out': 'خروج',
+      'status.title': 'لوحة الحالة',
+      'status.lead': 'كل ميزة في البريفين، وحالتها الحقيقية. مفيش ميزة مكتوب عليها شغالة غير لو شغالة فعلاً دلوقتي.',
+      'status.legend.live': 'شغال دلوقتي',
+      'status.legend.backend': 'محتاج سيرفر',
+      'status.legend.key': 'محتاج مفتاح API',
+      'status.legend.planned': 'مخطط له',
+      'status.needs.title': 'المراحل الجاية محتاجة منك إيه',
+      'status.summary.live': 'شغال دلوقتي',
+      'status.summary.backend': 'محتاج سيرفر',
+      'status.summary.key': 'محتاج مفتاح API',
+      'status.summary.planned': 'مخطط له',
+
+      'about.title': 'عن PHARMA HUB',
+      'about.lead': 'PHARMA HUB اتعمل عشان يجمع طلبة الصيدلة حوالين المعرفة والتكنولوجيا وتجربة مذاكرة أذكى.',
+      'about.creator': 'المؤسس والمنشئ',
+      'about.name': 'عبدالله فريد',
+      'about.tagline': 'ذاكر أذكى. افهم أعمق. اوصل أبعد.',
+
+      'modal.download': 'تحميل',
+      'modal.original': 'افتح الأصل',
+      'modal.close': 'إغلاق',
+      'modal.loading': 'بيحمّل المعاينة…',
+      'modal.blocked': 'لو المعاينة فضلت فاضية، افتح الملف الأصلي.',
+
+      'toast.download': 'التحميل بدأ',
+      'toast.copied': 'اللينك اتنسخ',
+
+      'footer.made': 'تصميم وتطوير Abdallah Farid',
+      'footer.for': 'اتعمل لطلبة الصيدلة.',
+      'footer.source': 'الملفات هي أصول الدفعة، بتتفتح وتتنزّل زي ما هي بالظبط.',
+      'footer.note': 'موقع ثابت من غير حسابات ومن غير كوكيز ومن غير تتبع.',
+
+      'error.title': 'المكتبة مش راضية تحمّل',
+      'error.body': 'ملف البيانات مفتحش. اعمل ريفريش للصفحة.',
+
+      'palette.placeholder': 'ابحث في الملفات والمواد والصفحات…',
+      'palette.files': 'ملفات',
+      'palette.pages': 'صفحات',
+      'palette.go': 'اذهب إلى',
+      'palette.none': 'مفيش نتائج',
+      'lang.name': 'العربية'
+    }
+  };
+
+  const ICONS = {
+    logo: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><rect x="3.2" y="8.2" width="17.6" height="7.6" rx="3.8" transform="rotate(-35 12 12)"/><path d="M9.1 14.9 14.9 9.1"/><circle cx="17.4" cy="6.4" r="1.5" fill="currentColor" stroke="none"/></svg>',
+    search: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>',
+    home: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5.5 9.5V20h13V9.5"/></svg>',
+    grid: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.6"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.6"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg>',
+    status: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 17.5 9 12l3.5 3.5L20 7"/><path d="M15.5 7H20v4.5"/></svg>',
+    info: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 11v5.5"/><circle cx="12" cy="7.8" r="1" fill="currentColor" stroke="none"/></svg>',
+    open: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6"/><path d="M20 4 11 13"/><path d="M18.5 14.5V19a1.5 1.5 0 0 1-1.5 1.5H5A1.5 1.5 0 0 1 3.5 19V7A1.5 1.5 0 0 1 5 5.5h4.5"/></svg>',
+    download: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v10"/><path d="m7.5 10.5 4.5 4.5 4.5-4.5"/><path d="M4.5 19.5h15"/></svg>',
+    arrow: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h13"/><path d="m12.5 5.5 6.5 6.5-6.5 6.5"/></svg>',
+    flask: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6"/><path d="M10 3v5.5L5.2 17a2.4 2.4 0 0 0 2.1 3.5h9.4a2.4 2.4 0 0 0 2.1-3.5L14 8.5V3"/><path d="M7.4 14h9.2"/></svg>',
+    leaf: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20c0-8 5-14 16-15 0 11-6 16-13 15"/><path d="M9 15c2-3 5-5 8-6"/></svg>',
+    molecule: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="5" r="2.2"/><circle cx="5" cy="17" r="2.2"/><circle cx="19" cy="17" r="2.2"/><path d="M10.6 7 6.4 15.1M13.4 7l4.2 8.1M7.2 17h9.6"/></svg>',
+    compass: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.6"/><path d="m15.2 8.8-2 4.4-4.4 2 2-4.4z"/></svg>',
+    book: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5A2 2 0 0 1 6 3.5h13v15H6a2 2 0 0 0-2 2z"/><path d="M4 18.5A2 2 0 0 1 6 16.5h13"/></svg>',
+    folder: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 7.5A2 2 0 0 1 5.5 5.5h3.7l2 2.5h7.3a2 2 0 0 1 2 2v7a2 2 0 0 1-2 2h-13a2 2 0 0 1-2-2z"/></svg>',
+    close: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="m6 6 12 12M18 6 6 18"/></svg>',
+    spark: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5 13.8 9l5.7 1.8-5.7 1.8L12 18.5 10.2 12.6 4.5 10.8 10.2 9z"/></svg>',
+    check: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7"/></svg>',
+    quiz: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 9.2a3 3 0 1 1 4.2 2.7c-.8.4-1.2 1-1.2 1.8v.4"/><circle cx="12" cy="17.4" r="1" fill="currentColor" stroke="none"/><rect x="3.6" y="3.6" width="16.8" height="16.8" rx="4"/></svg>',
+    cards: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.2" y="6.2" width="11.6" height="13.6" rx="2.4"/><path d="M7.6 3.6h9a2.4 2.4 0 0 1 2.4 2.4v10.6"/></svg>',
+    math: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 4.5H6.8l5.2 7.5-5.2 7.5h10.7"/></svg>',
+    language: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.6"/><path d="M3.6 12h16.8"/><path d="M12 3.4c2.2 2.3 3.4 5.3 3.4 8.6s-1.2 6.3-3.4 8.6c-2.2-2.3-3.4-5.3-3.4-8.6S9.8 5.7 12 3.4z"/></svg>',
+    code: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m8.5 8-4 4 4 4"/><path d="m15.5 8 4 4-4 4"/><path d="m13.4 5.5-2.8 13"/></svg>'
+  };
+
+  const state = {
+    lang: 'en',
+    lib: null,
+    index: null,
+    indexPromise: null,
+    study: null,
+    studyPromise: null
+  };
+
+  /* ------------------------------ utils ------------------------------ */
+  const $ = (sel, root = document) => root.querySelector(sel);
+  const $$ = (sel, root = document) => Array.from(root.querySelectorAll(sel));
+  const esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const t = (key) => (I18N[state.lang] && I18N[state.lang][key]) || I18N.en[key] || key;
+
+  function fmtSize(bytes) {
+    if (!bytes && bytes !== 0) return '—';
+    if (bytes < 1024) return bytes + ' B';
+    if (bytes < 1024 * 1024) return (bytes / 1024).toFixed(0) + ' KB';
+    return (bytes / 1048576).toFixed(1) + ' MB';
+  }
+  const fmtNum = (n) => (n == null ? '—' : n.toLocaleString('en-US'));
+  const icon = (name) => ICONS[name] || '';
+
+  function toast(msg) {
+    let el = $('.toast');
+    if (!el) {
+      el = document.createElement('div');
+      el.className = 'toast';
+      el.setAttribute('role', 'status');
+      document.body.appendChild(el);
+    }
+    el.textContent = msg;
+    el.classList.add('is-open');
+    clearTimeout(el._timer);
+    el._timer = setTimeout(() => el.classList.remove('is-open'), 2600);
+  }
+
+  /* ------------------------------ i18n apply ------------------------------ */
+  function applyI18n() {
+    document.documentElement.lang = state.lang;
+    document.documentElement.dir = state.lang === 'ar' ? 'rtl' : 'ltr';
+    $$('[data-i18n]').forEach((el) => { el.textContent = t(el.dataset.i18n); });
+    $$('[data-i18n-ph]').forEach((el) => { el.setAttribute('placeholder', t(el.dataset.i18nPh)); });
+    $$('[data-i18n-label]').forEach((el) => { el.setAttribute('aria-label', t(el.dataset.i18nLabel)); });
+    const langBtn = $('[data-lang-toggle]');
+    if (langBtn) {
+      const label = langBtn.querySelector('[data-lang-text]');
+      if (label) label.textContent = t('nav.lang');
+      langBtn.setAttribute('aria-label', t('nav.langLabel'));
+    }
+    const title = document.body.dataset.titleKey;
+    if (title) document.title = t(title) + ' · PHARMA HUB';
+  }
+
+  function setLang(lang) {
+    state.lang = lang === 'ar' ? 'ar' : 'en';
+    try { localStorage.setItem('ph.lang', state.lang); } catch (e) {}
+    applyI18n();
+    document.dispatchEvent(new CustomEvent('ph:lang'));
+  }
+
+  /* ------------------------------ data ------------------------------ */
+  async function loadLib() {
+    if (state.lib) return state.lib;
+    const res = await fetch('data/library.json');
+    if (!res.ok) throw new Error('library ' + res.status);
+    state.lib = await res.json();
+    return state.lib;
+  }
+
+  function loadIndex() {
+    if (state.index) return Promise.resolve(state.index);
+    if (state.indexPromise) return state.indexPromise;
+    state.indexPromise = fetch('data/search-index.json')
+      .then((r) => (r.ok ? r.json() : {}))
+      .then((j) => { state.index = j; return j; })
+      .catch(() => { state.index = {}; return {}; });
+    return state.indexPromise;
+  }
+
+  const subjectBySlug = (slug) => (state.lib ? state.lib.subjects.find((s) => s.slug === slug) : null);
+  const filesOf = (slug) => (state.lib ? state.lib.files.filter((f) => f.subject === slug) : []);
+
+  /* ------------------------------ components ------------------------------ */
+  /* Which lecture file has practice questions / flashcards, keyed by the file id,
+     so every file row can carry the study actions that belong to it. */
+  function loadStudyIndex() {
+    if (state.study) return Promise.resolve(state.study);
+    if (state.studyPromise) return state.studyPromise;
+    state.studyPromise = fetch('data/study/index.json', { cache: 'no-store' })
+      .then((r) => (r.ok ? r.json() : { subjects: [] }))
+      .then((d) => {
+        const map = {};
+        (d.subjects || []).forEach((sub) => (sub.lectures || []).forEach((l) => {
+          map[l.fileId] = { slug: l.slug, questions: l.questions, cards: l.cards };
+        }));
+        state.study = map;
+        return map;
+      })
+      .catch(() => { state.study = {}; return state.study; });
+    return state.studyPromise;
+  }
+
+  function studyRow(f) {
+    const s = state.study && state.study[f.id];
+    if (!s) return '';
+    const bits = [];
+    // A lecture only shows the Questions chip once a question set exists for it.
+    if (s.questions > 0) {
+      bits.push(`<button class="study-chip" data-study-menu="${f.id}" aria-haspopup="dialog">${icon('quiz')}${t('file.questions')}<b>${s.questions}</b></button>`);
+    }
+    if (s.cards > 0) {
+      bits.push(`<a class="study-chip" href="/cards?f=${encodeURIComponent(s.slug)}">${icon('cards')}${t('file.cards')}<b>${s.cards}</b></a>`);
+    }
+    if (s.questions > 0) {
+      bits.push(`<a class="study-chip" href="/sheet?f=${encodeURIComponent(s.slug)}">${icon('book')}${t('file.sheet')}</a>`);
+    }
+    return bits.length ? `<div class="study-actions">${bits.join('')}</div>` : '';
+  }
+
+  function subjectCard(s) {
+    const accent = s.color;
+    return `<a class="subject-card" href="/subject?s=${s.slug}"
+        style="--accent:${accent};--accent-soft:${accent}22;--accent-line:${accent}66" data-subject="${s.slug}">
+        <div class="subject-top">
+          <span class="subject-icon">${icon(s.icon)}</span>
+          <div>
+            <h3>${esc(s.name)}</h3>
+            <div class="ar-name" lang="ar" dir="auto">${esc(s.nameAr)}</div>
+          </div>
+        </div>
+        <div class="subject-figs">
+          <span><b>${s.fileCount}</b> ${t('subjects.files')}</span>
+          <span><b>${s.pages}</b> ${t('subjects.pages')}</span>
+          <span><b>${fmtSize(s.size)}</b></span>
+        </div>
+        <div class="subject-foot">
+          <span class="subject-go">${t('subjects.open')} ${icon('arrow')}</span>
+        </div>
+      </a>`;
+  }
+
+  /* The row's way in is the narrated deck; the original file keeps its own chip.
+     A PowerPoint original carries his own recorded audio, a PDF carries mine. */
+  function deckSlug(f) {
+    const d = (f.derived || []).find((x) => x.deck);
+    return d ? d.deck : '';
+  }
+  function primaryOpen(f, cls) {
+    const slug = deckSlug(f);
+    if (!slug) return `<button class="${cls}" data-preview="${f.id}">${icon('open')}${t('file.open')}</button>`;
+    const label = f.ext === 'pptx' ? t('file.deckOriginal') : t('file.deckNarration');
+    return `<a class="${cls}" href="deck.html?d=${encodeURIComponent(slug)}">${icon('open')}${esc(label)}</a>`;
+  }
+
+  /* Derived copies (a PowerPoint version, a mind map) sit beside the original.
+     The original keeps its name, its bytes and the open/download buttons. */
+  function derivedRow(f) {
+    // A file the site serves itself has no copies to offer, so it gets the same
+    // row controls in their own form: the original, its download, and the menu.
+    if (f.local) {
+      return `<div class="derived-row">
+          <a class="derived-chip" href="${esc(f.openUrl || f.view)}">${icon('open')}<span>${t('file.original')}</span><em>${t('file.orig')}</em></a>
+          <a class="derived-chip" href="${esc(f.download)}" data-download="${f.id}" download>${icon('download')}<span>${t('file.download')}</span><em>${t('file.original')}</em></a>
+          <button class="derived-chip" data-study-menu="${f.id}" aria-haspopup="dialog">${icon('folder')}<span>${t('file.options')}</span></button>
+        </div>`;
+    }
+    const examChip = f.exam
+      ? `<a class="derived-chip exam-chip" href="/exam.html?f=${encodeURIComponent(f.exam.url)}&n=${encodeURIComponent(f.exam.name)}">
+            ${icon('open')}<span>${esc(f.exam.label)}</span><em>${esc(t('file.original'))}</em>
+          </a>`
+      : '';
+    if (!f.derived || !f.derived.length) return examChip ? `<div class="derived-row">${examChip}</div>` : '';
+    return `<div class="derived-row">${examChip}
+        ${f.derived.map((d) => {
+          if (d.deck) {
+            return `<button class="derived-chip" data-preview="${f.id}">
+              ${icon('open')}<span>${t('file.original')}</span><em>${t('file.orig')}</em>
+            </button>`;
+          }
+          const target = d.kind === 'mindmap' ? '' : ' target="_blank" rel="noopener"';
+          return `<a class="derived-chip" href="${esc(d.url)}"${target}>
+            ${icon(d.kind === 'mindmap' ? 'spark' : 'open')}<span>${esc(d.label)}</span><em>${t('file.copy')}</em>
+          </a>`;
+        }).join('')}
+      </div>`;
+  }
+
+  function fileRow(f, opts = {}) {
+    const isPptx = f.ext === 'pptx';
+    const pagesLabel = f.pages ? `<span>${fmtNum(f.pages)} ${isPptx ? t('file.slides') : t('file.pages')}</span>` : '';
+    const lec = f.lecture ? `<span class="lecture-tag">${t('file.lecture')} ${f.lecture}</span>` : '';
+    const subj = opts.showSubject && state.lib
+      ? `<span>${esc((state.lib.subjects.find((s) => s.slug === f.subject) || {}).name || '')}</span>` : '';
+    return `<div class="file-row" data-file="${f.id}">
+        <div class="file-icon ${isPptx ? 'pptx' : ''}">${isPptx ? 'PPTX' : 'PDF'}</div>
+        <div>
+          <a class="file-name" href="#" data-preview="${f.id}">${esc(f.name)}</a>
+          ${f.tag ? `<span class="pair-tag ${f.tag === 'answers' ? 'is-answers' : 'is-questions'}">${t(f.tag === 'answers' ? 'comp.answers' : 'comp.questions')}</span>` : ''}
+          <div class="file-meta">
+            ${subj}
+            ${pagesLabel}
+            <span>${fmtSize(f.size)}</span>
+            <span>${t('file.added')} ${esc(f.modified)}</span>
+            ${lec}
+          </div>
+          ${derivedRow(f)}
+          ${studyRow(f)}
+        </div>
+        <div class="file-actions">
+          ${primaryOpen(f, 'btn btn-sm btn-primary')}
+          <a class="btn btn-sm" href="${f.download}" data-download="${f.id}" rel="noopener"${f.local ? ' download' : ''}>${icon('download')}${t('file.download')}</a>
+        </div>
+      </div>`;
+  }
+
+  /* ------------------------------ recent files ------------------------------ */
+  const RECENT_KEY = 'ph.recent';
+  function readRecent() {
+    try { return JSON.parse(localStorage.getItem(RECENT_KEY) || '[]'); } catch (e) { return []; }
+  }
+  function pushRecent(id) {
+    try {
+      const list = readRecent().filter((x) => x !== id);
+      list.unshift(id);
+      localStorage.setItem(RECENT_KEY, JSON.stringify(list.slice(0, 8)));
+    } catch (e) {}
+  }
+
+  /* ------------------------------ preview modal ------------------------------ */
+  let modalEl = null;
+  function ensureModal() {
+    if (modalEl) return modalEl;
+    modalEl = document.createElement('div');
+    modalEl.className = 'modal';
+    modalEl.setAttribute('role', 'dialog');
+    modalEl.setAttribute('aria-modal', 'true');
+    modalEl.innerHTML = `<div class="modal-card">
+        <div class="modal-head">
+          <span class="modal-title" data-modal-title></span>
+          <div class="modal-actions">
+            <a class="btn btn-sm" data-modal-download rel="noopener">${icon('download')}<span>${t('modal.download')}</span></a>
+            <button class="icon-btn" data-modal-close aria-label="${t('modal.close')}">${icon('close')}</button>
+          </div>
+        </div>
+        <div class="modal-body"><iframe data-modal-frame title="preview" allow="autoplay" loading="lazy"></iframe></div>
+      </div>`;
+    document.body.appendChild(modalEl);
+    modalEl.addEventListener('click', (e) => {
+      if (e.target === modalEl || e.target.closest('[data-modal-close]')) closePreview();
+    });
+    return modalEl;
+  }
+
+  function openPreview(id) {
+    const f = state.lib && state.lib.files.find((x) => x.id === id);
+    if (!f) return;
+    // A file the site serves itself gets the site's own page-by-page reader.
+    if (f.openUrl) {
+      pushRecent(id);
+      document.dispatchEvent(new CustomEvent('ph:recent'));
+      location.href = f.openUrl;
+      return;
+    }
+    const el = ensureModal();
+    $('[data-modal-title]', el).textContent = f.name;
+    $('[data-modal-frame]', el).src = f.preview;
+    $('[data-modal-download]', el).href = f.download;
+    el.classList.add('is-open');
+    document.body.style.overflow = 'hidden';
+    pushRecent(id);
+    document.dispatchEvent(new CustomEvent('ph:recent'));
+  }
+  function closePreview() {
+    if (!modalEl) return;
+    modalEl.classList.remove('is-open');
+    const frame = $('[data-modal-frame]', modalEl);
+    if (frame) frame.src = 'about:blank';
+    document.body.style.overflow = '';
+  }
+
+  /* ------------------------------ search ------------------------------ */
+  function normalize(s) {
+    return String(s || '')
+      .toLowerCase()
+      .replace(/[\u064B-\u065F\u0670]/g, '')
+      .replace(/[أإآ]/g, 'ا')
+      .replace(/ى/g, 'ي')
+      .replace(/ة/g, 'ه')
+      .replace(/[^\p{L}\p{N}]+/gu, ' ')
+      .trim();
+  }
+
+  function highlight(text, terms) {
+    let out = esc(text);
+    terms.forEach((term) => {
+      if (term.length < 2) return;
+      const re = new RegExp('(' + term.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ')', 'gi');
+      out = out.replace(re, '<mark>$1</mark>');
+    });
+    return out;
+  }
+
+  function searchAll(query, filters = {}) {
+    const lib = state.lib;
+    if (!lib) return [];
+    const terms = normalize(query).split(' ').filter((x) => x.length >= 2);
+    if (!terms.length) return [];
+    const results = [];
+    lib.files.forEach((f) => {
+      if (filters.subject && f.subject !== filters.subject) return;
+      if (filters.type && f.ext !== filters.type) return;
+      const nameNorm = normalize(f.name);
+      const subjName = normalize((lib.subjects.find((s) => s.slug === f.subject) || {}).name || '');
+      let score = 0;
+      let nameHits = 0;
+      terms.forEach((term) => {
+        if (nameNorm.includes(term)) { nameHits += 1; score += 12; }
+        else if (subjName.includes(term)) { score += 4; }
+      });
+      let contentHit = null;
+      if (state.index && state.index[f.id]) {
+        const pages = state.index[f.id];
+        for (const [pageNo, pageText] of pages) {
+          const pn = normalize(pageText);
+          let hits = 0;
+          terms.forEach((term) => { if (pn.includes(term)) hits += 1; });
+          if (hits === terms.length || (hits > 0 && terms.length === 1)) {
+            contentHit = { page: pageNo, text: pageText, hits };
+            score += 6 * hits;
+            break;
+          }
+        }
+      }
+      if (nameHits === terms.length) score += 10;
+      if (score > 0) results.push({ file: f, score, contentHit, nameHits });
+    });
+    results.sort((a, b) => b.score - a.score || a.file.name.localeCompare(b.file.name));
+    return results;
+  }
+
+  function snippetFor(hit, terms) {
+    if (!hit) return '';
+    const text = hit.text;
+    const norm = normalize(text);
+    let pos = -1;
+    terms.forEach((term) => {
+      if (pos >= 0) return;
+      const i = norm.indexOf(term);
+      if (i >= 0) pos = i;
+    });
+    if (pos < 0) pos = 0;
+    const start = Math.max(0, pos - 110);
+    const slice = text.slice(start, start + 300);
+    return (start > 0 ? '… ' : '') + highlight(slice, terms) + ' …';
+  }
+
+  /* ------------------------------ pages ------------------------------ */
+  async function renderHome() {
+    const lib = await loadLib();
+    const s = lib.stats;
+
+    const statWrap = $('[data-stats]');
+    if (statWrap) {
+      statWrap.innerHTML = `
+        <div class="stat"><b>${fmtNum(s.subjects)}</b><span>${t('stats.subjects')}</span><small>${t('stats.subjectsNote')}</small></div>
+        <div class="stat"><b>${fmtNum(s.files)}</b><span>${t('stats.files')}</span><small>${t('stats.filesNote')}</small></div>
+        <div class="stat"><b>${fmtNum(s.pages)}</b><span>${t('stats.pages')}</span><small>${t('stats.pagesNote')}</small></div>
+        <div class="stat"><b>${fmtSize(s.size)}</b><span>${t('stats.size')}</span><small>${s.pdf} PDF · ${s.pptx} PPTX</small></div>`;
+    }
+
+    const subjWrap = $('[data-subjects-preview]');
+    if (subjWrap) subjWrap.innerHTML = lib.subjects.map(subjectCard).join('');
+
+    const latest = [...lib.files]
+      .sort((a, b) => String(b.modifiedISO || '').localeCompare(String(a.modifiedISO || '')))
+      .slice(0, 6);
+    const latestWrap = $('[data-latest]');
+    if (latestWrap) latestWrap.innerHTML = latest.map((f) => fileRow(f, { showSubject: true })).join('');
+
+    renderRecent();
+    document.addEventListener('ph:recent', renderRecent);
+  }
+
+  function renderRecent() {
+    const wrap = $('[data-recent]');
+    if (!wrap || !state.lib) return;
+    const ids = readRecent();
+    const files = ids.map((id) => state.lib.files.find((f) => f.id === id)).filter(Boolean);
+    if (!files.length) {
+      wrap.innerHTML = `<div class="empty">
+          <span class="empty-icon">${icon('folder')}</span>
+          <h3>${t('home.recent.title')}</h3>
+          <p>${t('home.recent.empty')}</p>
+        </div>`;
+      return;
+    }
+    wrap.innerHTML = files.map((f) => fileRow(f, { showSubject: true })).join('');
+  }
+
+  async function renderSubjects() {
+    const lib = await loadLib();
+    const wrap = $('[data-subjects]');
+    if (wrap) wrap.innerHTML = lib.subjects.map(subjectCard).join('');
+  }
+
+  async function renderSubjectPage() {
+    const lib = await loadLib();
+    const slug = new URLSearchParams(location.search).get('s') || (lib.subjects[0] && lib.subjects[0].slug);
+    const s = subjectBySlug(slug);
+    if (!s) { location.replace('/subjects'); return; }
+    document.title = s.name + ' · PHARMA HUB';
+    document.body.style.setProperty('--accent', s.color);
+    const files = filesOf(slug);
+
+    const hero = $('[data-subject-hero]');
+    hero.style.setProperty('--accent', s.color);
+    hero.style.setProperty('--accent-soft', s.color + '26');
+    hero.innerHTML = `
+      <div class="breadcrumb"><a href="subjects.html">${t('subject.back')}</a><span>/</span><span>${esc(s.name)}</span></div>
+      <div class="subject-top" style="gap:16px;align-items:center">
+        <span class="subject-icon" style="width:52px;height:52px;border-radius:16px">${icon(s.icon)}</span>
+        <div>
+          <h1>${esc(s.name)}</h1>
+          <div class="ar-name" lang="ar" dir="auto" style="color:var(--muted);font-family:var(--font-ar)">${esc(s.nameAr)}</div>
+        </div>
+      </div>
+      <div class="subject-figs" style="margin-top:16px;font-size:.85rem">
+        <span><b>${files.length}</b> ${t('subjects.files')}</span>
+        <span><b>${s.pdf}</b> PDF</span>
+        <span><b>${s.pptx}</b> PPTX</span>
+        <span><b>${s.pages}</b> ${t('subjects.pages')}</span>
+        <span><b>${fmtSize(s.size)}</b></span>
+      </div>
+      <div class="toolbar" style="margin-top:20px;margin-bottom:0">
+        ${s.folderUrl ? `<a class="btn btn-sm" href="${s.folderUrl}" target="_blank" rel="noopener">${icon('folder')}${t('subject.filesFolder')}</a>` : ''}
+        ${files.length ? `<a class="btn btn-sm btn-ghost" href="/search?s=${s.slug}">${icon('search')}${t('subject.searchInside')}</a>` : ''}
+        ${files.length ? `<a class="btn btn-sm btn-ghost" href="/quiz?s=${s.slug}">${icon('quiz')}${t('subject.exam')}</a>` : ''}
+      </div>
+      <p class="study-note" data-study-note></p>`;
+
+    const withStudy = files.filter((f) => state.study && state.study[f.id]).length;
+    const drawStudyNote = () => {
+      const noteEl = $('[data-study-note]');
+      if (noteEl) {
+        noteEl.textContent = withStudy
+          ? t('file.studyNote').replace('{a}', withStudy).replace('{b}', files.length)
+          : '';
+      }
+    };
+    drawStudyNote();
+    document.addEventListener('ph:lang', drawStudyNote);
+
+    const listWrap = $('[data-file-list]');
+    const chipsWrap = $('[data-filters]');
+    const countWrap = $('[data-count]');
+    const typeCounts = { all: files.length, pdf: s.pdf, pptx: s.pptx };
+
+    const types = [
+      { key: 'all', label: 'filter.all' },
+      { key: 'pdf', label: 'filter.pdf' },
+      { key: 'pptx', label: 'filter.pptx' },
+      { key: 'video', label: 'filter.video', off: true },
+      { key: 'image', label: 'filter.image', off: true },
+      { key: 'exam', label: 'filter.exam', off: true },
+      { key: 'summary', label: 'filter.summary', off: true }
+    ];
+
+    let activeType = 'all';
+    let activeLecture = 'all';
+
+    function draw() {
+      const shown = files.filter((f) => (activeType === 'all' || f.ext === activeType) &&
+        (activeLecture === 'all' || String(f.lecture) === String(activeLecture)));
+      listWrap.innerHTML = shown.length
+        ? shown.map((f) => fileRow(f)).join('')
+        : (!files.length
+          ? `<div class="empty"><span class="empty-icon">${icon('folder')}</span><h3>${t('subject.empty.title')}</h3><p>${t('subject.empty.body')}</p><a class="btn btn-sm" href="/subjects">${t('subject.empty.back')}</a></div>`
+          : `<div class="empty"><span class="empty-icon">${icon('folder')}</span><h3>${t('search.none.title')}</h3><p>${t('filter.empty.hint')}</p></div>`);
+      if (countWrap) countWrap.textContent = `${shown.length} ${t('subject.count')}`;
+    }
+
+    function drawChips() {
+      chipsWrap.innerHTML = types.map((ty) => {
+        const count = ty.key === 'all' ? typeCounts.all : (typeCounts[ty.key] || 0);
+        const disabled = ty.off || count === 0;
+        return `<button class="chip" data-type="${ty.key}" aria-pressed="${activeType === ty.key}" ${disabled ? 'disabled' : ''}>
+            ${t(ty.label)} <span class="count">${count}</span></button>`;
+      }).join('') +
+        (s.lectures.length > 1 ? `<span class="chip-sep" aria-hidden="true"></span>` : '') +
+        s.lectures.map((n) => `<button class="chip" data-lecture="${n}" aria-pressed="${String(activeLecture) === String(n)}">${t('filter.lecture')} ${n}</button>`).join('');
+    }
+
+    chipsWrap.addEventListener('click', (e) => {
+      const btn = e.target.closest('button[data-type], button[data-lecture]');
+      if (!btn) return;
+      if (btn.dataset.type) activeType = btn.dataset.type;
+      if (btn.dataset.lecture) activeLecture = activeLecture === btn.dataset.lecture ? 'all' : btn.dataset.lecture;
+      drawChips(); draw();
+    });
+
+    drawChips(); draw();
+    document.addEventListener('ph:lang', () => { drawChips(); draw(); });
+  }
+
+  async function renderSearchPage() {
+    const lib = await loadLib();
+    const params = new URLSearchParams(location.search);
+    const input = $('[data-search-input]');
+    const out = $('[data-results]');
+    const meta = $('[data-results-meta]');
+    const subjFilter = $('[data-filter-subject]');
+    const typeFilter = $('[data-filter-type]');
+    const suggestions = $('[data-suggestions]');
+    let query = params.get('q') || '';
+    let subj = params.get('s') || '';
+
+    if (subjFilter) {
+      subjFilter.innerHTML = `<option value="">${t('filter.all')}</option>` +
+        lib.subjects.map((s) => `<option value="${s.slug}">${esc(s.name)}</option>`).join('');
+      subjFilter.value = subj;
+    }
+
+    const suggestTerms = ['alkene', 'alkyne', 'gravimetry', 'acid', 'base', 'prescription', 'skeletal', 'blood', 'dose', 'terminology'];
+    if (suggestions) {
+      suggestions.innerHTML = `<span class="small muted" style="align-self:center">${t('search.suggest')}:</span>` +
+        suggestTerms.map((x) => `<button class="chip" data-suggest="${x}">${x}</button>`).join('');
+    }
+
+    input.value = query;
+
+    async function run() {
+      query = input.value.trim();
+      if (query.length < 2) {
+        out.innerHTML = '';
+        meta.textContent = t('search.hint');
+        return;
+      }
+      meta.textContent = t('search.loading');
+      await loadIndex();
+      const terms = normalize(query).split(' ').filter((x) => x.length >= 2);
+      const results = searchAll(query, { subject: subj, type: typeFilter ? typeFilter.value : '' });
+      meta.textContent = `${results.length} ${results.length === 1 ? t('search.result') : t('search.results')}`;
+      if (!results.length) {
+        out.innerHTML = `<div class="empty">
+            <span class="empty-icon">${icon('search')}</span>
+            <h3>${t('search.none.title')}</h3>
+            <p>${t('search.none.body')}</p>
+            <a class="btn btn-sm" href="subjects.html">${t('nav.subjects')}</a>
+          </div>`;
+        return;
+      }
+      out.innerHTML = results.map((r) => {
+        const s = lib.subjects.find((x) => x.slug === r.file.subject);
+        const pages = r.file.pages ? `<span>${fmtNum(r.file.pages)} ${r.file.ext === 'pptx' ? t('file.slides') : t('file.pages')}</span>` : '';
+        const where = r.contentHit
+          ? `<span class="page-ref">${r.file.ext === 'pptx' ? 'slide' : 'page'} ${r.contentHit.page}</span>`
+          : `<span class="page-ref">${t('search.inName')}</span>`;
+        return `<div class="result">
+            <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap">
+              <span class="file-icon ${r.file.ext === 'pptx' ? 'pptx' : ''}" style="width:34px;height:34px;font-size:.58rem">${r.file.ext.toUpperCase()}</span>
+              <a href="#" data-preview="${r.file.id}" class="file-name" style="flex:1;min-width:180px">${highlight(r.file.name, terms)}</a>
+              ${where}
+            </div>
+            <div class="file-meta" style="margin-top:6px">
+              <span>${esc(s ? s.name : '')}</span>${pages}<span>${fmtSize(r.file.size)}</span>
+            </div>
+            ${r.contentHit ? `<div class="snippet">${snippetFor(r.contentHit, terms)}</div>` : ''}
+            <div class="file-actions" style="margin-top:12px">
+              ${primaryOpen(r.file, 'btn btn-sm btn-primary')}
+              <a class="btn btn-sm" href="${r.file.download}" rel="noopener"${r.file.local ? ' download' : ''}>${icon('download')}${t('file.download')}</a>
+            </div>
+          </div>`;
+      }).join('');
+    }
+
+    input.addEventListener('input', debounce(run, 220));
+    if (typeFilter) typeFilter.addEventListener('change', run);
+    if (subjFilter) subjFilter.addEventListener('change', () => { subj = subjFilter.value; run(); });
+    if (suggestions) {
+      suggestions.addEventListener('click', (e) => {
+        const b = e.target.closest('[data-suggest]');
+        if (!b) return;
+        input.value = b.dataset.suggest;
+        run();
+      });
+    }
+    document.addEventListener('ph:lang', () => { if (subjFilter) { subjFilter.options[0].textContent = t('filter.all'); } run(); });
+    if (query) run(); else meta.textContent = t('search.hint');
+  }
+
+  function debounce(fn, ms) {
+    let id;
+    return (...args) => { clearTimeout(id); id = setTimeout(() => fn(...args), ms); };
+  }
+
+  /* ------------------------------ status gate ------------------------------ */
+  /* The board is not a public file any more: a Pages Function at /api/status
+     returns it only for a correct username and password. The unlock lives in this
+     page's memory only, so no refresh, cookie or storage keeps him in. */
+  let statusUnlocked = false;
+  let statusData = null;
+
+  /* The board is not in any public file: the server function hands it over only
+     for a correct username and password. */
+  async function askServer(user, pass) {
+    const res = await fetch('/api/status', {
+      method: 'POST',
+      headers: { 'content-type': 'application/json' },
+      body: JSON.stringify({ user: user, pass: pass })
+    });
+    if (!res.ok) return null;
+    return res.json();
+  }
+
+  async function renderStatusGate() {
+    /* Clear anything an older build may have left on the device. */
+    try { localStorage.removeItem('ph.status'); } catch (e) {}
+
+    const lock = $('[data-lock]');
+    const gated = $('[data-gated]');
+    const out = $('[data-lock-out]');
+    const form = $('[data-lock-form]');
+    const err = $('[data-lock-error]');
+
+    async function showBoard(data) {
+      statusUnlocked = true;
+      statusData = data || statusData;
+      if (lock) lock.hidden = true;
+      if (gated) gated.hidden = false;
+      if (out) out.hidden = false;
+      await renderStatus(statusData);
+    }
+
+    function relock() {
+      statusUnlocked = false;
+      statusData = null;
+      if (lock) lock.hidden = false;
+      if (gated) gated.hidden = true;
+      if (out) out.hidden = true;
+      ['[data-status]', '[data-status-summary]', '[data-legend]', '[data-needs]'].forEach((sel) => {
+        const el = $(sel);
+        if (el) el.innerHTML = '';
+      });
+      if (err) err.hidden = true;
+      if (form) { form.reset(); }
+      const user = $('#lock-user');
+      if (user) user.focus();
+    }
+
+    if (out) out.addEventListener('click', relock);
+    if (statusUnlocked && statusData) { await showBoard(statusData); return; }
+
+    if (lock) lock.hidden = false;
+    if (gated) gated.hidden = true;
+    if (out) out.hidden = true;
+    if (!form) return;
+    const user = $('#lock-user');
+    if (user) user.focus();
+
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const u = (form.user.value || '').trim().toLowerCase();
+      const p = form.pass.value || '';
+      const btn = $('.lock-submit', form);
+      if (btn) { btn.disabled = true; btn.dataset.busy = '1'; }
+      let data = null;
+      try { data = await askServer(u, p); } catch (e2) { data = null; }
+      if (btn) { btn.disabled = false; delete btn.dataset.busy; }
+      if (!data) {
+        if (err) { err.textContent = t('lock.error'); err.hidden = false; }
+        form.pass.value = '';
+        form.pass.focus();
+        return;
+      }
+      if (err) err.hidden = true;
+      form.pass.value = '';
+      statusData = data;
+      await showBoard(data);
+    });
+  }
+
+  async function renderStatus(data) {
+    const wrap = $('[data-status]');
+    const summary = $('[data-status-summary]');
+    const legend = $('[data-legend]');
+    const needs = $('[data-needs]');
+
+    const label = {
+      live: 'status.legend.live',
+      backend: 'status.legend.backend',
+      key: 'status.legend.key',
+      planned: 'status.legend.planned'
+    };
+
+    function draw() {
+      const counts = { live: 0, backend: 0, key: 0, planned: 0 };
+      data.phases.forEach((p) => p.items.forEach((i) => { counts[i.status] = (counts[i.status] || 0) + 1; }));
+
+      if (legend) {
+        legend.innerHTML = ['live', 'backend', 'key', 'planned']
+          .map((k) => `<span class="pill ${k}">${t(label[k])} · ${counts[k]}</span>`).join('');
+      }
+      if (summary) {
+        summary.innerHTML = ['live', 'backend', 'key', 'planned'].map((k) =>
+          `<div class="stat"><b>${counts[k]}</b><span>${t(label[k])}</span></div>`).join('');
+      }
+      if (wrap) {
+        wrap.innerHTML = data.phases.map((p) => `
+          <section class="phase">
+            <div class="phase-head">
+              <h3>${esc(state.lang === 'ar' ? p.titleAr : p.title)}</h3>
+              <span class="small muted">${esc(p.note || '')}</span>
+            </div>
+            <div class="status-grid">
+              ${p.items.map((i) => `
+                <div class="status-item">
+                  <div style="display:flex;gap:8px;align-items:flex-start;justify-content:space-between">
+                    <h4>${esc(state.lang === 'ar' && i.nameAr ? i.nameAr : i.name)}</h4>
+                    <span class="pill ${i.status}">${t(label[i.status])}</span>
+                  </div>
+                  <p>${esc(state.lang === 'ar' && i.detailAr ? i.detailAr : i.detail)}</p>
+                </div>`).join('')}
+            </div>
+          </section>`).join('');
+      }
+      if (needs) {
+        needs.innerHTML = data.needs.map((n) => `
+          <div class="card">
+            <h3>${esc(state.lang === 'ar' && n.titleAr ? n.titleAr : n.title)}</h3>
+            <p>${esc(state.lang === 'ar' && n.bodyAr ? n.bodyAr : n.body)}</p>
+          </div>`).join('');
+      }
+    }
+    draw();
+    document.addEventListener('ph:lang', draw);
+  }
+
+
+  /* ------------------------------ narrated deck ------------------------------ */
+  async function renderDeck() {
+    const slug = new URLSearchParams(location.search).get('d');
+    const res = await fetch(`data/decks/${encodeURIComponent(slug || '')}.json`);
+    if (!res.ok) throw new Error('deck ' + res.status);
+    const deck = await res.json();
+    document.title = `${deck.title} · PHARMA HUB`;
+
+    const audio = $('[data-deck-audio]');
+    const img = $('[data-deck-img]');
+    const progress = $('[data-deck-progress]');
+    const statusEl = $('[data-deck-status]');
+    const textEl = $('[data-deck-text]');
+    const playBtn = $('[data-deck-play]');
+    const playLabel = $('[data-deck-play-label]');
+    const linksEl = $('[data-deck-links]');
+    const crumb = $('[data-deck-crumb]');
+    let idx = 0;
+    let audioOk = true;
+    let playAfterLoad = false;
+    // Two tracks per slide: the clip recorded inside his own PowerPoint, and my
+    // narration as a side explanation. The original plays by default when it exists.
+    const hasOriginal = !!(deck.originalAudio && deck.originalAudio.status === 'embedded');
+    /* His own recording is the track the page opens on. The choice is not
+       remembered, so every visit starts from the original again; anyone who
+       wants the other one taps «شرح AI». */
+    let track = hasOriginal ? 'original' : 'narration';
+    try { localStorage.removeItem('ph.deckTrack'); } catch (e) {}
+    function clipFor(slide) {
+      if (track === 'original') return slide.audioOriginal || slide.audio || '';
+      return slide.audio || slide.audioOriginal || '';
+    }
+    function drawTrackLabels() {
+      $$('[data-deck-track]').forEach((b) => {
+        b.textContent = b.dataset.deckTrack === 'original' ? t('deck.trackOriginal') : t('deck.trackNarration');
+      });
+      $$('[data-fs-track]').forEach((b) => {
+        b.textContent = b.dataset.fsTrack === 'original' ? t('deck.trackOriginal') : t('deck.trackNarration');
+      });
+    }
+    drawTrackLabels();
+    document.addEventListener('ph:lang', drawTrackLabels);
+    function drawTracks() {
+      const box = $('[data-deck-tracks]');
+      if (!box) return;
+      box.hidden = !hasOriginal;
+      $$('[data-fs-track]').forEach((b) => {
+        const on = b.dataset.fsTrack === track;
+        b.classList.toggle('is-on', on);
+        b.setAttribute('aria-pressed', on ? 'true' : 'false');
+      });
+      const fsTracks = $('[data-deck-fs-tracks]');
+      if (fsTracks) fsTracks.hidden = !hasOriginal;
+      $$('[data-deck-track]', box).forEach((b) => {
+        const on = b.dataset.deckTrack === track;
+        b.classList.toggle('btn-primary', on);
+        b.classList.toggle('is-on', on);
+        b.setAttribute('aria-pressed', on ? 'true' : 'false');
+      });
+    }
+
+    /* The play button names the track it will actually play, so the original
+       clip and my narration are never confused with each other. */
+    function playLabelText() {
+      if (!audio.paused) return 'Pause';
+      const s = deck.slides[idx];
+      const playingOriginal = track === 'original' && hasOriginal && s && s.audioOriginal;
+      return playingOriginal ? 'Play original' : 'Play narration';
+    }
+
+    $('[data-deck-title]').textContent = deck.title;
+    $('[data-deck-sub]').textContent = deck.subject;
+    if (crumb) {
+      crumb.innerHTML = `<a href="/subjects">${t('subject.back')}</a><span>/</span>
+        <a href="/subject?s=${deck.subjectSlug}">${esc(deck.subject)}</a><span>/</span>
+        <span>${esc(deck.original.name)}</span>`;
+    }
+    if (linksEl) {
+      linksEl.innerHTML = `
+        <a class="btn btn-sm" href="${deck.deckUrl}" download>${icon('download')}PowerPoint</a>
+        ${deck.mindmapUrl ? `<a class="btn btn-sm" href="${deck.mindmapUrl}" target="_blank" rel="noopener">${icon('spark')}Mind map</a>` : ''}
+        <a class="btn btn-sm btn-ghost" href="${deck.original.download}">${icon('download')}Original</a>`;
+    }
+
+    function setStatus() {
+      if (audioOk && track === 'original' && deck.originalAudio && deck.originalAudio.status === 'embedded') {
+        const s = deck.slides[idx];
+        if (s && !s.audioOriginal) {
+          statusEl.innerHTML = `<span class="pill key">هذه السلايد ليس فيها صوت أصلي في الملف</span>`;
+          playBtn.disabled = false;
+          playLabel.textContent = playLabelText();
+          return;
+        }
+      }
+      if (!audioOk) {
+        statusEl.innerHTML = `<span class="pill key">Narration not generated yet</span>`;
+        playBtn.disabled = true;
+        playLabel.textContent = 'Narration pending';
+      } else {
+        statusEl.textContent = '';
+        playBtn.disabled = false;
+        playLabel.textContent = playLabelText();
+      }
+    }
+
+    /* The picture must be on screen before its clip starts, so a clip never
+       describes something the viewer cannot see yet. Each slide's image is
+       preloaded and decoded first; only then does the clip load and play. */
+    const preloaded = new Map();
+    function preload(i) {
+      const s = deck.slides[i];
+      if (!s || !s.image) return Promise.resolve();
+      if (preloaded.has(s.image)) return preloaded.get(s.image);
+      const p = new Promise((resolve) => {
+        const im = new Image();
+        im.onload = () => { if (im.decode) im.decode().then(resolve).catch(resolve); else resolve(); };
+        im.onerror = () => resolve();
+        im.src = s.image;
+      });
+      preloaded.set(s.image, p);
+      return p;
+    }
+    /* Warm the clips before they are needed. The first slide's clip is fetched as
+       soon as the deck opens, and every slide warms the next three, so a tap on
+       play has the bytes already in hand instead of starting a download. */
+    const warmed = new Map();
+    function warm(url) {
+      if (!url || warmed.has(url)) return;
+      const a = new Audio();
+      a.preload = 'auto';
+      a.src = url;
+      a.load();
+      warmed.set(url, a);
+      if (warmed.size > 8) {
+        const oldest = warmed.keys().next().value;
+        const drop = warmed.get(oldest);
+        warmed.delete(oldest);
+        try { drop.src = ''; } catch (e) {}
+      }
+    }
+    function warmAhead(from) {
+      for (let k = 0; k <= 3; k += 1) {
+        const s = deck.slides[from + k];
+        if (!s) break;
+        warm(clipFor(s));
+      }
+    }
+    let showToken = 0;
+    async function show(i, autoplay) {
+      const token = ++showToken;
+      idx = Math.max(0, Math.min(deck.slides.length - 1, i));
+      const slide = deck.slides[idx];
+      audio.pause();
+      progress.textContent = `Slide ${slide.n} of ${deck.slides.length}`;
+      syncBigPlay();
+      if (fsProgress) fsProgress.textContent = progress.textContent;
+      textEl.textContent = slide.text || '';
+      const clip = clipFor(slide);
+      audioOk = !!clip;
+      triedAlt = false;
+      setStatus();
+      await preload(idx);
+      if (token !== showToken) return;
+      img.src = slide.image;
+      if (stageEl) stageEl.style.setProperty('--fs-bg', `url("${slide.image}")`);
+      img.alt = `${deck.title} — slide ${slide.n}`;
+      img.dataset.slide = String(slide.n);
+      try { await img.decode(); } catch (e) {}
+      if (token !== showToken) return;
+      playAfterLoad = !!autoplay;
+      audio.preload = 'auto';
+      audio.src = clip;
+      audio.dataset.slide = String(slide.n);
+      audio.dataset.track = track;
+      if (autoplay && audioOk) {
+        if (audio.readyState < 3) statusEl.innerHTML = `<span class="pill key" data-loading>جاري تحميل الصوت…</span>`;
+        audio.play().catch(() => { playLabel.textContent = 'Tap play'; });
+      }
+      preload(idx + 1);
+      preload(idx + 2);
+      warmAhead(idx + 1);
+    }
+
+    const autoBox = $('[data-deck-auto]');
+    let autoNext = true;
+    try { autoNext = localStorage.getItem('ph.deckAuto') !== 'off'; } catch (e) {}
+    if (autoBox) {
+      autoBox.checked = autoNext;
+      autoBox.addEventListener('change', () => {
+        autoNext = autoBox.checked;
+        try { localStorage.setItem('ph.deckAuto', autoNext ? 'on' : 'off'); } catch (e) {}
+      });
+    }
+    audio.addEventListener('ended', () => {
+      // one advance per clip: ignore an ended event from a clip we already left
+      const s = deck.slides[idx];
+      const cur = audio.currentSrc || '';
+      const expected = s ? clipFor(s) : '';
+      if (s && expected && cur && !cur.endsWith(expected)) return;
+      if (idx + 1 < deck.slides.length) show(idx + 1, autoNext);
+      else setStatus();
+    });
+    audio.addEventListener('playing', () => {
+      const pill = $('[data-loading]');
+      if (pill) pill.remove();
+    });
+    audio.addEventListener('play', () => { playLabel.textContent = 'Pause'; syncBigPlay(); });
+    audio.addEventListener('pause', () => { if (audioOk) playLabel.textContent = playLabelText(); syncBigPlay(); });
+    let triedAlt = false;
+    audio.addEventListener('error', () => {
+      // accept either .wav or .mp3 for a slide's narration
+      const current = audio.getAttribute('src') || '';
+      if (!triedAlt && current.endsWith('.wav')) {
+        triedAlt = true;
+        audio.src = current.replace(/\.wav$/, '.mp3');
+        if (playAfterLoad) audio.play().catch(() => { playLabel.textContent = 'Tap play'; });
+        return;
+      }
+      audioOk = false;
+      setStatus();
+    });
+
+    /* One obvious play control on the picture itself: shown whenever the clip is
+       paused or has not started, gone the moment it plays. */
+    const bigPlay = $('[data-deck-bigplay]');
+    function syncBigPlay() {
+      if (!bigPlay) return;
+      const s = deck.slides[idx];
+      const hasClip = !!clipFor(s);
+      // Only the opening slide carries the big centre button.
+      bigPlay.hidden = !(idx === 0 && audio.paused && hasClip);
+    }
+    if (bigPlay) bigPlay.addEventListener('click', () => {
+      playBtn.click();
+      syncBigPlay();
+    });
+    playBtn.addEventListener('click', () => {
+      if (!audioOk) return;
+      if (audio.paused) audio.play().catch(() => { playLabel.textContent = 'Tap play'; });
+      else audio.pause();
+    });
+    $$('[data-deck-track]').forEach((b) => b.addEventListener('click', () => {
+      if (b.dataset.deckTrack === track) return;
+      track = b.dataset.deckTrack;
+      drawTracks();
+      warmAhead(idx);
+      const wasPlaying = !audio.paused;
+      show(idx, wasPlaying);
+    }));
+    drawTracks();
+    warmAhead(0);
+
+    /* Full screen behaves like a video player: the slide is the screen, the
+       controls float over the picture, a tap brings them back, and they fade out
+       after three idle seconds leaving only the slide. The place in the deck is
+       kept: the same slide, playing or paused exactly as it was. */
+    const deckEl = $('.deck');
+    const fullBtn = $('[data-deck-full]');
+    const fsWrap = $('[data-deck-fs]');
+    const fsBar = $('[data-deck-fs-bar]');
+    const fsProgress = $('[data-fs-progress]');
+    const fsPlay = $('[data-fs-play]');
+    let fsOn = false;
+    let fsTimer = 0;
+
+    function fsSyncPlay() {
+      if (fsPlay) {
+        fsPlay.textContent = audio.paused ? '▶' : '❚❚';
+        fsPlay.setAttribute('aria-label', audio.paused ? 'Play' : 'Pause');
+        fsPlay.title = audio.paused ? 'Play' : 'Pause';
+      }
+      if (fsProgress) fsProgress.textContent = progress.textContent || '';
+    }
+    function fsShow() {
+      if (!fsOn || !fsWrap) return;
+      fsWrap.classList.remove('is-hidden');
+      clearTimeout(fsTimer);
+      fsTimer = setTimeout(fsHide, 3000);
+    }
+    function fsHide() {
+      if (!fsOn || !fsWrap) return;
+      fsWrap.classList.add('is-hidden');
+      clearTimeout(fsTimer);
+    }
+    function enterFs() {
+      if (!deckEl || fsOn) return;
+      fsOn = true;
+      deckEl.classList.add('is-fs');
+      if (fsWrap) { fsWrap.hidden = false; fsWrap.classList.remove('is-hidden'); }
+      document.documentElement.style.overflow = 'hidden';
+      document.body.style.overflow = 'hidden';
+      fsSyncPlay();
+      // Real full screen where the browser allows it; the fixed overlay is the
+      // fallback that keeps iPhone Safari in the same player view.
+      try {
+        const p = deckEl.requestFullscreen
+          ? deckEl.requestFullscreen({ navigationUI: 'hide' })
+          : (deckEl.webkitRequestFullscreen ? deckEl.webkitRequestFullscreen() : null);
+        if (p && p.catch) p.catch(() => {});
+      } catch (e) {}
+      fsShow();
+    }
+    function exitFs() {
+      if (!fsOn) return;
+      fsOn = false;
+      clearTimeout(fsTimer);
+      if (deckEl) deckEl.classList.remove('is-fs');
+      if (fsWrap) fsWrap.hidden = true;
+      document.documentElement.style.overflow = '';
+      document.body.style.overflow = '';
+      try {
+        if (document.fullscreenElement && document.exitFullscreen) document.exitFullscreen().catch(() => {});
+        else if (document.webkitFullscreenElement && document.webkitExitFullscreen) document.webkitExitFullscreen();
+      } catch (e) {}
+    }
+    if (fullBtn) fullBtn.addEventListener('click', enterFs);
+    const stageFsBtn = $('[data-deck-fs-open]');
+    if (stageFsBtn) stageFsBtn.addEventListener('click', enterFs);
+    /* The player never crops a slide: everything on it stays visible. Any fill
+       preference stored by the earlier trial is cleared here. */
+    try { localStorage.removeItem('ph.deckFill'); } catch (e) {}
+    if (fsWrap) {
+      $('[data-fs-close]', fsWrap).addEventListener('click', exitFs);
+      $('[data-fs-prev]', fsWrap).addEventListener('click', () => { $('[data-deck-prev]').click(); fsShow(); });
+      $('[data-fs-next]', fsWrap).addEventListener('click', () => { $('[data-deck-next]').click(); fsShow(); });
+      $('[data-fs-play]', fsWrap).addEventListener('click', () => { playBtn.click(); fsSyncPlay(); fsShow(); });
+      $$('[data-fs-track]', fsWrap).forEach((b) => b.addEventListener('click', () => {
+        const want = b.dataset.fsTrack;
+        const src = want && $(`[data-deck-track="${want}"]`);
+        if (src && want !== track) src.click();
+        fsShow();
+      }));
+      if (fsBar) fsBar.addEventListener('pointerdown', fsShow);
+    }
+    const stageEl = $('.deck-stage');
+    if (stageEl) stageEl.addEventListener('click', () => {
+      if (!fsOn || !fsWrap) return;
+      if (fsWrap.classList.contains('is-hidden')) fsShow(); else fsHide();
+    });
+    document.addEventListener('fullscreenchange', () => { if (!document.fullscreenElement && fsOn) exitFs(); });
+    document.addEventListener('webkitfullscreenchange', () => { if (!document.webkitFullscreenElement && fsOn) exitFs(); });
+    audio.addEventListener('play', fsSyncPlay);
+    audio.addEventListener('pause', fsSyncPlay);
+    /* Flipping to another slide plays it straight away: the one tap on the big
+       button is only needed for the slide the page opens on. */
+    $('[data-deck-prev]').addEventListener('click', () => show(idx - 1, true));
+    $('[data-deck-next]').addEventListener('click', () => show(idx + 1, true));
+
+    show(0, false);
+  }
+
+  /* ------------------------------ command palette ------------------------------ */
+  let paletteEl = null;
+  let paletteActive = 0;
+  function ensurePalette() {
+    if (paletteEl) return paletteEl;
+    paletteEl = document.createElement('div');
+    paletteEl.className = 'palette';
+    paletteEl.innerHTML = `<div class="palette-card">
+        <input class="palette-input" type="text" autocomplete="off" spellcheck="false" />
+        <div class="palette-list" role="listbox"></div>
+      </div>`;
+    document.body.appendChild(paletteEl);
+    const input = $('.palette-input', paletteEl);
+    input.setAttribute('placeholder', t('palette.placeholder'));
+    input.addEventListener('input', () => drawPalette(input.value));
+    paletteEl.addEventListener('click', (e) => { if (e.target === paletteEl) closePalette(); });
+    return paletteEl;
+  }
+
+  function paletteItems(q) {
+    const items = [];
+    const navs = [
+      { label: t('nav.home'), href: '/' },
+      { label: t('nav.subjects'), href: '/subjects' },
+      { label: t('nav.study'), href: '/study' },
+      { label: t('nav.tools'), href: '/tools' },
+      { label: t('nav.search'), href: '/search' },
+      { label: t('nav.status'), href: '/status' },
+      { label: t('nav.about'), href: '/about' }
+    ];
+    navs.forEach((n) => items.push({ label: n.label, tag: t('palette.go'), href: n.href }));
+    if (state.lib) {
+      const term = normalize(q);
+      state.lib.subjects.forEach((s) => {
+        if (!term || normalize(s.name).includes(term) || normalize(s.nameAr).includes(term))
+          items.push({ label: s.name, tag: t('nav.subjects'), href: `/subject?s=${s.slug}` });
+      });
+      if (term.length >= 2) {
+        searchAll(q).slice(0, 8).forEach((r) => items.push({
+          label: r.file.name, tag: r.contentHit ? `${t('palette.pages')} ${r.contentHit.page}` : t('palette.files'),
+          preview: r.file.id, sub: (state.lib.subjects.find((s) => s.slug === r.file.subject) || {}).name
+        }));
+      }
+    }
+    return items.slice(0, 12);
+  }
+
+  function drawPalette(q) {
+    const list = $('.palette-list', paletteEl);
+    const items = paletteItems(q);
+    paletteActive = 0;
+    list.innerHTML = items.length
+      ? items.map((it, i) => `<button class="palette-item ${i === 0 ? 'is-active' : ''}" data-idx="${i}" role="option">
+            <span>${esc(it.label)}</span><span class="tag">${esc(it.tag)}</span></button>`).join('')
+      : `<div class="palette-item">${t('palette.none')}</div>`;
+    list._items = items;
+  }
+
+  function openPalette() {
+    ensurePalette().classList.add('is-open');
+    const input = $('.palette-input', paletteEl);
+    input.value = '';
+    drawPalette('');
+    setTimeout(() => input.focus(), 30);
+  }
+  function closePalette() { if (paletteEl) paletteEl.classList.remove('is-open'); }
+
+  function paletteChoose(idx) {
+    const list = $('.palette-list', paletteEl);
+    const it = list && list._items && list._items[idx];
+    if (!it) return;
+    closePalette();
+    if (it.preview) openPreview(it.preview);
+    else if (it.href) location.href = it.href;
+  }
+
+  /* ------------------------------ global wiring ------------------------------ */
+  function wireGlobal() {
+    document.addEventListener('click', (e) => {
+      const previewBtn = e.target.closest('[data-preview]');
+      if (previewBtn) {
+        e.preventDefault();
+        openPreview(previewBtn.dataset.preview);
+        return;
+      }
+      const dl = e.target.closest('[data-download]');
+      if (dl) { pushRecent(dl.dataset.download); toast(t('toast.download')); }
+      const studyMenuBtn = e.target.closest('[data-study-menu]');
+      if (studyMenuBtn) { e.preventDefault(); openFileMenu(studyMenuBtn.dataset.studyMenu); return; }
+      const langBtn = e.target.closest('[data-lang-toggle]');
+      if (langBtn) { setLang(state.lang === 'en' ? 'ar' : 'en'); return; }
+      const searchBtn = e.target.closest('[data-open-search]');
+      if (searchBtn) { openPalette(); }
+      const menuBtn = e.target.closest('[data-open-menu]');
+      if (menuBtn) { openPalette(); }
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') { e.preventDefault(); openPalette(); }
+      if (e.key === 'Escape') { closePalette(); closePreview(); }
+      if (paletteEl && paletteEl.classList.contains('is-open')) {
+        const items = $('.palette-list', paletteEl)._items || [];
+        if (e.key === 'ArrowDown' || e.key === 'ArrowUp') {
+          e.preventDefault();
+          paletteActive = Math.max(0, Math.min(items.length - 1, paletteActive + (e.key === 'ArrowDown' ? 1 : -1)));
+          $$('.palette-item', paletteEl).forEach((el, i) => el.classList.toggle('is-active', i === paletteActive));
+        }
+        if (e.key === 'Enter') { e.preventDefault(); paletteChoose(paletteActive); }
+      }
+    });
+
+    if (paletteEl) {
+      $('.palette-list', paletteEl).addEventListener('click', (e) => {
+        const btn = e.target.closest('[data-idx]');
+        if (btn) paletteChoose(Number(btn.dataset.idx));
+      });
+    }
+
+    // language init
+    // Arabic is the default; a visitor who picks English keeps it on the next visit.
+    let saved = 'ar';
+    try { saved = localStorage.getItem('ph.lang') || 'ar'; } catch (e) {}
+    state.lang = saved === 'ar' ? 'ar' : 'en';
+    applyI18n();
+
+    // PWA: the service worker makes it installable and keeps it working offline.
+    if ('serviceWorker' in navigator && location.protocol === 'https:') {
+      window.addEventListener('load', () => {
+        navigator.serviceWorker.register('sw.js').catch(() => {});
+      });
+    }
+    setupInstall();
+  }
+
+  /* ------------------------------ install prompt ------------------------------ */
+  /* A quiet suggestion, once, in the site's own language: the browser's real
+     install flow where it exists, the Safari steps where it does not. It never
+     comes back after he installs or says not now. */
+  function setupInstall() {
+    const standalone = (window.matchMedia && window.matchMedia('(display-mode: standalone)').matches) || navigator.standalone === true;
+    let off = false;
+    try { off = localStorage.getItem('ph.install') === 'off'; } catch (e) {}
+    if (standalone || off) return;
+    /* Once per visit is enough: after the first page it has been seen, and it
+       must not follow him from page to page while he is reading. */
+    let seen = false;
+    try { seen = sessionStorage.getItem('ph.installShown') === '1'; } catch (e) {}
+    if (seen) return;
+    const ua = navigator.userAgent || '';
+    const isIOS = /iPad|iPhone|iPod/.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+    let deferred = null;
+    let card = null;
+
+    function remember() { try { localStorage.setItem('ph.install', 'off'); } catch (e) {} }
+    function close() { if (card) { card.remove(); card = null; } }
+    function render(kind) {
+      try { if (localStorage.getItem('ph.install') === 'off') return; } catch (e) {}
+      close();
+      const wrap = document.createElement('div');
+      wrap.className = 'install-sheet';
+      wrap.innerHTML = `<div class="install-card" role="dialog" aria-live="polite">
+          <img class="install-icon" src="assets/img/icon-192.png" alt="" width="48" height="48" />
+          <div class="install-body">
+            <h4>${t('install.title')}</h4>
+            <p>${t('install.body')}</p>
+            <p class="install-by">${t('install.by')}</p>
+            ${kind === 'ios' ? `<p class="install-steps">${t('install.iosSteps')}</p>` : ''}
+            <div class="install-actions">
+              ${kind === 'ios' ? '' : `<button class="btn btn-sm btn-primary" data-install-go>${t('install.cta')}</button>`}
+              <button class="btn btn-sm btn-ghost" data-install-close>${t('install.later')}</button>
+            </div>
+          </div>
+        </div>`;
+      document.body.appendChild(wrap);
+      card = wrap;
+      try { sessionStorage.setItem('ph.installShown', '1'); } catch (e) {}
+      $('[data-install-close]', wrap).addEventListener('click', () => { remember(); close(); });
+      const go = $('[data-install-go]', wrap);
+      if (go) go.addEventListener('click', async () => {
+        if (!deferred) { remember(); close(); return; }
+        deferred.prompt();
+        try { await deferred.userChoice; } catch (e) {}
+        deferred = null;
+        remember();
+        close();
+      });
+      document.addEventListener('ph:lang', () => { if (card) render(kind); }, { once: true });
+    }
+
+    window.addEventListener('beforeinstallprompt', (e) => {
+      e.preventDefault();
+      deferred = e;
+      setTimeout(() => { if (!card) render('native'); }, 2200);
+    });
+    window.addEventListener('appinstalled', () => { remember(); close(); });
+    if (isIOS) setTimeout(() => { if (!card && !deferred) render('ios'); }, 2600);
+  }
+
+  /* ------------------------------ file chooser ------------------------------ */
+  /* One lecture, everything about it: the Questions chip asks what he wants to do
+     instead of jumping straight into the quiz. */
+  function closeFileMenu() {
+    const m = $('[data-file-menu]');
+    if (m) m.remove();
+    document.removeEventListener('keydown', menuEsc);
+  }
+  function menuEsc(e) { if (e.key === 'Escape') closeFileMenu(); }
+
+  function openFileMenu(id) {
+    const f = state.lib && state.lib.files.find((x) => x.id === id);
+    if (!f) return;
+    const st = state.study && state.study[id];
+    const slug = st ? st.slug : '';
+    closeFileMenu();
+    const items = [];
+    if (slug && st.questions > 0) {
+      items.push(`<a class="chooser-item" href="/quiz?f=${encodeURIComponent(slug)}">${icon('quiz')}<span><b>${t('menu.solve')}</b><em>${t('menu.solveSub').replace('{n}', st.questions)}</em></span></a>`);
+      items.push(`<a class="chooser-item" href="/sheet?f=${encodeURIComponent(slug)}">${icon('book')}<span><b>${t('menu.sheet')}</b><em>${t('menu.sheetSub')}</em></span></a>`);
+      items.push(`<a class="chooser-item" href="/sheet?f=${encodeURIComponent(slug)}&print=1" target="_blank" rel="noopener">${icon('download')}<span><b>${t('menu.print')}</b><em>${t('menu.printSub')}</em></span></a>`);
+    }
+    if (slug && st.cards > 0) {
+      items.push(`<a class="chooser-item" href="/cards?f=${encodeURIComponent(slug)}">${icon('cards')}<span><b>${t('menu.cards')}</b><em>${t('menu.cardsSub').replace('{n}', st.cards)}</em></span></a>`);
+    }
+    items.push(`<button class="chooser-item" data-chooser-view="${f.id}">${icon('open')}<span><b>${t('menu.view')}</b><em>${t('menu.viewSub')}</em></span></button>`);
+    items.push(`<a class="chooser-item" href="${f.view}" target="_blank" rel="noopener">${icon('folder')}<span><b>${t('menu.originalFile')}</b><em>${t('menu.originalSub')}</em></span></a>`);
+    items.push(`<a class="chooser-item" href="${f.download}" data-download="${f.id}" rel="noopener"${f.local ? ' download' : ''}>${icon('download')}<span><b>${t('menu.download')}</b><em>${t('menu.downloadSub')}</em></span></a>`);
+
+    const wrap = document.createElement('div');
+    wrap.className = 'modal is-open';
+    wrap.setAttribute('data-file-menu', '');
+    wrap.innerHTML = `<div class="modal-card chooser-card" role="dialog" aria-modal="true" aria-label="${esc(f.name)}">
+        <div class="modal-head">
+          <span class="modal-title">${esc(f.name)}</span>
+          <button class="btn btn-sm" data-chooser-close>${t('menu.close')}</button>
+        </div>
+        <div class="chooser-body">${items.join('')}</div>
+      </div>`;
+    document.body.appendChild(wrap);
+    document.addEventListener('keydown', menuEsc);
+    wrap.addEventListener('click', (e) => {
+      if (e.target === wrap || e.target.closest('[data-chooser-close]')) { closeFileMenu(); return; }
+      const v = e.target.closest('[data-chooser-view]');
+      if (v) { closeFileMenu(); openPreview(v.dataset.chooserView); }
+    });
+  }
+
+  /* ------------------------------ boot ------------------------------ */
+  async function boot() {
+    wireGlobal();
+    const page = document.body.dataset.page;
+    if (page === 'home' || page === 'subject' || page === 'search') await loadStudyIndex();
+    try {
+      if (page === 'home') await renderHome();
+      else if (page === 'subjects') await renderSubjects();
+      else if (page === 'subject') await renderSubjectPage();
+      else if (page === 'search') await renderSearchPage();
+      else if (page === 'status') await renderStatusGate();
+      else if (page === 'deck') await renderDeck();
+      else if (page === 'about') await loadLib();
+    } catch (err) {
+      const main = $('main');
+      if (main) {
+        main.insertAdjacentHTML('afterbegin', `<div class="wrap" style="padding-top:40px">
+            <div class="empty"><span class="empty-icon">${icon('info')}</span>
+            <h3>${t('error.title')}</h3><p>${t('error.body')}</p></div></div>`);
+      }
+      console.error(err);
+    }
+  }
+
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot);
+  else boot();
+
+  return { openPreview, setLang, toast, icon, loadLib, get lang() { return state.lang; } };
+})();

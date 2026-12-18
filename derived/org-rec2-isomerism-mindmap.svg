@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1680 1718" width="100%" preserveAspectRatio="xMidYMid meet" style="display:block;background:#080D1B" font-family="Sora, Inter, Segoe UI, sans-serif">
+<defs>
+<linearGradient id="rootGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0E1B33"/><stop offset="100%" stop-color="#10122A"/></linearGradient>
+<radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#00E5FF" stop-opacity="0.22"/><stop offset="100%" stop-color="#00E5FF" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1680" height="1718" fill="#080D1B"/>
+<ellipse cx="840.0" cy="859.0" rx="880" ry="819.0" fill="url(#glow)"/>
+<rect x="80" y="763.0" width="380" height="192" rx="26" fill="url(#rootGrad)" stroke="#00E5FF" stroke-width="2"/>
+<text x="108" y="821.0" fill="#00E5FF" font-size="15" letter-spacing="3">LECTURE</text>
+<text x="108" y="863.0" fill="#EAF0FF" font-size="30" font-weight="700">Constitutional</text>
+<text x="108" y="897.0" fill="#EAF0FF" font-size="30" font-weight="700">isomerism and</text>
+<text x="108" y="931.0" fill="#EAF0FF" font-size="30" font-weight="700">tautomerism</text>
+<text x="108" y="979.0" fill="#8B97BA" font-size="15">Organic chemistry 1</text>
+<path d="M 460 859.0 C 520 859.0, 540 180.0, 600 180.0" fill="none" stroke="#00E5FF" stroke-width="2.2" opacity="0.55"/>
+<rect x="600" y="151.0" width="330" height="58" rx="14" fill="#00E5FF" fill-opacity="0.12" stroke="#00E5FF" stroke-opacity="0.65" stroke-width="1.6"/>
+<text x="618" y="179.0" fill="#00E5FF" font-size="19" font-weight="600">Two kinds of isomer</text>
+<path d="M 930 180.0 L 968 180.0" stroke="#00E5FF" stroke-width="1.4" opacity="0.35"/>
+<text x="986" y="128.0" fill="#EAF0FF" font-size="16" opacity="0.92">Structural isomers: same formula, different</text>
+<text x="986" y="150.0" fill="#EAF0FF" font-size="16" opacity="0.92">connectivity</text>
+<text x="986" y="182.0" fill="#EAF0FF" font-size="16" opacity="0.92">Stereoisomers: same connectivity, different</text>
+<text x="986" y="204.0" fill="#EAF0FF" font-size="16" opacity="0.92">arrangement in space</text>
+<text x="986" y="236.0" fill="#EAF0FF" font-size="16" opacity="0.92">Stereoisomers are not constitutional isomers</text>
+<path d="M 460 859.0 C 520 859.0, 540 327.0, 600 327.0" fill="none" stroke="#A855F7" stroke-width="2.2" opacity="0.55"/>
+<rect x="600" y="298.0" width="330" height="58" rx="14" fill="#A855F7" fill-opacity="0.12" stroke="#A855F7" stroke-opacity="0.65" stroke-width="1.6"/>
+<text x="618" y="326.0" fill="#A855F7" font-size="19" font-weight="600">Chain isomerism</text>
+<path d="M 930 327.0 L 968 327.0" stroke="#A855F7" stroke-width="1.4" opacity="0.35"/>
+<text x="986" y="302.0" fill="#EAF0FF" font-size="16" opacity="0.92">The carbon skeleton differs: straight or</text>
+<text x="986" y="324.0" fill="#EAF0FF" font-size="16" opacity="0.92">branched</text>
+<text x="986" y="356.0" fill="#EAF0FF" font-size="16" opacity="0.92">C4H10 is n-butane or 2-methylpropane</text>
+<path d="M 460 859.0 C 520 859.0, 540 436.0, 600 436.0" fill="none" stroke="#00FFA3" stroke-width="2.2" opacity="0.55"/>
+<rect x="600" y="407.0" width="330" height="58" rx="14" fill="#00FFA3" fill-opacity="0.12" stroke="#00FFA3" stroke-opacity="0.65" stroke-width="1.6"/>
+<text x="618" y="435.0" fill="#00FFA3" font-size="19" font-weight="600">Positional isomerism</text>
+<path d="M 930 436.0 L 968 436.0" stroke="#00FFA3" stroke-width="1.4" opacity="0.35"/>
+<text x="986" y="422.0" fill="#EAF0FF" font-size="16" opacity="0.92">Same functional group in a different position</text>
+<text x="986" y="454.0" fill="#EAF0FF" font-size="16" opacity="0.92">C4H8 is but-1-ene or but-2-ene</text>
+<path d="M 460 859.0 C 520 859.0, 540 545.0, 600 545.0" fill="none" stroke="#387BFF" stroke-width="2.2" opacity="0.55"/>
+<rect x="600" y="516.0" width="330" height="58" rx="14" fill="#387BFF" fill-opacity="0.12" stroke="#387BFF" stroke-opacity="0.65" stroke-width="1.6"/>
+<text x="618" y="544.0" fill="#387BFF" font-size="19" font-weight="600">Functional isomerism</text>
+<path d="M 930 545.0 L 968 545.0" stroke="#387BFF" stroke-width="1.4" opacity="0.35"/>
+<text x="986" y="520.0" fill="#EAF0FF" font-size="16" opacity="0.92">The functional group itself differs</text>
+<text x="986" y="552.0" fill="#EAF0FF" font-size="16" opacity="0.92">C3H6O2 is propanoic acid (acid) or methyl</text>
+<text x="986" y="574.0" fill="#EAF0FF" font-size="16" opacity="0.92">ethanoate (ester)</text>
+<path d="M 460 859.0 C 520 859.0, 540 654.0, 600 654.0" fill="none" stroke="#FF6BD6" stroke-width="2.2" opacity="0.55"/>
+<rect x="600" y="625.0" width="330" height="58" rx="14" fill="#FF6BD6" fill-opacity="0.12" stroke="#FF6BD6" stroke-opacity="0.65" stroke-width="1.6"/>
+<text x="618" y="653.0" fill="#FF6BD6" font-size="19" font-weight="600">Ring chain isomerism</text>
+<path d="M 930 654.0 L 968 654.0" stroke="#FF6BD6" stroke-width="1.4" opacity="0.35"/>
+<text x="986" y="640.0" fill="#EAF0FF" font-size="16" opacity="0.92">Open chain against closed ring</text>
+<text x="986" y="672.0" fill="#EAF0FF" font-size="16" opacity="0.92">C3H6 is propene or cyclopropane</text>
+<path d="M 460 859.0 C 520 859.0, 540 844.0, 600 844.0" fill="none" stroke="#00E5FF" stroke-width="2.2" opacity="0.55"/>
+<rect x="600" y="815.0" width="330" height="58" rx="14" fill="#00E5FF" fill-opacity="0.12" stroke="#00E5FF" stroke-opacity="0.65" stroke-width="1.6"/>
+<text x="618" y="843.0" fill="#00E5FF" font-size="19" font-weight="600">Tautomerism</text>
+<path d="M 930 844.0 L 968 844.0" stroke="#00E5FF" stroke-width="1.4" opacity="0.35"/>
+<text x="986" y="738.0" fill="#EAF0FF" font-size="16" opacity="0.92">One molecule exists as a mixture of two</text>
+<text x="986" y="760.0" fill="#EAF0FF" font-size="16" opacity="0.92">functional groups</text>
+<text x="986" y="792.0" fill="#EAF0FF" font-size="16" opacity="0.92">The forms sit in dynamic equilibrium and</text>
+<text x="986" y="814.0" fill="#EAF0FF" font-size="16" opacity="0.92">interconvert</text>
+<text x="986" y="846.0" fill="#EAF0FF" font-size="16" opacity="0.92">Cause: a reversible migration of a hydrogen</text>
+<text x="986" y="868.0" fill="#EAF0FF" font-size="16" opacity="0.92">atom</text>
+<text x="986" y="900.0" fill="#EAF0FF" font-size="16" opacity="0.92">Diad: 1,2-H shift, cyanide and iso-cyanide</text>
+<text x="986" y="922.0" fill="#EAF0FF" font-size="16" opacity="0.92">forms</text>
+<text x="986" y="954.0" fill="#EAF0FF" font-size="16" opacity="0.92">Triad: 1,3-H shift between the two forms</text>
+<path d="M 460 859.0 C 520 859.0, 540 1115.0, 600 1115.0" fill="none" stroke="#00FFA3" stroke-width="2.2" opacity="0.55"/>
+<rect x="600" y="1086.0" width="330" height="58" rx="14" fill="#00FFA3" fill-opacity="0.12" stroke="#00FFA3" stroke-opacity="0.65" stroke-width="1.6"/>
+<text x="618" y="1114.0" fill="#00FFA3" font-size="19" font-weight="600">Keto-enol tautomerism</text>
+<path d="M 930 1115.0 L 968 1115.0" stroke="#00FFA3" stroke-width="1.4" opacity="0.35"/>
+<text x="986" y="1020.0" fill="#EAF0FF" font-size="16" opacity="0.92">Keto form holds C=O, enol form holds C=C-OH</text>
+<text x="986" y="1052.0" fill="#EAF0FF" font-size="16" opacity="0.92">Keto is over 99%: the H-C-C=O bond is stronger</text>
+<text x="986" y="1074.0" fill="#EAF0FF" font-size="16" opacity="0.92">than C=C-O-H</text>
+<text x="986" y="1106.0" fill="#EAF0FF" font-size="16" opacity="0.92">Acetone and cyclohexanone: over 99% keto,</text>
+<text x="986" y="1128.0" fill="#EAF0FF" font-size="16" opacity="0.92">under 1% enol</text>
+<text x="986" y="1160.0" fill="#EAF0FF" font-size="16" opacity="0.92">Enol rises with conjugation, an intramolecular</text>
+<text x="986" y="1182.0" fill="#EAF0FF" font-size="16" opacity="0.92">H bond, or an acidic alpha-H</text>
+<text x="986" y="1214.0" fill="#EAF0FF" font-size="16" opacity="0.92">Acetoacetone reaches about 80% enol</text>
+<path d="M 460 859.0 C 520 859.0, 540 1310.0, 600 1310.0" fill="none" stroke="#A855F7" stroke-width="2.2" opacity="0.55"/>
+<rect x="600" y="1281.0" width="330" height="58" rx="14" fill="#A855F7" fill-opacity="0.12" stroke="#A855F7" stroke-opacity="0.65" stroke-width="1.6"/>
+<text x="618" y="1309.0" fill="#A855F7" font-size="19" font-weight="600">Other tautomer pairs</text>
+<path d="M 930 1310.0 L 968 1310.0" stroke="#A855F7" stroke-width="1.4" opacity="0.35"/>
+<text x="986" y="1280.0" fill="#EAF0FF" font-size="16" opacity="0.92">Imine (C=N) and enamine (C=C plus NH2)</text>
+<text x="986" y="1312.0" fill="#EAF0FF" font-size="16" opacity="0.92">Oxime (C=N-OH) and nitroso (CH-N=O)</text>
+<text x="986" y="1344.0" fill="#EAF0FF" font-size="16" opacity="0.92">Alkyne (HC-C#C-H) and allene (C=C=CH2)</text>
+<path d="M 460 859.0 C 520 859.0, 540 1500.0, 600 1500.0" fill="none" stroke="#00E5FF" stroke-width="2.2" opacity="0.55"/>
+<rect x="600" y="1471.0" width="330" height="58" rx="14" fill="#00E5FF" fill-opacity="0.12" stroke="#00E5FF" stroke-opacity="0.65" stroke-width="1.6"/>
+<text x="618" y="1499.0" fill="#00E5FF" font-size="19" font-weight="600">Mechanism of tautomerism</text>
+<path d="M 930 1500.0 L 968 1500.0" stroke="#00E5FF" stroke-width="1.4" opacity="0.35"/>
+<text x="986" y="1410.0" fill="#EAF0FF" font-size="16" opacity="0.92">A labile, acidic hydrogen is the reason it</text>
+<text x="986" y="1432.0" fill="#EAF0FF" font-size="16" opacity="0.92">happens</text>
+<text x="986" y="1464.0" fill="#EAF0FF" font-size="16" opacity="0.92">It turns acidic when alpha to C=O, C=N or NO2</text>
+<text x="986" y="1496.0" fill="#EAF0FF" font-size="16" opacity="0.92">Steps: the proton leaves (species I), the</text>
+<text x="986" y="1518.0" fill="#EAF0FF" font-size="16" opacity="0.92">electron pair is redistributed (species II),</text>
+<text x="986" y="1540.0" fill="#EAF0FF" font-size="16" opacity="0.92">the proton rejoins at the new anionic centre</text>
+<text x="986" y="1572.0" fill="#EAF0FF" font-size="16" opacity="0.92">Every step is reversible, so both forms are</text>
+<text x="986" y="1594.0" fill="#EAF0FF" font-size="16" opacity="0.92">present</text>
+<text x="80" y="1684" fill="#8B97BA" font-size="15">PHARMA HUB · created by Abdallah Farid · drawn from Recorded lecture 2 (the original is unchanged)</text>
+</svg>

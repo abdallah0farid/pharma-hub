@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>Mind map · PHARMA HUB</title>
+<meta name="description" content="A mind map of the lecture's own headings and points, drawn from the original file." />
+<meta name="theme-color" content="#080D1B" />
+<meta property="og:title" content="Mind map · PHARMA HUB" />
+<meta property="og:description" content="A mind map of the lecture's own headings and points, drawn from the original file." />
+<meta property="og:type" content="website" />
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
+<link rel="apple-touch-icon" sizes="180x180" href="assets/img/apple-touch-icon.png" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-title" content="PHARMA HUB" />
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+<link rel="manifest" href="manifest.webmanifest" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&family=Cairo:wght@400;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/css/style.css" />
+<style>
+  .mm-bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:14px 0 10px}
+  .mm-zoom{display:flex;gap:6px;align-items:center}
+  .mm-zoom .btn{min-width:44px}
+  .mm-level{font-size:.85rem;color:var(--muted,#8b95ad);min-width:52px;text-align:center}
+  .mm-frame{background:#080D1B;border:1px solid rgba(120,140,190,.22);border-radius:16px;overflow-x:auto;overflow-y:hidden;-webkit-overflow-scrolling:touch}
+  .mm-frame img{display:block;width:100%;height:auto;max-width:none}
+  .mm-note{font-size:.82rem;color:var(--muted,#8b95ad);margin-top:10px}
+</style>
+</head>
+<body data-page="mindmap">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/" aria-label="PHARMA HUB">
+      <span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><rect x="3.2" y="8.2" width="17.6" height="7.6" rx="3.8" transform="rotate(-35 12 12)"/><path d="M9.1 14.9 14.9 9.1"/><circle cx="17.4" cy="6.4" r="1.5" fill="currentColor" stroke="none"/></svg></span>
+      <span class="brand-text"><b>PHARMA HUB</b><span data-i18n="brand.sub">Created by Abdallah Farid</span></span>
+    </a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="/" data-i18n="nav.home">Home</a>
+      <a href="/subjects" data-i18n="nav.subjects">Subjects</a>
+      <a href="/study" data-i18n="nav.study">Study</a>
+      <a href="/search" data-i18n="nav.search">Search</a>
+      <a href="/status" data-i18n="nav.status">Status</a>
+      <a href="/about" data-i18n="nav.about">About</a>
+    </nav>
+    <div class="nav-right">
+      <button class="lang-btn" data-lang-toggle aria-label="Switch language"><span data-lang-text>العربية</span></button>
+    </div>
+  </div>
+</header>
+<main id="main">
+<section class="section" style="padding-bottom:26px">
+  <div class="wrap">
+    <div class="breadcrumb"><a href="/subjects" data-i18n="nav.subjects">Subjects</a> <span>/</span> <span data-mm-crumb>Mind map</span></div>
+    <h1 style="font-size:clamp(1.6rem,1.15rem+2vw,2.3rem)" data-mm-title>Mind map</h1>
+    <p class="lead" style="margin-top:8px" data-mm-sub></p>
+    <div class="mm-bar">
+      <div class="mm-zoom">
+        <button class="btn btn-sm" data-mm-out aria-label="Zoom out">−</button>
+        <span class="mm-level" data-mm-level>Fit</span>
+        <button class="btn btn-sm" data-mm-in aria-label="Zoom in">+</button>
+        <button class="btn btn-sm" data-mm-fit>Fit width</button>
+      </div>
+      <a class="btn btn-sm" data-mm-svg href="#" download>Download SVG</a>
+      <a class="btn btn-sm" data-mm-back href="/subjects">Back</a>
+    </div>
+    <div class="mm-frame" data-mm-frame><img data-mm-img alt="Mind map" /></div>
+    <p class="mm-note">The map opens fitted to the screen, so nothing needs sideways scrolling. Use + to zoom in and read a branch up close.</p>
+  </div>
+</section>
+</main>
+<script src="assets/js/app.js" defer></script>
+<script>
+(function(){
+  var slug = new URLSearchParams(location.search).get('f') || '';
+  var levels = [1, 1.6, 2.4, 3.4, 4.6];
+  var idx = 0;
+  var img = document.querySelector('[data-mm-img]');
+  var frame = document.querySelector('[data-mm-frame]');
+  var levelEl = document.querySelector('[data-mm-level]');
+  if (!slug) { document.querySelector('[data-mm-title]').textContent = 'Mind map not found'; return; }
+  var svgUrl = '/derived/' + slug + '-mindmap.svg';
+  img.src = svgUrl;
+  document.querySelector('[data-mm-svg]').href = svgUrl;
+  function apply(){
+    img.style.width = (levels[idx] * 100) + '%';
+    levelEl.textContent = idx === 0 ? 'Fit' : Math.round(levels[idx] * 100) + '%';
+  }
+  document.querySelector('[data-mm-in]').addEventListener('click', function(){ idx = Math.min(levels.length - 1, idx + 1); apply(); });
+  document.querySelector('[data-mm-out]').addEventListener('click', function(){ idx = Math.max(0, idx - 1); apply(); });
+  document.querySelector('[data-mm-fit]').addEventListener('click', function(){ idx = 0; apply(); if (frame) frame.scrollLeft = 0; });
+  apply();
+  fetch('/data/mindmaps/' + slug + '.json', {cache: 'no-cache'}).then(function(r){ return r.ok ? r.json() : null; }).then(function(d){
+    if (!d) return;
+    document.title = (d.title || 'Mind map') + ' · Mind map · PHARMA HUB';
+    document.querySelector('[data-mm-title]').textContent = d.title || 'Mind map';
+    document.querySelector('[data-mm-crumb]').textContent = d.title || 'Mind map';
+    document.querySelector('[data-mm-sub]').textContent = [d.subject, d.source ? 'drawn from ' + d.source : ''].filter(Boolean).join(' · ');
+    img.alt = 'Mind map of ' + (d.title || 'the lecture');
+  }).catch(function(){});
+})();
+</script>
+</body>
+</html>

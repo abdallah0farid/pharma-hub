@@ -1,0 +1,130 @@
+{
+ "slug": "org-rec6-solvent-carbocation",
+ "title": "Leaving group, solvent and carbocation stability",
+ "subject": "Organic chemistry 1",
+ "subjectSlug": "organic-chemistry-1",
+ "file": "Recorded lecture 6 (solvent and carbocation)",
+ "fileId": "1ovYwQwZzH_AzaUBGI-CJfdNYnB5El1zE",
+ "cards": [
+  {
+   "n": 1,
+   "f": "Leaving group order",
+   "b": "I- > Br- > Cl- > F-: the weaker base with the steadier anion leaves fastest."
+  },
+  {
+   "n": 2,
+   "f": "Polarizability and nucleophilicity",
+   "b": "More polarizable means a better nucleophile: I- > Br- > Cl- > F- in a protic solvent."
+  },
+  {
+   "n": 3,
+   "f": "Polar protic solvent",
+   "b": "Has O-H or N-H; hydrogen-bonds the nucleophile and slows SN2."
+  },
+  {
+   "n": 4,
+   "f": "Polar aprotic solvent",
+   "b": "No O-H or N-H; dissolves the cation and leaves the anion free, so SN2 is fast."
+  },
+  {
+   "n": 5,
+   "f": "Nonpolar solvent",
+   "b": "Hexane-like, dissolves nonpolar compounds and does not solvate ions."
+  },
+  {
+   "n": 6,
+   "f": "Optimising SN2",
+   "b": "Polar aprotic solvent, no heat."
+  },
+  {
+   "n": 7,
+   "f": "Optimising E2",
+   "b": "Polar aprotic solvent with heat."
+  },
+  {
+   "n": 8,
+   "f": "Optimising SN1",
+   "b": "Polar protic solvent, no heat."
+  },
+  {
+   "n": 9,
+   "f": "Optimising E1",
+   "b": "Polar protic solvent with heat."
+  },
+  {
+   "n": 10,
+   "f": "Carbocation",
+   "b": "A carbon with a positive charge and only three bonds, so it is electron-poor."
+  },
+  {
+   "n": 11,
+   "f": "Carbocation stability order",
+   "b": "3o > 2o > 1o > methyl, because alkyl groups donate and spread the charge."
+  },
+  {
+   "n": 12,
+   "f": "Rate of SN1",
+   "b": "Follows carbocation stability, so tertiary halides react fastest."
+  },
+  {
+   "n": 13,
+   "f": "Synthetic utility of alkyl halides",
+   "b": "The halide leaves easily, so it can be replaced by alcohols, ethers, amines, nitriles and alkenes."
+  },
+  {
+   "n": 14,
+   "f": "Why I- leaves fastest",
+   "b": "The C-I bond is long and weak, and iodide is a large, stable anion."
+  },
+  {
+   "n": 15,
+   "f": "Why F- leaves slowest",
+   "b": "The C-F bond is short and strong, and fluoride is a poor leaving group."
+  },
+  {
+   "n": 16,
+   "f": "What makes a good leaving group",
+   "b": "A weak base that can carry the negative charge steadily once it leaves."
+  },
+  {
+   "n": 17,
+   "f": "Why protic solvents slow SN2",
+   "b": "They hydrogen-bond the nucleophile and wrap it in solvent, so it cannot attack as freely."
+  },
+  {
+   "n": 18,
+   "f": "Why aprotic solvents speed SN2",
+   "b": "They solvate the cation only, leaving the anion bare and reactive."
+  },
+  {
+   "n": 19,
+   "f": "Solvolysis",
+   "b": "A reaction in which the solvent itself acts as the nucleophile, typical of SN1 in water or alcohol."
+  },
+  {
+   "n": 20,
+   "f": "Hyperconjugation",
+   "b": "Donation of electrons from an adjacent C-H bond into the empty p orbital of the carbocation, which spreads the charge."
+  },
+  {
+   "n": 21,
+   "f": "Why tertiary carbocations are most stable",
+   "b": "Three alkyl groups donate electron density and spread the positive charge."
+  },
+  {
+   "n": 22,
+   "f": "Carbocation rearrangement",
+   "b": "A less stable carbocation can rearrange by a hydride or methyl shift to give a more stable one."
+  },
+  {
+   "n": 23,
+   "f": "Grignard from an alkyl halide",
+   "b": "R-X with magnesium in dry ether gives R-MgX, a carbon nucleophile."
+  },
+  {
+   "n": 24,
+   "f": "Choosing the conditions",
+   "b": "Pick the solvent for the mechanism you want, then the temperature for substitution or elimination."
+  }
+ ]
+}

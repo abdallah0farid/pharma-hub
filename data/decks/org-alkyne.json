@@ -1,0 +1,155 @@
+{
+ "slug": "org-alkyne",
+ "title": "Alkynes",
+ "subject": "Organic chemistry 1 · Lecture 4",
+ "subjectSlug": "organic-chemistry-1",
+ "original": {
+  "name": "Lecture 4-alkyne NINU.pdf",
+  "id": "1nbCd75YNlfoG1X3irIoxHZEfxDlb5bzJ",
+  "view": "https://drive.google.com/file/d/1nbCd75YNlfoG1X3irIoxHZEfxDlb5bzJ/view",
+  "download": "https://drive.google.com/uc?export=download&id=1nbCd75YNlfoG1X3irIoxHZEfxDlb5bzJ"
+ },
+ "deckUrl": "/derived/org-alkyne.pptx",
+ "mindmapUrl": "/mindmap.html?f=org-alkyne",
+ "narration": {
+  "lang": "ar",
+  "note": "Arabic explanation with the scientific terms kept in English, the way he studies.",
+  "voiceStatus": "ready",
+  "scripts": "tools/narration/org-alkyne/",
+  "totalSeconds": 405.8
+ },
+ "slides": [
+  {
+   "n": 1,
+   "image": "/derived/org-alkyne/slide-01.jpg",
+   "audio": "/derived/org-alkyne/slide-01.mp3",
+   "text": "Pharmaceutical Organic Chemistry I Dr. Marwa Aly El-metwaly 1"
+  },
+  {
+   "n": 2,
+   "image": "/derived/org-alkyne/slide-02.jpg",
+   "audio": "/derived/org-alkyne/slide-02.mp3",
+   "text": "Unsaturated Hydrocarbons Alkynes • Alkynes are nonpolar molecules that are held together through London forces of attraction. • Increasing molecules size leads to stronger London force attractions and higher melting and boiling points 2"
+  },
+  {
+   "n": 3,
+   "image": "/derived/org-alkyne/slide-03.jpg",
+   "audio": "/derived/org-alkyne/slide-03.mp3",
+   "text": "Nomenclature • IUPAC rules: 1. The parent chain is the longest chain of carbon atoms that contains the carbon-carbon triple. 2. Numbering the parent begins at the end nearer to the triple bond. Alkynes end with “yne” 3. The position of the multiple bond is written directly in front of the hydrocarbon parent chain name. 4. Substituents are numbered as in alkanes 3"
+  },
+  {
+   "n": 4,
+   "image": "/derived/org-alkyne/slide-04.jpg",
+   "audio": "/derived/org-alkyne/slide-04.mp3",
+   "text": "Nomenclature • IUPAC rules: CH3 C C CH2 CH2 Br 5-bromo-2-pentyne CH3 CH3 CH CH2 CH3 C C CH CH3 2,6-dimethyl-3-heptyne • Question: Name the following compound 4"
+  },
+  {
+   "n": 5,
+   "image": "/derived/org-alkyne/slide-05.jpg",
+   "audio": "/derived/org-alkyne/slide-05.mp3",
+   "text": "Nomenclature • Alkenes and alkynes are considered to have equal priority • If both double and triple bond are in the same molecule, any of them that is closer to the end of the chain determines the direction of numbering. • When both double and triple bonds have the same position number, the double bond takes the lower number. • In the name, “ene” comes before “yne” because of alphabetical order. 5"
+  },
+  {
+   "n": 6,
+   "image": "/derived/org-alkyne/slide-06.jpg",
+   "audio": "/derived/org-alkyne/slide-06.mp3",
+   "text": "Nomenclature 6"
+  },
+  {
+   "n": 7,
+   "image": "/derived/org-alkyne/slide-07.jpg",
+   "audio": "/derived/org-alkyne/slide-07.mp3",
+   "text": "Nomenclature 7"
+  },
+  {
+   "n": 8,
+   "image": "/derived/org-alkyne/slide-08.jpg",
+   "audio": "/derived/org-alkyne/slide-08.mp3",
+   "text": "Hybridization C. sp Hybridization Ex. acetylene, C2H2 8"
+  },
+  {
+   "n": 9,
+   "image": "/derived/org-alkyne/slide-09.jpg",
+   "audio": "/derived/org-alkyne/slide-09.mp3",
+   "text": "Physical properties • Alkynes have physical properties similar to those of corresponding alkanes and alkenes. • Alkynes up to four carbons are gases at room temperature. • Being relatively nonpolar themselves, alkynes dissolve in nonpolar solvents or in solvents of low polarity. 9"
+  },
+  {
+   "n": 10,
+   "image": "/derived/org-alkyne/slide-10.jpg",
+   "audio": "/derived/org-alkyne/slide-10.mp3",
+   "text": "The acidity of terminal alkynes • Monosubstituted acetylenes or 1-alkynes are called terminal alkynes, and the hydrogen attached to the carbon of the triple bond is called the acetylenic hydrogen atom 10"
+  },
+  {
+   "n": 11,
+   "image": "/derived/org-alkyne/slide-11.jpg",
+   "audio": "/derived/org-alkyne/slide-11.mp3",
+   "text": "Synthesis • Elimination reactions: • Dehydrohalogenation of vicinal dihalides A vicinal dibromide, can be synthesized by addition of bromine to an alkene. The vicdibromide can then be subjected to a double dehydrohalogenation reaction with a strong base to yield an alkyne. 11"
+  },
+  {
+   "n": 12,
+   "image": "/derived/org-alkyne/slide-12.jpg",
+   "audio": "/derived/org-alkyne/slide-12.mp3",
+   "text": "Synthesis • Elimination reactions: • Dehydrohalogenation of Geminal dihalides A geminal dihalide (abbreviated gem-dihalide) has two halogen atoms bonded to the same carbon. The gem-dichlorides can be used to synthesize alkynes 12"
+  },
+  {
+   "n": 13,
+   "image": "/derived/org-alkyne/slide-13.jpg",
+   "audio": "/derived/org-alkyne/slide-13.mp3",
+   "text": "Synthesis • Carbon Carbon bond formation • Terminal alkynes can be converted to a nucleophiles • The acetylenic proton of ethyne or any terminal alkyne can be removed with a strong base such as sodium amide (NaNH2) giving an alkynide anion. Alkynide anion acts as a nucleophile and displaces the halide ion from the primary alkyl halides giving a longer chain alkyne. 13"
+  },
+  {
+   "n": 14,
+   "image": "/derived/org-alkyne/slide-14.jpg",
+   "audio": "/derived/org-alkyne/slide-14.mp3",
+   "text": "Reactions 1- Hydrogenation One or two molar equivalents of hydrogen will add to a carbon–carbon triple bond"
+  },
+  {
+   "n": 15,
+   "image": "/derived/org-alkyne/slide-15.jpg",
+   "audio": "/derived/org-alkyne/slide-15.mp3",
+   "text": "Reactions 2- Addition of Br2 or Cl2 The addition may occur once or twice, depending on the number of molar equivalents of halogen"
+  },
+  {
+   "n": 16,
+   "image": "/derived/org-alkyne/slide-16.jpg",
+   "audio": "/derived/org-alkyne/slide-16.mp3",
+   "text": "Reactions 3- Addition of hydrogen halides Alkynes react with one molar equivalent of HCl or HBr to form haloalkenes, and with two molar equivalents to form geminal dihalides. • Both additions are regioselective and follow Markovnikov’s rule."
+  },
+  {
+   "n": 17,
+   "image": "/derived/org-alkyne/slide-17.jpg",
+   "audio": "/derived/org-alkyne/slide-17.mp3",
+   "text": "Reactions 3- Addition of hydrogen halides Anti-Markovnikov addition of hydrogen bromide to alkynes occurs when peroxides are present in the reaction mixture."
+  },
+  {
+   "n": 18,
+   "image": "/derived/org-alkyne/slide-18.jpg",
+   "audio": "/derived/org-alkyne/slide-18.mp3",
+   "text": "Reactions 4- Addition of water Markovnikov addition of water in the presence of acid gives ketones"
+  },
+  {
+   "n": 19,
+   "image": "/derived/org-alkyne/slide-19.jpg",
+   "audio": "/derived/org-alkyne/slide-19.mp3",
+   "text": "Reactions 4- Addition of water Hydroboration–Oxidation of Alkynes (antiMarkovnikov’s Rule)"
+  },
+  {
+   "n": 20,
+   "image": "/derived/org-alkyne/slide-20.jpg",
+   "audio": "/derived/org-alkyne/slide-20.mp3",
+   "text": "Reactions 5- Oxidative cleavage of alkynes Ozonolysis of Alkynes Treating alkynes with ozone followed by acetic acid leads to cleavage at the carbon–carbon triple bond. The products are carboxylic acids."
+  },
+  {
+   "n": 21,
+   "image": "/derived/org-alkyne/slide-21.jpg",
+   "audio": "/derived/org-alkyne/slide-21.mp3",
+   "text": "Reactions Ozonolysis of Alkynes (READ ONLY)"
+  },
+  {
+   "n": 22,
+   "image": "/derived/org-alkyne/slide-22.jpg",
+   "audio": "/derived/org-alkyne/slide-22.mp3",
+   "text": "22"
+  }
+ ]
+}

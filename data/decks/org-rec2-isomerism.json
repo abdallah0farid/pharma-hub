@@ -1,0 +1,175 @@
+{
+ "slug": "org-rec2-isomerism",
+ "title": "Constitutional isomerism and tautomerism",
+ "subject": "Organic chemistry 1",
+ "subjectSlug": "organic-chemistry-1",
+ "original": {
+  "name": "Recorded lecture 2 (isomerism).pptx",
+  "id": "1u5UpWi4LCIFZd6PEtpovRXaSVk2OF527",
+  "view": "https://drive.google.com/file/d/1u5UpWi4LCIFZd6PEtpovRXaSVk2OF527/view",
+  "download": "https://drive.google.com/uc?export=download&id=1u5UpWi4LCIFZd6PEtpovRXaSVk2OF527"
+ },
+ "deckUrl": "/derived/org-rec2-isomerism.pptx",
+ "mindmapUrl": "/mindmap.html?f=org-rec2-isomerism",
+ "narration": {
+  "lang": "ar",
+  "note": "Arabic explanation with the scientific terms kept in English, the way he studies.",
+  "voiceStatus": "ready",
+  "scripts": "tools/narration/org-rec2-isomerism/",
+  "totalSeconds": 430.5
+ },
+ "slides": [
+  {
+   "n": 1,
+   "image": "/derived/org-rec2-isomerism/slide-01.jpg",
+   "audio": "/derived/org-rec2-isomerism/slide-01.mp3",
+   "text": "Stereoisomers are not constitutional isomer Structural (constitutional ) isomers have the same molecular formula but different connectivity, meaning that their atoms are connected in a different order Stereoisomers have the same connectivity but that differ in the arrangement of their atoms in space",
+   "audioOriginal": "/derived/org-rec2-isomerism/original/slide-01.m4a",
+   "audioOriginalSeconds": 103.8
+  },
+  {
+   "n": 2,
+   "image": "/derived/org-rec2-isomerism/slide-02.jpg",
+   "audio": "/derived/org-rec2-isomerism/slide-02.mp3",
+   "text": "1. CHAIN ISOMERISM  The same molecular formula represents two or more compounds.  It differs in the nature of carbon chain(straight or branched)  Example, C4H10 has two isomers namely n-butane and 2methylpropane. n-BUTANE 2METHYLPROPAN E",
+   "audioOriginal": "/derived/org-rec2-isomerism/original/slide-02.m4a",
+   "audioOriginalSeconds": 80.4
+  },
+  {
+   "n": 3,
+   "image": "/derived/org-rec2-isomerism/slide-03.jpg",
+   "audio": "/derived/org-rec2-isomerism/slide-03.mp3",
+   "text": "2. POSITIONAL ISOMERISM  The same molecular formula represents two or more compounds.  It differs in the position of the same functional group  Example, Butene has the isomers namely But-1-ene and But-2-ene C4H8. BUT-1ENE In organic chemistry, a functional group is a specific group of atoms or bonds that is responsible for characteristic chemical reactions. BUT-2ENE",
+   "audioOriginal": "/derived/org-rec2-isomerism/original/slide-03.m4a",
+   "audioOriginalSeconds": 72.2
+  },
+  {
+   "n": 4,
+   "image": "/derived/org-rec2-isomerism/slide-04.jpg",
+   "audio": "/derived/org-rec2-isomerism/slide-04.mp3",
+   "text": "3. FUNCTIONAL ISOMERISM  The same molecular formula represents two or more compounds.  It differs in the nature of the functional group.  Example, C3H602 has two isomers namely Propanoic acid and Methyl ethanoate. PROPANOIC ACD In organic chemistry, a functional group is a specific group of atoms or bonds that is responsible for characteristic chemical reactions. METHYL ETHANOATE",
+   "audioOriginal": "/derived/org-rec2-isomerism/original/slide-04.m4a",
+   "audioOriginalSeconds": 83.2
+  },
+  {
+   "n": 5,
+   "image": "/derived/org-rec2-isomerism/slide-05.jpg",
+   "audio": "/derived/org-rec2-isomerism/slide-05.mp3",
+   "text": "4. RING CHAIN ISOMERISM  The same molecular formula represents two or more compounds.  It differs in the mode of linkage of carbon atoms.  The isomers have either open chain or closed chain.  Example, Propene and cyclopropane are ring chain isomers C3H6. PROPE NE CYCLOPROPA NE",
+   "audioOriginal": "/derived/org-rec2-isomerism/original/slide-05.m4a",
+   "audioOriginalSeconds": 96.6
+  },
+  {
+   "n": 6,
+   "image": "/derived/org-rec2-isomerism/slide-06.jpg",
+   "audio": "/derived/org-rec2-isomerism/slide-06.mp3",
+   "text": "5. TAUTOMERISM ISOMERISM  The same molecular formula represents two or more compounds.  The forms exist in dynamic equilibrium with each other such as Ketoform and Enolic forms etc.",
+   "audioOriginal": "/derived/org-rec2-isomerism/original/slide-06.m4a",
+   "audioOriginalSeconds": 115.3
+  },
+  {
+   "n": 7,
+   "image": "/derived/org-rec2-isomerism/slide-07.jpg",
+   "audio": "/derived/org-rec2-isomerism/slide-07.mp3",
+   "text": "Tautomerism: a special kind of functional group isomerism, where a single molecule can exist as a mixture of two molecules with different functional groups. This is due to reversible migration of a hydrogen atom (and or a valence bond). Such reversible migration of hydrogen atoms will result in change in the functional group.",
+   "audioOriginal": "/derived/org-rec2-isomerism/original/slide-07.m4a",
+   "audioOriginalSeconds": 68.1
+  },
+  {
+   "n": 8,
+   "image": "/derived/org-rec2-isomerism/slide-08.jpg",
+   "audio": "/derived/org-rec2-isomerism/slide-08.mp3",
+   "text": "Types of tautomerism. 1) Diad tautomerism: the equilibrium is obtained by 1,2-migration of the hydrogen atom (cyanide form and iso-cyanide form).",
+   "audioOriginal": "/derived/org-rec2-isomerism/original/slide-08.m4a",
+   "audioOriginalSeconds": 54.3
+  },
+  {
+   "n": 9,
+   "image": "/derived/org-rec2-isomerism/slide-09.jpg",
+   "audio": "/derived/org-rec2-isomerism/slide-09.mp3",
+   "text": "2) Triad tautomerism: the equilibrium is obtained by 1,3-migration of hydrogen atom. (1) and (2) are called triad tautomers.",
+   "audioOriginal": "/derived/org-rec2-isomerism/original/slide-09.m4a",
+   "audioOriginalSeconds": 47.8
+  },
+  {
+   "n": 10,
+   "image": "/derived/org-rec2-isomerism/slide-10.jpg",
+   "audio": "/derived/org-rec2-isomerism/slide-10.mp3",
+   "text": "Keto-enol tautomers: the main functional group of one formula is the ketonic group (C=O), while the second is the enol (C=C-OH).",
+   "audioOriginal": "/derived/org-rec2-isomerism/original/slide-10.m4a",
+   "audioOriginalSeconds": 34.1
+  },
+  {
+   "n": 11,
+   "image": "/derived/org-rec2-isomerism/slide-11.jpg",
+   "audio": "/derived/org-rec2-isomerism/slide-11.mp3",
+   "text": "Relative ratio of the keto-enol system: the keto form exists more than 99%, because the bond dissociation energy of H-C-C=O is higher than that of C=C-O-H.",
+   "audioOriginal": "/derived/org-rec2-isomerism/original/slide-11.m4a",
+   "audioOriginalSeconds": 82.0
+  },
+  {
+   "n": 12,
+   "image": "/derived/org-rec2-isomerism/slide-12.jpg",
+   "audio": "/derived/org-rec2-isomerism/slide-12.mp3",
+   "text": "Keto-enol examples: acetone and cyclohexanone, keto form more than 99% and enol form less than 1%.",
+   "audioOriginal": "/derived/org-rec2-isomerism/original/slide-12.m4a",
+   "audioOriginalSeconds": 42.2
+  },
+  {
+   "n": 13,
+   "image": "/derived/org-rec2-isomerism/slide-13.jpg",
+   "audio": "/derived/org-rec2-isomerism/slide-13.mp3",
+   "text": "Factors which increase the enol percentage above 1%: 1) conjugation, 2) intramolecular hydrogen bonding, 3) increased acidity of the alpha hydrogen. Examples: acetoacetone (about 80% enol) and 1,3-cyclohexanedione.",
+   "audioOriginal": "/derived/org-rec2-isomerism/original/slide-13.m4a",
+   "audioOriginalSeconds": 295.6
+  },
+  {
+   "n": 14,
+   "image": "/derived/org-rec2-isomerism/slide-14.jpg",
+   "audio": "/derived/org-rec2-isomerism/slide-14.mp3",
+   "text": "Imine-enamine tautomers: imines contain the C=N function; the enamine contains C=C plus NH2.",
+   "audioOriginal": "/derived/org-rec2-isomerism/original/slide-14.m4a",
+   "audioOriginalSeconds": 41.3
+  },
+  {
+   "n": 15,
+   "image": "/derived/org-rec2-isomerism/slide-15.jpg",
+   "audio": "/derived/org-rec2-isomerism/slide-15.mp3",
+   "text": "C-oxime-nitroso tautomers: oximes (C=N-OH) are in equilibrium with the nitroso tautomers (CH-N=O).",
+   "audioOriginal": "/derived/org-rec2-isomerism/original/slide-15.m4a",
+   "audioOriginalSeconds": 21.1
+  },
+  {
+   "n": 16,
+   "image": "/derived/org-rec2-isomerism/slide-16.jpg",
+   "audio": "/derived/org-rec2-isomerism/slide-16.mp3",
+   "text": "E-alkyne-allene tautomers: the acidity of the alkyne hydrogen (HC-C#C-H) tautomerises with the allene (C=C=CH2).",
+   "audioOriginal": "/derived/org-rec2-isomerism/original/slide-16.m4a",
+   "audioOriginalSeconds": 29.0
+  },
+  {
+   "n": 17,
+   "image": "/derived/org-rec2-isomerism/slide-17.jpg",
+   "audio": "/derived/org-rec2-isomerism/slide-17.mp3",
+   "text": "Mechanism of tautomerism: the main reason is the existence of a labile or acidic hydrogen in the molecule. Such hydrogens, when present alpha to electron-withdrawing groups such as C=O, C=N or NO2, are acidic.",
+   "audioOriginal": "/derived/org-rec2-isomerism/original/slide-17.m4a",
+   "audioOriginalSeconds": 125.1
+  },
+  {
+   "n": 18,
+   "image": "/derived/org-rec2-isomerism/slide-18.jpg",
+   "audio": "/derived/org-rec2-isomerism/slide-18.mp3",
+   "text": "Mechanism of tautomerism: the proton separates to form an anion (I), then the disengaged electron pair is redistributed in the anion giving species (II), then the proton rejoins at the new anionic centre.",
+   "audioOriginal": "/derived/org-rec2-isomerism/original/slide-18.m4a",
+   "audioOriginalSeconds": 9.3
+  }
+ ],
+ "originalAudio": {
+  "status": "embedded",
+  "note": "The narration recorded inside his own PowerPoint file, one clip per slide, copied byte for byte.",
+  "clips": 18,
+  "seconds": 1401.4,
+  "folder": "/derived/org-rec2-isomerism/original/",
+  "source": "Recorded lecture 2 (isomerism).pptx"
+ }
+}

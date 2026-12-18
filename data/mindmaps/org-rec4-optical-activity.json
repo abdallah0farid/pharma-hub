@@ -1,0 +1,40 @@
+{
+ "title": "Optical activity, R/S and stereoisomer relationships",
+ "subject": "Organic chemistry 1",
+ "source": "Recorded lecture 4",
+ "branches": [
+  {
+   "label": "Direction of rotation",
+   "leaves": [
+    "Dextrorotatory (d or +) turns the plane clockwise",
+    "Levorotatory (l or -) turns it anticlockwise",
+    "d and l describe rotation, not the D/L family"
+   ]
+  },
+  {
+   "label": "Polarimeter",
+   "leaves": [
+    "Achiral compounds leave the light unchanged: optically inactive",
+    "A racemic mixture is also optically inactive",
+    "Chiral compounds rotate it by the observed rotation in degrees"
+   ]
+  },
+  {
+   "label": "With several stereocentres",
+   "leaves": [
+    "Enantiomers: opposite at every stereogenic centre",
+    "Diastereomers: opposite at some centres, the same at others",
+    "Diastereomers are not mirror images"
+   ]
+  },
+  {
+   "label": "R and S",
+   "leaves": [
+    "Rank the four groups on the tetrahedral carbon",
+    "Clockwise = R (rectus), anticlockwise = S (sinister)",
+    "Priority: I > Br > Cl > S > F > O > N > 13C > 12C > 3H > 2H > 1H",
+    "Example: R- and S-glyceraldehyde"
+   ]
+  }
+ ]
+}

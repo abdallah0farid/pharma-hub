@@ -1,0 +1,1 @@
+السلايد دي بتلخص أول نوع من أنواع الاستبدال: SN1، يعني unimolecular nucleophilic substitution. الكلمة unimolecular معناها إن خطوة تحديد السرعة بتعتمد على جزيء واحد بس. والدليل clues اللي في الرسم: تكوين carbocation، وإن الـ leaving group بيسيب الأول، والمذيب solvent بيلعب دور. لو شفت في السؤال كربوكاتيون، فكر على طول في SN1.

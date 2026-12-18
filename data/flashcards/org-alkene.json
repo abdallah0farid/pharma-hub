@@ -1,0 +1,200 @@
+{
+ "slug": "org-alkene",
+ "title": "Alkenes",
+ "subject": "Organic chemistry 1",
+ "subjectSlug": "organic-chemistry-1",
+ "file": "Lecture_3-Alkene.pdf",
+ "fileId": "1ArBoTM8REcFXKIRsC1ier6Yxz4KTdvw-",
+ "cards": [
+  {
+   "n": 1,
+   "f": "Unsaturated hydrocarbon",
+   "b": "A hydrocarbon containing a double bond (alkene) or a triple bond (alkyne) between carbons. They are nonpolar and held by London forces."
+  },
+  {
+   "n": 2,
+   "f": "cis / trans",
+   "b": "Same or substantial groups on the same side of the double bond = cis; on opposite sides = trans. These are diastereomers (cis-trans isomers)."
+  },
+  {
+   "n": 3,
+   "f": "Dehydrohalogenation",
+   "b": "Elimination of H and a halogen from adjacent carbons to form a C=C. E2 mechanism."
+  },
+  {
+   "n": 4,
+   "f": "Zaitsev's rule",
+   "b": "In elimination of HX, the more highly substituted alkene is the major product."
+  },
+  {
+   "n": 5,
+   "f": "Dehydration of alcohols",
+   "b": "Loss of water with strong acid and heat to form an alkene; ease 3 degrees > 2 degrees > 1 degree."
+  },
+  {
+   "n": 6,
+   "f": "Markovnikov addition",
+   "b": "H adds to the carbon of the double bond that already carries the most hydrogens."
+  },
+  {
+   "n": 7,
+   "f": "Anti-Markovnikov addition",
+   "b": "HBr with peroxides adds the H to the carbon with fewer hydrogens."
+  },
+  {
+   "n": 8,
+   "f": "Hydroboration-oxidation",
+   "b": "Alkene + BH3:THF gives an alkylborane; H2O2 with base gives the anti-Markovnikov alcohol (OH on the less substituted carbon)."
+  },
+  {
+   "n": 9,
+   "f": "Vicinal dihalide",
+   "b": "Halogens attached to adjacent carbons, from addition of Br2 or Cl2 to an alkene."
+  },
+  {
+   "n": 10,
+   "f": "1,2-Dihydroxylation",
+   "b": "OsO4 or KMnO4 adds two OH groups across the double bond to give a 1,2-diol (glycol)."
+  },
+  {
+   "n": 11,
+   "f": "Ozonolysis",
+   "b": "Ozone cleaves the C=C; zinc dust reduces the ozonide. Products: aldehydes and/or ketones."
+  },
+  {
+   "n": 12,
+   "f": "Polarity of unsaturated hydrocarbons",
+   "b": "They are nonpolar molecules, held to one another by London forces."
+  },
+  {
+   "n": 13,
+   "f": "London forces and size",
+   "b": "A bigger molecule gives stronger London attractions, so melting and boiling points rise."
+  },
+  {
+   "n": 14,
+   "f": "IUPAC rule 1 for alkenes",
+   "b": "The parent chain is the longest chain that contains the C=C double bond."
+  },
+  {
+   "n": 15,
+   "f": "IUPAC rule 2 for alkenes",
+   "b": "Number the parent chain from the end nearer the double bond, and end the name in -ene."
+  },
+  {
+   "n": 16,
+   "f": "IUPAC rule 3 for alkenes",
+   "b": "Write the position of the double bond directly in front of the parent name, e.g. but-2-ene."
+  },
+  {
+   "n": 17,
+   "f": "IUPAC rule 4 for alkenes",
+   "b": "Number and name substituents exactly as in alkanes."
+  },
+  {
+   "n": 18,
+   "f": "Classifying alkenes",
+   "b": "Alkenes are classified by how many carbon atoms are bonded to the two carbons of the double bond."
+  },
+  {
+   "n": 19,
+   "f": "cis alkene",
+   "b": "Two identical or substantial groups on the same side of the double bond."
+  },
+  {
+   "n": 20,
+   "f": "trans alkene",
+   "b": "Those groups on opposite sides of the double bond."
+  },
+  {
+   "n": 21,
+   "f": "Alkene diastereomers",
+   "b": "cis and trans forms of the same alkene are diastereomers (cis-trans isomers)."
+  },
+  {
+   "n": 22,
+   "f": "Which alkene is more stable",
+   "b": "trans is generally more stable than cis, because the groups are further apart and steric interaction is smaller."
+  },
+  {
+   "n": 23,
+   "f": "Physical properties of alkenes",
+   "b": "Similar to the corresponding alkanes; C2-C4 alkenes are gases, and they dissolve in nonpolar solvents."
+  },
+  {
+   "n": 24,
+   "f": "E2 elimination mechanism",
+   "b": "A base removes a beta hydrogen while the leaving group departs from the alpha carbon, forming the double bond in one step."
+  },
+  {
+   "n": 25,
+   "f": "Alpha and beta carbon",
+   "b": "The alpha carbon carries the leaving group; the beta carbon next to it carries the hydrogen that is removed."
+  },
+  {
+   "n": 26,
+   "f": "Why mixtures form in elimination",
+   "b": "If there are several adjacent hydrogens that could be removed, more than one alkene product is possible."
+  },
+  {
+   "n": 27,
+   "f": "Which hydrogen leaves in dehydration",
+   "b": "The OH leaves one carbon and the H leaves the adjacent carbon that originally carried fewer hydrogens."
+  },
+  {
+   "n": 28,
+   "f": "Acid and temperature for dehydration",
+   "b": "The acid strength and temperature needed depend on the structure of the alcohol."
+  },
+  {
+   "n": 29,
+   "f": "Hydrogenation of alkynes",
+   "b": "One or two equivalents of hydrogen add across the triple bond, giving an alkene and then an alkane."
+  },
+  {
+   "n": 30,
+   "f": "Hydrogenation of alkenes",
+   "b": "Hydrogen adds to both carbons of the double bond, giving the alkane."
+  },
+  {
+   "n": 31,
+   "f": "Addition of hydrogen halides",
+   "b": "HI, HBr, HCl and HF add across the double bond of an alkene."
+  },
+  {
+   "n": 32,
+   "f": "Markovnikov's rule",
+   "b": "In HX addition, the hydrogen goes to the double-bond carbon that already carried more hydrogens."
+  },
+  {
+   "n": 33,
+   "f": "Regioselective reaction",
+   "b": "A reaction in which one of several possible arrangements of the product is formed preferentially."
+  },
+  {
+   "n": 34,
+   "f": "Peroxide effect",
+   "b": "HBr with peroxides adds anti-Markovnikov: the hydrogen goes to the carbon with fewer hydrogens."
+  },
+  {
+   "n": 35,
+   "f": "Acid-catalysed hydration",
+   "b": "Water adds across the double bond with acid catalysis, giving an alcohol."
+  },
+  {
+   "n": 36,
+   "f": "1,2-dihydroxylation",
+   "b": "OsO4 or KMnO4 add two hydroxyl groups across the double bond, giving a 1,2-diol (glycol)."
+  },
+  {
+   "n": 37,
+   "f": "Ozonide intermediate",
+   "b": "Ozone first adds to give an ozonide, which zinc dust then reduces, removing the oxygen as zinc oxide."
+  },
+  {
+   "n": 38,
+   "f": "Ozonolysis product depends on the alkene",
+   "b": "The products depend on what is attached to each double-bond carbon: a CH gives an aldehyde, a C with no hydrogen gives a ketone."
+  }
+ ]
+}

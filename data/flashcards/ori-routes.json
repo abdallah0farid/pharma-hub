@@ -1,0 +1,65 @@
+{
+ "slug": "ori-routes",
+ "title": "Routes of drug administration",
+ "subject": "Orientation 1",
+ "subjectSlug": "orientation-1",
+ "file": "5- Routes of drug administrations.pdf",
+ "fileId": "1m686WnJOWROVTrpbxLTTxZEzLSocxK6b",
+ "cards": [
+  {
+   "n": 1,
+   "f": "Maximum safe concentration",
+   "b": "The plasma concentration above which side effects occur."
+  },
+  {
+   "n": 2,
+   "f": "Minimum effective concentration",
+   "b": "The plasma concentration above which the drug produces its action."
+  },
+  {
+   "n": 3,
+   "f": "Therapeutic window",
+   "b": "The difference between the minimum toxic concentration and the minimum effective concentration (therapeutic index)."
+  },
+  {
+   "n": 4,
+   "f": "Oral route advantages",
+   "b": "Convenient, portable, no pain, easy to take, cheap (no sterilisation, compact, automated production), variety of forms."
+  },
+  {
+   "n": 5,
+   "f": "Oral route disadvantages",
+   "b": "Irritation of the digestive tract (aspirin, NSAIDs), poor absorption, destruction by acid and enzymes, first-pass effect (propranolol)."
+  },
+  {
+   "n": 6,
+   "f": "First-pass effect",
+   "b": "Orally absorbed drugs pass through the liver before the general circulation and may lose activity."
+  },
+  {
+   "n": 7,
+   "f": "Sublingual and buccal routes",
+   "b": "Drug placed under the tongue or between gums and teeth dissolves and is absorbed into small blood vessels, avoiding the intestinal wall and liver; suits nitroglycerin."
+  },
+  {
+   "n": 8,
+   "f": "Parenteral routes",
+   "b": "Subcutaneous, intramuscular, intravenous, intrathecal."
+  },
+  {
+   "n": 9,
+   "f": "Subcutaneous route",
+   "b": "Needle into fatty tissue just beneath the skin; the drug moves into capillaries. Large protein drugs such as insulin reach blood through lymphatics."
+  },
+  {
+   "n": 10,
+   "f": "Local-effect dosage forms",
+   "b": "Designed to act on skin or mucous membranes (eye, nose, stomach, rectum, vagina, respiratory tract) with minimal systemic absorption."
+  },
+  {
+   "n": 11,
+   "f": "Griseofulvin",
+   "b": "A low solubility drug used as the example of poor oral availability."
+  }
+ ]
+}

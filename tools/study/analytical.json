@@ -1,0 +1,191 @@
+{
+ "subject": "Analytical chemistry 1",
+ "subjectSlug": "analytical-chemistry-1",
+ "lectures": [
+  {
+   "slug": "anl-introduction",
+   "file": "introduction_finalRED1.pdf",
+   "fileId": "1WcoJsdpO95kR81PYGaajnpk0H4vkzxf-",
+   "title": "Introduction to qualitative inorganic analysis",
+   "cards": [
+    {
+     "f": "Autoionization of water",
+     "b": "Two water molecules react to form H3O+ and OH-. The equilibrium constant is Kw = [H+][OH-] = 1 x 10^-14 at 25 degrees C."
+    },
+    {
+     "f": "Kw",
+     "b": "The ion product of water, also called the ionization or dissociation constant of water."
+    },
+    {
+     "f": "pH",
+     "b": "pH = -log[H+] = log(1/[H+]). Neutral pH 7; acidic below 7; basic above 7 at 25 degrees C."
+    },
+    {
+     "f": "pKw",
+     "b": "pH + pOH = 14 at 25 degrees C."
+    },
+    {
+     "f": "Degree of dissociation (alpha)",
+     "b": "Molecules dissociated divided by molecules before dissociation. Strong electrolytes alpha = 1; weak electrolytes alpha far from unity."
+    },
+    {
+     "f": "Law of mass action",
+     "b": "The velocity of a reaction is proportional to the product of the active masses (concentrations in mol/L) of the reacting substances."
+    },
+    {
+     "f": "Le Chatelier's principle",
+     "b": "If a stress is applied to a system at equilibrium, the equilibrium shifts in a direction that absorbs the stress."
+    },
+    {
+     "f": "Common ion effect",
+     "b": "Adding a strong electrolyte with an ion in common with a weak electrolyte suppresses its ionization. It also lowers the solubility of a sparingly soluble salt."
+    },
+    {
+     "f": "Ksp",
+     "b": "The solubility product of a sparingly soluble salt, e.g. Ksp = [Ag+][Cl-]. It changes with temperature."
+    },
+    {
+     "f": "Ion product vs Ksp",
+     "b": "Below Ksp unsaturated, above Ksp supersaturated so it precipitates, equal to Ksp saturated."
+    },
+    {
+     "f": "Complex ion",
+     "b": "A species such as [Ag(CN)2]- or [Ag(NH3)2]+ whose formation raises the solubility of a precipitate in excess reagent."
+    },
+    {
+     "f": "Ampholyte",
+     "b": "A hydroxide that behaves as a base with strong acids and as an acid with strong bases, e.g. Zn(OH)2 giving the zincate ion."
+    },
+    {
+     "f": "Specific vs selective reaction",
+     "b": "Specific detects one ion in the presence of others. Selective gives a similar effect with a limited number of ions, e.g. Ni2+ with DMG."
+    },
+    {
+     "f": "Zero-order reaction",
+     "b": "Rate independent of concentration, r = k."
+    }
+   ]
+  },
+  {
+   "slug": "anl-gravimetry",
+   "file": "gravimetry reduced.pdf",
+   "fileId": "1j5gMQZ4mGxEoDe8VDVy1R27iNVj0WTo-",
+   "title": "Gravimetric analysis",
+   "cards": [
+    {
+     "f": "Gravimetric analysis",
+     "b": "Isolating an element in pure form and weighing the final product. Most accurate, wide application, time-consuming."
+    },
+    {
+     "f": "Four separation methods",
+     "b": "Precipitation, volatilization or evolution, electroanalytical, extraction and chromatographic."
+    },
+    {
+     "f": "Requirements of a precipitation",
+     "b": "Quantitative precipitation (low Ksp), pure precipitate, and a physical form suitable for rapid filtration and washing."
+    },
+    {
+     "f": "Steps of precipitation analysis",
+     "b": "Precipitation, digestion, washing, filtration, drying, ignition or calcination, weighing."
+    },
+    {
+     "f": "Types of precipitate",
+     "b": "Colloidal (particles pass filter paper), amorphous (rapid nuclei growth), crystalline (definite shape, large particles)."
+    },
+    {
+     "f": "Avoiding supersaturation",
+     "b": "Dilute both solutions, keep them hot, add precipitant slowly, stir continuously. Homogeneous precipitation generates the ion in situ."
+    },
+    {
+     "f": "Digestion",
+     "b": "Standing the precipitate with the mother liquor for 12-24 hours, usually warm; fine crystals dissolve and redeposit on larger ones."
+    },
+    {
+     "f": "Post-precipitation",
+     "b": "Impurity precipitates on the surface of the pure precipitate during digestion, e.g. Mg oxalate on calcium oxalate."
+    },
+    {
+     "f": "Co-precipitation",
+     "b": "Simultaneous precipitation of normally soluble components with nearly equal Ksp, e.g. CuCO3 with ZnCO3."
+    },
+    {
+     "f": "Peptization",
+     "b": "Conversion of a precipitate into a colloid, caused by washing with pure water; avoided with an electrolyte wash liquid."
+    },
+    {
+     "f": "Drying vs ignition",
+     "b": "Drying below 250 degrees C (usually 110-135) removes water of hydration; ignition above 250 degrees C gives the weighed form."
+    },
+    {
+     "f": "Requirements of the weighed form",
+     "b": "Definite chemical composition, chemically stable (no moisture or CO2 adsorption), and a low content of the element to minimise error."
+    },
+    {
+     "f": "Iron determination",
+     "b": "Oxidise Fe2+ with concentrated HNO3, precipitate with slight excess NH4OH, wash with NH4NO3, ignite and weigh as Fe2O3."
+    },
+    {
+     "f": "Fe/Al separation",
+     "b": "Excess NaOH leaves Fe(OH)3 as residue and dissolves amphoteric Al(OH)3 as AlO2-, which is then determined as Al2O3."
+    }
+   ]
+  },
+  {
+   "subject": "Analytical chemistry 1",
+   "slug": "anl-anions",
+   "file": "Anions متعدل.pdf",
+   "fileId": "1l9LvHvW6WozkI8nNfgyWcMmQPQc_S_lX",
+   "title": "Qualitative analysis of anions",
+   "cards": [
+    {
+     "f": "Anion",
+     "b": "A negatively charged fragment of a salt (the cation is the positive fragment)."
+    },
+    {
+     "f": "Three bases of anion classification",
+     "b": "Dry reactions (volatile product with acid), wet reactions (colour, precipitation, redox), and specific or selective reactions."
+    },
+    {
+     "f": "Carbonate and bicarbonate with dilute HCl",
+     "b": "Effervescence of CO2 by displacement. Very dilute acid gives bicarbonate instead, so no effervescence."
+    },
+    {
+     "f": "Neutral carbonates",
+     "b": "FeCO3, CaCO3 and MgCO3 do not react with cold dilute acid; they need heating."
+    },
+    {
+     "f": "Turbidity test",
+     "b": "CO2 and SO2 turn lime water or baryta water turbid. Prolonged CO2 clears it as soluble bicarbonate forms; boiling reverses that."
+    },
+    {
+     "f": "Carbonate vs bicarbonate with BaCl2",
+     "b": "Carbonate gives a white precipitate cold; bicarbonate gives none cold but a precipitate on boiling."
+    },
+    {
+     "f": "Sulphide detection",
+     "b": "H2S with dilute HCl: rotten egg odour, black PbS on lead acetate paper, yellow CdS on cadmium acetate paper."
+    },
+    {
+     "f": "Reducing properties of H2S and SO2",
+     "b": "Both bleach acid KMnO4 (pink), bleach iodine (brown), and turn acid K2Cr2O7 from orange to green."
+    },
+    {
+     "f": "Sulphite",
+     "b": "Gives SO2 with dilute HCl: burnt sulphur odour, turbid lime water as insoluble CaSO3 that dissolves in excess SO2."
+    },
+    {
+     "f": "Thiosulphate",
+     "b": "No immediate change cold; on warming, colloidal sulphur and SO2 make the solution turbid."
+    },
+    {
+     "f": "Sulphate",
+     "b": "No reaction with dilute HCl; with BaCl2 a white BaSO4 precipitate insoluble in dilute HCl even on boiling."
+    },
+    {
+     "f": "Persulphate",
+     "b": "No effect cold; on boiling it decomposes giving oxygen and ozone, detected by KI-starch paper turning blue."
+    }
+   ]
+  }
+ ]
+}

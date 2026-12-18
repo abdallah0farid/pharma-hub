@@ -1,0 +1,63 @@
+{
+ "title": "Stereoisomerism",
+ "subject": "Organic chemistry 1",
+ "source": "Recorded lecture 3",
+ "branches": [
+  {
+   "label": "Two families",
+   "leaves": [
+    "Stereoisomerism differs in arrangement in space",
+    "Geometrical isomerism",
+    "Optical isomerism"
+   ]
+  },
+  {
+   "label": "Geometrical isomerism",
+   "leaves": [
+    "Around a C=C bond, which cannot rotate",
+    "cis: similar or higher priority groups on one side",
+    "trans: those groups on opposite sides",
+    "Z and E are the priority-based names"
+   ]
+  },
+  {
+   "label": "Optical isomerism",
+   "leaves": [
+    "Named for the effect on plane polarised light",
+    "Enantiomers: non-superimposable mirror images",
+    "Examples: d- and l-alanine, lactic acid"
+   ]
+  },
+  {
+   "label": "Chiral carbon",
+   "leaves": [
+    "Also called asymmetric carbon or stereogenic centre",
+    "A carbon carrying four different groups",
+    "Its mirror image is a different compound"
+   ]
+  },
+  {
+   "label": "Handedness",
+   "leaves": [
+    "Mirror images may or may not be superimposable",
+    "Left and right hands are mirror images but not superposable",
+    "Chiral molecules behave the same way"
+   ]
+  },
+  {
+   "label": "D and L",
+   "leaves": [
+    "Draw the main carbon chain vertically",
+    "Principal substituent on the right = D",
+    "Principal substituent on the left = L"
+   ]
+  },
+  {
+   "label": "Why it matters clinically",
+   "leaves": [
+    "L-methotrexate is absorbed better than the D form",
+    "Esomeprazole is more bioavailable than racemic omeprazole"
+   ]
+  }
+ ]
+}

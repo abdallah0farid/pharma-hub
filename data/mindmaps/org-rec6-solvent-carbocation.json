@@ -1,0 +1,54 @@
+{
+ "title": "Leaving group, solvent and carbocation stability",
+ "subject": "Organic chemistry 1",
+ "source": "Recorded lecture 6",
+ "branches": [
+  {
+   "label": "Leaving group",
+   "leaves": [
+    "The weaker base and steadier anion leaves fastest",
+    "I- > Br- > Cl- > F-"
+   ]
+  },
+  {
+   "label": "Nucleophilicity",
+   "leaves": [
+    "More polarizable means a better nucleophile",
+    "I- > Br- > Cl- > F- in a protic solvent"
+   ]
+  },
+  {
+   "label": "Solvent classes",
+   "leaves": [
+    "Nonpolar, e.g. hexane",
+    "Polar protic: has O-H or N-H, slows SN2",
+    "Polar aprotic: no O-H, frees the anion, speeds SN2"
+   ]
+  },
+  {
+   "label": "Optimising each reaction",
+   "leaves": [
+    "SN2: polar aprotic, no heat",
+    "E2: polar aprotic with heat",
+    "SN1: polar protic, no heat",
+    "E1: polar protic with heat"
+   ]
+  },
+  {
+   "label": "Carbocation stability",
+   "leaves": [
+    "A positive carbon with six electrons wants electron density",
+    "Alkyl groups donate and spread the charge",
+    "3o > 2o > 1o > methyl",
+    "The more stable the carbocation, the faster SN1"
+   ]
+  },
+  {
+   "label": "Synthetic utility",
+   "leaves": [
+    "The halide is a good leaving group",
+    "It can be swapped for alcohols, ethers, amines, nitriles, alkenes"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,375 @@
+{
+ "slug": "org-atomic-structure-alkanes",
+ "title": "Atomic structure, bonding, hybridization and alkanes",
+ "subject": "Organic chemistry 1",
+ "subjectSlug": "organic-chemistry-1",
+ "file": "ORGANIC CHEMISTRY 1.pdf",
+ "fileId": "1aY9PDF26kkKUL3CcZqH2_wiwuoNz6ut1",
+ "cards": [
+  {
+   "n": 1,
+   "f": "Atom",
+   "b": "An extremely small positively charged nucleus surrounded by a cloud of negatively charged electrons."
+  },
+  {
+   "n": 2,
+   "f": "Orbital",
+   "b": "A region of space around the nucleus where there is a 95% chance of finding the electron."
+  },
+  {
+   "n": 3,
+   "f": "s orbital",
+   "b": "Spherical space around the nucleus; a 1s orbital holding 2 electrons is written 1s2."
+  },
+  {
+   "n": 4,
+   "f": "p orbitals",
+   "b": "Three equivalent orbitals at right angles to each other at any one energy level: px, py, pz."
+  },
+  {
+   "n": 5,
+   "f": "Third energy level",
+   "b": "Holds 3s, three 3p and five 3d orbitals: nine orbitals altogether."
+  },
+  {
+   "n": 6,
+   "f": "Covalent bond",
+   "b": "Sharing of electrons between atoms; common in organic compounds, e.g. CH4."
+  },
+  {
+   "n": 7,
+   "f": "Ionic bond",
+   "b": "Transfer of electrons: one atom loses an electron (cation) and another gains it (anion)."
+  },
+  {
+   "n": 8,
+   "f": "Coordinate (dative) bond",
+   "b": "Both shared electrons come from one atom, e.g. nitrogen in ammonia donating to H+ to form the ammonium ion."
+  },
+  {
+   "n": 9,
+   "f": "Hydrogen bond",
+   "b": "A weaker polar covalent interaction between O and H, giving H a partial positive charge; explains many properties of water."
+  },
+  {
+   "n": 10,
+   "f": "sp3 / sp2 / sp hybridization",
+   "b": "sp3: tetrahedral. sp2: trigonal planar 120 degrees with one unhybridized p orbital. sp: linear 180 degrees with two unhybridized p orbitals."
+  },
+  {
+   "n": 11,
+   "f": "First ten alkanes",
+   "b": "Methane, ethane, propane, butane, pentane, hexane, heptane, octane, nonane, decane."
+  },
+  {
+   "n": 12,
+   "f": "n-, iso-, neo-",
+   "b": "n-: continuous unbranched chain. iso-: end is (CH3)2CH-. neo-: end is (CH3)3C-."
+  },
+  {
+   "n": 13,
+   "f": "IUPAC naming of alkanes",
+   "b": "Longest chain and its name, number from the end nearest the substituent, give each substituent its number, then state substituents alphabetically."
+  },
+  {
+   "n": 14,
+   "f": "Orbit vs orbital",
+   "b": "An orbit is a definite path like a planet's; an orbital is a region of space where the electron is found 95% of the time."
+  },
+  {
+   "n": 15,
+   "f": "Shape of the s orbital",
+   "b": "Spherical, symmetrical around the nucleus. Written 1s2 when it holds two electrons."
+  },
+  {
+   "n": 16,
+   "f": "Shape of a p orbital",
+   "b": "Two lobes touching at the nucleus, like two tied balloons. Three per level: px, py, pz, at right angles."
+  },
+  {
+   "n": 17,
+   "f": "Why px, py, pz",
+   "b": "The names only record which axis the orbital lies along; the three have the same energy."
+  },
+  {
+   "n": 18,
+   "f": "Shape of d orbitals",
+   "b": "Five orbitals at the third level with complex four-lobed shapes."
+  },
+  {
+   "n": 19,
+   "f": "Orbitals in the third level",
+   "b": "3s (1) + 3p (3) + 3d (5) = 9 orbitals, so the level holds up to 18 electrons."
+  },
+  {
+   "n": 20,
+   "f": "Covalent bond in CH4",
+   "b": "The carbon shares one electron pair with each of four hydrogens; the pairs belong to both nuclei."
+  },
+  {
+   "n": 21,
+   "f": "Ionic bonding",
+   "b": "Electrons are transferred: the atom that loses one becomes a cation, the atom that gains one becomes an anion."
+  },
+  {
+   "n": 22,
+   "f": "Hydrogen bond strength",
+   "b": "Much weaker than ionic or covalent; it acts between molecules and raises boiling points, as in water."
+  },
+  {
+   "n": 23,
+   "f": "Why hydrogen bonding happens",
+   "b": "H bonded to a very electronegative atom (O, N) is left with a partial positive charge and is attracted to a lone pair nearby."
+  },
+  {
+   "n": 24,
+   "f": "Carbon electron configuration",
+   "b": "Atomic number 6, so 1s2 2s2 2p2: only two unpaired electrons before promotion."
+  },
+  {
+   "n": 25,
+   "f": "Why carbon hybridizes",
+   "b": "One 2s electron is promoted to 2p, then the orbitals mix so carbon can form four equal bonds."
+  },
+  {
+   "n": 26,
+   "f": "sp3 hybridization",
+   "b": "One s + three p give four equivalent orbitals, tetrahedral, 109.5 degrees, as in methane."
+  },
+  {
+   "n": 27,
+   "f": "sp2 hybridization",
+   "b": "One s + two p give three orbitals in a trigonal plane at 120 degrees, leaving one p unhybridized."
+  },
+  {
+   "n": 28,
+   "f": "sp hybridization",
+   "b": "One s + one p give two orbitals at 180 degrees, leaving two p unhybridized, as in ethyne."
+  },
+  {
+   "n": 29,
+   "f": "Where the unhybridized p sits in sp2",
+   "b": "Perpendicular to the plane of the three sp2 orbitals, and it forms the pi bond."
+  },
+  {
+   "n": 30,
+   "f": "Sigma bond in ethene",
+   "b": "One sp2 orbital of each carbon overlaps head-on; each carbon also makes two sigma bonds to hydrogen with its other sp2 orbitals."
+  },
+  {
+   "n": 31,
+   "f": "Pi bond",
+   "b": "Side-by-side overlap of two parallel p orbitals, above and below the sigma axis. It blocks rotation about the bond."
+  },
+  {
+   "n": 32,
+   "f": "Bonds in ethyne C2H2",
+   "b": "One sigma from sp-sp overlap plus two pi bonds from the two pairs of p orbitals; the molecule is linear."
+  },
+  {
+   "n": 33,
+   "f": "Aliphatic hydrocarbons",
+   "b": "Alkanes, alkenes and alkynes, plus cyclic aliphatic compounds such as cycloalkanes."
+  },
+  {
+   "n": 34,
+   "f": "Aromatic hydrocarbons",
+   "b": "Rings with a delocalised pi system, benzene being the parent example."
+  },
+  {
+   "n": 35,
+   "f": "Alkane general formula",
+   "b": "CnH2n+2; fully saturated, only single bonds."
+  },
+  {
+   "n": 36,
+   "f": "Cycloalkane general formula",
+   "b": "CnH2n, two hydrogens fewer than the open chain because the ends are joined."
+  },
+  {
+   "n": 37,
+   "f": "First ten alkanes and formulas",
+   "b": "Methane CH4, ethane C2H6, propane C3H8, butane C4H10, pentane C5H12, hexane C6H14, heptane C7H16, octane C8H18, nonane C9H20, decane C10H22."
+  },
+  {
+   "n": 38,
+   "f": "n- prefix",
+   "b": "A continuous, unbranched chain: n-pentane, n-hexane."
+  },
+  {
+   "n": 39,
+   "f": "iso- prefix",
+   "b": "Used for alkanes of six carbons or fewer whose chain ends in (CH3)2CH-, e.g. isobutane, isopentane."
+  },
+  {
+   "n": 40,
+   "f": "neo- prefix",
+   "b": "Two branches on the same carbon at the end of the chain."
+  },
+  {
+   "n": 41,
+   "f": "IUPAC step 1",
+   "b": "Choose the longest continuous carbon chain and name it as the parent."
+  },
+  {
+   "n": 42,
+   "f": "IUPAC step 2",
+   "b": "Number the chain from the end nearest the first substituent."
+  },
+  {
+   "n": 43,
+   "f": "IUPAC step 3",
+   "b": "Give each substituent the number of its carbon and list them alphabetically; use di- and tri- for repeats."
+  },
+  {
+   "n": 44,
+   "f": "2-methylpentane vs 3-methylpentane",
+   "b": "Same formula C6H14, the methyl sits on carbon 2 in one and carbon 3 in the other: they are isomers."
+  },
+  {
+   "n": 45,
+   "f": "4-ethyl-3-methylheptane",
+   "b": "Seven-carbon chain, ethyl on C4 and methyl on C3, ethyl written first because of alphabetical order."
+  },
+  {
+   "n": 46,
+   "f": "2,2-dimethylpropane",
+   "b": "Three-carbon chain with two methyls on the same carbon (C2)."
+  },
+  {
+   "n": 47,
+   "f": "Alkyl group",
+   "b": "An alkane that has lost one hydrogen, written R-."
+  },
+  {
+   "n": 48,
+   "f": "The four butyl groups",
+   "b": "n-butyl, sec-butyl, isobutyl and tert-butyl, all C4H9, differing in where the chain attaches."
+  },
+  {
+   "n": 49,
+   "f": "iso-propyl",
+   "b": "The attachment is on the middle carbon of propane, giving CH3-CH-CH3 with the bond on the central carbon."
+  },
+  {
+   "n": 50,
+   "f": "tert-butyl",
+   "b": "A carbon attached to three methyls; the attachment point is a carbon with no hydrogens."
+  },
+  {
+   "n": 51,
+   "f": "Preparation: reduction of an alkyl halide",
+   "b": "R-X + Zn + H+ gives R-H + Zn2+ + X-. The carbon skeleton does not change."
+  },
+  {
+   "n": 52,
+   "f": "Preparation: hydrogenation of an alkene",
+   "b": "CnH2n + H2 over Pt or Ni gives CnH2n+2, e.g. ethene to ethane."
+  },
+  {
+   "n": 53,
+   "f": "Preparation: Grignard plus water",
+   "b": "R-X + Mg/ether gives RMgX; adding water gives R-H + Mg(OH)X."
+  },
+  {
+   "n": 54,
+   "f": "Preparation: reduction of an alcohol",
+   "b": "R-OH + HI at 150 C gives R-H + H2O, e.g. methanol to methane."
+  },
+  {
+   "n": 55,
+   "f": "Preparation: reduction of a ketone with HI",
+   "b": "R-CO-R + HI at 150 C gives R-CH2-R + H2O, e.g. acetone to propane."
+  },
+  {
+   "n": 56,
+   "f": "Clemmensen reduction",
+   "b": "Ketone reduced to CH2 with Zn/Hg and HCl; a milder route than HI at 150 C."
+  },
+  {
+   "n": 57,
+   "f": "Preparation: decarboxylation",
+   "b": "R-CO2H or R-CO2Na heated with soda lime (NaOH/CaO) gives R-H plus Na2CO3: the chain loses one carbon."
+  },
+  {
+   "n": 58,
+   "f": "Wurtz reaction",
+   "b": "2 R-X + 2 Na gives R-R + 2 NaX, e.g. methyl chloride to ethane. Works best with primary halides."
+  },
+  {
+   "n": 59,
+   "f": "Why Wurtz fails with secondary and tertiary halides",
+   "b": "They undergo elimination instead of coupling, so the alkane yield is poor."
+  },
+  {
+   "n": 60,
+   "f": "Kolbe synthesis",
+   "b": "Electrolysis of the potassium salt of a carboxylic acid: 2 RCO2K gives R-R + 2 CO2 + 2 KOH + H2."
+  },
+  {
+   "n": 61,
+   "f": "Coupling with a Grignard reagent",
+   "b": "RX + R'MgX gives R-R' + MgX2; a clean way to join two carbon groups."
+  },
+  {
+   "n": 62,
+   "f": "Halogenation of alkanes",
+   "b": "In sunlight CH4 + Cl2 goes all the way to CCl4; in diffused light it stops stepwise at CH3Cl, CH2Cl2, CHCl3."
+  },
+  {
+   "n": 63,
+   "f": "Why stepwise halogenation matters",
+   "b": "By controlling light and the amount of halogen you can choose which chlorinated product you get."
+  },
+  {
+   "n": 64,
+   "f": "Nitration of an alkane",
+   "b": "R-H + HNO3 (conc.) with heat gives R-NO2 + H2O, e.g. methane to nitromethane."
+  },
+  {
+   "n": 65,
+   "f": "Isomerisation of alkanes",
+   "b": "n-Butane over anhydrous AlCl3 gives isobutane; the branched isomer is more stable."
+  },
+  {
+   "n": 66,
+   "f": "Cycloalkane structure",
+   "b": "A closed ring of saturated carbons; the ring closes because every carbon is sp3 and bonded to two other carbons."
+  },
+  {
+   "n": 67,
+   "f": "Angle strain",
+   "b": "sp3 carbons want 109.5 degrees, so small rings such as cyclopropane are bent and strained, which makes them more reactive."
+  },
+  {
+   "n": 68,
+   "f": "Naming: which ring is the parent",
+   "b": "The ring is the parent when it has more carbons than the alkyl chain attached; otherwise the chain is the parent and the ring becomes a cycloalkyl substituent."
+  },
+  {
+   "n": 69,
+   "f": "Numbering a cycloalkane",
+   "b": "Start at a substituent and go round in the direction that gives the lowest locants."
+  },
+  {
+   "n": 70,
+   "f": "Lowest set of locants",
+   "b": "When two directions give different numbers, compare the sum: 1,2,4 (sum 7) beats 1,3,4 (sum 8)."
+  },
+  {
+   "n": 71,
+   "f": "Halogen substituents",
+   "b": "Named exactly like alkyl groups: fluoro, chloro, bromo, iodo, with the carbon number, e.g. 2-chloropropane."
+  },
+  {
+   "n": 72,
+   "f": "Boiling point trend in alkanes",
+   "b": "Bigger molecule, stronger London forces, higher melting and boiling point."
+  },
+  {
+   "n": 73,
+   "f": "Solubility of alkanes",
+   "b": "Nonpolar, so they dissolve in nonpolar or low-polarity solvents, not in water."
+  }
+ ]
+}

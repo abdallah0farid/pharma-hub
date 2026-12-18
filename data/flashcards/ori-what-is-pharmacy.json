@@ -1,0 +1,65 @@
+{
+ "slug": "ori-what-is-pharmacy",
+ "title": "What is pharmacy",
+ "subject": "Orientation 1",
+ "subjectSlug": "orientation-1",
+ "file": "1- Orientation to Pharmacy -1.pdf",
+ "fileId": "1LidrUu2cYHez8I7OYdR1rlPoAH3G1HJN",
+ "cards": [
+  {
+   "n": 1,
+   "f": "Pharmacy",
+   "b": "The profession concerned with the art and science of preparing suitable and convenient materials from natural and synthetic sources for the treatment and prevention of diseases."
+  },
+  {
+   "n": 2,
+   "f": "Pharmakon",
+   "b": "The Greek word meaning medicine or drug, from which 'pharmacy' is derived."
+  },
+  {
+   "n": 3,
+   "f": "Pharmacy orientation",
+   "b": "Being familiar with all aspects of the pharmacy profession and pharmacy education."
+  },
+  {
+   "n": 4,
+   "f": "Drug",
+   "b": "A material that has a pharmacological effect; natural, synthetic or semisynthetic in origin."
+  },
+  {
+   "n": 5,
+   "f": "Medicine",
+   "b": "A drug mixed with other ingredients, packed, labelled and dispensed."
+  },
+  {
+   "n": 6,
+   "f": "Drug sources",
+   "b": "Plant (castor oil), animal (insulin from pancreas, heparin from liver or lung), mineral (magnesium sulphate, iodine), microorganisms (penicillin), synthetic (aspirin, sulphonamide), semisynthetic (amoxicillin), biotechnology (human insulin, vaccines, interferon)."
+  },
+  {
+   "n": 7,
+   "f": "OTC drugs",
+   "b": "Nonprescription drugs the patient can obtain without a prescription, by choice or on the pharmacist's advice."
+  },
+  {
+   "n": 8,
+   "f": "Chemical name",
+   "b": "The name of the drug as a chemical entity, following IUPAC rules; most meaningful to the medicinal chemist."
+  },
+  {
+   "n": 9,
+   "f": "Generic (official) name",
+   "b": "The nonproprietary name chosen by an official body and listed in official compendia, e.g. paracetamol in the BP, acetaminophen in the USP."
+  },
+  {
+   "n": 10,
+   "f": "Brand (trade) name",
+   "b": "The name chosen by the manufacturer, easy to pronounce and remember, e.g. Abimol, Paramol, Pyral, Cetal."
+  },
+  {
+   "n": 11,
+   "f": "Drug characteristics",
+   "b": "Used to treat a disease, pure with a defined chemical structure, known physical, chemical and biological properties, available from a known source, and most drugs have adverse reactions."
+  }
+ ]
+}

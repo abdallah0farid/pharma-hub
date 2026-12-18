@@ -1,0 +1,257 @@
+{
+ "slug": "org-atomic-structure-alkanes",
+ "title": "Atomic structure, bonding, hybridization and alkanes",
+ "subject": "Organic chemistry 1",
+ "subjectSlug": "organic-chemistry-1",
+ "original": {
+  "name": "ORGANIC CHEMISTRY 1.pdf",
+  "id": "1aY9PDF26kkKUL3CcZqH2_wiwuoNz6ut1",
+  "view": "https://drive.google.com/file/d/1aY9PDF26kkKUL3CcZqH2_wiwuoNz6ut1/view",
+  "download": "https://drive.google.com/uc?export=download&id=1aY9PDF26kkKUL3CcZqH2_wiwuoNz6ut1"
+ },
+ "deckUrl": "/derived/org-atomic-structure-alkanes.pptx",
+ "mindmapUrl": "/mindmap.html?f=org-atomic-structure-alkanes",
+ "narration": {
+  "lang": "ar",
+  "note": "Arabic explanation with the scientific terms kept in English, the way he studies.",
+  "voiceStatus": "ready",
+  "scripts": "tools/narration/org-atomic-structure-alkanes/",
+  "totalSeconds": 1215.8
+ },
+ "slides": [
+  {
+   "n": 1,
+   "image": "/derived/org-atomic-structure-alkanes/slide-01.jpg",
+   "audio": "/derived/org-atomic-structure-alkanes/slide-01.mp3",
+   "text": "Atomic structure Atoms consist of an extremely small, positively charged nucleus surrounded by a cloud of negatively charged electrons."
+  },
+  {
+   "n": 2,
+   "image": "/derived/org-atomic-structure-alkanes/slide-02.jpg",
+   "audio": "/derived/org-atomic-structure-alkanes/slide-02.mp3",
+   "text": "Atomic orbitals When a planet moves around the sun, you can plot a definite path for it which is called an orbit. A simple view of the atom looks similar and you may have pictured the electrons as orbiting around the nucleus. Electrons in fact inhabit regions of space around the nucleus known as orbitals."
+  },
+  {
+   "n": 3,
+   "image": "/derived/org-atomic-structure-alkanes/slide-03.jpg",
+   "audio": "/derived/org-atomic-structure-alkanes/slide-03.mp3",
+   "text": "S orbitals • The electron can be found anywhere within a spherical space surrounding the nucleus. • 95% the electron will be found within a fairly easily defined region of space quite close to the nucleus. Such a region of space is called an orbital. A 1s orbital holding 2 electrons would be drawn as shown on the right, but it can be written 1s2."
+  },
+  {
+   "n": 4,
+   "image": "/derived/org-atomic-structure-alkanes/slide-04.jpg",
+   "audio": "/derived/org-atomic-structure-alkanes/slide-04.mp3",
+   "text": "p orbitals • p orbital is rather like 2 identical balloons tied together at the nucleus. The orbital shows where there is a 95% chance of finding a particular electron. • At any one energy level it is possible to have three absolutely equivalent p orbitals pointing mutually at right angles to each other. These are arbitrarily given the symbols px, py and pz. This is simply for convenience what you might think of as the x, y or z direction changes constantly as the atom tumbles in space. •"
+  },
+  {
+   "n": 5,
+   "image": "/derived/org-atomic-structure-alkanes/slide-05.jpg",
+   "audio": "/derived/org-atomic-structure-alkanes/slide-05.mp3",
+   "text": ""
+  },
+  {
+   "n": 6,
+   "image": "/derived/org-atomic-structure-alkanes/slide-06.jpg",
+   "audio": "/derived/org-atomic-structure-alkanes/slide-06.mp3",
+   "text": "d orbitals • At the third level, there is a set of five d orbitals (with complicated shapes and names) as well as the 3s and 3p orbitals (3px, 3py, 3pz). At the third level there are a total of nine orbitals altogether."
+  },
+  {
+   "n": 7,
+   "image": "/derived/org-atomic-structure-alkanes/slide-07.jpg",
+   "audio": "/derived/org-atomic-structure-alkanes/slide-07.mp3",
+   "text": "Chemical Bonds Covalent Polar Non Polar Ionic Cordinated Hydrogen"
+  },
+  {
+   "n": 8,
+   "image": "/derived/org-atomic-structure-alkanes/slide-08.jpg",
+   "audio": "/derived/org-atomic-structure-alkanes/slide-08.mp3",
+   "text": "Covalent Bonding A covalent bond indicates the sharing of electrons between atoms. Compounds that contain carbon (also called organic compounds) commonly exhibit this type of chemical bonding. The pair of electrons which are shared by the two atoms now extend around the nuclei of atoms, leading to the creation of a molecule. Covalent Bonding in CH4"
+  },
+  {
+   "n": 9,
+   "image": "/derived/org-atomic-structure-alkanes/slide-09.jpg",
+   "audio": "/derived/org-atomic-structure-alkanes/slide-09.mp3",
+   "text": "Ionic Bonding Ionic bonding is a type of chemical bonding which involves a transfer of electrons from one atom or molecule to another. Here, an atom loses an electron, which is, in turn, gained by another atom. When such an electron transfer takes place, one of the atoms develops a negative charge and is now called the anion. The other atom develops a positive charge and is called the cation. The ionic bond gains strength from the difference in charge between the two atoms, i.e., the greater the charge disparity between the cation and the anion, the stronger the ionic bond."
+  },
+  {
+   "n": 10,
+   "image": "/derived/org-atomic-structure-alkanes/slide-10.jpg",
+   "audio": "/derived/org-atomic-structure-alkanes/slide-10.mp3",
+   "text": "Coordinate (Dative Covalent) Bonding A Co-ordinate bond is a type of alternate covalent bond that is formed by sharing of an electron pair from a single atom. Both shared electrons are donated by the same atom. It is also called a dative bond or dipolar bond. Formation of Ammonium Ion The nitrogen atom in Ammonia donates its electron pair to the empty orbital of the H+ ion; thus, nitrogen is the donor, H+ is the acceptor, and a co-ordinate bond is formed."
+  },
+  {
+   "n": 11,
+   "image": "/derived/org-atomic-structure-alkanes/slide-11.jpg",
+   "audio": "/derived/org-atomic-structure-alkanes/slide-11.mp3",
+   "text": "Hydrogen Bonding Compared to ionic and covalent bonding, Hydrogen bonding is a weaker form of chemical bonding. It is a type of polar covalent bonding between oxygen and hydrogen, wherein the hydrogen develops a partial positive charge. This implies that the electrons are pulled closer to the more electronegative oxygen atom. This creates a tendency for the hydrogen to be attracted towards the negative charges of any neighbouring atom. This type of chemical bonding is called a hydrogen bond and is responsible for many of the properties exhibited by water."
+  },
+  {
+   "n": 12,
+   "image": "/derived/org-atomic-structure-alkanes/slide-12.jpg",
+   "audio": "/derived/org-atomic-structure-alkanes/slide-12.mp3",
+   "text": "Hybridization Distribution of electrons in carbon: The atomic number of carbon is 6 The electronic configuration of carbon atom is I S2, 2S2 2P2 SP3 hybrid"
+  },
+  {
+   "n": 13,
+   "image": "/derived/org-atomic-structure-alkanes/slide-13.jpg",
+   "audio": "/derived/org-atomic-structure-alkanes/slide-13.mp3",
+   "text": ""
+  },
+  {
+   "n": 14,
+   "image": "/derived/org-atomic-structure-alkanes/slide-14.jpg",
+   "audio": "/derived/org-atomic-structure-alkanes/slide-14.mp3",
+   "text": "The sp2 hybridization When the excited state carbon atom is formed, the sp3 hybridization is not the only option of mixing the orbitals. The sp2 hybridization occurs when the s orbital is mixed with only two p orbitals as opposed to the three p orbitals in the sp3 hybridization. So, three orbitals are mixed, and the outcome is three hybrid orbitals which are called sp2 hybrid orbitals."
+  },
+  {
+   "n": 15,
+   "image": "/derived/org-atomic-structure-alkanes/slide-15.jpg",
+   "audio": "/derived/org-atomic-structure-alkanes/slide-15.mp3",
+   "text": "The resulting 3 sp2 orbitals are then arranged in a trigonal planar geometry (120o). An important difference here, compared to the sp3 hybridization, is the left-out (unhybridized) p orbital that did not participate in the hybridization. This orbital is placed at 90o to the plane of the trigonal planar arrangement of the three sp2 orbitals:"
+  },
+  {
+   "n": 16,
+   "image": "/derived/org-atomic-structure-alkanes/slide-16.jpg",
+   "audio": "/derived/org-atomic-structure-alkanes/slide-16.mp3",
+   "text": "Carbon hybridization in Ethylene C2H4 Two sp2 hybridized carbon atoms can make a sigma bond by overlapping one of the three sp2 orbitals and bond with two hydrogens each and two hydrogens make sigma bonds with each carbon by overlapping their s orbitals with the other two sp2 orbitals."
+  },
+  {
+   "n": 17,
+   "image": "/derived/org-atomic-structure-alkanes/slide-17.jpg",
+   "audio": "/derived/org-atomic-structure-alkanes/slide-17.mp3",
+   "text": "The sp hybridization In sp hybridization, the s orbital of the excited state carbon is mixed with only one out of the three 2p orbitals. It is called sp hybridization because two orbitals (one s and one p) are mixed:"
+  },
+  {
+   "n": 18,
+   "image": "/derived/org-atomic-structure-alkanes/slide-18.jpg",
+   "audio": "/derived/org-atomic-structure-alkanes/slide-18.mp3",
+   "text": "The resulting two sp hybrid orbitals are then arranged in a linear geometry (180o) and the two unhybridized 2p orbitals are placed at 90o:"
+  },
+  {
+   "n": 19,
+   "image": "/derived/org-atomic-structure-alkanes/slide-19.jpg",
+   "audio": "/derived/org-atomic-structure-alkanes/slide-19.mp3",
+   "text": ""
+  },
+  {
+   "n": 20,
+   "image": "/derived/org-atomic-structure-alkanes/slide-20.jpg",
+   "audio": "/derived/org-atomic-structure-alkanes/slide-20.mp3",
+   "text": ""
+  },
+  {
+   "n": 21,
+   "image": "/derived/org-atomic-structure-alkanes/slide-21.jpg",
+   "audio": "/derived/org-atomic-structure-alkanes/slide-21.mp3",
+   "text": "Hydrocarbons Hydrocarbon aliphatic alkanes alkenes alkynes aromatic cyclic aliphatic"
+  },
+  {
+   "n": 22,
+   "image": "/derived/org-atomic-structure-alkanes/slide-22.jpg",
+   "audio": "/derived/org-atomic-structure-alkanes/slide-22.mp3",
+   "text": "ALKANES ( PARAFFINS) Nomenclature: a-Common name CH4 C3H8 C 5 H 12 C 7 H 16 C 9 H 20 methane propane pentane heptane nonane C2H6 C 4 H 10 C 6 H 14 C 8 H 18 C 10 H 22 ethane butane hexane octane decane"
+  },
+  {
+   "n": 23,
+   "image": "/derived/org-atomic-structure-alkanes/slide-23.jpg",
+   "audio": "/derived/org-atomic-structure-alkanes/slide-23.mp3",
+   "text": "The prefix ( n- ) has been used for any alkane with a continues chain of no branching e.g. : CH3 CH2 CH2 CH3 CH3 ( CH2 )3 CH3 CH3 (CH2 )4 CH3 butane n- pentane n- hexane The prefix ( iso- ) is used for alkanes of 6 C atoms or less in which all carbon are continues except the end is (C H 3) 2 C H- e.g. : C H 3-C H -C H 3 C H 3-C H-C H 2-C H 3 CH3 CH3 iso-butane iso-pentane The prefix ( neo- ) is used for alkanes in which all C atoms are continues except the end is ( C H 3 ) 3 Ce.g.: CH3 C H 3-C- C H 3 CH3 neo-pentane CH3 C H 3- C - C H 2-CH3 C H 3 CH3 neo-hexane"
+  },
+  {
+   "n": 24,
+   "image": "/derived/org-atomic-structure-alkanes/slide-24.jpg",
+   "audio": "/derived/org-atomic-structure-alkanes/slide-24.mp3",
+   "text": "b-IUPAC name of alkanes : IUPAC mean the international union of pure and applied chemistry, in this system of nomenclature we must follow these steps: 1-Select the longest chain of carbon atoms in the alkane and give it the corresponding name. 2-Number the carbon of the basic chain starting from carbon atom, which is nearest to the substituent. 3-Assign to the substituent by the number of carbon atom in which it is attached. 4-State the name of the substituent in alphabetical order."
+  },
+  {
+   "n": 25,
+   "image": "/derived/org-atomic-structure-alkanes/slide-25.jpg",
+   "audio": "/derived/org-atomic-structure-alkanes/slide-25.mp3",
+   "text": "CH3CH2CHCH3 CH3CH2CHCH2CH3 CH3 CH3 2-methyl-pentane 3-methyl-pentane CH3 CH3CH2CHCHCH2CH2CH3 CH3 CH2CH3 4-ethyl-3-methyl-heptane CH3- C-CH3 CH3 2,2-dimethyl-propane"
+  },
+  {
+   "n": 26,
+   "image": "/derived/org-atomic-structure-alkanes/slide-26.jpg",
+   "audio": "/derived/org-atomic-structure-alkanes/slide-26.mp3",
+   "text": "Alkyl Groups ( R ): CH3C2H5C3H7- C4H9 = CH3CH2- methyl ethyl CH3CH2CH2- n-propyl or 1-propyl CH3CHCH3 iso-propyl or 2-propyl CH3CH2CH2CH2- n-butyl or 1- butyl CH3CHCH2CH3 sec-butyl or 2-butyl CH3CHCH2 CH3 CH3 CH3CCH3 iso-butyl ter-butyl"
+  },
+  {
+   "n": 27,
+   "image": "/derived/org-atomic-structure-alkanes/slide-27.jpg",
+   "audio": "/derived/org-atomic-structure-alkanes/slide-27.mp3",
+   "text": "Methods of preparation: A)From compounds containing the same number of carbon atoms: ( 1-Reduction of alkyl halides ( RX ) by metal (Zn) and acid ( H+) R—X + Zn + H+ → R—H + Zn 2+ + XCH 3Cl + methyl chloride Zn / HCl CH3 CH CH2 CH3 + Zn / HCl → Br sec-butyl bromide → CH 4 + methane CH3 CH2 CH2 CH3 n-butane ZnCl2 + ZnClBr"
+  },
+  {
+   "n": 28,
+   "image": "/derived/org-atomic-structure-alkanes/slide-28.jpg",
+   "audio": "/derived/org-atomic-structure-alkanes/slide-28.mp3",
+   "text": "2-Hydrogenation of alkenes by hydrogen in presence of a catalyst such as Pt, Ni: C n H 2n + alkene e.g. CH 2 = CH 2 ethylene H 2 / Pt → C n H 2n+2 alkane + H2 / Pt → CH 3 CH 3 ethane 3-Decomposition of Grignard reagents with compounds containing active hydrogen such as water : R—X + Mg / ether alkyl halide → RMgX → Grignard reagent R—H + MgX OH alkane CH 3CH 2I + Mg / ether -→ CH3 CH2 MgI -→ CH3 CH3 + Mg I OH ethyl iodide ethylmagnesium iodide ethane"
+  },
+  {
+   "n": 29,
+   "image": "/derived/org-atomic-structure-alkanes/slide-29.jpg",
+   "audio": "/derived/org-atomic-structure-alkanes/slide-29.mp3",
+   "text": "4-Reduction of alcohols, ketones and fatty acids : a-Reduction of alcohols by HI / 150° R—O H + HI / 150° → R—H + H2O alcohol alkane CH 3OH + HI / 150° → CH 4 + H2O methanol methane b-Reduction of ketones : i)- by HI /150° R—C O—R + HI /150° → R—C H2—R + H2O CH3 CO CH3 + HI /150° → CH3 CH2 CH3 + H2O acetone propane ii-reduction of ketones by Clemmensen reduction : R—C O—R + Zn / Hg / HCl → R CH 2 R + H 2O CH3 CH2 CO CH3 + Zn / Hg / HCl → CH3 CH2 CH2 CH3 butanone butane c-Reduction of fatty acids by HI / 200° R—CO2H + HI / 200° → R—CH3 + 2 H2O CH 3 CO2 H + HI / 200° → CH 3 CH 3 + 2H2O acetic acid ethane"
+  },
+  {
+   "n": 30,
+   "image": "/derived/org-atomic-structure-alkanes/slide-30.jpg",
+   "audio": "/derived/org-atomic-structure-alkanes/slide-30.mp3",
+   "text": "B )From compounds having larger number of carbon atoms : Decarboxylation of the fatty acids or their sod. Salts with soda lime ( NaOH / CaO ). R—CO2H or R—CO2Na + NaOH / CaO → R—H + Na 2CO 3 CH 3CO 2H acetic acid + NaOH / CaO → CH 4 + Na2CO3 methane"
+  },
+  {
+   "n": 31,
+   "image": "/derived/org-atomic-structure-alkanes/slide-31.jpg",
+   "audio": "/derived/org-atomic-structure-alkanes/slide-31.mp3",
+   "text": "( C )From compounds having less number of carbon atoms : 1-Wurtz reaction: it is the reaction of alkyl halides with sodium metal 2 R—X + 2 Na → R—R 2 CH3 Cl → CH3 CH3 + 2 Na 2 CH3 CH2 Cl ethyl chloride + 2 Na → + 2 NaX + 2 NaCl CH3 CH2 CH2 CH3 n-butane + 2 NaCl"
+  },
+  {
+   "n": 32,
+   "image": "/derived/org-atomic-structure-alkanes/slide-32.jpg",
+   "audio": "/derived/org-atomic-structure-alkanes/slide-32.mp3",
+   "text": "2-Kolb’s Synthesis : Electrolysis of the potassium salt of saturated monocarboxylic acid 2 RCO2 K ---------→ R-R +2 CO2 + 2 KOH + H2 2CH3 CO2 K ---------→ CH3 CH3 +2 CO2 + 2 KOH + H2 pot. acetate ethane 3-Reaction of alkyl halide with Grignard reagents : RX + R MgX → R-R CH3Cl + CH3 CH2 Mg I ---------→ methyl chloride ethyl mag.iodide + MgX2 CH3 CH2 CH3 + MgCl I propane"
+  },
+  {
+   "n": 33,
+   "image": "/derived/org-atomic-structure-alkanes/slide-33.jpg",
+   "audio": "/derived/org-atomic-structure-alkanes/slide-33.mp3",
+   "text": "Properties of alkanes a) Physical Properties b-Chemical properties: 1-Halogenation: CH4 +2Cl2 sun light C + 4HCl but in diffused light the halogenation takes place stepwise CH4 + Cl2 CH3Cl + Cl2 CH2Cl2 + Cl2 CHCl3 + Cl2 CH3CH3 + Cl2 ethane hv CH3Cl + HCl methyl chloride hv hv hv hv hv CH3CH2CH3 + Cl2 CH2Cl2 + HCl methylene chloride CHCl3 + HCl chloroform CCl4 + HCl carbon tetrachloride CH2CH2Cl + HCl ethyl chloride CH2CH2CH2Cl + CH3CHCH3 Cl propyl chloride isopropyl chloride n( 55 % ) ( 45 % )"
+  },
+  {
+   "n": 34,
+   "image": "/derived/org-atomic-structure-alkanes/slide-34.jpg",
+   "audio": "/derived/org-atomic-structure-alkanes/slide-34.mp3",
+   "text": "2-Nitration: heat R H e.g. CH 4 R+H + HNO 3 HNO3 conc. R NO2 + H2O CH3NO2 + H 2O nitromethane 3-Isomerisation CH3CH2CH2CH3 n-butane anhyd. AlCl3 CH3-CH-CH3 CH3 isobutane"
+  },
+  {
+   "n": 35,
+   "image": "/derived/org-atomic-structure-alkanes/slide-35.jpg",
+   "audio": "/derived/org-atomic-structure-alkanes/slide-35.mp3",
+   "text": "Cycloalkanes are the class of hydrocarbons having a ring-like structure. This ring is formed due to their saturated nature, and they have three compounds of alkane present in the structure which helps them in forming a ring. They have the general formula CnH2n ,Where n is said to be the number of carbon atoms present in the organic compound. These consist of carbon-hydrogen bonds and also carbon to carbon single bonds where these carbon atoms join forming a ring or in the shape of a cyclic structure. Cyclopropane is considered to be one of the smallest cycloalkanes, and most of this class of members are said to be more stable in nature."
+  },
+  {
+   "n": 36,
+   "image": "/derived/org-atomic-structure-alkanes/slide-36.jpg",
+   "audio": "/derived/org-atomic-structure-alkanes/slide-36.mp3",
+   "text": ""
+  },
+  {
+   "n": 37,
+   "image": "/derived/org-atomic-structure-alkanes/slide-37.jpg",
+   "audio": "/derived/org-atomic-structure-alkanes/slide-37.mp3",
+   "text": "Naming Cycloalkanes General Formula: CnH(2n) 1. Parent Chain a. Use the cycloalkane as the parent chain if it has a greater number of carbons than any alkyl substituent. b If an alkyl chain off the cycloalkane has a greater number of carbons, then use the alkyl chain as the parent and the cycloalkane as a cycloalkyl- substituent. 2. Numbering the Cycloalkane a When numbering the carbons of a cycloalkane, start with a substituted carbon so that the substituted carbons have the lowest numbers (sum). b. When two or more different substituents are present, number according to alphabetical order."
+  },
+  {
+   "n": 38,
+   "image": "/derived/org-atomic-structure-alkanes/slide-38.jpg",
+   "audio": "/derived/org-atomic-structure-alkanes/slide-38.mp3",
+   "text": ""
+  },
+  {
+   "n": 39,
+   "image": "/derived/org-atomic-structure-alkanes/slide-39.jpg",
+   "audio": "/derived/org-atomic-structure-alkanes/slide-39.mp3",
+   "text": "C-Halogen Substituents Halogen substituents are treated exactly like alkyl groups: -F fluoro-Cl chloro-Br bromo-I iodo-"
+  }
+ ]
+}

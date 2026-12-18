@@ -1,0 +1,1 @@
+السؤال 52: Which intermediate is formed during an SN1 reaction pathway? الاختيارات: A free radical، B carbocation، C carbanion، D carbene. الإجابة الصح B، لأن SN1 معناها unimolecular nucleophilic substitution، والـ leaving group بيسيب الأول فيتكون كربوكاتيون كمركب وسطي، وبعدها الـ nucleophile بيهجم عليه. الجذر الحر بيبقى في التفاعلات الجذرية، والكاربانايون والكاربين مش وسطاء SN1.

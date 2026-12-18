@@ -1,0 +1,75 @@
+{
+ "slug": "med-phytotherapy",
+ "title": "Introduction to phytotherapy",
+ "subject": "Medicinal plants (cogno) 1",
+ "subjectSlug": "medicinal-plants-1",
+ "file": "Lecture 7.pdf",
+ "fileId": "1ybVKOmndJKjzhtvaviRIg03eC9vRVnpD",
+ "cards": [
+  {
+   "n": 1,
+   "f": "Herbal medicine (phytomedicine)",
+   "b": "Uses plants or their crude products; may include animal, fungal or bacterial products."
+  },
+  {
+   "n": 2,
+   "f": "Conventional medicine",
+   "b": "Uses pure chemicals regardless of origin: plant, animal, microbial, synthetic, semi-synthetic, organic or inorganic."
+  },
+  {
+   "n": 3,
+   "f": "Alternative / complementary medicine",
+   "b": "Physical therapy (massage, hydro-, magneto-, thermotherapy), herbal therapy, aromatherapy, cupping."
+  },
+  {
+   "n": 4,
+   "f": "Phytopharmacy",
+   "b": "Preparation of natural drugs: teas in natural form or tinctures as preparations, roughly pharmacognosy."
+  },
+  {
+   "n": 5,
+   "f": "Phytochemistry",
+   "b": "Chemical constituents of plants and plant-specific features with pharmacological interest."
+  },
+  {
+   "n": 6,
+   "f": "Phytopharmacology",
+   "b": "Pharmacological effects of herbal drugs and their constituents."
+  },
+  {
+   "n": 7,
+   "f": "Phytotherapy",
+   "b": "Potentials and limitations of herbal drugs in treating human diseases."
+  },
+  {
+   "n": 8,
+   "f": "Rhubarb example",
+   "b": "Anthraquinones plus tannins show that herbal drugs contain many compounds acting synergistically or antagonistically."
+  },
+  {
+   "n": 9,
+   "f": "Silymarin",
+   "b": "An antihepatotoxic herbal product; herbal drugs also act as antioxidants."
+  },
+  {
+   "n": 10,
+   "f": "Highly potent herbs",
+   "b": "Nux vomica (low therapeutic index), jalap and podophyllum (drastic purgatives), solanaceous herbs (anticholinergic), ephedra (adrenergic)."
+  },
+  {
+   "n": 11,
+   "f": "Gentle / mild herbs",
+   "b": "Highly safe and non-toxic; the majority of herbal medicines; suitable for self-treatment."
+  },
+  {
+   "n": 12,
+   "f": "Causes of herbal toxicity",
+   "b": "Mislabelling or wrong identification, intentional toxic addition, natural toxic contaminants, excessive use, phototoxicity and hypersensitivity."
+  },
+  {
+   "n": 13,
+   "f": "Herbal dosage forms",
+   "b": "Oral (liquids, tablets, powders, capsules, infusions, decoctions, teas), inhalation (volatile oils), topical (baths, pastes, poultices)."
+  }
+ ]
+}

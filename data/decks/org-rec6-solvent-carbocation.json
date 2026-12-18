@@ -1,0 +1,109 @@
+{
+ "slug": "org-rec6-solvent-carbocation",
+ "title": "Leaving group, solvent and carbocation stability",
+ "subject": "Organic chemistry 1",
+ "subjectSlug": "organic-chemistry-1",
+ "original": {
+  "name": "Recorded lecture 6 (solvent and carbocation).pptx",
+  "id": "1ovYwQwZzH_AzaUBGI-CJfdNYnB5El1zE",
+  "view": "https://drive.google.com/file/d/1ovYwQwZzH_AzaUBGI-CJfdNYnB5El1zE/view",
+  "download": "https://drive.google.com/uc?export=download&id=1ovYwQwZzH_AzaUBGI-CJfdNYnB5El1zE"
+ },
+ "deckUrl": "/derived/org-rec6-solvent-carbocation.pptx",
+ "mindmapUrl": "/mindmap.html?f=org-rec6-solvent-carbocation",
+ "narration": {
+  "lang": "ar",
+  "note": "Arabic explanation with the scientific terms kept in English, the way he studies.",
+  "voiceStatus": "ready",
+  "scripts": "tools/narration/org-rec6-solvent-carbocation/",
+  "totalSeconds": 247.7
+ },
+ "slides": [
+  {
+   "n": 1,
+   "image": "/derived/org-rec6-solvent-carbocation/slide-01.jpg",
+   "audio": "/derived/org-rec6-solvent-carbocation/slide-01.mp3",
+   "text": "E ffe ct of le a ving group",
+   "audioOriginal": "/derived/org-rec6-solvent-carbocation/original/slide-01.m4a",
+   "audioOriginalSeconds": 20.0
+  },
+  {
+   "n": 2,
+   "image": "/derived/org-rec6-solvent-carbocation/slide-02.jpg",
+   "audio": "/derived/org-rec6-solvent-carbocation/slide-02.mp3",
+   "text": "Polarizability and nucleophilicity - increased polarizability makes for a better nucleophile I- > Br- > Cl>F-",
+   "audioOriginal": "/derived/org-rec6-solvent-carbocation/original/slide-02.m4a",
+   "audioOriginalSeconds": 84.5
+  },
+  {
+   "n": 3,
+   "image": "/derived/org-rec6-solvent-carbocation/slide-03.jpg",
+   "audio": "/derived/org-rec6-solvent-carbocation/slide-03.mp3",
+   "text": "Effect of Solvent",
+   "audioOriginal": "/derived/org-rec6-solvent-carbocation/original/slide-03.m4a",
+   "audioOriginalSeconds": 13.6
+  },
+  {
+   "n": 4,
+   "image": "/derived/org-rec6-solvent-carbocation/slide-04.jpg",
+   "audio": "/derived/org-rec6-solvent-carbocation/slide-04.mp3",
+   "text": " S olve nt nonpolar Solvent Polar Solvent Polar protic Solvent Polar aprotic Solvent",
+   "audioOriginal": "/derived/org-rec6-solvent-carbocation/original/slide-04.m4a",
+   "audioOriginalSeconds": 20.5
+  },
+  {
+   "n": 5,
+   "image": "/derived/org-rec6-solvent-carbocation/slide-05.jpg",
+   "audio": "/derived/org-rec6-solvent-carbocation/slide-05.mp3",
+   "text": "Consider the nature of the solvent: There are 3 classes of organic solvents:  Protic solvents, which contain –OH or –NH2 groups. Protic solvents slow down SN2   reactions. Polar aprotic solvents like acetone, which contain strong dipoles but no –OH or –NH2 groups. Polar aprotic solvents speed up SN2 reactions. Non polar solvents, e.g., hydrocarbons. SN2 reactions are relatively slow in non polar solvents. Protic solvents (e.g., H2O, MeOH, EtOH, CH3COOH, etc.) cluster around the Nu:(solvate it) and lower its energy (stabilize it) and reduce its reactivity via Hbonding. + - RO H +     H OR - X:  H H OR +  + OR A solvated anion (Nu:-) has reduced nucleophilicity, reduced reactivity and increased stability A solvated nucleophile has difficulty hitting the a-carbon. 5",
+   "audioOriginal": "/derived/org-rec6-solvent-carbocation/original/slide-05.m4a",
+   "audioOriginalSeconds": 6.3
+  },
+  {
+   "n": 6,
+   "image": "/derived/org-rec6-solvent-carbocation/slide-06.jpg",
+   "audio": "/derived/org-rec6-solvent-carbocation/slide-06.mp3",
+   "text": "Optimize SN2 rate: • Polar aprotic solvent • No heat Optimize E2 rate: • Factor 4: Polar aprotic solvent • heat Optimize SN1 rate: • Polar protic solvent • No heat Optimize E1 rate: • Polar protic solvent • heat",
+   "audioOriginal": "/derived/org-rec6-solvent-carbocation/original/slide-06.m4a",
+   "audioOriginalSeconds": 71.9
+  },
+  {
+   "n": 7,
+   "image": "/derived/org-rec6-solvent-carbocation/slide-07.jpg",
+   "audio": "/derived/org-rec6-solvent-carbocation/slide-07.mp3",
+   "text": "Stability of carbocation "
+  },
+  {
+   "n": 8,
+   "image": "/derived/org-rec6-solvent-carbocation/slide-08.jpg",
+   "audio": "/derived/org-rec6-solvent-carbocation/slide-08.mp3",
+   "text": "increasing rate of SN1 reactions more stable less stable CH3 CH3 H3C C+ H3C C+ H H CH3 tertiary 3º CH3 > secondary 2º H C+ H H > primary 1º C+ H > methyl 8",
+   "audioOriginal": "/derived/org-rec6-solvent-carbocation/original/slide-08.m4a",
+   "audioOriginalSeconds": 40.2
+  },
+  {
+   "n": 9,
+   "image": "/derived/org-rec6-solvent-carbocation/slide-09.jpg",
+   "audio": "/derived/org-rec6-solvent-carbocation/slide-09.mp3",
+   "text": "CH3 CH3 C Br > CH3 s e c o n d ary p rim a ry + + CH3 CH3 C + CH3 tertiary car b oc ati o n (very stable) thr ee meth yl groups C H 3 - C H 2 -B r Br > > CH3 -Br CH3 CH3 tertiary CH CH3 CH CH3 secondary c a rb o c a tio n t w o meth yl groups CH3 CH + CH3 2 p r i ma r y c a rb o c a tio n (unstable) ver y un sta bl e car b oca ti on o n e meth yl group n o meth yl groups",
+   "audioOriginal": "/derived/org-rec6-solvent-carbocation/original/slide-09.m4a",
+   "audioOriginalSeconds": 12.8
+  },
+  {
+   "n": 10,
+   "image": "/derived/org-rec6-solvent-carbocation/slide-10.jpg",
+   "audio": "/derived/org-rec6-solvent-carbocation/slide-10.mp3",
+   "text": "Synthetic Utility of alkyl halides A variety of functional groups can be prepared",
+   "audioOriginal": "/derived/org-rec6-solvent-carbocation/original/slide-10.m4a",
+   "audioOriginalSeconds": 106.4
+  }
+ ],
+ "originalAudio": {
+  "status": "embedded",
+  "note": "The narration recorded inside his own PowerPoint file, one clip per slide, copied byte for byte.",
+  "clips": 9,
+  "seconds": 376.2,
+  "folder": "/derived/org-rec6-solvent-carbocation/original/",
+  "source": "Recorded lecture 6 (solvent and carbocation).pptx"
+ }
+}

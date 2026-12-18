@@ -1,0 +1,111 @@
+{
+ "slug": "org-rec3-stereoisomerism",
+ "title": "Stereoisomerism",
+ "subject": "Organic chemistry 1",
+ "subjectSlug": "organic-chemistry-1",
+ "original": {
+  "name": "Recorded lecture 3 (stereoisomerism).pptx",
+  "id": "1uuR8DMZpUJJgRbsgvcwn2_vp2fyZydaP",
+  "view": "https://drive.google.com/file/d/1uuR8DMZpUJJgRbsgvcwn2_vp2fyZydaP/view",
+  "download": "https://drive.google.com/uc?export=download&id=1uuR8DMZpUJJgRbsgvcwn2_vp2fyZydaP"
+ },
+ "deckUrl": "/derived/org-rec3-stereoisomerism.pptx",
+ "mindmapUrl": "/mindmap.html?f=org-rec3-stereoisomerism",
+ "narration": {
+  "lang": "ar",
+  "note": "Arabic explanation with the scientific terms kept in English, the way he studies.",
+  "voiceStatus": "ready",
+  "scripts": "tools/narration/org-rec3-stereoisomerism/",
+  "totalSeconds": 222.3
+ },
+ "slides": [
+  {
+   "n": 1,
+   "image": "/derived/org-rec3-stereoisomerism/slide-01.jpg",
+   "audio": "/derived/org-rec3-stereoisomerism/slide-01.mp3",
+   "text": "STEREOISOMERISM This type of Isomerism differs in the spatial arrangement of atoms or groups. It is of two types – Geometrical Isomerism. Optical Isomerism.",
+   "audioOriginal": "/derived/org-rec3-stereoisomerism/original/slide-01.m4a",
+   "audioOriginalSeconds": 29.4
+  },
+  {
+   "n": 2,
+   "image": "/derived/org-rec3-stereoisomerism/slide-02.jpg",
+   "audio": "/derived/org-rec3-stereoisomerism/slide-02.mp3",
+   "text": "GEOMETRICAL ISOMERISM  The same molecular formula represents two or more compounds.  It differs in the spatial arrangement of atoms or groups around carboncarbon double bond.  It is of two types-If same group are on same side then, it is called ‘cis’ isomers Z and if it is on opposite sides, then it is called ‘trans’ isomers E.  Example, cis-2-butene and trans-2-butene are ‘cis’ and ‘trans’ isomers.",
+   "audioOriginal": "/derived/org-rec3-stereoisomerism/original/slide-02.m4a",
+   "audioOriginalSeconds": 82.8
+  },
+  {
+   "n": 3,
+   "image": "/derived/org-rec3-stereoisomerism/slide-03.jpg",
+   "audio": "/derived/org-rec3-stereoisomerism/slide-03.mp3",
+   "text": "Cis-/ Trans-isomer • 2 similar / higher priority groups attached the carbon on the same side = Cis isomer on the opposite side = Trans isomer 1 7",
+   "audioOriginal": "/derived/org-rec3-stereoisomerism/original/slide-03.m4a",
+   "audioOriginalSeconds": 75.9
+  },
+  {
+   "n": 4,
+   "image": "/derived/org-rec3-stereoisomerism/slide-04.jpg",
+   "audio": "/derived/org-rec3-stereoisomerism/slide-04.mp3",
+   "text": "OPTICAL ISOMERISM  Optical Isomers are named like this because of their effect on plane polarized light.  Optical Isomers, which are non-superimposable mirror images of each other, are called Enantiomers.  Example, d-Alanine and l-Alanine, lactic acid etc.",
+   "audioOriginal": "/derived/org-rec3-stereoisomerism/original/slide-04.m4a",
+   "audioOriginalSeconds": 97.9
+  },
+  {
+   "n": 5,
+   "image": "/derived/org-rec3-stereoisomerism/slide-05.jpg",
+   "audio": "/derived/org-rec3-stereoisomerism/slide-05.mp3",
+   "text": "Chiral Carbon Atom Also called asymmetric carbon atom, STEREOGENIC CENTER. Carbon atom that is bonded to four different groups is chiral. Its mirror image will be a different compound Chapter 5 5",
+   "audioOriginal": "/derived/org-rec3-stereoisomerism/original/slide-05.m4a",
+   "audioOriginalSeconds": 111.2
+  },
+  {
+   "n": 6,
+   "image": "/derived/org-rec3-stereoisomerism/slide-06.jpg",
+   "audio": "/derived/org-rec3-stereoisomerism/slide-06.mp3",
+   "text": "Chirality or Handedness • Although everything has a mirror image, mirror images may or may not be superimposable. • Some molecules are like hands. Left and right hands are mirror images, but they are not identical, or superimposable.",
+   "audioOriginal": "/derived/org-rec3-stereoisomerism/original/slide-06.m4a",
+   "audioOriginalSeconds": 74.7
+  },
+  {
+   "n": 7,
+   "image": "/derived/org-rec3-stereoisomerism/slide-07.jpg",
+   "audio": "/derived/org-rec3-stereoisomerism/slide-07.mp3",
+   "text": "The mirror image of a right hand is a left hand. Left and right hands are not superposable.",
+   "audioOriginal": "/derived/org-rec3-stereoisomerism/original/slide-07.m4a",
+   "audioOriginalSeconds": 24.5
+  },
+  {
+   "n": 8,
+   "image": "/derived/org-rec3-stereoisomerism/slide-08.jpg",
+   "audio": "/derived/org-rec3-stereoisomerism/slide-08.mp3",
+   "text": "D / L system • Placement of group on the right or left. • Projection such that main C chain is positioned vertically • Position of principal substituent relative to C chain identified: to the right  D configuration to the left  L configuration. 1 5",
+   "audioOriginal": "/derived/org-rec3-stereoisomerism/original/slide-08.m4a",
+   "audioOriginalSeconds": 74.9
+  },
+  {
+   "n": 9,
+   "image": "/derived/org-rec3-stereoisomerism/slide-09.jpg",
+   "audio": "/derived/org-rec3-stereoisomerism/slide-09.mp3",
+   "text": "Chapter 5 9",
+   "audioOriginal": "/derived/org-rec3-stereoisomerism/original/slide-09.m4a",
+   "audioOriginalSeconds": 68.2
+  },
+  {
+   "n": 10,
+   "image": "/derived/org-rec3-stereoisomerism/slide-10.jpg",
+   "audio": "/derived/org-rec3-stereoisomerism/slide-10.mp3",
+   "text": "Examples of PK differences 1. Absorption: L methotrexate is better absorbed than D Methotrexate E omeprazole is more bioavailable than racemic Omeprazole. 2 3",
+   "audioOriginal": "/derived/org-rec3-stereoisomerism/original/slide-10.m4a",
+   "audioOriginalSeconds": 155.7
+  }
+ ],
+ "originalAudio": {
+  "status": "embedded",
+  "note": "The narration recorded inside his own PowerPoint file, one clip per slide, copied byte for byte.",
+  "clips": 10,
+  "seconds": 795.2,
+  "folder": "/derived/org-rec3-stereoisomerism/original/",
+  "source": "Recorded lecture 3 (stereoisomerism).pptx"
+ }
+}

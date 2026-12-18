@@ -1,0 +1,28 @@
+[
+  {
+    "id": "local-summary-organic-chemistry",
+    "name": "Summary Organic Chemistry.pdf",
+    "subject": "organic-chemistry-1",
+    "path": "/files/summary-organic-chemistry.pdf",
+    "modifiedISO": "2026-12-18T03:57:00+02:00",
+    "modified": "Dec 18, 2026 · 3:57 AM"
+  },
+  {
+    "id": "local-questions-only",
+    "name": "Organic_Chemistry_Questions_Only.pdf",
+    "subject": "organic-chemistry-1",
+    "path": "/files/organic-chemistry-questions-only.pdf",
+    "tag": "questions",
+    "modifiedISO": "2026-12-18T03:58:00+02:00",
+    "modified": "Dec 18, 2026 · 3:58 AM"
+  },
+  {
+    "id": "local-answers",
+    "name": "Organic_Chemistry_Question_Bank.pdf",
+    "subject": "organic-chemistry-1",
+    "path": "/files/organic-chemistry-question-bank-answers.pdf",
+    "tag": "answers",
+    "modifiedISO": "2026-12-18T03:58:30+02:00",
+    "modified": "Dec 18, 2026 · 3:58 AM"
+  }
+]

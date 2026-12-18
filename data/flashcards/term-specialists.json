@@ -1,0 +1,85 @@
+{
+ "slug": "term-specialists",
+ "title": "Medical specialists and their specialities",
+ "subject": "Terminology 1",
+ "subjectSlug": "terminology-1",
+ "file": "Lecture 6 Misc.pdf",
+ "fileId": "15Eox2nB7M4F7ao2nUPxyDcOv1SSzpH88",
+ "cards": [
+  {
+   "n": 1,
+   "f": "Addiction psychiatrist",
+   "b": "Treats addiction to alcohol, medicines or illegal drugs."
+  },
+  {
+   "n": 2,
+   "f": "Allergist / immunologist",
+   "b": "Allergic disorders and diseases of the immune system."
+  },
+  {
+   "n": 3,
+   "f": "Anesthesiologist",
+   "b": "Anaesthesia and vital functions during surgery: breathing, heartbeat, circulation, temperature, consciousness, plus pain relief."
+  },
+  {
+   "n": 4,
+   "f": "Audiologist",
+   "b": "Hearing disorders and balance problems."
+  },
+  {
+   "n": 5,
+   "f": "Cardiologist vs cardiovascular surgeon",
+   "b": "Cardiologist: diagnoses and treats heart and vessel diseases. Cardiovascular surgeon: operates on them."
+  },
+  {
+   "n": 6,
+   "f": "Hepatologist",
+   "b": "A GI doctor who further specialises in liver diseases such as hepatitis or cirrhosis."
+  },
+  {
+   "n": 7,
+   "f": "General practitioner",
+   "b": "Treats most conditions, no speciality, mostly refers to specialists."
+  },
+  {
+   "n": 8,
+   "f": "Obstetrician vs gynecologist",
+   "b": "Obstetrician: pregnancy, delivery and postpartum. Gynecologist: diseases of the female reproductive system."
+  },
+  {
+   "n": 9,
+   "f": "Nephrologist",
+   "b": "Kidney and urinary system diseases."
+  },
+  {
+   "n": 10,
+   "f": "Neurologist vs neurosurgeon",
+   "b": "Neurologist: diagnoses and treats nervous system diseases. Neurosurgeon: operates on the nervous system."
+  },
+  {
+   "n": 11,
+   "f": "Pathologist vs clinical pathologist",
+   "b": "Pathologist: tissue samples and autopsies. Clinical pathologist: blood samples."
+  },
+  {
+   "n": 12,
+   "f": "Pediatrician vs neonatologist",
+   "b": "Pediatrician: toddlers, children, adolescents and young adults. Neonatologist: newborns."
+  },
+  {
+   "n": 13,
+   "f": "Physical vs occupational therapist",
+   "b": "Physical therapist: evaluates injuries and provides rehabilitation after surgery, stroke or injury. Occupational therapist: builds skills for independent functioning."
+  },
+  {
+   "n": 14,
+   "f": "Forensic pathologist",
+   "b": "Examines tissue samples and performs autopsies to find the cause of death when crimes are suspected."
+  },
+  {
+   "n": 15,
+   "f": "Otorhinolaryngologist",
+   "b": "Ear, nose and throat (ENT) specialist."
+  }
+ ]
+}

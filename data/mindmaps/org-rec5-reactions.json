@@ -1,0 +1,54 @@
+{
+ "title": "Reactions of alkyl halides: SN1, SN2, E1, E2",
+ "subject": "Organic chemistry 1",
+ "source": "Recorded lecture 5",
+ "branches": [
+  {
+   "label": "Breaking the bond",
+   "leaves": [
+    "Heterolytic: the pair goes to one atom, giving R+ and X-",
+    "Homolytic: one electron each, giving radicals R. and X."
+   ]
+  },
+  {
+   "label": "Three ionic reaction types",
+   "leaves": [
+    "Substitution: Y + R-X gives R-Y + X",
+    "Elimination: X and a beta hydrogen leave, giving a double bond",
+    "Addition: groups add across C=O or C=NH"
+   ]
+  },
+  {
+   "label": "SN1",
+   "leaves": [
+    "Unimolecular: the leaving group departs first",
+    "A carbocation intermediate forms",
+    "Clue: carbocation present"
+   ]
+  },
+  {
+   "label": "SN2",
+   "leaves": [
+    "Bimolecular: nucleophile and substrate in the slow step",
+    "One step, backside attack, no carbocation",
+    "Clue: no carbocation, polar aprotic solvent"
+   ]
+  },
+  {
+   "label": "E1",
+   "leaves": [
+    "Unimolecular elimination with a carbocation",
+    "A base then removes a beta hydrogen",
+    "Clue: C+ plus a beta hydrogen"
+   ]
+  },
+  {
+   "label": "E2",
+   "leaves": [
+    "Bimolecular elimination, no carbocation",
+    "Base takes the beta hydrogen as the leaving group goes",
+    "Clue: the more substituted beta carbon reacts"
+   ]
+  }
+ ]
+}

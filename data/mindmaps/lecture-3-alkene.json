@@ -1,0 +1,74 @@
+{
+  "title": "Alkenes",
+  "subject": "Organic chemistry 1 · Lecture 3",
+  "source": "Lecture_3-Alkene.pdf",
+  "branches": [
+    {
+      "label": "Unsaturated hydrocarbons",
+      "leaves": [
+        "Contain double (alkenes) or triple (alkynes) bonds between carbons",
+        "Nonpolar molecules held by London forces",
+        "Bigger molecules → stronger London forces → higher melting and boiling points"
+      ]
+    },
+    {
+      "label": "Nomenclature (IUPAC)",
+      "leaves": [
+        "Parent chain = longest chain containing the C=C",
+        "Number from the end nearer the double bond; alkenes end in “ene”",
+        "Multiple-bond position goes in front of the parent name",
+        "Substituents numbered as in alkanes"
+      ]
+    },
+    {
+      "label": "Classification and geometry",
+      "leaves": [
+        "Classified by the number of carbons bonded to the C=C carbons",
+        "Same side → cis; opposite sides → trans",
+        "cis and trans pairs are diastereomers (cis–trans isomers)"
+      ]
+    },
+    {
+      "label": "Stability",
+      "leaves": [
+        "trans alkenes are generally more stable than cis alkenes",
+        "Groups are further apart, which reduces steric interactions"
+      ]
+    },
+    {
+      "label": "Physical properties",
+      "leaves": [
+        "Similar to the corresponding alkanes",
+        "C₂–C₄ alkenes are gases; higher ones vary by chain length",
+        "Nonpolar, so they dissolve in nonpolar or low-polarity solvents"
+      ]
+    },
+    {
+      "label": "Synthesis by elimination",
+      "leaves": [
+        "Dehydrohalogenation of alkyl halides: H and halogen leave adjacent carbons (E2)",
+        "Zaitsev: the more highly substituted alkene is the major product",
+        "Dehydration of alcohols with strong acid; ease 3º > 2º > 1º",
+        "Hydrogenation of alkynes adds one or two equivalents of H₂"
+      ]
+    },
+    {
+      "label": "Addition reactions",
+      "leaves": [
+        "Hydrogenation adds H to each C of the double bond → alkane",
+        "HX adds Markovnikov (H to the carbon that had more hydrogens)",
+        "HBr with peroxides gives anti-Markovnikov addition",
+        "Water: acid-catalysed hydration (Markovnikov); hydroboration–oxidation (anti-Markovnikov, OH to the less substituted carbon)",
+        "Br₂ or Cl₂ give vicinal dihalides; Br₂ decolourises at a C=C"
+      ]
+    },
+    {
+      "label": "Oxidation",
+      "leaves": [
+        "OsO₄ or KMnO₄ add two OH groups → 1,2-diols (glycols)",
+        "Ozonolysis cleaves the double bond: ozonide intermediate, then Zn dust",
+        "Products are aldehydes and/or ketones depending on the alkene"
+      ]
+    }
+  ]
+}

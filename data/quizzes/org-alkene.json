@@ -1,0 +1,941 @@
+{
+ "slug": "org-alkene",
+ "title": "Alkenes",
+ "subject": "Organic chemistry 1",
+ "subjectSlug": "organic-chemistry-1",
+ "file": "Lecture_3-Alkene.pdf",
+ "fileId": "1ArBoTM8REcFXKIRsC1ier6Yxz4KTdvw-",
+ "note": "Practice questions written from the lecture file itself, one question per idea, with the page it comes from. They are not official exam questions and were not set by the doctor.",
+ "questions": [
+  {
+   "id": "org-alkene-q1",
+   "n": 1,
+   "keep": true,
+   "q": "Unsaturated hydrocarbons contain which type of bonds between carbon atoms?",
+   "c": [
+    "Single bonds only",
+    "Double bonds (alkenes) or triple bonds (alkynes)",
+    "Ionic bonds",
+    "Hydrogen bonds"
+   ],
+   "a": 1,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-alkene-q2",
+   "n": 2,
+   "keep": true,
+   "q": "What type of intermolecular forces hold molecules of alkenes and alkynes together?",
+   "c": [
+    "Hydrogen bonding",
+    "Dipole–dipole attractions",
+    "London forces",
+    "Ionic attractions"
+   ],
+   "a": 2,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-alkene-q3",
+   "n": 3,
+   "keep": true,
+   "q": "As the molecular size of an alkene increases, what happens to London forces and melting/boiling points?",
+   "c": [
+    "Stronger London forces and higher melting/boiling points",
+    "Weaker London forces and lower melting/boiling points",
+    "Stronger London forces and lower boiling points",
+    "No change in melting or boiling points"
+   ],
+   "a": 0,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-alkene-q4",
+   "n": 4,
+   "keep": true,
+   "q": "At room temperature, which group of alkenes exists as gases?",
+   "c": [
+    "C2–C4",
+    "C5–C10",
+    "C11–C18",
+    "Above C20"
+   ],
+   "a": 0,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-alkene-q5",
+   "n": 5,
+   "keep": true,
+   "q": "Being relatively nonpolar molecules themselves, alkenes dissolve best in:",
+   "c": [
+    "Water",
+    "Nonpolar solvents or solvents of low polarity",
+    "Strong aqueous acids only",
+    "Concentrated ionic solutions"
+   ],
+   "a": 1,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-alkene-q6",
+   "n": 6,
+   "keep": true,
+   "q": "According to IUPAC rules for naming alkenes, numbering of the parent chain begins at the end:",
+   "c": [
+    "Nearer to any alkyl substituent",
+    "Nearer to the carbon–carbon double bond",
+    "That gives the highest alphabetical priority",
+    "Furthest from the double bond"
+   ],
+   "a": 1,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-alkene-q7",
+   "n": 7,
+   "keep": true,
+   "q": "What is the correct IUPAC name for CH2=CHCH2CH(CH3)CH3?",
+   "c": [
+    "2-Methyl-4-pentene",
+    "4-Methyl-1-pentene",
+    "4-Methyl-2-pentene",
+    "1-Methyl-4-pentene"
+   ],
+   "a": 1,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-alkene-q8",
+   "n": 8,
+   "keep": true,
+   "q": "What is the correct IUPAC name for CH2=CH–CH(CH2CH2CH3)–CH2CH2CH3?",
+   "c": [
+    "4-Propyl-5-hexene",
+    "3-Propyl-1-hexene",
+    "3-Butyl-1-pentene",
+    "2-Propyl-1-hexene"
+   ],
+   "a": 1,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-alkene-q9",
+   "n": 9,
+   "keep": true,
+   "q": "Alkenes are classified as monosubstituted, disubstituted, trisubstituted, or tetrasubstituted based on:",
+   "c": [
+    "The total number of carbon atoms in the molecule",
+    "The number of carbon atoms (R groups) bonded to the carbons of the double bond",
+    "The number of double bonds present",
+    "The number of halogen substituents"
+   ],
+   "a": 1,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-alkene-q10",
+   "n": 10,
+   "keep": true,
+   "q": "An alkene of the general formula R2C=CHR is classified as:",
+   "c": [
+    "Monosubstituted",
+    "Disubstituted",
+    "Trisubstituted",
+    "Tetrasubstituted"
+   ],
+   "a": 2,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-alkene-q11",
+   "n": 11,
+   "keep": true,
+   "q": "When two identical or substantial groups are on opposite sides of the double bond, the isomer is designated as:",
+   "c": [
+    "cis",
+    "trans",
+    "iso",
+    "neo"
+   ],
+   "a": 1,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-alkene-q12",
+   "n": 12,
+   "keep": true,
+   "q": "cis-1,2-Dichloroethene and trans-1,2-dichloroethene are examples of:",
+   "c": [
+    "Alkene diastereomers (cis–trans isomers)",
+    "Constitutional isomers",
+    "Structural polymers",
+    "Identical molecules"
+   ],
+   "a": 0,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-alkene-q13",
+   "n": 13,
+   "keep": true,
+   "q": "In general, why are trans alkenes more stable than cis alkenes?",
+   "c": [
+    "They have stronger covalent bonds",
+    "Groups bonded to the double-bond carbons are further apart, reducing steric interactions",
+    "They form stronger hydrogen bonds",
+    "They are more polar molecules"
+   ],
+   "a": 1,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-alkene-q14",
+   "n": 14,
+   "keep": true,
+   "q": "Dehydrohalogenation of alkyl halides to form an alkene involves the elimination of:",
+   "c": [
+    "Two halogen atoms",
+    "A hydrogen atom and a halogen atom (HX) from adjacent carbons",
+    "A water molecule (H2O)",
+    "A hydrogen molecule (H2)"
+   ],
+   "a": 1,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-alkene-q15",
+   "n": 15,
+   "keep": true,
+   "q": "In an E2 elimination mechanism, the base removes a hydrogen atom from which carbon?",
+   "c": [
+    "α-carbon",
+    "β-carbon",
+    "γ-carbon",
+    "Terminal carbon only"
+   ],
+   "a": 1,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-alkene-q16",
+   "n": 16,
+   "keep": true,
+   "q": "According to Zaitsev's rule, in the elimination of HX from an alkyl halide, the major product is the:",
+   "c": [
+    "Least substituted alkene",
+    "Most highly substituted alkene",
+    "Terminal alkene only",
+    "cis-alkene exclusively"
+   ],
+   "a": 1,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-alkene-q17",
+   "n": 17,
+   "keep": true,
+   "q": "When 2-bromobutane is treated with sodium ethoxide (CH3CH2O−Na+) in ethanol, what is the major product?",
+   "c": [
+    "1-Butene (81%)",
+    "2-Butene (81%)",
+    "2-Methylpropene (81%)",
+    "n-Butane (81%)"
+   ],
+   "a": 1,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-alkene-q18",
+   "n": 18,
+   "keep": true,
+   "q": "Dehydrohalogenation of 2-bromo-2-methylbutane with CH3CH2O−Na+ / CH3CH2OH yields as the major product (70%):",
+   "c": [
+    "2-Methyl-1-butene",
+    "2-Methyl-2-butene",
+    "3-Methyl-1-butene",
+    "1-Pentene"
+   ],
+   "a": 1,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-alkene-q19",
+   "n": 19,
+   "keep": true,
+   "q": "Dehydration of alcohols to form alkenes requires heating with:",
+   "c": [
+    "A strong base",
+    "A strong acid",
+    "Sodium metal",
+    "Hydrogen gas"
+   ],
+   "a": 1,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-alkene-q20",
+   "n": 20,
+   "keep": true,
+   "q": "What is the correct order of relative ease with which alcohols undergo acid-catalyzed dehydration?",
+   "c": [
+    "1° > 2° > 3°",
+    "3° > 2° > 1°",
+    "2° > 3° > 1°",
+    "3° > 1° > 2°"
+   ],
+   "a": 1,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-alkene-q21",
+   "n": 21,
+   "keep": true,
+   "q": "Dehydration of 2-butanol (CH3CH2CH(OH)CH3) with H2SO4 yields which major product (80%)?",
+   "c": [
+    "1-Butene",
+    "2-Butene",
+    "Butane",
+    "Isobutene"
+   ],
+   "a": 1,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-alkene-q22",
+   "n": 22,
+   "keep": true,
+   "q": "Hydrogenation of 2-butyne (CH3C≡CCH3) with one molar equivalent of H2 over Pt gives:",
+   "c": [
+    "Butane",
+    "2-Butene",
+    "1-Butene",
+    "2-Butanol"
+   ],
+   "a": 1,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-alkene-q23",
+   "n": 23,
+   "keep": true,
+   "q": "Complete hydrogenation of 2-butyne with two molar equivalents of H2 / Pt produces:",
+   "c": [
+    "1-Butene",
+    "2-Butene",
+    "Butane",
+    "Propene"
+   ],
+   "a": 2,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-alkene-q24",
+   "n": 24,
+   "keep": true,
+   "q": "Catalytic hydrogenation of an alkene using H2 with Pt, Pd, or Ni at 25 °C converts it into an:",
+   "c": [
+    "Alkyne",
+    "Alkane",
+    "Alcohol",
+    "Alkyl halide"
+   ],
+   "a": 1,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-alkene-q25",
+   "n": 25,
+   "keep": true,
+   "q": "According to Markovnikov's rule, when HX adds to an unsymmetrical alkene, the hydrogen atom adds to the double-bonded carbon that:",
+   "c": [
+    "Has the fewest hydrogen atoms",
+    "Originally carried the most hydrogen atoms",
+    "Is more substituted with alkyl groups",
+    "Is closer to the end of the chain"
+   ],
+   "a": 1,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-alkene-q26",
+   "n": 26,
+   "keep": true,
+   "q": "Addition of HBr to 2-methylprop-1-ene (in the absence of peroxides) yields as the major product:",
+   "c": [
+    "1-Bromo-2-methylpropane",
+    "2-Bromo-2-methylpropane",
+    "2-Bromobutane",
+    "1,2-Dibromo-2-methylpropane"
+   ],
+   "a": 1,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-alkene-q27",
+   "n": 27,
+   "keep": true,
+   "q": "Markovnikov's addition of HBr to propene (CH2=CHCH3) produces:",
+   "c": [
+    "1-Bromopropane",
+    "2-Bromopropane",
+    "1,2-Dibromopropane",
+    "Propane"
+   ],
+   "a": 1,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-alkene-q28",
+   "n": 28,
+   "keep": true,
+   "q": "Treating an alkene with HBr in the presence of peroxides leads to:",
+   "c": [
+    "Markovnikov addition",
+    "Anti-Markovnikov addition",
+    "1,2-Dihydroxylation",
+    "Oxidative cleavage"
+   ],
+   "a": 1,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-alkene-q29",
+   "n": 29,
+   "keep": true,
+   "q": "What is the product of the reaction: CH3CH=CH2 + HBr (peroxide) → ?",
+   "c": [
+    "CH3CHBrCH3 (2-bromopropane)",
+    "CH3CH2CH2Br (1-bromopropane)",
+    "CH3CH2CH3 (propane)",
+    "CH3CHBrCH2Br (1,2-dibromopropane)"
+   ],
+   "a": 1,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-alkene-q30",
+   "n": 30,
+   "keep": true,
+   "q": "Acid-catalyzed hydration (H2O / H+) of propene follows Markovnikov's rule to give as the major product:",
+   "c": [
+    "1-Propanol",
+    "2-Propanol",
+    "1,2-Propanediol",
+    "Acetone"
+   ],
+   "a": 1,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-alkene-q31",
+   "n": 31,
+   "keep": true,
+   "q": "Hydroboration–oxidation of alkenes converts an alkene into an alcohol following:",
+   "c": [
+    "Markovnikov's rule",
+    "Anti-Markovnikov's rule",
+    "Zaitsev's rule",
+    "Free-radical substitution"
+   ],
+   "a": 1,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-alkene-q32",
+   "n": 32,
+   "keep": true,
+   "q": "Which reagents are used in the two steps of hydroboration–oxidation of alkenes?",
+   "c": [
+    "(1) O3, (2) Zn / H2O",
+    "(1) BH3:THF, (2) H2O2 / OH−",
+    "(1) OsO4, (2) NaHSO3 / H2O",
+    "(1) H2SO4, (2) H2O"
+   ],
+   "a": 1,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-alkene-q33",
+   "n": 33,
+   "keep": true,
+   "q": "Hydroboration–oxidation of 2-methylpropene ((CH3)2C=CH2) places the –OH group on:",
+   "c": [
+    "The more-substituted carbon",
+    "The less-substituted carbon",
+    "Both carbons equally",
+    "A methyl carbon"
+   ],
+   "a": 1,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-alkene-q34",
+   "n": 34,
+   "keep": true,
+   "q": "Addition of Br2 or Cl2 across a C=C double bond produces:",
+   "c": [
+    "Geminal dihalides",
+    "Vicinal dihalides (halogens on adjacent carbons)",
+    "Monohalides",
+    "Vinyl halides"
+   ],
+   "a": 1,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-alkene-q35",
+   "n": 35,
+   "keep": true,
+   "q": "Bromine (Br2) is used as a chemical test to detect a C=C double bond because:",
+   "c": [
+    "A red-brown color appears",
+    "The red-brown color of bromine disappears",
+    "A white precipitate forms",
+    "Hydrogen gas evolves"
+   ],
+   "a": 1,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-alkene-q36",
+   "n": 36,
+   "keep": true,
+   "q": "Under what conditions do alkenes react with Br2 while alkanes do NOT react?",
+   "c": [
+    "High temperature and UV light",
+    "Room temperature and in the absence of light (in the dark)",
+    "In the presence of H2SO4",
+    "At 200 °C with Pt catalyst"
+   ],
+   "a": 1,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-alkene-q37",
+   "n": 37,
+   "keep": true,
+   "q": "1,2-Dihydroxylation of an alkene adds two hydroxyl (–OH) groups across the double bond to form:",
+   "c": [
+    "Aldehydes",
+    "Ketones",
+    "1,2-Diols (glycols)",
+    "Carboxylic acids"
+   ],
+   "a": 2,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-alkene-q38",
+   "n": 38,
+   "keep": true,
+   "q": "Which reagents are used for 1,2-dihydroxylation of alkenes?",
+   "c": [
+    "OsO4 or cold dilute KMnO4",
+    "O3 followed by Zn / H2O",
+    "BH3:THF followed by H2O2",
+    "H2 / Pt"
+   ],
+   "a": 0,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-alkene-q39",
+   "n": 39,
+   "keep": true,
+   "q": "Oxidation of propene with (1) OsO4, pyridine and (2) NaHSO3 / H2O yields:",
+   "c": [
+    "1,2-Ethanediol (ethylene glycol)",
+    "1,2-Propanediol (propylene glycol)",
+    "2-Propanol",
+    "Propanal"
+   ],
+   "a": 1,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-alkene-q40",
+   "n": 40,
+   "keep": true,
+   "q": "Oxidation of ethene (CH2=CH2) with cold aqueous KMnO4 in base (HO−) produces:",
+   "c": [
+    "Ethanol",
+    "1,2-Ethanediol (ethylene glycol)",
+    "Ethanoic acid",
+    "1,2-Propanediol"
+   ],
+   "a": 1,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-alkene-q41",
+   "n": 41,
+   "keep": true,
+   "q": "Ozonolysis of alkenes (followed by mild reduction) cleaves the C=C double bond to generate:",
+   "c": [
+    "Alkanes",
+    "Alcohols",
+    "Aldehydes and/or ketones",
+    "Vicinal dihalides"
+   ],
+   "a": 2,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-alkene-q42",
+   "n": 42,
+   "keep": true,
+   "q": "During ozonolysis, ozone (O3) breaks:",
+   "c": [
+    "Only the pi (π) bond",
+    "Only the sigma (σ) bond",
+    "Both the carbon–carbon pi (π) bond and sigma (σ) bond",
+    "Only C–H bonds"
+   ],
+   "a": 2,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-alkene-q43",
+   "n": 43,
+   "keep": true,
+   "q": "The initial intermediate formed when ozone attacks an alkene is called an:",
+   "c": [
+    "Alkylborane",
+    "Ozonide",
+    "Glycol",
+    "Carbocation"
+   ],
+   "a": 1,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-alkene-q44",
+   "n": 44,
+   "keep": true,
+   "q": "What is the role of zinc dust (Zn / H2O) in the second step of ozonolysis?",
+   "c": [
+    "A strong oxidizing agent",
+    "A mild reducing agent to eliminate oxygen as zinc oxide (ZnO)",
+    "A dehydrating agent",
+    "A catalyst for hydrogenation"
+   ],
+   "a": 1,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-alkene-q45",
+   "n": 45,
+   "keep": true,
+   "q": "Ozonolysis followed by reduction of (CH3)2C=CHCH3 produces:",
+   "c": [
+    "Two ketones",
+    "Two aldehydes",
+    "One ketone (acetone) and one aldehyde (ethanal)",
+    "One alcohol and one alkane"
+   ],
+   "a": 2,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-alkene-q46",
+   "n": 46,
+   "keep": true,
+   "q": "Unsaturated hydrocarbons are polar molecules that readily dissolve in water.",
+   "c": [
+    "True",
+    "False"
+   ],
+   "a": 1,
+   "w": "",
+   "p": null,
+   "t": "tf"
+  },
+  {
+   "id": "org-alkene-q47",
+   "n": 47,
+   "keep": true,
+   "q": "Increasing the molecular size of an alkene leads to stronger London forces and higher boiling points.",
+   "c": [
+    "True",
+    "False"
+   ],
+   "a": 0,
+   "w": "",
+   "p": null,
+   "t": "tf"
+  },
+  {
+   "id": "org-alkene-q48",
+   "n": 48,
+   "keep": true,
+   "q": "In IUPAC nomenclature, alkenes end with the suffix “-ene”.",
+   "c": [
+    "True",
+    "False"
+   ],
+   "a": 0,
+   "w": "",
+   "p": null,
+   "t": "tf"
+  },
+  {
+   "id": "org-alkene-q49",
+   "n": 49,
+   "keep": true,
+   "q": "In general, cis alkenes are more stable than trans alkenes due to reduced steric interactions.",
+   "c": [
+    "True",
+    "False"
+   ],
+   "a": 1,
+   "w": "",
+   "p": null,
+   "t": "tf"
+  },
+  {
+   "id": "org-alkene-q50",
+   "n": 50,
+   "keep": true,
+   "q": "Dehydrohalogenation of an alkyl halide is an example of an elimination reaction.",
+   "c": [
+    "True",
+    "False"
+   ],
+   "a": 0,
+   "w": "",
+   "p": null,
+   "t": "tf"
+  },
+  {
+   "id": "org-alkene-q51",
+   "n": 51,
+   "keep": true,
+   "q": "According to Zaitsev's rule, the hydrogen atom is eliminated from the adjacent carbon carrying the greater number of hydrogens.",
+   "c": [
+    "True",
+    "False"
+   ],
+   "a": 1,
+   "w": "",
+   "p": null,
+   "t": "tf"
+  },
+  {
+   "id": "org-alkene-q52",
+   "n": 52,
+   "keep": true,
+   "q": "Tertiary (3°) alcohols undergo acid-catalyzed dehydration more easily than primary (1°) alcohols.",
+   "c": [
+    "True",
+    "False"
+   ],
+   "a": 0,
+   "w": "",
+   "p": null,
+   "t": "tf"
+  },
+  {
+   "id": "org-alkene-q53",
+   "n": 53,
+   "keep": true,
+   "q": "Hydrogen halides (HI, HBr, HCl, HF) can add across the double bond of alkenes.",
+   "c": [
+    "True",
+    "False"
+   ],
+   "a": 0,
+   "w": "",
+   "p": null,
+   "t": "tf"
+  },
+  {
+   "id": "org-alkene-q54",
+   "n": 54,
+   "keep": true,
+   "q": "Markovnikov's addition of HBr to an unsymmetrical alkene is a regioselective reaction.",
+   "c": [
+    "True",
+    "False"
+   ],
+   "a": 0,
+   "w": "",
+   "p": null,
+   "t": "tf"
+  },
+  {
+   "id": "org-alkene-q55",
+   "n": 55,
+   "keep": true,
+   "q": "Treating propene with HBr in the presence of peroxides yields 2-bromopropane as the major product.",
+   "c": [
+    "True",
+    "False"
+   ],
+   "a": 1,
+   "w": "",
+   "p": null,
+   "t": "tf"
+  },
+  {
+   "id": "org-alkene-q56",
+   "n": 56,
+   "keep": true,
+   "q": "Hydroboration–oxidation of alkenes yields the Markovnikov alcohol product.",
+   "c": [
+    "True",
+    "False"
+   ],
+   "a": 1,
+   "w": "",
+   "p": null,
+   "t": "tf"
+  },
+  {
+   "id": "org-alkene-q57",
+   "n": 57,
+   "keep": true,
+   "q": "Alkanes rapidly decolorize bromine (Br2) at room temperature in the dark.",
+   "c": [
+    "True",
+    "False"
+   ],
+   "a": 1,
+   "w": "",
+   "p": null,
+   "t": "tf"
+  },
+  {
+   "id": "org-alkene-q58",
+   "n": 58,
+   "keep": true,
+   "q": "Ethene reacts with Cl2 to give 1,2-dichloroethane, a vicinal dihalide.",
+   "c": [
+    "True",
+    "False"
+   ],
+   "a": 0,
+   "w": "",
+   "p": null,
+   "t": "tf"
+  },
+  {
+   "id": "org-alkene-q59",
+   "n": 59,
+   "keep": true,
+   "q": "Potassium permanganate (KMnO4) in cold basic aqueous solution converts alkenes to 1,2-diols (glycols).",
+   "c": [
+    "True",
+    "False"
+   ],
+   "a": 0,
+   "w": "",
+   "p": null,
+   "t": "tf"
+  },
+  {
+   "id": "org-alkene-q60",
+   "n": 60,
+   "keep": true,
+   "q": "In reductive ozonolysis, the hydrogen atom attached to the double-bond carbon is preserved in the resulting aldehyde product.",
+   "c": [
+    "True",
+    "False"
+   ],
+   "a": 0,
+   "w": "",
+   "p": null,
+   "t": "tf"
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "title": "Constitutional isomerism and tautomerism",
+ "subject": "Organic chemistry 1",
+ "source": "Recorded lecture 2",
+ "branches": [
+  {
+   "label": "Two kinds of isomer",
+   "leaves": [
+    "Structural isomers: same formula, different connectivity",
+    "Stereoisomers: same connectivity, different arrangement in space",
+    "Stereoisomers are not constitutional isomers"
+   ]
+  },
+  {
+   "label": "Chain isomerism",
+   "leaves": [
+    "The carbon skeleton differs: straight or branched",
+    "C4H10 is n-butane or 2-methylpropane"
+   ]
+  },
+  {
+   "label": "Positional isomerism",
+   "leaves": [
+    "Same functional group in a different position",
+    "C4H8 is but-1-ene or but-2-ene"
+   ]
+  },
+  {
+   "label": "Functional isomerism",
+   "leaves": [
+    "The functional group itself differs",
+    "C3H6O2 is propanoic acid (acid) or methyl ethanoate (ester)"
+   ]
+  },
+  {
+   "label": "Ring chain isomerism",
+   "leaves": [
+    "Open chain against closed ring",
+    "C3H6 is propene or cyclopropane"
+   ]
+  },
+  {
+   "label": "Tautomerism",
+   "leaves": [
+    "One molecule exists as a mixture of two functional groups",
+    "The forms sit in dynamic equilibrium and interconvert",
+    "Cause: a reversible migration of a hydrogen atom",
+    "Diad: 1,2-H shift, cyanide and iso-cyanide forms",
+    "Triad: 1,3-H shift between the two forms"
+   ]
+  },
+  {
+   "label": "Keto-enol tautomerism",
+   "leaves": [
+    "Keto form holds C=O, enol form holds C=C-OH",
+    "Keto is over 99%: the H-C-C=O bond is stronger than C=C-O-H",
+    "Acetone and cyclohexanone: over 99% keto, under 1% enol",
+    "Enol rises with conjugation, an intramolecular H bond, or an acidic alpha-H",
+    "Acetoacetone reaches about 80% enol"
+   ]
+  },
+  {
+   "label": "Other tautomer pairs",
+   "leaves": [
+    "Imine (C=N) and enamine (C=C plus NH2)",
+    "Oxime (C=N-OH) and nitroso (CH-N=O)",
+    "Alkyne (HC-C#C-H) and allene (C=C=CH2)"
+   ]
+  },
+  {
+   "label": "Mechanism of tautomerism",
+   "leaves": [
+    "A labile, acidic hydrogen is the reason it happens",
+    "It turns acidic when alpha to C=O, C=N or NO2",
+    "Steps: the proton leaves (species I), the electron pair is redistributed (species II), the proton rejoins at the new anionic centre",
+    "Every step is reversible, so both forms are present"
+   ]
+  }
+ ]
+}

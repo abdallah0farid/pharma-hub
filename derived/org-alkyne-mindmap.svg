@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1680 1598" width="100%" preserveAspectRatio="xMidYMid meet" style="display:block;background:#080D1B" font-family="Sora, Inter, Segoe UI, sans-serif">
+<defs>
+<linearGradient id="rootGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0E1B33"/><stop offset="100%" stop-color="#10122A"/></linearGradient>
+<radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#00E5FF" stop-opacity="0.22"/><stop offset="100%" stop-color="#00E5FF" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1680" height="1598" fill="#080D1B"/>
+<ellipse cx="840.0" cy="799.0" rx="880" ry="759.0" fill="url(#glow)"/>
+<rect x="80" y="703.0" width="380" height="192" rx="26" fill="url(#rootGrad)" stroke="#00E5FF" stroke-width="2"/>
+<text x="108" y="761.0" fill="#00E5FF" font-size="15" letter-spacing="3">LECTURE</text>
+<text x="108" y="803.0" fill="#EAF0FF" font-size="30" font-weight="700">Alkynes</text>
+<text x="108" y="851.0" fill="#8B97BA" font-size="15">Organic chemistry 1 · Lecture 4</text>
+<path d="M 460 799.0 C 520 799.0, 540 234.0, 600 234.0" fill="none" stroke="#00E5FF" stroke-width="2.2" opacity="0.55"/>
+<rect x="600" y="205.0" width="330" height="58" rx="14" fill="#00E5FF" fill-opacity="0.12" stroke="#00E5FF" stroke-opacity="0.65" stroke-width="1.6"/>
+<text x="618" y="233.0" fill="#00E5FF" font-size="19" font-weight="600">Nomenclature</text>
+<path d="M 930 234.0 L 968 234.0" stroke="#00E5FF" stroke-width="1.4" opacity="0.35"/>
+<text x="986" y="128.0" fill="#EAF0FF" font-size="16" opacity="0.92">Parent chain = longest chain containing the</text>
+<text x="986" y="150.0" fill="#EAF0FF" font-size="16" opacity="0.92">C≡C, ending in -yne</text>
+<text x="986" y="182.0" fill="#EAF0FF" font-size="16" opacity="0.92">Number from the end nearer the triple bond</text>
+<text x="986" y="214.0" fill="#EAF0FF" font-size="16" opacity="0.92">Double and triple bonds have equal priority;</text>
+<text x="986" y="236.0" fill="#EAF0FF" font-size="16" opacity="0.92">the nearer one decides numbering</text>
+<text x="986" y="268.0" fill="#EAF0FF" font-size="16" opacity="0.92">If the positions tie, the double bond takes</text>
+<text x="986" y="290.0" fill="#EAF0FF" font-size="16" opacity="0.92">the lower number</text>
+<text x="986" y="322.0" fill="#EAF0FF" font-size="16" opacity="0.92">“ene” is written before “yne”:</text>
+<text x="986" y="344.0" fill="#EAF0FF" font-size="16" opacity="0.92">5-bromo-2-pentyne, 2,6-dimethyl-3-heptyne</text>
+<path d="M 460 799.0 C 520 799.0, 540 516.0, 600 516.0" fill="none" stroke="#A855F7" stroke-width="2.2" opacity="0.55"/>
+<rect x="600" y="475.0" width="330" height="82" rx="14" fill="#A855F7" fill-opacity="0.12" stroke="#A855F7" stroke-opacity="0.65" stroke-width="1.6"/>
+<text x="618" y="503.0" fill="#A855F7" font-size="19" font-weight="600">Hybridization and</text>
+<text x="618" y="527.0" fill="#A855F7" font-size="19" font-weight="600">properties</text>
+<path d="M 930 516.0 L 968 516.0" stroke="#A855F7" stroke-width="1.4" opacity="0.35"/>
+<text x="986" y="410.0" fill="#EAF0FF" font-size="16" opacity="0.92">sp hybridization: one s + one p → two</text>
+<text x="986" y="432.0" fill="#EAF0FF" font-size="16" opacity="0.92">orbitals, linear 180°, e.g. acetylene C2H2</text>
+<text x="986" y="464.0" fill="#EAF0FF" font-size="16" opacity="0.92">Two unhybridized p orbitals sit at 90° to the</text>
+<text x="986" y="486.0" fill="#EAF0FF" font-size="16" opacity="0.92">axis</text>
+<text x="986" y="518.0" fill="#EAF0FF" font-size="16" opacity="0.92">Alkynes up to four carbons are gases at room</text>
+<text x="986" y="540.0" fill="#EAF0FF" font-size="16" opacity="0.92">temperature</text>
+<text x="986" y="572.0" fill="#EAF0FF" font-size="16" opacity="0.92">Nonpolar, held by London forces; bigger</text>
+<text x="986" y="594.0" fill="#EAF0FF" font-size="16" opacity="0.92">molecule, higher melting and boiling point</text>
+<text x="986" y="626.0" fill="#EAF0FF" font-size="16" opacity="0.92">Dissolve in nonpolar or low polarity solvents</text>
+<path d="M 460 799.0 C 520 799.0, 540 766.0, 600 766.0" fill="none" stroke="#00FFA3" stroke-width="2.2" opacity="0.55"/>
+<rect x="600" y="725.0" width="330" height="82" rx="14" fill="#00FFA3" fill-opacity="0.12" stroke="#00FFA3" stroke-opacity="0.65" stroke-width="1.6"/>
+<text x="618" y="753.0" fill="#00FFA3" font-size="19" font-weight="600">Acidity of terminal</text>
+<text x="618" y="777.0" fill="#00FFA3" font-size="19" font-weight="600">alkynes</text>
+<path d="M 930 766.0 L 968 766.0" stroke="#00FFA3" stroke-width="1.4" opacity="0.35"/>
+<text x="986" y="692.0" fill="#EAF0FF" font-size="16" opacity="0.92">1-alkynes are terminal alkynes; the triple-</text>
+<text x="986" y="714.0" fill="#EAF0FF" font-size="16" opacity="0.92">bond hydrogen is the acetylenic hydrogen</text>
+<text x="986" y="746.0" fill="#EAF0FF" font-size="16" opacity="0.92">Strong base such as NaNH2 removes it, giving</text>
+<text x="986" y="768.0" fill="#EAF0FF" font-size="16" opacity="0.92">an alkynide anion</text>
+<text x="986" y="800.0" fill="#EAF0FF" font-size="16" opacity="0.92">The alkynide is a nucleophile: displaces</text>
+<text x="986" y="822.0" fill="#EAF0FF" font-size="16" opacity="0.92">halide from a primary alkyl halide,</text>
+<text x="986" y="844.0" fill="#EAF0FF" font-size="16" opacity="0.92">lengthening the chain</text>
+<path d="M 460 799.0 C 520 799.0, 540 973.0, 600 973.0" fill="none" stroke="#387BFF" stroke-width="2.2" opacity="0.55"/>
+<rect x="600" y="944.0" width="330" height="58" rx="14" fill="#387BFF" fill-opacity="0.12" stroke="#387BFF" stroke-opacity="0.65" stroke-width="1.6"/>
+<text x="618" y="972.0" fill="#387BFF" font-size="19" font-weight="600">Synthesis</text>
+<path d="M 930 973.0 L 968 973.0" stroke="#387BFF" stroke-width="1.4" opacity="0.35"/>
+<text x="986" y="910.0" fill="#EAF0FF" font-size="16" opacity="0.92">Vicinal dihalide (from Br2 + alkene) + strong</text>
+<text x="986" y="932.0" fill="#EAF0FF" font-size="16" opacity="0.92">base → double dehydrohalogenation → alkyne</text>
+<text x="986" y="964.0" fill="#EAF0FF" font-size="16" opacity="0.92">Geminal dihalide, two halogens on the same</text>
+<text x="986" y="986.0" fill="#EAF0FF" font-size="16" opacity="0.92">carbon, also gives an alkyne</text>
+<text x="986" y="1018.0" fill="#EAF0FF" font-size="16" opacity="0.92">Terminal alkyne + NaNH2 then primary alkyl</text>
+<text x="986" y="1040.0" fill="#EAF0FF" font-size="16" opacity="0.92">halide → longer chain alkyne</text>
+<path d="M 460 799.0 C 520 799.0, 540 1239.0, 600 1239.0" fill="none" stroke="#FF6BD6" stroke-width="2.2" opacity="0.55"/>
+<rect x="600" y="1210.0" width="330" height="58" rx="14" fill="#FF6BD6" fill-opacity="0.12" stroke="#FF6BD6" stroke-opacity="0.65" stroke-width="1.6"/>
+<text x="618" y="1238.0" fill="#FF6BD6" font-size="19" font-weight="600">Reactions: addition</text>
+<path d="M 930 1239.0 L 968 1239.0" stroke="#FF6BD6" stroke-width="1.4" opacity="0.35"/>
+<text x="986" y="1106.0" fill="#EAF0FF" font-size="16" opacity="0.92">Hydrogenation: one or two equivalents of H2</text>
+<text x="986" y="1128.0" fill="#EAF0FF" font-size="16" opacity="0.92">add across the triple bond</text>
+<text x="986" y="1160.0" fill="#EAF0FF" font-size="16" opacity="0.92">Br2 or Cl2 adds once or twice, depending on</text>
+<text x="986" y="1182.0" fill="#EAF0FF" font-size="16" opacity="0.92">equivalents</text>
+<text x="986" y="1214.0" fill="#EAF0FF" font-size="16" opacity="0.92">HCl or HBr: one equivalent gives a haloalkene,</text>
+<text x="986" y="1236.0" fill="#EAF0FF" font-size="16" opacity="0.92">two give a geminal dihalide, both Markovnikov</text>
+<text x="986" y="1268.0" fill="#EAF0FF" font-size="16" opacity="0.92">HBr with peroxides adds anti-Markovnikov</text>
+<text x="986" y="1300.0" fill="#EAF0FF" font-size="16" opacity="0.92">Markovnikov water with acid gives a ketone</text>
+<text x="986" y="1322.0" fill="#EAF0FF" font-size="16" opacity="0.92">(via the enol)</text>
+<text x="986" y="1354.0" fill="#EAF0FF" font-size="16" opacity="0.92">Hydroboration–oxidation gives the anti-</text>
+<text x="986" y="1376.0" fill="#EAF0FF" font-size="16" opacity="0.92">Markovnikov product</text>
+<path d="M 460 799.0 C 520 799.0, 540 1456.0, 600 1456.0" fill="none" stroke="#00E5FF" stroke-width="2.2" opacity="0.55"/>
+<rect x="600" y="1427.0" width="330" height="58" rx="14" fill="#00E5FF" fill-opacity="0.12" stroke="#00E5FF" stroke-opacity="0.65" stroke-width="1.6"/>
+<text x="618" y="1455.0" fill="#00E5FF" font-size="19" font-weight="600">Oxidative cleavage</text>
+<path d="M 930 1456.0 L 968 1456.0" stroke="#00E5FF" stroke-width="1.4" opacity="0.35"/>
+<text x="986" y="1442.0" fill="#EAF0FF" font-size="16" opacity="0.92">Ozone then acetic acid cleaves the triple bond</text>
+<text x="986" y="1474.0" fill="#EAF0FF" font-size="16" opacity="0.92">Products are carboxylic acids</text>
+<text x="80" y="1564" fill="#8B97BA" font-size="15">PHARMA HUB · created by Abdallah Farid · drawn from Lecture 4-alkyne NINU.pdf (the original is unchanged)</text>
+</svg>

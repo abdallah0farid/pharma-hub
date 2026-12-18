@@ -1,0 +1,80 @@
+{
+ "slug": "anl-gravimetry",
+ "title": "Gravimetric analysis",
+ "subject": "Analytical chemistry 1",
+ "subjectSlug": "analytical-chemistry-1",
+ "file": "gravimetry reduced.pdf",
+ "fileId": "1j5gMQZ4mGxEoDe8VDVy1R27iNVj0WTo-",
+ "cards": [
+  {
+   "n": 1,
+   "f": "Gravimetric analysis",
+   "b": "Isolating an element in pure form and weighing the final product. Most accurate, wide application, time-consuming."
+  },
+  {
+   "n": 2,
+   "f": "Four separation methods",
+   "b": "Precipitation, volatilization or evolution, electroanalytical, extraction and chromatographic."
+  },
+  {
+   "n": 3,
+   "f": "Requirements of a precipitation",
+   "b": "Quantitative precipitation (low Ksp), pure precipitate, and a physical form suitable for rapid filtration and washing."
+  },
+  {
+   "n": 4,
+   "f": "Steps of precipitation analysis",
+   "b": "Precipitation, digestion, washing, filtration, drying, ignition or calcination, weighing."
+  },
+  {
+   "n": 5,
+   "f": "Types of precipitate",
+   "b": "Colloidal (particles pass filter paper), amorphous (rapid nuclei growth), crystalline (definite shape, large particles)."
+  },
+  {
+   "n": 6,
+   "f": "Avoiding supersaturation",
+   "b": "Dilute both solutions, keep them hot, add precipitant slowly, stir continuously. Homogeneous precipitation generates the ion in situ."
+  },
+  {
+   "n": 7,
+   "f": "Digestion",
+   "b": "Standing the precipitate with the mother liquor for 12-24 hours, usually warm; fine crystals dissolve and redeposit on larger ones."
+  },
+  {
+   "n": 8,
+   "f": "Post-precipitation",
+   "b": "Impurity precipitates on the surface of the pure precipitate during digestion, e.g. Mg oxalate on calcium oxalate."
+  },
+  {
+   "n": 9,
+   "f": "Co-precipitation",
+   "b": "Simultaneous precipitation of normally soluble components with nearly equal Ksp, e.g. CuCO3 with ZnCO3."
+  },
+  {
+   "n": 10,
+   "f": "Peptization",
+   "b": "Conversion of a precipitate into a colloid, caused by washing with pure water; avoided with an electrolyte wash liquid."
+  },
+  {
+   "n": 11,
+   "f": "Drying vs ignition",
+   "b": "Drying below 250 degrees C (usually 110-135) removes water of hydration; ignition above 250 degrees C gives the weighed form."
+  },
+  {
+   "n": 12,
+   "f": "Requirements of the weighed form",
+   "b": "Definite chemical composition, chemically stable (no moisture or CO2 adsorption), and a low content of the element to minimise error."
+  },
+  {
+   "n": 13,
+   "f": "Iron determination",
+   "b": "Oxidise Fe2+ with concentrated HNO3, precipitate with slight excess NH4OH, wash with NH4NO3, ignite and weigh as Fe2O3."
+  },
+  {
+   "n": 14,
+   "f": "Fe/Al separation",
+   "b": "Excess NaOH leaves Fe(OH)3 as residue and dissolves amphoteric Al(OH)3 as AlO2-, which is then determined as Al2O3."
+  }
+ ]
+}

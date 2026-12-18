@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>Exam paper · PHARMA HUB</title>
+<meta name="description" content="A file Abdallah Farid sent himself, shown page after page exactly as it is." />
+<meta name="theme-color" content="#080D1B" />
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
+<link rel="apple-touch-icon" sizes="180x180" href="assets/img/apple-touch-icon.png" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-title" content="PHARMA HUB" />
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+<link rel="manifest" href="manifest.webmanifest" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&family=Cairo:wght@400;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/css/style.css" />
+<style>
+  .ex-bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:12px 0}
+  .ex-count{font-size:.86rem;color:#8B97BA;min-width:96px;text-align:center}
+  .ex-pages{display:flex;flex-direction:column;gap:14px;margin-top:6px}
+  .ex-page{position:relative;background:#0B1120;border:1px solid rgba(120,140,190,.18);border-radius:12px;overflow:hidden;min-height:180px}
+  .ex-page canvas{display:block;width:100%;height:auto;background:#fff}
+  .ex-page .ex-num{position:absolute;top:6px;left:8px;font-size:.72rem;letter-spacing:.04em;color:#8B97BA;background:rgba(8,13,27,.72);padding:2px 7px;border-radius:999px}
+  .ex-note{font-size:.82rem;color:#8B97BA;margin-top:12px}
+  .ex-msg{color:#8B97BA;font-size:.9rem;padding:22px 0;text-align:center}
+  /* a long file name with underscores in it must wrap, not push the page sideways */
+  [data-ex-title]{overflow-wrap:anywhere;word-break:break-word;max-width:100%}
+  .breadcrumb{overflow-wrap:anywhere}
+  .ex-bar{max-width:100%}
+  @media (min-width:900px){ .ex-pages{max-width:900px;margin-left:auto;margin-right:auto} }
+</style>
+</head>
+<body data-page="exam">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/" aria-label="PHARMA HUB">
+      <span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><rect x="3.2" y="8.2" width="17.6" height="7.6" rx="3.8" transform="rotate(-35 12 12)"/><path d="M9.1 14.9 14.9 9.1"/><circle cx="17.4" cy="6.4" r="1.5" fill="currentColor" stroke="none"/></svg></span>
+      <span class="brand-text"><b>PHARMA HUB</b><span data-i18n="brand.sub">Created by Abdallah Farid</span></span>
+    </a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="/">Home</a>
+      <a href="/subjects">Subjects</a>
+      <a href="/study">Study</a>
+      <a href="/search">Search</a>
+      <a href="/status">Status</a>
+      <a href="/about">About</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<section class="section" style="padding-bottom:26px">
+  <div class="wrap">
+    <div class="breadcrumb"><a href="/subjects">Subjects</a><span>/</span><a href="/subject?s=organic-chemistry-1">Organic chemistry 1</a><span>/</span><span data-ex-crumb>Exam paper</span></div>
+    <h1 style="font-size:clamp(1.4rem,1.1rem+1.6vw,2rem)" data-ex-title>Exam paper</h1>
+    <div class="ex-bar">
+      <button class="btn btn-sm" data-ex-prev aria-label="Previous page">Prev</button>
+      <span class="ex-count" data-ex-count>Loading…</span>
+      <button class="btn btn-sm" data-ex-next aria-label="Next page">Next</button>
+      <a class="btn btn-sm" data-ex-download href="#" download>Download the file</a>
+      <a class="btn btn-sm" href="/subject?s=organic-chemistry-1">Back to the file</a>
+    </div>
+    <div class="ex-pages" data-ex-pages></div>
+    <div class="ex-msg" data-ex-msg>Opening the file…</div>
+    <p class="ex-note">His own file, one page after another exactly as he sent it, each page as wide as the screen so the text stays big. Scroll down for the rest of the page and straight on into the next one; pinch to zoom. Nothing was rewritten, re-rendered or compressed, and Download gives the same bytes.</p>
+  </div>
+</section>
+</main>
+<script type="module">
+const params = new URLSearchParams(location.search);
+const raw = params.get('f') || '';
+// only ever show a file that lives in this site's own /files/ folder
+const url = raw.startsWith('/files/') && !raw.includes('..') ? raw : '';
+const name = params.get('n') || url.split('/').pop() || 'Exam paper';
+const pagesEl = document.querySelector('[data-ex-pages]');
+const countEl = document.querySelector('[data-ex-count]');
+const msgEl = document.querySelector('[data-ex-msg]');
+document.querySelector('[data-ex-title]').textContent = name;
+document.querySelector('[data-ex-crumb]').textContent = name;
+document.title = name + ' · PHARMA HUB';
+const dl = document.querySelector('[data-ex-download]');
+dl.href = url || '/subject?s=organic-chemistry-1';
+
+let pdf = null;
+let pageEls = [];
+let current = 1;
+const rendered = new Set();
+const rendering = new Set();
+
+function pageWidth() {
+  return Math.max(240, pagesEl.clientWidth);
+}
+
+async function renderPage(n) {
+  if (!pdf || rendered.has(n) || rendering.has(n)) return;
+  rendering.add(n);
+  const el = pageEls[n - 1];
+  const page = await pdf.getPage(n);
+  const base = page.getViewport({ scale: 1 });
+  const cssW = pageWidth();
+  const scale = cssW / base.width;
+  const viewport = page.getViewport({ scale });
+  const dpr = Math.min(window.devicePixelRatio || 1, 2);
+  const canvas = el.querySelector('canvas');
+  canvas.width = Math.floor(viewport.width * dpr);
+  canvas.height = Math.floor(viewport.height * dpr);
+  canvas.style.width = '100%';
+  canvas.style.height = 'auto';
+  const ctx = canvas.getContext('2d');
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  await page.render({ canvasContext: ctx, viewport }).promise;
+  el.style.minHeight = '0';
+  rendered.add(n);
+  rendering.delete(n);
+}
+
+function watch() {
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach((e) => {
+      const n = Number(e.target.dataset.page);
+      if (e.isIntersecting) renderPage(n);
+    });
+  }, { rootMargin: '600px 0px' });
+  pageEls.forEach((el) => io.observe(el));
+}
+
+function updateCount() {
+  if (window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 4) {
+    current = pageEls.length;
+    countEl.textContent = `Page ${current} of ${pdf.numPages}`;
+    return;
+  }
+  const y = window.scrollY + 130;
+  let n = 1;
+  for (let i = 0; i < pageEls.length; i += 1) {
+    if (pageEls[i].offsetTop <= y) n = i + 1;
+  }
+  current = n;
+  countEl.textContent = `Page ${n} of ${pdf.numPages}`;
+}
+
+function jump(n) {
+  const target = pageEls[Math.min(Math.max(1, n), pageEls.length) - 1];
+  if (target) {
+    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    current = Number(target.dataset.page);
+    countEl.textContent = `Page ${current} of ${pdf.numPages}`;
+    renderPage(current);
+  }
+}
+
+(async () => {
+  if (!url) { msgEl.textContent = 'No file was given.'; return; }
+  try {
+    const pdfjs = await import('/assets/vendor/pdfjs/pdf.min.mjs');
+    pdfjs.GlobalWorkerOptions.workerSrc = '/assets/vendor/pdfjs/pdf.worker.min.mjs';
+    pdf = await pdfjs.getDocument({ url }).promise;
+    pagesEl.innerHTML = Array.from({ length: pdf.numPages }, (_, i) =>
+      `<div class="ex-page" data-page="${i + 1}"><span class="ex-num">Page ${i + 1}</span><canvas></canvas></div>`).join('');
+    pageEls = Array.from(pagesEl.children);
+    // every page keeps its real shape before it is drawn, so scrolling and the
+    // page counter stay accurate while pages render lazily
+    const firstPage = await pdf.getPage(1);
+    const vb = firstPage.getViewport({ scale: 1 });
+    pageEls.forEach((el) => { el.style.aspectRatio = `${vb.width} / ${vb.height}`; });
+    msgEl.hidden = true;
+    countEl.textContent = `Page 1 of ${pdf.numPages}`;
+    watch();
+    renderPage(1);
+    window.addEventListener('scroll', updateCount, { passive: true });
+  } catch (err) {
+    msgEl.textContent = 'The file could not be opened here. Use Download to read it.';
+  }
+})();
+
+document.querySelector('[data-ex-prev]').addEventListener('click', () => jump(current - 1));
+document.querySelector('[data-ex-next]').addEventListener('click', () => jump(current + 1));
+let t = null;
+window.addEventListener('resize', () => {
+  clearTimeout(t);
+  t = setTimeout(() => {
+    // widths changed: redraw the pages already seen so the text stays sharp and full width
+    const seen = Array.from(rendered);
+    rendered.clear();
+    seen.forEach((n) => renderPage(n));
+  }, 250);
+});
+</script>
+</body>
+</html>

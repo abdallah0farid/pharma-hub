@@ -1,0 +1,941 @@
+{
+ "slug": "org-alkyne",
+ "title": "Alkynes",
+ "subject": "Organic chemistry 1",
+ "subjectSlug": "organic-chemistry-1",
+ "file": "Lecture 4-alkyne NINU.pdf",
+ "fileId": "1nbCd75YNlfoG1X3irIoxHZEfxDlb5bzJ",
+ "note": "Practice questions written from the lecture file itself, one question per idea, with the page it comes from. They are not official exam questions and were not set by the doctor.",
+ "questions": [
+  {
+   "id": "org-alkyne-q1",
+   "n": 1,
+   "keep": true,
+   "q": "Alkynes are nonpolar molecules that are held together through which type of intermolecular forces?",
+   "c": [
+    "Hydrogen bonding",
+    "Dipole–dipole",
+    "London forces",
+    "Ionic attractions"
+   ],
+   "a": 2,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-alkyne-q2",
+   "n": 2,
+   "keep": true,
+   "q": "Increasing the molecular size of an alkyne leads to:",
+   "c": [
+    "Weaker London forces and lower boiling points",
+    "Stronger London forces and higher melting/boiling points",
+    "Increased solubility in water",
+    "No change in physical properties"
+   ],
+   "a": 1,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-alkyne-q3",
+   "n": 3,
+   "keep": true,
+   "q": "Alkynes containing up to how many carbon atoms are gases at room temperature?",
+   "c": [
+    "2 carbons",
+    "4 carbons",
+    "6 carbons",
+    "8 carbons"
+   ],
+   "a": 1,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-alkyne-q4",
+   "n": 4,
+   "keep": true,
+   "q": "Because alkynes are relatively nonpolar themselves, they dissolve best in:",
+   "c": [
+    "Water",
+    "Nonpolar solvents or solvents of low polarity",
+    "Concentrated aqueous acids",
+    "Ionic salt solutions"
+   ],
+   "a": 1,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-alkyne-q5",
+   "n": 5,
+   "keep": true,
+   "q": "What is the hybridization of the triply bonded carbon atoms in acetylene (C2H2)?",
+   "c": [
+    "sp3",
+    "sp2",
+    "sp",
+    "dsp2"
+   ],
+   "a": 2,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-alkyne-q6",
+   "n": 6,
+   "keep": true,
+   "q": "According to IUPAC rules for naming alkynes, the suffix used for a carbon–carbon triple bond is:",
+   "c": [
+    "-ane",
+    "-ene",
+    "-yne",
+    "-ol"
+   ],
+   "a": 2,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-alkyne-q7",
+   "n": 7,
+   "keep": true,
+   "q": "What is the correct IUPAC name for CH3–C≡C–CH2–CH2–Br?",
+   "c": [
+    "1-Bromo-3-pentyne",
+    "5-Bromo-2-pentyne",
+    "4-Bromo-2-pentyne",
+    "5-Bromo-3-pentyne"
+   ],
+   "a": 1,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-alkyne-q8",
+   "n": 8,
+   "keep": true,
+   "q": "What is the correct IUPAC name for CH3–CH(CH3)–CH2–C≡C–CH(CH3)–CH3?",
+   "c": [
+    "2,6-Dimethyl-4-heptyne",
+    "2,6-Dimethyl-3-heptyne",
+    "1,5-Dimethyl-3-heptyne",
+    "2,5-Dimethyl-3-heptyne"
+   ],
+   "a": 1,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-alkyne-q9",
+   "n": 9,
+   "keep": true,
+   "q": "What is the correct IUPAC name for CH3–CH(CH3)–CH(CH3)–C≡CH?",
+   "c": [
+    "2,3-Dimethyl-4-pentyne",
+    "3,4-Dimethyl-1-pentyne",
+    "3,4-Dimethyl-2-pentyne",
+    "2,3-Dimethyl-1-pentyne"
+   ],
+   "a": 1,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-alkyne-q10",
+   "n": 10,
+   "keep": true,
+   "q": "What is the correct IUPAC name for F2CH–CH(CH3)–C≡CH?",
+   "c": [
+    "1,1-Difluoro-2-methylbut-3-yne",
+    "4,4-Difluoro-3-methylbut-1-yne",
+    "4,4-Difluoro-2-methylbut-1-yne",
+    "3-Methyl-4,4-difluorobut-1-yne"
+   ],
+   "a": 1,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-alkyne-q11",
+   "n": 11,
+   "keep": true,
+   "q": "When both a double bond and a triple bond are present in the same molecule and have the same position number from either end:",
+   "c": [
+    "The triple bond takes the lower number",
+    "The double bond takes the lower number",
+    "The molecule cannot be named by IUPAC",
+    "Substituents determine the numbering"
+   ],
+   "a": 1,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-alkyne-q12",
+   "n": 12,
+   "keep": true,
+   "q": "In naming an enyne (a molecule containing both a double and triple bond), which suffix comes first in the name due to alphabetical order?",
+   "c": [
+    "“ene” before “yne”",
+    "“yne” before “ene”",
+    "Whichever has the higher number",
+    "Either order is accepted"
+   ],
+   "a": 0,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-alkyne-q13",
+   "n": 13,
+   "keep": true,
+   "q": "What is the correct IUPAC name for HC≡C–CH2–CH=CH2?",
+   "c": [
+    "pent-4-en-1-yne",
+    "pent-1-en-4-yne",
+    "pent-1-yn-4-ene",
+    "1,4-pentenyne"
+   ],
+   "a": 1,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-alkyne-q14",
+   "n": 14,
+   "keep": true,
+   "q": "Monosubstituted acetylenes or 1-alkynes (R–C≡C–H) are specifically called:",
+   "c": [
+    "Internal alkynes",
+    "Terminal alkynes",
+    "Symmetrical alkynes",
+    "Cyclic alkynes"
+   ],
+   "a": 1,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-alkyne-q15",
+   "n": 15,
+   "keep": true,
+   "q": "When a terminal alkyne reacts with a strong base such as NaNH2, the hydrogen is removed to form an:",
+   "c": [
+    "Alkane",
+    "Acetylide (alkynide) anion",
+    "Alkene",
+    "Carbocation"
+   ],
+   "a": 1,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-alkyne-q16",
+   "n": 16,
+   "keep": true,
+   "q": "Which starting material undergoes double dehydrohalogenation with 2 equivalents of NaNH2 to yield an alkyne?",
+   "c": [
+    "A vicinal dihalide (vic-dibromide)",
+    "A monohalide",
+    "An alkane",
+    "A primary alcohol"
+   ],
+   "a": 0,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-alkyne-q17",
+   "n": 17,
+   "keep": true,
+   "q": "A vicinal dibromide can be synthesized directly by the addition of Br2 to an:",
+   "c": [
+    "Alkane",
+    "Alkene",
+    "Alkyne",
+    "Alcohol"
+   ],
+   "a": 1,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-alkyne-q18",
+   "n": 18,
+   "keep": true,
+   "q": "A geminal dihalide (gem-dihalide) has two halogen atoms bonded to:",
+   "c": [
+    "Two adjacent carbons",
+    "The same carbon atom",
+    "Two terminal carbons",
+    "Opposite sides of a ring"
+   ],
+   "a": 1,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-alkyne-q19",
+   "n": 19,
+   "keep": true,
+   "q": "Treating a gem-dichloride with 3 equivalents of NaNH2 in mineral oil with heat, followed by acid (HA), yields:",
+   "c": [
+    "An alkane",
+    "An alkene",
+    "A terminal alkyne",
+    "A ketone"
+   ],
+   "a": 2,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-alkyne-q20",
+   "n": 20,
+   "keep": true,
+   "q": "In carbon–carbon bond formation using a sodium alkynide (R–C≡C:−Na+), the alkynide anion acts as a:",
+   "c": [
+    "Electrophile",
+    "Nucleophile",
+    "Oxidizing agent",
+    "Catalyst"
+   ],
+   "a": 1,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-alkyne-q21",
+   "n": 21,
+   "keep": true,
+   "q": "To synthesize a longer-chain alkyne, a sodium alkynide reacts with a:",
+   "c": [
+    "Primary alkyl halide (R'CH2–Br)",
+    "Tertiary alcohol",
+    "Ketone",
+    "Carboxylic acid"
+   ],
+   "a": 0,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-alkyne-q22",
+   "n": 22,
+   "keep": true,
+   "q": "What is the product of the reaction: R–C≡C:−Na+ + R'CH2–Br → ?",
+   "c": [
+    "R–C≡C–CH2R' + NaBr",
+    "R–CH=CH–CH2R' + NaBr",
+    "R–CH2–CH2–R' + NaBr",
+    "R–C≡C–H + R'CH3"
+   ],
+   "a": 0,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-alkyne-q23",
+   "n": 23,
+   "keep": true,
+   "q": "Catalytic hydrogenation of 2-butyne (CH3C≡CCH3) with one molar equivalent of H2 over Pt yields:",
+   "c": [
+    "Butane",
+    "2-Butene",
+    "1-Butene",
+    "2-Butanol"
+   ],
+   "a": 1,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-alkyne-q24",
+   "n": 24,
+   "keep": true,
+   "q": "Complete hydrogenation of 2-butyne with two molar equivalents of H2 / Pt produces:",
+   "c": [
+    "2-Butene",
+    "Butane",
+    "Propane",
+    "Ethane"
+   ],
+   "a": 1,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-alkyne-q25",
+   "n": 25,
+   "keep": true,
+   "q": "Addition of one molar equivalent of Br2 across a carbon–carbon triple bond gives a:",
+   "c": [
+    "Dibromoalkene",
+    "Tetrabromoalkane",
+    "Monobromoalkane",
+    "Geminal dibromide"
+   ],
+   "a": 0,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-alkyne-q26",
+   "n": 26,
+   "keep": true,
+   "q": "Addition of two molar equivalents of Br2 (or Cl2) to an alkyne produces a:",
+   "c": [
+    "Dibromoalkene (or dichloroalkene)",
+    "Tetrabromoalkane (or tetrachloroalkane)",
+    "Vicinal dihalide",
+    "Vinyl halide"
+   ],
+   "a": 1,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-alkyne-q27",
+   "n": 27,
+   "keep": true,
+   "q": "Alkynes react with one molar equivalent of HCl or HBr to form:",
+   "c": [
+    "Alkanes",
+    "Haloalkenes",
+    "gem-Dihalides",
+    "vic-Dihalides"
+   ],
+   "a": 1,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-alkyne-q28",
+   "n": 28,
+   "keep": true,
+   "q": "Alkynes react with two molar equivalents of HCl or HBr (following Markovnikov's rule) to form:",
+   "c": [
+    "Vicinal dihalides",
+    "Geminal dihalides (gem-dihalides)",
+    "Tetrahaloalkanes",
+    "Monohaloalkanes"
+   ],
+   "a": 1,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-alkyne-q29",
+   "n": 29,
+   "keep": true,
+   "q": "Both additions of HX (1st and 2nd equivalent) to an unsymmetrical alkyne in the absence of peroxides are:",
+   "c": [
+    "Regioselective and follow Markovnikov's rule",
+    "Non-selective",
+    "Anti-Markovnikov",
+    "Free-radical substitutions"
+   ],
+   "a": 0,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-alkyne-q30",
+   "n": 30,
+   "keep": true,
+   "q": "Addition of HBr to a terminal alkyne in the presence of peroxides occurs via:",
+   "c": [
+    "Markovnikov addition",
+    "Anti-Markovnikov addition giving (E) and (Z) haloalkenes",
+    "Elimination",
+    "Ozonolysis"
+   ],
+   "a": 1,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-alkyne-q31",
+   "n": 31,
+   "keep": true,
+   "q": "Acid-catalyzed hydration of a terminal alkyne (R–C≡CH) using H2SO4 / H2O and HgSO4 follows Markovnikov's rule to initially form an:",
+   "c": [
+    "Alcohol",
+    "Enol",
+    "Aldehyde",
+    "Ester"
+   ],
+   "a": 1,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-alkyne-q32",
+   "n": 32,
+   "keep": true,
+   "q": "The unstable enol intermediate formed during acid-catalyzed hydration of a terminal alkyne rapidly undergoes tautomerization to yield a:",
+   "c": [
+    "Ketone",
+    "Aldehyde",
+    "Carboxylic acid",
+    "Alkane"
+   ],
+   "a": 0,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-alkyne-q33",
+   "n": 33,
+   "keep": true,
+   "q": "Which catalyst is used alongside H2SO4 / H2O in the Markovnikov hydration of alkynes?",
+   "c": [
+    "Zn / H2O",
+    "HgSO4",
+    "Pt",
+    "NaNH2"
+   ],
+   "a": 1,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-alkyne-q34",
+   "n": 34,
+   "keep": true,
+   "q": "Hydroboration–oxidation of a terminal alkyne (using Diborane / H2O2) follows:",
+   "c": [
+    "Markovnikov's rule",
+    "Anti-Markovnikov's rule",
+    "Zaitsev's rule",
+    "No regioselectivity"
+   ],
+   "a": 1,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-alkyne-q35",
+   "n": 35,
+   "keep": true,
+   "q": "After tautomerization of the enol intermediate, hydroboration–oxidation of a terminal alkyne yields an:",
+   "c": [
+    "Ketone",
+    "Aldehyde",
+    "Carboxylic acid",
+    "Alcohol"
+   ],
+   "a": 1,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-alkyne-q36",
+   "n": 36,
+   "keep": true,
+   "q": "In hydroboration–oxidation of R–C≡CH, which carbon atom receives the –OH group in the enol intermediate?",
+   "c": [
+    "The internal (more substituted) carbon",
+    "The terminal (less substituted) carbon",
+    "The R group carbon",
+    "Neither carbon"
+   ],
+   "a": 1,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-alkyne-q37",
+   "n": 37,
+   "keep": true,
+   "q": "Treating an internal alkyne (R–C≡C–R') with ozone (O3) followed by acetic acid (HOAc) cleaves the triple bond to yield:",
+   "c": [
+    "Aldehydes",
+    "Ketones",
+    "Carboxylic acids",
+    "Alcohols"
+   ],
+   "a": 2,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-alkyne-q38",
+   "n": 38,
+   "keep": true,
+   "q": "What is the general product formula of the reaction: R–C≡C–R' + (1) O3, (2) HOAc → ?",
+   "c": [
+    "RCHO + R'CHO",
+    "RCO2H + R'CO2H",
+    "RCH2OH + R'CH2OH",
+    "R–CO–CO–R'"
+   ],
+   "a": 1,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-alkyne-q39",
+   "n": 39,
+   "keep": true,
+   "q": "In the mechanism of alkyne ozonolysis, the initial ozonide undergoes rearrangement to form an:",
+   "c": [
+    "Enol",
+    "Ozonide",
+    "Alkynide",
+    "Epoxide"
+   ],
+   "a": 1,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-alkyne-q40",
+   "n": 40,
+   "keep": true,
+   "q": "Treatment of the rearranged ozonide with Zn / H2O removes oxygen as ZnO and yields a:",
+   "c": [
+    "Diketone compound",
+    "Diol",
+    "Alkene",
+    "Haloalkene"
+   ],
+   "a": 0,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-alkyne-q41",
+   "n": 41,
+   "keep": true,
+   "q": "Hydrolysis of the diketone intermediate in alkyne ozonolysis gives:",
+   "c": [
+    "Two alcohols",
+    "Two carboxylic acids",
+    "One aldehyde and one ketone",
+    "Two alkenes"
+   ],
+   "a": 1,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-alkyne-q42",
+   "n": 42,
+   "keep": true,
+   "q": "Ozonolysis of 2-butyne (CH3–C≡C–CH3) yields:",
+   "c": [
+    "Two equivalents of acetic acid (CH3CO2H)",
+    "Acetaldehyde and acetone",
+    "Ethanol and methanol",
+    "Butane"
+   ],
+   "a": 0,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-alkyne-q43",
+   "n": 43,
+   "keep": true,
+   "q": "Which of the following reagents converts a terminal alkyne into a ketone?",
+   "c": [
+    "Diborane / H2O2",
+    "H2SO4 / H2O / HgSO4",
+    "O3 / HOAc",
+    "2 H2 / Pt"
+   ],
+   "a": 1,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-alkyne-q44",
+   "n": 44,
+   "keep": true,
+   "q": "Which of the following reagents converts a terminal alkyne into an aldehyde?",
+   "c": [
+    "H2SO4 / H2O / HgSO4",
+    "Diborane / H2O2",
+    "NaNH2",
+    "Br2 (2 equiv.)"
+   ],
+   "a": 1,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-alkyne-q45",
+   "n": 45,
+   "keep": true,
+   "q": "What is the correct IUPAC name for the compound shown on Slide 6: CH3–CH=CH– C≡C–CH2–CH3?",
+   "c": [
+    "2-Hepten-4-yne",
+    "5-Hepten-3-yne",
+    "4-Heptyn-2-ene",
+    "2-Hepten-5-yne"
+   ],
+   "a": 0,
+   "w": "",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "org-alkyne-q46",
+   "n": 46,
+   "keep": true,
+   "q": "Alkynes are polar molecules held together by hydrogen bonds.",
+   "c": [
+    "True",
+    "False"
+   ],
+   "a": 1,
+   "w": "",
+   "p": null,
+   "t": "tf"
+  },
+  {
+   "id": "org-alkyne-q47",
+   "n": 47,
+   "keep": true,
+   "q": "Alkynes up to four carbon atoms are gases at room temperature.",
+   "c": [
+    "True",
+    "False"
+   ],
+   "a": 0,
+   "w": "",
+   "p": null,
+   "t": "tf"
+  },
+  {
+   "id": "org-alkyne-q48",
+   "n": 48,
+   "keep": true,
+   "q": "When numbering a molecule containing both a double and a triple bond, the triple bond always takes priority even if it is further from the end.",
+   "c": [
+    "True",
+    "False"
+   ],
+   "a": 1,
+   "w": "",
+   "p": null,
+   "t": "tf"
+  },
+  {
+   "id": "org-alkyne-q49",
+   "n": 49,
+   "keep": true,
+   "q": "In the IUPAC name of an enyne, “ene” is written before “yne” because of alphabetical order.",
+   "c": [
+    "True",
+    "False"
+   ],
+   "a": 0,
+   "w": "",
+   "p": null,
+   "t": "tf"
+  },
+  {
+   "id": "org-alkyne-q50",
+   "n": 50,
+   "keep": true,
+   "q": "The carbon atoms of the triple bond in acetylene (C2H2) are sp hybridized.",
+   "c": [
+    "True",
+    "False"
+   ],
+   "a": 0,
+   "w": "",
+   "p": null,
+   "t": "tf"
+  },
+  {
+   "id": "org-alkyne-q51",
+   "n": 51,
+   "keep": true,
+   "q": "The hydrogen attached to the carbon of a triple bond in a terminal alkyne is called the acetylenic hydrogen atom.",
+   "c": [
+    "True",
+    "False"
+   ],
+   "a": 0,
+   "w": "",
+   "p": null,
+   "t": "tf"
+  },
+  {
+   "id": "org-alkyne-q52",
+   "n": 52,
+   "keep": true,
+   "q": "A geminal dihalide has two halogen atoms bonded to adjacent carbon atoms.",
+   "c": [
+    "True",
+    "False"
+   ],
+   "a": 1,
+   "w": "",
+   "p": null,
+   "t": "tf"
+  },
+  {
+   "id": "org-alkyne-q53",
+   "n": 53,
+   "keep": true,
+   "q": "Double dehydrohalogenation of a vicinal dibromide using 2 equivalents of NaNH2 yields an alkyne.",
+   "c": [
+    "True",
+    "False"
+   ],
+   "a": 0,
+   "w": "",
+   "p": null,
+   "t": "tf"
+  },
+  {
+   "id": "org-alkyne-q54",
+   "n": 54,
+   "keep": true,
+   "q": "An alkynide anion acts as a nucleophile when reacting with a primary alkyl halide to extend the carbon chain.",
+   "c": [
+    "True",
+    "False"
+   ],
+   "a": 0,
+   "w": "",
+   "p": null,
+   "t": "tf"
+  },
+  {
+   "id": "org-alkyne-q55",
+   "n": 55,
+   "keep": true,
+   "q": "Addition of two molar equivalents of Br2 to an alkyne yields a tetrabromoalkane.",
+   "c": [
+    "True",
+    "False"
+   ],
+   "a": 0,
+   "w": "",
+   "p": null,
+   "t": "tf"
+  },
+  {
+   "id": "org-alkyne-q56",
+   "n": 56,
+   "keep": true,
+   "q": "Addition of two molar equivalents of HCl to an alkyne follows Markovnikov's rule to form a vicinal dihalide.",
+   "c": [
+    "True",
+    "False"
+   ],
+   "a": 1,
+   "w": "",
+   "p": null,
+   "t": "tf"
+  },
+  {
+   "id": "org-alkyne-q57",
+   "n": 57,
+   "keep": true,
+   "q": "Anti-Markovnikov addition of HBr to alkynes occurs when peroxides are present.",
+   "c": [
+    "True",
+    "False"
+   ],
+   "a": 0,
+   "w": "",
+   "p": null,
+   "t": "tf"
+  },
+  {
+   "id": "org-alkyne-q58",
+   "n": 58,
+   "keep": true,
+   "q": "Acid-catalyzed hydration of a terminal alkyne (H2SO4 / H2O / HgSO4) gives an aldehyde after tautomerization.",
+   "c": [
+    "True",
+    "False"
+   ],
+   "a": 1,
+   "w": "",
+   "p": null,
+   "t": "tf"
+  },
+  {
+   "id": "org-alkyne-q59",
+   "n": 59,
+   "keep": true,
+   "q": "Hydroboration–oxidation of a terminal alkyne yields an aldehyde after tautomerization.",
+   "c": [
+    "True",
+    "False"
+   ],
+   "a": 0,
+   "w": "",
+   "p": null,
+   "t": "tf"
+  },
+  {
+   "id": "org-alkyne-q60",
+   "n": 60,
+   "keep": true,
+   "q": "Ozonolysis of alkynes followed by acetic acid cleaves the triple bond to produce carboxylic acids.",
+   "c": [
+    "True",
+    "False"
+   ],
+   "a": 0,
+   "w": "",
+   "p": null,
+   "t": "tf"
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+[
+  {
+    "name": "Math",
+    "nameAr": "الرياضيات",
+    "slug": "math",
+    "color": "#FFC24B",
+    "icon": "math"
+  },
+  {
+    "name": "English",
+    "nameAr": "الإنجليزية",
+    "slug": "english",
+    "color": "#FF8A65",
+    "icon": "language"
+  },
+  {
+    "name": "Computer science",
+    "nameAr": "علوم الحاسب",
+    "slug": "computer-science",
+    "color": "#B6FF5C",
+    "icon": "code"
+  }
+]

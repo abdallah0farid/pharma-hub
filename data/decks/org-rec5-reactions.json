@@ -1,0 +1,79 @@
+{
+ "slug": "org-rec5-reactions",
+ "title": "Reactions of alkyl halides: SN1, SN2, E1, E2",
+ "subject": "Organic chemistry 1",
+ "subjectSlug": "organic-chemistry-1",
+ "original": {
+  "name": "Recorded lecture 5 (reactions).pptx",
+  "id": "15R7jFNwnZNH6wDJpUE8WQl13gE-1zOBT",
+  "view": "https://drive.google.com/file/d/15R7jFNwnZNH6wDJpUE8WQl13gE-1zOBT/view",
+  "download": "https://drive.google.com/uc?export=download&id=15R7jFNwnZNH6wDJpUE8WQl13gE-1zOBT"
+ },
+ "deckUrl": "/derived/org-rec5-reactions.pptx",
+ "mindmapUrl": "/mindmap.html?f=org-rec5-reactions",
+ "narration": {
+  "lang": "ar",
+  "note": "Arabic explanation with the scientific terms kept in English, the way he studies.",
+  "voiceStatus": "ready",
+  "scripts": "tools/narration/org-rec5-reactions/",
+  "totalSeconds": 153.6
+ },
+ "slides": [
+  {
+   "n": 1,
+   "image": "/derived/org-rec5-reactions/slide-01.jpg",
+   "audio": "/derived/org-rec5-reactions/slide-01.mp3",
+   "text": "Reactions Ionic reactions: Radical reactions: Bond breaking and bond making take place in a heterolytic fashion Bond breaking and bond making take place in a homolytic fashion R X R+ + X - R X R. + X.",
+   "audioOriginal": "/derived/org-rec5-reactions/original/slide-01.m4a",
+   "audioOriginalSeconds": 116.0
+  },
+  {
+   "n": 2,
+   "image": "/derived/org-rec5-reactions/slide-02.jpg",
+   "audio": "/derived/org-rec5-reactions/slide-02.mp3",
+   "text": "Ionic Reactions : 1) substitution : Y + R X R R as as Y + X = aliphatic well aromatic 2) elimination : 3) addition : R1 X + R2 X = O , NH R1 X R2 Y Y H R1 XH R2 Y",
+   "audioOriginal": "/derived/org-rec5-reactions/original/slide-02.m4a",
+   "audioOriginalSeconds": 131.0
+  },
+  {
+   "n": 3,
+   "image": "/derived/org-rec5-reactions/slide-03.jpg",
+   "audio": "/derived/org-rec5-reactions/slide-03.mp3",
+   "text": "SN1, unimolecular nucleophilic substitution. Clues: a carbocation intermediate (C+), and the solvent participates. The leaving group departs first.",
+   "audioOriginal": "/derived/org-rec5-reactions/original/slide-03.m4a",
+   "audioOriginalSeconds": 144.2
+  },
+  {
+   "n": 4,
+   "image": "/derived/org-rec5-reactions/slide-04.jpg",
+   "audio": "/derived/org-rec5-reactions/slide-04.mp3",
+   "text": "SN2, bimolecular nucleophilic substitution. Clues: no carbocation, polar aprotic solvent, one step with backside attack.",
+   "audioOriginal": "/derived/org-rec5-reactions/original/slide-04.m4a",
+   "audioOriginalSeconds": 86.6
+  },
+  {
+   "n": 5,
+   "image": "/derived/org-rec5-reactions/slide-05.jpg",
+   "audio": "/derived/org-rec5-reactions/slide-05.mp3",
+   "text": "E1, unimolecular elimination. Clues: a carbocation, and a beta hydrogen looked for on the carbon next to the leaving group.",
+   "audioOriginal": "/derived/org-rec5-reactions/original/slide-05.m4a",
+   "audioOriginalSeconds": 103.6
+  },
+  {
+   "n": 6,
+   "image": "/derived/org-rec5-reactions/slide-06.jpg",
+   "audio": "/derived/org-rec5-reactions/slide-06.mp3",
+   "text": "E2, bimolecular elimination. Clues: no carbocation, reaction at the more substituted beta carbon, strong base.",
+   "audioOriginal": "/derived/org-rec5-reactions/original/slide-06.m4a",
+   "audioOriginalSeconds": 112.3
+  }
+ ],
+ "originalAudio": {
+  "status": "embedded",
+  "note": "The narration recorded inside his own PowerPoint file, one clip per slide, copied byte for byte.",
+  "clips": 6,
+  "seconds": 693.7,
+  "folder": "/derived/org-rec5-reactions/original/",
+  "source": "Recorded lecture 5 (reactions).pptx"
+ }
+}

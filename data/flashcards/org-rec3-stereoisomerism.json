@@ -1,0 +1,130 @@
+{
+ "slug": "org-rec3-stereoisomerism",
+ "title": "Stereoisomerism",
+ "subject": "Organic chemistry 1",
+ "subjectSlug": "organic-chemistry-1",
+ "file": "Recorded lecture 3 (stereoisomerism)",
+ "fileId": "1uuR8DMZpUJJgRbsgvcwn2_vp2fyZydaP",
+ "cards": [
+  {
+   "n": 1,
+   "f": "Stereoisomerism",
+   "b": "Isomerism that differs in the spatial arrangement of atoms or groups; either geometrical or optical."
+  },
+  {
+   "n": 2,
+   "f": "Geometrical isomerism",
+   "b": "Differs in arrangement around a C=C bond, which cannot rotate freely."
+  },
+  {
+   "n": 3,
+   "f": "cis isomer",
+   "b": "The same, or the higher priority, groups lie on the same side of the double bond."
+  },
+  {
+   "n": 4,
+   "f": "trans isomer",
+   "b": "Those groups lie on opposite sides of the double bond."
+  },
+  {
+   "n": 5,
+   "f": "Z and E",
+   "b": "Priority-based names for cis and trans: Z on the same side, E on opposite sides."
+  },
+  {
+   "n": 6,
+   "f": "Optical isomerism",
+   "b": "Isomerism named for the effect of the isomers on plane polarised light."
+  },
+  {
+   "n": 7,
+   "f": "Enantiomers",
+   "b": "Non-superimposable mirror images, e.g. d- and l-alanine, lactic acid."
+  },
+  {
+   "n": 8,
+   "f": "Chiral carbon",
+   "b": "A carbon bonded to four different groups; also asymmetric carbon or stereogenic centre."
+  },
+  {
+   "n": 9,
+   "f": "Handedness",
+   "b": "The mirror image of a chiral object cannot be superposed on it, as with left and right hands."
+  },
+  {
+   "n": 10,
+   "f": "D configuration",
+   "b": "Main carbon chain drawn vertically, principal substituent on the right."
+  },
+  {
+   "n": 11,
+   "f": "L configuration",
+   "b": "Main carbon chain drawn vertically, principal substituent on the left."
+  },
+  {
+   "n": 12,
+   "f": "Pharmacokinetic example",
+   "b": "L-methotrexate is absorbed better than D-methotrexate; esomeprazole is more bioavailable than racemic omeprazole."
+  },
+  {
+   "n": 13,
+   "f": "Two families of stereoisomerism",
+   "b": "Geometrical isomerism around a double bond, and optical isomerism about a chiral centre."
+  },
+  {
+   "n": 14,
+   "f": "Why cis and trans stay separate",
+   "b": "The pi bond blocks rotation, so cis and trans are separate compounds, not interconverting forms."
+  },
+  {
+   "n": 15,
+   "f": "Chiral versus achiral",
+   "b": "A chiral molecule has a non-superimposable mirror image; an achiral one can be superposed on its mirror image."
+  },
+  {
+   "n": 16,
+   "f": "Stereogenic centre",
+   "b": "Another name for a chiral carbon: a carbon bearing four different groups."
+  },
+  {
+   "n": 17,
+   "f": "Does every molecule with a chiral carbon rotate light",
+   "b": "Not necessarily: a racemic mixture of both enantiomers is optically inactive."
+  },
+  {
+   "n": 18,
+   "f": "Enantiomers in the body",
+   "b": "Enzymes and receptors are chiral themselves, so they distinguish the two enantiomers."
+  },
+  {
+   "n": 19,
+   "f": "Where D/L is still used",
+   "b": "In carbohydrates and amino acids, drawn with the carbon chain vertical."
+  },
+  {
+   "n": 20,
+   "f": "d/l versus D/L",
+   "b": "d and l describe the direction light is rotated; D and L describe the family, and the two do not always agree."
+  },
+  {
+   "n": 21,
+   "f": "Why a single enantiomer drug is preferred",
+   "b": "The other enantiomer may be inactive or harmful, and can differ in absorption and bioavailability."
+  },
+  {
+   "n": 22,
+   "f": "Thalidomide lesson",
+   "b": "One enantiomer was a sedative and the other teratogenic, which is why stereochemistry is a safety matter."
+  },
+  {
+   "n": 23,
+   "f": "How to spot a chiral carbon",
+   "b": "Look for a carbon with four different substituents; two identical groups make it achiral."
+  },
+  {
+   "n": 24,
+   "f": "cis-2-butene versus trans-2-butene",
+   "b": "Same formula C4H8, methyls on the same side in cis and opposite sides in trans: diastereomers."
+  }
+ ]
+}
