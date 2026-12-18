@@ -1357,3 +1357,25 @@ html[data-theme="light"] .tab[aria-current="page"] { color: #0B6E8F; background:
 html[data-theme="light"] .hero h1 .grad { color: #101B33; }
 html[data-theme="light"] .deck-tracks .btn.is-on { color: #1B2540; }
 html[data-theme="light"] .lock-card input { color: #B3261E; }
+
+/* ------------------- light mode, fourth pass: panels drawn dark ------------------- */
+html[data-theme="light"] .exam-hero {
+  background: linear-gradient(160deg, rgba(0, 150, 190, 0.09), rgba(124, 92, 255, 0.09));
+  border-color: rgba(0, 150, 190, 0.3);
+  box-shadow: 0 18px 44px -32px rgba(20, 35, 70, 0.32);
+}
+html[data-theme="light"] .exam-hero-eyebrow { color: #0B6E8F; }
+html[data-theme="light"] .exam-hero-title { color: #101B33; }
+html[data-theme="light"] .exam-hero-sub { color: #4B5B7B; }
+html[data-theme="light"] .exam-hero-note { color: #5A688A; }
+html[data-theme="light"] .empty { background: #F7FAFF; border-color: rgba(30, 45, 80, 0.24); color: #4B5B7B; }
+html[data-theme="light"] .search-input { background: #FFFFFF; color: #15203A; border-color: rgba(30, 45, 80, 0.18); }
+html[data-theme="light"] .status-item { background: #FFFFFF; border-color: rgba(30, 45, 80, 0.13); }
+html[data-theme="light"] .deck-side { background: #FFFFFF; border-color: rgba(30, 45, 80, 0.13); }
+html[data-theme="light"] .q-choice { background: #FFFFFF; border-color: rgba(30, 45, 80, 0.16); color: #1B2540; }
+html[data-theme="light"] .q-choice .k { background: #F1F5FD; color: #33415F; border-color: rgba(30, 45, 80, 0.16); }
+html[data-theme="light"] .review-item,
+html[data-theme="light"] .mistake { background: #FFFFFF; border-color: rgba(30, 45, 80, 0.14); }
+html[data-theme="light"] .tl-sum div,
+html[data-theme="light"] .grade-tiles div { background: #F7FAFF; border-color: rgba(30, 45, 80, 0.14); }
+html[data-theme="light"] .lock-card input { background: #FFFFFF; }
