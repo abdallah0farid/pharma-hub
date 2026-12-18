@@ -99,6 +99,9 @@ const PH = (() => {
       'deck.originalFile': 'Original',
       'deck.noOriginalAudio': 'This slide has no original audio inside the file',
       'deck.title': 'Narrated deck',
+      'deck.counter': 'Slide {n} of {total}',
+      'deck.fullscreen': 'Full screen',
+      'deck.playAria': 'Play',
       'file.download': 'Download',
       'file.originalOne': 'Original',
       'file.pages': 'pages',
@@ -312,6 +315,9 @@ const PH = (() => {
       'deck.originalFile': 'الملف الأصلي',
       'deck.noOriginalAudio': 'السلايد دي مالهاش صوت أصلي جوه الملف',
       'deck.title': 'شرح مصوّر',
+      'deck.counter': 'سلايد {n} من {total}',
+      'deck.fullscreen': 'ملء الشاشة',
+      'deck.playAria': 'شغّل',
       'file.download': 'تحميل',
       'file.originalOne': 'الأصل',
       'file.pages': 'صفحة',
@@ -1628,7 +1634,7 @@ const PH = (() => {
       idx = Math.max(0, Math.min(deck.slides.length - 1, i));
       const slide = deck.slides[idx];
       audio.pause();
-      progress.textContent = `Slide ${slide.n} of ${deck.slides.length}`;
+      progress.textContent = t('deck.counter').replace('{n}', slide.n).replace('{total}', deck.slides.length);
       syncBigPlay();
       if (fsProgress) fsProgress.textContent = progress.textContent;
       textEl.textContent = slide.text || '';
