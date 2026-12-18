@@ -90,16 +90,6 @@
   body.is-study .ex-page{border-radius:0;border-left:0;border-right:0}
   body.is-study .ex-read{margin:0 12px 10px}
   @media (min-width:900px){ .ex-pages{max-width:900px;margin-left:auto;margin-right:auto} body.is-study .ex-pages{max-width:1100px} }
-  /* the word he tapped: its Arabic meaning from that subject's own glossary */
-  .ex-word{position:fixed;z-index:85;max-width:min(320px,calc(100vw - 28px));background:rgba(12,18,36,.98);
-    border:1px solid rgba(0,229,255,.4);border-radius:14px;padding:12px 14px;box-shadow:0 20px 44px rgba(0,0,0,.55);
-    backdrop-filter:blur(10px)}
-  .ex-word b{display:block;font-size:.82rem;color:#8B97BA;font-weight:600;letter-spacing:.01em}
-  .ex-word .w-ar{display:block;font-family:var(--font-ar);font-size:1.16rem;color:#9EEBFF;margin-top:2px;line-height:1.5}
-  .ex-word .w-d{display:block;font-size:.78rem;color:#B9C6E4;margin-top:6px;line-height:1.5}
-  .ex-word .w-x{position:absolute;top:6px;inset-inline-end:8px;font-size:1.1rem;color:#7D8AAE;background:none;border:0;cursor:pointer;line-height:1}
-  .ex-word.is-miss{border-color:rgba(120,140,190,.4)}
-  .ex-word.is-miss .w-ar{color:#C9D5EE;font-size:.92rem;font-family:inherit}
   .ex-hl.has-voice{box-shadow:0 0 0 1px rgba(255,107,214,.5) inset}
   /* voice note recorder */
   .ex-rec{position:fixed;inset:0;z-index:88;background:rgba(4,7,15,.82);display:flex;align-items:center;justify-content:center;padding:18px}
@@ -132,9 +122,6 @@
   html[data-theme="light"] .ex-mark{background:#F7F9FE;border-color:rgba(30,45,80,.14)}
   html[data-theme="light"] .ex-mark-q{color:#15203A}
   html[data-theme="light"] .ex-mark-n{color:#41527A}
-  html[data-theme="light"] .ex-word{background:#fff;border-color:rgba(30,45,80,.2);box-shadow:0 20px 44px -24px rgba(20,35,70,.45)}
-  html[data-theme="light"] .ex-word .w-ar{color:#0B6E8F}
-  html[data-theme="light"] .ex-word .w-d{color:#41527A}
   html[data-theme="light"] .ex-hint{background:rgba(0,150,190,.07);border-color:rgba(0,150,190,.3)}
   html[data-theme="light"] .ex-hint p{color:#22304F}
   html[data-theme="light"] .ex-hint b{color:#0A1730}
@@ -261,7 +248,7 @@ const TX = {
     recDenied: 'المتصفح مش سامح بالميكروفون. اسمح له من إعدادات الموقع وجرّب تاني.',
     recNoSupport: 'المتصفح ده مش بيسجّل صوت. استخدم كتابة الملاحظة.',
     recSaved: 'التسجيل اتحفظ.', recFailed: 'التسجيل مش اتحفظ. جرّب تاني.',
-    voiceNote: 'تسجيل صوتي', wordMiss: 'الكلمة دي مش في قاموس المادة.',
+    voiceNote: 'تسجيل صوتي',
     themeLight: 'الوضع النهاري', themeDark: 'الوضع الليلي'
   },
   en: {
@@ -285,7 +272,7 @@ const TX = {
     recDenied: 'The browser did not allow the microphone. Allow it in the site settings and try again.',
     recNoSupport: 'This browser cannot record audio. Use a written note instead.',
     recSaved: 'The clip is saved.', recFailed: 'The clip was not saved. Try again.',
-    voiceNote: 'Voice note', wordMiss: 'That word is not in this subject\'s glossary.',
+    voiceNote: 'Voice note',
     themeLight: 'Light mode', themeDark: 'Dark mode'
   }
 };
@@ -724,135 +711,6 @@ if (themeBtn) {
 }
 drawTheme();
 
-/* --------------------------- the word he tapped --------------------------- */
-/* The meaning comes from that subject's own glossary and nowhere else: if the
-   word is not in it, the card says so instead of inventing a translation. */
-const wordEl = (() => {
-  const el = document.createElement('div');
-  el.className = 'ex-word';
-  el.hidden = true;
-  el.setAttribute('role', 'dialog');
-  document.body.appendChild(el);
-  return el;
-})();
-let GLOSS = null;
-let glossTried = false;
-function normWord(x) {
-  return String(x || '').toLowerCase()
-    .replace(/[\u064B-\u065F\u0670]/g, '')
-    .replace(/[أإآ]/g, 'ا').replace(/ى/g, 'ي').replace(/ة/g, 'ه')
-    .replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
-}
-async function loadGloss() {
-  if (glossTried) return GLOSS;
-  glossTried = true;
-  try {
-    const r = await fetch('/data/glossary/' + encodeURIComponent(subjectSlug) + '.json');
-    if (!r.ok) return null;
-    const j = await r.json();
-    const exact = new Map();
-    const words = new Map();
-    (j.terms || []).forEach((term) => {
-      const n = normWord(term.t);
-      if (!n) return;
-      if (!exact.has(n)) exact.set(n, term);
-      n.split(' ').forEach((w) => { if (w.length > 2 && !words.has(w)) words.set(w, term); });
-    });
-    GLOSS = { exact, words };
-  } catch (e) { GLOSS = null; }
-  return GLOSS;
-}
-/* A word on the page is rarely the dictionary form: "alkenes" has to find
-   "alkene". Only ordinary English endings are tried, so a look-alike word is
-   never quietly given another word's meaning. */
-function wordForms(w) {
-  const out = [w];
-  const add = (x) => { if (x.length > 2 && out.indexOf(x) < 0) out.push(x); };
-  if (w.slice(-3) === 'ies') add(w.slice(0, -3) + 'y');
-  if (w.slice(-2) === 'es') add(w.slice(0, -2));
-  if (w.slice(-1) === 's') add(w.slice(0, -1));
-  if (w.slice(-2) === 'ed') { add(w.slice(0, -2)); add(w.slice(0, -1)); }
-  if (w.slice(-3) === 'ing') { add(w.slice(0, -3)); add(w.slice(0, -3) + 'e'); }
-  return out;
-}
-const ENDINGS = ['s', 'es', 'ed', 'ing', 'al', 'ic', 'ity', 'ies', 'ally', 'ically', 'tion', 'tions', 'ive', 'ous'];
-function glossLookup(word) {
-  if (!GLOSS) return null;
-  const base = normWord(word);
-  if (!base) return null;
-  const forms = wordForms(base);
-  for (let i = 0; i < forms.length; i += 1) {
-    const f = forms[i];
-    if (GLOSS.exact.has(f)) return GLOSS.exact.get(f);
-    if (GLOSS.words.has(f)) return GLOSS.words.get(f);
-  }
-  if (base.length >= 4) {
-    let hit = null;
-    GLOSS.exact.forEach((term, key) => {
-      if (hit || key.length < 4 || base.indexOf(key) !== 0) return;
-      if (ENDINGS.indexOf(base.slice(key.length)) >= 0) hit = term;
-    });
-    if (hit) return hit;
-  }
-  return null;
-}
-function hideWord() { wordEl.hidden = true; wordEl.innerHTML = ''; }
-function showWord(word, entry, x, y) {
-  const close = `<button class="w-x" type="button" aria-label="${escapeHtml(isAr ? 'قفل' : 'Close')}">&times;</button>`;
-  wordEl.classList.toggle('is-miss', !entry);
-  wordEl.innerHTML = entry
-    ? `<b dir="auto">${escapeHtml(entry.t)}</b><span class="w-ar" dir="rtl">${escapeHtml(entry.ar)}</span>${entry.d ? `<span class="w-d" dir="ltr">${escapeHtml(entry.d)}</span>` : ''}${close}`
-    : `<b dir="auto">${escapeHtml(word)}</b><span class="w-ar">${escapeHtml(T.wordMiss)}</span>${close}`;
-  wordEl.hidden = false;
-  const r = wordEl.getBoundingClientRect();
-  const left = Math.min(Math.max(10, x - r.width / 2), window.innerWidth - r.width - 10);
-  const top = y - r.height - 14 > 8 ? y - r.height - 14 : Math.min(y + 18, window.innerHeight - r.height - 10);
-  wordEl.style.left = left + 'px';
-  wordEl.style.top = top + 'px';
-  wordEl.querySelector('.w-x').addEventListener('click', hideWord);
-}
-function wordAtPoint(x, y) {
-  let range = null;
-  if (document.caretRangeFromPoint) range = document.caretRangeFromPoint(x, y);
-  else if (document.caretPositionFromPoint) {
-    const p = document.caretPositionFromPoint(x, y);
-    if (p) { range = document.createRange(); range.setStart(p.offsetNode, p.offset); range.collapse(true); }
-  }
-  if (!range) return null;
-  const node = range.startContainer;
-  if (!node || node.nodeType !== 3) return null;
-  if (!node.parentElement || !node.parentElement.closest('.ex-text')) return null;
-  const text = node.textContent || '';
-  const isWordChar = (c) => /[A-Za-z\u0600-\u06FF\u0660-\u0669'’-]/.test(c);
-  let a = Math.min(range.startOffset, text.length);
-  let b = a;
-  while (a > 0 && isWordChar(text[a - 1])) a -= 1;
-  while (b < text.length && isWordChar(text[b])) b += 1;
-  const word = text.slice(a, b).replace(/^[-'’]+|[-'’]+$/g, '');
-  return word.length > 1 ? word : null;
-}
-let tapStart = null;
-document.addEventListener('pointerdown', (e) => {
-  tapStart = { x: e.clientX, y: e.clientY, t: Date.now() };
-  if (!wordEl.hidden && !e.target.closest('.ex-word')) hideWord();
-});
-document.addEventListener('pointerup', (e) => {
-  const start = tapStart;
-  tapStart = null;
-  if (!start) return;
-  const moved = Math.hypot(e.clientX - start.x, e.clientY - start.y);
-  if (moved > 12 || Date.now() - start.t > 700) return;   // a drag is a selection, not a tap
-  setTimeout(async () => {
-    const sel = window.getSelection();
-    if (sel && !sel.isCollapsed) return;                   // the selection bar owns this gesture
-    if (!selBar.hidden || !sheet.hidden || !form.hidden || !recEl.hidden) return;
-    const word = wordAtPoint(e.clientX, e.clientY);
-    if (!word) { hideWord(); return; }
-    await loadGloss();
-    showWord(word, glossLookup(word), e.clientX, e.clientY);
-  }, 30);
-});
-window.addEventListener('scroll', () => { if (!wordEl.hidden) hideWord(); }, { passive: true });
 
 /* ------------------------------ voice notes ------------------------------ */
 /* A clip lives in this device's own store (IndexedDB, because audio does not
