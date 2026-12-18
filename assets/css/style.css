@@ -1228,3 +1228,16 @@ html[data-theme="light"] .rv-ans.is-bad b { color: #B02E86; }
 .rv-why { margin: 6px 0 0; font-size: 0.84rem; color: var(--muted); line-height: 1.6; }
 .rv-src { margin: 6px 0 0; font-size: 0.74rem; color: var(--muted-2); }
 .rv-back { margin-top: 6px; }
+
+/* ---------- the header on a phone: five controls do not fit 390 ----------
+   The search lives in the bottom bar on a phone, so its icon steps out of the
+   header there and nothing is pushed off the screen. */
+@media (max-width: 600px) {
+  .nav-inner { gap: 10px; }
+  .nav-right { gap: 6px; }
+  .nav-right [data-open-search] { display: none; }
+  .icon-btn, .lang-btn { height: 36px; }
+  .brand { min-width: 0; }
+  .brand-text b { font-size: 0.98rem; }
+  .neon-name { font-size: 0.72rem; }
+}
