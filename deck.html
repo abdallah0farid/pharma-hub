@@ -110,7 +110,7 @@
   /* Phone layout: the slide comes first and fills the screen, the controls sit in
      one compact bar under it, and nothing is left hanging in the middle. */
   @media (max-width: 900px) {
-    .deck { display:flex; flex-direction:column; gap:10px; margin-top:10px; }
+    .deck { display:flex; flex-direction:column; gap:10px; margin-top:10px; align-items:stretch; }
     .deck .deck-stage { order: 1; padding:6px; border-radius:14px; }
     .deck-stage img { max-height: 56vh; }
     .deck .deck-side { order: 2; padding:10px 12px; gap:8px; border-radius:14px; }

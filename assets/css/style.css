@@ -520,7 +520,7 @@ p { margin: 0; }
 .deck-text { border-top: 1px solid var(--line); padding-top: 12px; }
 .deck-text summary { cursor: pointer; color: var(--muted); font-size: 0.85rem; }
 .deck-text p { margin-top: 10px; color: var(--text); font-size: 0.9rem; line-height: 1.8; font-family: var(--font-ar); direction: rtl; text-align: right; }
-@media (max-width: 900px) { .deck { grid-template-columns: 1fr; } .deck-side { order: -1; } }
+@media (max-width: 900px) { .deck { grid-template-columns: 1fr; align-items: stretch; } .deck-side { order: -1; } }
 
 .deck-auto { display: flex; align-items: center; gap: 9px; font-size: 0.84rem; color: var(--muted); cursor: pointer; }
 .deck-auto input { width: 17px; height: 17px; accent-color: #00E5FF; }
@@ -801,3 +801,21 @@ p { margin: 0; }
 .pair-tag{display:inline-block;margin-inline-start:8px;font-size:.68rem;font-weight:700;letter-spacing:.04em;border-radius:999px;padding:2px 9px;vertical-align:middle;white-space:nowrap;color:#08101f}
 .pair-tag.is-questions{background:linear-gradient(135deg,#22d3ee,#38bdf8)}
 .pair-tag.is-answers{background:linear-gradient(135deg,#a855f7,#c084fc)}
+
+/* ---------- a phone held sideways ----------
+   The width says "tablet" but the height says "phone", so the phone chrome has to
+   stay: the bottom bar is the only navigation a phone gets at this width, and the
+   hero stops eating the whole screen. */
+@media (max-height: 520px) and (orientation: landscape) {
+  .tabbar { display: block; }
+  .tabbar-inner { gap: 2px; }
+  .footer { padding-bottom: 96px; }
+  .section { padding: 34px 0; }
+  .hero { padding-top: 18px; }
+  .hero-canvas { aspect-ratio: 16 / 9; max-height: 58vh; }
+  .hero-credit-name { font-size: 1.05rem; }
+  .stat-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .subject-hero { padding: 18px; }
+  .modal-body iframe { height: calc(100vh - 96px); }
+  .deck-stage img { max-height: 62vh; }
+}
