@@ -823,4 +823,9 @@ p { margin: 0; }
   .tab { padding: 4px 2px; gap: 2px; font-size: 0.6rem; }
   .tab svg { width: 18px; height: 18px; }
   .toast { bottom: 70px; }
+  /* a slide player in landscape: the slide and its controls on one screen */
+  body[data-page="deck"] .breadcrumb { display: none; }
+  body[data-page="deck"] h1 { font-size: 1.05rem !important; margin: 2px 0 0; }
+  body[data-page="deck"] .deck { margin-top: 6px; gap: 6px; }
+  body[data-page="deck"] .deck-stage img { max-height: 46vh; }
 }
