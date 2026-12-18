@@ -221,6 +221,7 @@ const GRADES = (() => {
       if (!S) return;
       const slug = inp.getAttribute('data-grade');
       const v = clampInput(inp);
+      if (v !== '' && String(v) !== inp.value) inp.value = String(v);
       S.setGrade(slug, v === '' ? '' : v);
       const row = $('[data-row="' + slug + '"]');
       const state = row ? row.querySelector('[data-state]') : null;
