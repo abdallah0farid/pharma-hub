@@ -107,7 +107,7 @@ function lockPage(next) {
       <span><b>PHARMA HUB</b><span>Abdallah Farid</span></span>
     </div>
     <h1>الموقع ده لدفعتنا</h1>
-    <p class="sub">اكتب اسم المستخدم والباسورد اللي وصلك، وهتفتح معاك على طول ومش هتسألك تاني على الجهاز ده.</p>
+    <p class="sub">اكتب اسم المستخدم والباسورد اللي وصلك عشان تفتح الموقع.</p>
     <p class="err" id="e"></p>
     <label for="u">اسم المستخدم</label>
     <input id="u" name="u" type="text" inputmode="text" autocapitalize="off" autocorrect="off" spellcheck="false" required>
@@ -129,7 +129,7 @@ function lockPage(next) {
       body: JSON.stringify({ u: document.getElementById('u').value.trim(), p: document.getElementById('p').value })
     }).then(function (r) { return r.json().catch(function () { return { ok: false }; }); })
       .then(function (j) {
-        if (j && j.ok) { location.replace(${JSON.stringify(safeNext)}); return; }
+        if (j && j.ok) { try { sessionStorage.setItem('ph_gate', '1'); } catch (err) {} location.replace(${JSON.stringify(safeNext)}); return; }
         b.disabled = false;
         e.textContent = (j && j.retryAfter)
           ? 'محاولات كتير. استنى ' + j.retryAfter + ' ثانية وجرب تاني.'
@@ -165,7 +165,7 @@ export async function onRequest(context) {
   const { request, next, env } = context;
   const url = new URL(request.url);
 
-  if (url.pathname === '/api/unlock') return next();
+  if (url.pathname === '/api/unlock' || url.pathname === '/api/lock') return next();
   /* the stylesheet, the fonts and the icons are the site's skin, not its
      content: letting them through keeps the lock screen looking like the site
      and keeps the function off every asset request */

@@ -12,6 +12,7 @@ HEAD = """<!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8" />
+<script src="/assets/js/gate.js"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <title>{title} · PHARMA HUB</title>
 <meta name="description" content="{desc}" />

@@ -5,7 +5,6 @@
    into this function. */
 
 const COOKIE = 'ph_gate';
-const MAX_AGE = 60 * 60 * 24 * 45;
 const enc = new TextEncoder();
 
 /* ten wrong tries per ten minutes, per instance: enough to stop someone
@@ -71,9 +70,10 @@ export async function onRequestPost(context) {
 
   if (!same(u, wantUser) || !same(p, wantPass)) return json({ ok: false }, 401);
 
-  const exp = Math.floor(Date.now() / 1000) + MAX_AGE;
+  /* a browser-session cookie: it ends when the browser session ends */
+  const exp = Math.floor(Date.now() / 1000) + 60 * 60 * 24 * 365;
   const sig = await sign(secret, 'v1.' + exp);
-  const cookie = `${COOKIE}=${exp}.${sig}; Path=/; Max-Age=${MAX_AGE}; HttpOnly; Secure; SameSite=Lax`;
+  const cookie = `${COOKIE}=${exp}.${sig}; Path=/; HttpOnly; Secure; SameSite=Lax`;
   return json({ ok: true }, 200, { 'set-cookie': cookie });
 }
 
