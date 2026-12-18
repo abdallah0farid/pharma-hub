@@ -24,7 +24,7 @@ const FAVS = (() => {
       'f.emptyTitle': 'Nothing starred yet',
       'f.emptyBody': 'Open a subject and tap the star beside any file. It shows up here, and stays until you take it off.',
       'f.emptyCta': 'Browse subjects',
-      'f.groupN': '{n} files'
+      'f.groupN': '· {n} files'
     },
     ar: {
       'f.eyebrow': 'الملفات المفضلة',
@@ -36,7 +36,7 @@ const FAVS = (() => {
       'f.emptyTitle': 'مفيش ملفات في المفضلة لسه',
       'f.emptyBody': 'افتح أي مادة ودوس على النجمة اللي جنب الملف. هيظهر هنا، ويفضل لحد ما تشيلها.',
       'f.emptyCta': 'اتفرج على المواد',
-      'f.groupN': '{n} ملف'
+      'f.groupN': '· {n} ملف'
     }
   };
 

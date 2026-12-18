@@ -1026,5 +1026,6 @@ body.share-open{overflow:hidden}
 .grade-note { color: var(--muted-2); font-size: 0.78rem; margin-top: 14px; line-height: 1.6; }
 @media (max-width: 460px) {
   .grade-tiles { grid-template-columns: 1fr 1fr; }
+  .grade-tiles div:last-child { grid-column: 1 / -1; }
   .grade-avg b { font-size: 1.7rem; }
 }
