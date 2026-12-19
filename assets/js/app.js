@@ -196,6 +196,8 @@ const PH = (() => {
       'lock.error': 'Wrong username or password.',
       'lock.throttled': 'Too many wrong attempts. Try again in {s} seconds.',
       'lock.out': 'Log out',
+      'visits.title': 'Site visits',
+      'visits.note': 'Counts once each time someone opens the site, not once per page.',
       'status.title': 'Status board',
       'status.lead': 'Every feature from both briefs, with its real status. Nothing is marked as working unless it is working right now.',
       'status.legend.live': 'Working now',
@@ -426,6 +428,8 @@ const PH = (() => {
       'lock.error': 'اسم المستخدم أو كلمة السر غلط.',
       'lock.throttled': 'محاولات غلط كتير. حاول تاني بعد {s} ثانية.',
       'lock.out': 'خروج',
+      'visits.title': 'عدد زيارات الموقع',
+      'visits.note': 'بيزيد مرة كل ما حد يفتح الموقع، مش مع كل صفحة.',
       'status.title': 'لوحة الحالة',
       'status.lead': 'كل ميزة في البريفين، وحالتها الحقيقية. مفيش ميزة مكتوب عليها شغالة غير لو شغالة فعلاً دلوقتي.',
       'status.legend.live': 'شغال دلوقتي',
@@ -1498,6 +1502,30 @@ const PH = (() => {
     return { ok: false, retryAfter: wait };
   }
 
+  /* ------------------------------ visits ------------------------------ */
+  /* One counter for the whole site: it goes up when someone opens the site in a
+     new browser session, not on every page they move to. */
+  const VISIT_KEY = 'ph.visit';
+  let visitCount = null;
+  function fillVisits(n) {
+    const el = document.querySelector('[data-visits]');
+    if (el && n) el.textContent = Number(n).toLocaleString('en-US');
+  }
+  async function touchVisits() {
+    let seen = null;
+    try { seen = sessionStorage.getItem(VISIT_KEY); } catch (e) {}
+    try {
+      const res = await fetch('/api/visits', { method: seen ? 'GET' : 'POST', cache: 'no-store' });
+      if (!res.ok) return null;
+      const j = await res.json();
+      const n = Number(j.count) || 0;
+      visitCount = n;
+      try { sessionStorage.setItem(VISIT_KEY, String(n)); } catch (e) {}
+      fillVisits(n);
+      return n;
+    } catch (e) { return null; }
+  }
+
   async function renderStatusGate() {
     /* Clear anything an older build may have left on the device. */
     try { localStorage.removeItem('ph.status'); } catch (e) {}
@@ -1514,6 +1542,7 @@ const PH = (() => {
       if (lock) lock.hidden = true;
       if (gated) gated.hidden = false;
       if (out) out.hidden = false;
+      fillVisits(visitCount || (await touchVisits()));
       await renderStatus(statusData);
     }
 
@@ -2467,6 +2496,8 @@ const PH = (() => {
 
   /* ------------------------------ boot ------------------------------ */
   async function boot() {
+    /* one visit per browser session, counted on the server */
+    touchVisits();
     wireGlobal();
     await loadSite();
     buildShare();
