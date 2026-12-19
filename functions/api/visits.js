@@ -1,36 +1,42 @@
 /* How many times the site has been opened.
 
-   There is no database on this project, so the number lives in Cloudflare's
-   edge cache: one counter per edge location, written when a visit comes in and
-   read when someone asks. For a batch in one country that is one number, but it
-   is honest to say it is kept at the edge and not in a database: a cache eviction
-   can reset it, and two far-apart regions can drift. */
+   The number lives in one row of a D1 table: one number for everyone, and it
+   survives a cache eviction or a restart. The increment is a single statement
+   with RETURNING, so two visits landing at the same moment cannot overwrite
+   each other's count. */
 
-const KEY = '/__pharma_hub_visits';
+const INC = 'UPDATE visits SET n = n + 1 WHERE id = 1 RETURNING n';
+const READ = 'SELECT n FROM visits WHERE id = 1';
+
+function json(body, status) {
+  return new Response(JSON.stringify(body), {
+    status: status || 200,
+    headers: {
+      'content-type': 'application/json; charset=utf-8',
+      'cache-control': 'no-store'
+    }
+  });
+}
 
 export async function onRequest(context) {
-  const { request } = context;
-  const url = new URL(request.url);
-  const cache = caches.default;
-  const key = new Request(new URL(KEY, url.origin).toString(), { method: 'GET' });
+  const { request, env } = context;
+  const db = env.VISITS;
 
-  let count = 0;
-  const hit = await cache.match(key);
-  if (hit) count = Number(await hit.text()) || 0;
+  /* No binding means no number: say so instead of inventing one. */
+  if (!db) return json({ ok: false, count: null }, 503);
 
-  if (request.method === 'POST') {
-    count += 1;
-    await cache.put(key, new Response(String(count), {
-      headers: { 'content-type': 'text/plain', 'cache-control': 'max-age=31536000' }
-    }));
-  } else if (request.method !== 'GET') {
-    return new Response(JSON.stringify({ ok: false }), {
-      status: 405,
-      headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store' }
-    });
+  try {
+    if (request.method === 'POST') {
+      const row = await db.prepare(INC).first();
+      if (!row || typeof row.n !== 'number') return json({ ok: false, count: null }, 500);
+      return json({ count: row.n }, 200);
+    }
+    if (request.method === 'GET' || request.method === 'HEAD') {
+      const row = await db.prepare(READ).first();
+      return json({ count: row && typeof row.n === 'number' ? row.n : 0 }, 200);
+    }
+    return json({ ok: false }, 405);
+  } catch (e) {
+    return json({ ok: false, count: null }, 500);
   }
-
-  return new Response(JSON.stringify({ count }), {
-    headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store' }
-  });
 }
