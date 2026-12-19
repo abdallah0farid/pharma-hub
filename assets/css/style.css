@@ -1029,6 +1029,62 @@ body.share-open{overflow:hidden}
   .neon-name{color:#7CE7FF;-webkit-text-fill-color:currentColor;filter:none;text-shadow:0 0 8px rgba(56,232,255,.6)}
 }
 
+/* ---- his name, inside a neon frame, everywhere it is written ---- */
+.neon-name,
+.hero-credit-name,
+.name-frame{
+  position:relative;
+  display:inline-block;
+  isolation:isolate;
+  padding:.12em .62em;
+  border-radius:999px;
+}
+.neon-name::before,
+.hero-credit-name::before,
+.name-frame::before{
+  content:"";
+  position:absolute;
+  inset:0;
+  z-index:-1;
+  border-radius:inherit;
+  pointer-events:none;
+  border:1px solid rgba(56,232,255,.5);
+  background:linear-gradient(180deg,rgba(56,232,255,.10),rgba(168,85,247,.14));
+  box-shadow:0 0 12px rgba(56,232,255,.28),0 0 26px rgba(168,85,247,.22),inset 0 0 12px rgba(56,232,255,.12);
+  animation:nameGlow 5s ease-in-out infinite;
+}
+@keyframes nameGlow{
+  0%,100%{box-shadow:0 0 10px rgba(56,232,255,.24),0 0 22px rgba(168,85,247,.18),inset 0 0 10px rgba(56,232,255,.10)}
+  50%{box-shadow:0 0 20px rgba(56,232,255,.5),0 0 40px rgba(168,85,247,.34),inset 0 0 16px rgba(56,232,255,.2)}
+}
+@media (prefers-reduced-motion:reduce){
+  .neon-name::before,.hero-credit-name::before,.name-frame::before{animation:none}
+}
+/* the little one under PHARMA HUB: framed, but light enough for a 60px header */
+.brand-text .neon-name{padding:.04em .52em;border-radius:999px}
+.brand-text .neon-name::before{
+  border-color:rgba(56,232,255,.42);
+  box-shadow:0 0 8px rgba(56,232,255,.22),inset 0 0 8px rgba(56,232,255,.1);
+  animation:none;
+}
+/* the hero one carries the page, so it gets a brighter edge */
+.hero-credit-name{padding:.1em .7em}
+.hero-credit-name::before{
+  border-color:rgba(0,229,255,.62);
+  background:linear-gradient(180deg,rgba(0,229,255,.12),rgba(168,85,247,.16));
+}
+.footer .sig.neon-name{padding:.08em .66em}
+
+/* light mode: the same frame, in ink instead of glow */
+html[data-theme="light"] .neon-name::before,
+html[data-theme="light"] .hero-credit-name::before,
+html[data-theme="light"] .name-frame::before{
+  border-color:rgba(0,140,190,.5);
+  background:linear-gradient(180deg,rgba(0,229,255,.12),rgba(168,85,247,.10));
+  box-shadow:0 0 0 1px rgba(176,46,134,.10),0 0 10px rgba(0,140,190,.18),inset 0 0 10px rgba(0,140,190,.08);
+  animation:none;
+}
+
 /* ---- PHARMA HUB on one line, his name under it, nothing wrapping ---- */
 .brand-text b{white-space:nowrap}
 .brand-text span{white-space:nowrap}

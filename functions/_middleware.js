@@ -78,6 +78,10 @@ function lockPage(next) {
     border:1px solid rgba(0,229,255,.35)}
   .brand b{display:block;font-size:1.05rem;letter-spacing:.08em}
   .brand span{display:block;font-size:.78rem;color:var(--cyan);letter-spacing:.02em}
+  .brand .who{display:inline-block;margin-top:3px;padding:1px 9px;border-radius:999px;
+    border:1px solid rgba(56,232,255,.45);
+    background:linear-gradient(180deg,rgba(56,232,255,.10),rgba(168,85,247,.14));
+    box-shadow:0 0 10px rgba(56,232,255,.22),inset 0 0 8px rgba(56,232,255,.10)}
   h1{font-size:1.28rem;margin:18px 0 6px;text-align:center;line-height:1.5}
   p.sub{margin:0 0 20px;text-align:center;color:var(--dim);font-size:.88rem;line-height:1.7}
   label{display:block;font-size:.8rem;color:var(--dim);margin:0 0 6px}
@@ -104,7 +108,7 @@ function lockPage(next) {
           <path d="M9.1 14.9 14.9 9.1"/><circle cx="17.4" cy="6.4" r="1.5" fill="#00E5FF" stroke="none"/>
         </svg>
       </span>
-      <span><b>PHARMA HUB</b><span>Abdallah Farid</span></span>
+      <span><b>PHARMA HUB</b><span class="who">Abdallah Farid</span></span>
     </div>
     <h1>الموقع ده لدفعتنا</h1>
     <p class="sub">اكتب اسم المستخدم والباسورد اللي وصلك عشان تفتح الموقع.</p>

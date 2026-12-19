@@ -155,7 +155,24 @@ const CARD = (() => {
     ctx.fillText('PHARMA HUB', 236, 172);
     ctx.fillStyle = '#7FE9FF';
     ctx.font = '600 34px Cairo, system-ui, sans-serif';
-    ctx.fillText('Abdallah Farid', 238, 220);
+    const nameW = ctx.measureText('Abdallah Farid').width;
+    ctx.save();
+    ctx.beginPath();
+    const nx = 226, ny = 190, nw = nameW + 30, nh = 44;
+    const nr = nh / 2;
+    ctx.moveTo(nx + nr, ny);
+    ctx.arcTo(nx + nw, ny, nx + nw, ny + nh, nr);
+    ctx.arcTo(nx + nw, ny + nh, nx, ny + nh, nr);
+    ctx.arcTo(nx, ny + nh, nx, ny, nr);
+    ctx.arcTo(nx, ny, nx + nw, ny, nr);
+    ctx.closePath();
+    ctx.strokeStyle = 'rgba(0,229,255,0.55)';
+    ctx.lineWidth = 2;
+    ctx.shadowColor = 'rgba(0,229,255,0.55)';
+    ctx.shadowBlur = 18;
+    ctx.stroke();
+    ctx.restore();
+    ctx.fillText('Abdallah Farid', 241, 220);
 
     // subject
     ctx.textAlign = 'center';
