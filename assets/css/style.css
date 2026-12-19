@@ -1597,3 +1597,5 @@ html[data-theme="light"] .visits-num{color:#0B5F8A;text-shadow:none}
 .admin-title{display:block;line-height:1.45}
 .admin-title .neon-name{padding:.06em .58em;font-size:.92em;white-space:nowrap}
 .admin-title .crown{font-size:.72em;line-height:1;margin:0 .04em;filter:drop-shadow(0 0 7px rgba(255,214,102,.4))}
+
+.admin-title .admin-name{display:inline-block;white-space:nowrap}
