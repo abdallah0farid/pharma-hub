@@ -706,8 +706,10 @@ const PH = (() => {
   }
   function clockHtml(p) {
     const pad = (n) => String(n).padStart(2, '0');
+    /* English counts one day as "1 day", not "1 days" */
+    const dayLabel = (state.lang === 'en' && Number(p.d) === 1) ? 'day' : t('exam.days');
     return `<div class="clock-units">
-        <div class="cu"><b>${p.d}</b><span>${t('exam.days')}</span></div>
+        <div class="cu"><b>${p.d}</b><span>${dayLabel}</span></div>
         <div class="cu"><b>${pad(p.h)}</b><span>${t('exam.hours')}</span></div>
         <div class="cu"><b>${pad(p.m)}</b><span>${t('exam.mins')}</span></div>
         <div class="cu"><b>${pad(p.s)}</b><span>${t('exam.secs')}</span></div>
