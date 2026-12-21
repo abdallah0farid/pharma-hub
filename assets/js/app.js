@@ -635,6 +635,8 @@ const PH = (() => {
   const tv = (key, vars) => {
     let out = t(key);
     Object.keys(vars || {}).forEach((k) => { out = out.split('{' + k + '}').join(vars[k]); });
+    /* English counts one day as "1 day", not "1 days" */
+    if (state.lang === 'en' && vars && Number(vars.n) === 1) out = out.replace(/\bdays\b/, 'day');
     return out;
   };
   const store = () => window.PH_STORE || null;
@@ -883,7 +885,7 @@ const PH = (() => {
     }
     const p = clockParts(ms);
     const pad = (n) => String(n).padStart(2, '0');
-    return t('today.daysLeft').replace('{n}', p.d) + ' · ' + pad(p.h) + ':' + pad(p.m);
+    return tv('today.daysLeft', { n: p.d }) + ' · ' + pad(p.h) + ':' + pad(p.m);
   }
   function startExamChips() {
     if (startExamChips._t) return;
