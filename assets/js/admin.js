@@ -115,8 +115,16 @@
     });
     decks.sort(function (a, b) { return String(a.slug).localeCompare(String(b.slug)); });
 
+    /* every quiz and card file, not only the ones a lecture deck links to */
+    var all = slugs.slice();
+    ((study && study.subjects) || []).forEach(function (sub) {
+      (sub.lectures || []).forEach(function (l) {
+        if (l.slug && all.indexOf(l.slug) === -1) all.push(l.slug);
+      });
+    });
+
     var quizzes = {}, cards = {};
-    await pool(slugs, 4, async function (slug) {
+    await pool(all, 4, async function (slug) {
       var q = await getJSON('/data/quizzes/' + encodeURIComponent(slug) + '.json');
       if (q && q.questions) quizzes[slug] = q.questions.length;
       var c = await getJSON('/data/flashcards/' + encodeURIComponent(slug) + '.json');
@@ -146,7 +154,7 @@
       subjectsWithContent: (lib.subjects || []).filter(function (s) { return !s.empty; }).length,
       slides: 0, narrationSlides: 0, narrationSeconds: 0,
       originalSlides: 0, originalSeconds: 0, decks: state.decks.length,
-      questions: 0, cards: 0, mindmaps: 0, quizzes: 0,
+      questions: 0, cards: 0, cardFiles: 0, mindmaps: 0, quizzes: 0,
       missingNarration: [], missingOriginal: []
     };
     state.decks.forEach(function (d) {
@@ -159,7 +167,7 @@
       });
     });
     Object.keys(state.quizzes).forEach(function (k) { t.questions += state.quizzes[k]; t.quizzes += 1; });
-    Object.keys(state.cards).forEach(function (k) { t.cards += state.cards[k]; });
+    Object.keys(state.cards).forEach(function (k) { t.cards += state.cards[k]; t.cardFiles += 1; });
     files.forEach(function (f) {
       (f.derived || []).forEach(function (d) { if (d.kind === 'mindmap') t.mindmaps += 1; });
     });
@@ -202,7 +210,7 @@
     html += tile(mins(t.narrationSeconds) + ' د', 'شرح عربي (' + num(t.narrationSlides) + ' سلايد)', '🎧', true);
     html += tile(mins(t.originalSeconds) + ' د', 'صوت الدكتور (' + num(t.originalSlides) + ' سلايد)', '🎙');
     html += tile(num(t.questions), 'سؤال في ' + num(t.quizzes) + ' اختبار', '❓', true);
-    html += tile(num(t.cards), 'فلاش كارد', '🃏');
+    html += tile(num(t.cards), 'فلاش كارد في ' + num(t.cardFiles) + ' ملف', '🃏');
     html += tile(num(t.mindmaps), 'خريطة ذهنية', '🧭');
     html += tile(num(t.terms), 'مصطلح في القاموس', '🔤');
     html += tile(num(t.docs), 'مستند في البحث', '🔎');
@@ -391,12 +399,14 @@
       (s.lectures || []).forEach(function (l) { lectures += 1; sq += l.questions || 0; sc += l.cards || 0; });
     });
     return '<div class="admin-grid">' +
-      tile(num(t.questions), 'سؤال', '❓', true) + tile(num(t.cards), 'فلاش كارد', '🃏', true) +
+      tile(num(t.questions), 'سؤال في ملفات الاختبارات', '❓', true) + tile(num(t.cards), 'فلاش كارد في الملفات', '🃏', true) +
       tile(num(t.quizzes), 'اختبار جاهز', '📝') + tile(num(lectures), 'محاضرة في فهرس المذاكرة', '📚') +
       '</div><div class="admin-card"><h3>الاختبارات والكروت</h3>' +
       '<p class="hint">الأسئلة من ملفات الدكتور وبنك أسئلته، والكروت مبنية من نفس المحاضرة.</p>' +
       table(['المحاضرة', 'أسئلة', 'كروت', 'اختبار'], rows) +
-      '<p class="admin-note">فهرس المذاكرة: ' + num(lectures) + ' محاضرة، ' + num(sq) + ' سؤال، ' + num(sc) + ' كارت (المجموع في الفهرس).</p></div>';
+      '<p class="admin-note">فهرس المذاكرة (اللي صفحة «إحصائياتي» بتستخدمه): ' + num(lectures) + ' محاضرة، ' + num(sq) +
+      ' سؤال، ' + num(sc) + ' كارت. الفرق عن أرقام الملفات فوق إن الفهرس بياخد المحاضرات اللي داخلة في المذاكرة بس، ' +
+      'والملفات فيها بنوك أسئلة وكروت إضافية مش مربوطة بمحاضرة.</p></div>';
   }
 
   async function runHealth() {
