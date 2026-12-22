@@ -14,7 +14,7 @@
  "narration": {
   "lang": "ar",
   "note": "Arabic explanation with the scientific terms kept in English, the way he studies.",
-  "voiceStatus": "pending",
+  "voiceStatus": "generated",
   "scripts": "tools/narration/eng-lecture-5/"
  },
  "slides": [
@@ -201,98 +201,110 @@
   {
    "n": 21,
    "image": "/derived/eng-lecture-5/slide-21.jpg",
-   "audio": "",
+   "audio": "/derived/eng-lecture-5/slide-21.mp3",
    "text": "Writing a Curriculum Vitae (CV) …continued Follow the example below for style: Qualifications Teaching Diploma, Faculty of 2013 ,Education .Suez Canal University BA in English and Education, Suez 2011 Canal University Three advanced English Course, 2010 British .Council, Ismailia GCE, Musheer Ahmed Ismail Under this section you could also include any2008 recent Secondary training courses.School, you have attended. Make sure they Ismailia .are relevant and don’t include too many",
    "audioOriginal": "/derived/eng-lecture-5/original/slide-21.m4a",
-   "audioOriginalSeconds": 86.9
+   "audioOriginalSeconds": 86.9,
+   "audioSeconds": 57.8
   },
   {
    "n": 22,
    "image": "/derived/eng-lecture-5/slide-22.jpg",
-   "audio": "",
+   "audio": "/derived/eng-lecture-5/slide-22.mp3",
    "text": "Career History and Skills .6",
    "audioOriginal": "/derived/eng-lecture-5/original/slide-22.m4a",
-   "audioOriginalSeconds": 5.3
+   "audioOriginalSeconds": 5.3,
+   "audioSeconds": 30.2
   },
   {
    "n": 23,
    "image": "/derived/eng-lecture-5/slide-23.jpg",
-   "audio": "",
+   "audio": "/derived/eng-lecture-5/slide-23.mp3",
    "text": "Writing a Curriculum Vitae (CV) …continued Put your most recent job first and list your achievements and the skills you have developed.  Go backwards and do the same with your other posts. If you are a school-leaver, you could list any holiday or Saturday jobs you have done. Again do remember to refer to the skills you have developed.",
    "audioOriginal": "/derived/eng-lecture-5/original/slide-23.m4a",
-   "audioOriginalSeconds": 64.5
+   "audioOriginalSeconds": 64.5,
+   "audioSeconds": 40.9
   },
   {
    "n": 24,
    "image": "/derived/eng-lecture-5/slide-24.jpg",
-   "audio": "",
+   "audio": "/derived/eng-lecture-5/slide-24.mp3",
    "text": "Writing a Curriculum Vitae (CV) …continued There are a variety of skills and throughout our lives we are developing and sharpening them: - verbal skills - communication skills - persuasive skills - practical skills - creative skills - mathematical skills - analytical skills - organizational skills - leadership skills.",
    "audioOriginal": "/derived/eng-lecture-5/original/slide-24.m4a",
-   "audioOriginalSeconds": 102.2
+   "audioOriginalSeconds": 102.2,
+   "audioSeconds": 47.6
   },
   {
    "n": 25,
    "image": "/derived/eng-lecture-5/slide-25.jpg",
-   "audio": "",
+   "audio": "/derived/eng-lecture-5/slide-25.mp3",
    "text": ":Look at the following examples Career History Company To Elton’s Shoe Store – Wyborne’s Shoe Mart – May 2004 Debenham’s Sales – Dec. 1998 Harvey’s Sales – Dec. 1995 Position held Manager From June 2004 Assistant Manager Jan. 1999 Assistant Jan. 1996 Assistant Sept. 1993 :Current duties .Overseeing a staff of five .Dealing with the public .Ordering stock :Skills developed .Developed communication skills",
    "audioOriginal": "/derived/eng-lecture-5/original/slide-25.m4a",
-   "audioOriginalSeconds": 132.8
+   "audioOriginalSeconds": 132.8,
+   "audioSeconds": 48.0
   },
   {
    "n": 26,
    "image": "/derived/eng-lecture-5/slide-26.jpg",
-   "audio": "",
+   "audio": "/derived/eng-lecture-5/slide-26.mp3",
    "text": "Including Hobbies and Interests .7",
    "audioOriginal": "/derived/eng-lecture-5/original/slide-26.m4a",
-   "audioOriginalSeconds": 15.8
+   "audioOriginalSeconds": 15.8,
+   "audioSeconds": 30.2
   },
   {
    "n": 27,
    "image": "/derived/eng-lecture-5/slide-27.jpg",
-   "audio": "",
+   "audio": "/derived/eng-lecture-5/slide-27.mp3",
    "text": "…Writing a Curriculum Vitae (CV) continued  If you think it would be helpful, include a short section on your leisure time interests.  This helps to give a ‘rounded’ picture of you and might show a prospective employer how you would fit into the firm.  However, don’t include too much in case your prospective employer thinks you will have no time for work.",
    "audioOriginal": "/derived/eng-lecture-5/original/slide-27.m4a",
-   "audioOriginalSeconds": 53.4
+   "audioOriginalSeconds": 53.4,
+   "audioSeconds": 41.0
   },
   {
    "n": 28,
    "image": "/derived/eng-lecture-5/slide-28.jpg",
-   "audio": "",
+   "audio": "/derived/eng-lecture-5/slide-28.mp3",
    "text": "…Writing a Curriculum Vitae (CV) continued Study the following CV carefully and identify the following information: Personal information Objective of writing CV The writer’s qualifications How did the writer describe his skills/achievements?",
    "audioOriginal": "/derived/eng-lecture-5/original/slide-28.m4a",
-   "audioOriginalSeconds": 32.4
+   "audioOriginalSeconds": 32.4,
+   "audioSeconds": 37.2
   },
   {
    "n": 29,
    "image": "/derived/eng-lecture-5/slide-29.jpg",
-   "audio": "",
+   "audio": "/derived/eng-lecture-5/slide-29.mp3",
    "text": ". MARK J. RICHARDSON Roosevelt Street 5647 Atlanta, Georgia 33854 Phone: (404) 954-6547 :OBJECTIVE .Corporate Finance - Planning, Analysis, Administration & Management :QUALIFICATIONS Financial Analysis & Reporting Economic Analysis Capital Budgeting & Administration Quantitative Analysis Project Forecasting & Budgeting Resource Planning & Allocation Project Staffing & Management Cost & Benefit Analysis Public Speaking & Presentation .Team Building & Leadership Customer Development & Management Technology Concepts & Theory",
    "audioOriginal": "/derived/eng-lecture-5/original/slide-29.m4a",
-   "audioOriginalSeconds": 2.4
+   "audioOriginalSeconds": 2.4,
+   "audioSeconds": 65.0
   },
   {
    "n": 30,
    "image": "/derived/eng-lecture-5/slide-30.jpg",
-   "audio": "",
+   "audio": "/derived/eng-lecture-5/slide-30.mp3",
    "text": ":PROFILE . Excellent qualifications in managing large-scale projects, from concept through planning, design, development and task management. Precise, detail-oriented and analytical. Proficient in MS Project, Excel, Word and PowerPoint. Fluent in English; .reading knowledge of French. Member, Financial Management Association :EDUCATION MBA (Finance) MA (Linguistics) BA (English) EMORY UN IVERS ITY 1996 FLORIDA STATE UNIVERSITY 1990 MIAMI UNIVERSITY 1984 :PROFESSIONAL EXPERIENCE Senior Technology Project Manager (1993 to Present) Project Coordinator (1 992 to 1993)",
    "audioOriginal": "/derived/eng-lecture-5/original/slide-30.m4a",
-   "audioOriginalSeconds": 4.0
+   "audioOriginalSeconds": 4.0,
+   "audioSeconds": 59.0
   },
   {
    "n": 31,
    "image": "/derived/eng-lecture-5/slide-31.jpg",
-   "audio": "",
+   "audio": "/derived/eng-lecture-5/slide-31.mp3",
    "text": ". :SKILLS AND ACHIEVEMENTS Ranked as the top-producing project manager in the company, generating over $1 .million in new revenues in the past 12 months Appointed Project Manager for $1 million contract with Hewlett Packard. Currently leading 50-person project team of programmers, software engineers, technology .consultants, translators and support personnel worldwide .Delivered all projects on time and within budget - Led successful projects for Abbott Laboratories, Baxter International, AT&T and .other major corporate clients nationwide After only one month with the company, assigned management responsibility for the .largest and most challenging project (Intel) .Delivered project on time and 25% under budget ”.Nominated for the “Employee of the Year Award -",
    "audioOriginal": "/derived/eng-lecture-5/original/slide-31.m4a",
-   "audioOriginalSeconds": 3.3
+   "audioOriginalSeconds": 3.3,
+   "audioSeconds": 53.0
   },
   {
    "n": 32,
    "image": "/derived/eng-lecture-5/slide-32.jpg",
-   "audio": "",
+   "audio": "/derived/eng-lecture-5/slide-32.mp3",
    "text": "End of Session Five Thank you",
    "audioOriginal": "/derived/eng-lecture-5/original/slide-32.m4a",
-   "audioOriginalSeconds": 10.1
+   "audioOriginalSeconds": 10.1,
+   "audioSeconds": 29.0
   }
  ],
  "originalAudio": {
