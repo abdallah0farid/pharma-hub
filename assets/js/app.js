@@ -1743,7 +1743,7 @@ const PH = (() => {
       linksEl.innerHTML = `
         <a class="btn btn-sm" href="${deck.deckUrl}" download>${icon('download')}PowerPoint</a>
         ${deck.mindmapUrl ? `<a class="btn btn-sm" href="${deck.mindmapUrl}" target="_blank" rel="noopener">${icon('spark')}${esc(t('deck.mindmap'))}</a>` : ''}
-        <a class="btn btn-sm btn-ghost" href="${deck.original.download}">${icon('download')}${esc(t('deck.originalFile'))}</a>`;
+        ${deck.original.download ? `<a class="btn btn-sm btn-ghost" href="${deck.original.download}">${icon('download')}${esc(t('deck.originalFile'))}</a>` : ''}`;
     }
     drawLinks();
 
