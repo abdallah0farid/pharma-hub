@@ -190,7 +190,7 @@
   function tile(value, label, icon, key) {
     return '<div class="admin-tile' + (key ? ' is-key' : '') + '">' +
       '<i aria-hidden="true">' + (icon || '') + '</i>' +
-      '<b dir="ltr">' + value + '</b><span>' + esc(label) + '</span></div>';
+      '<b>' + value + '</b><span>' + esc(label) + '</span></div>';
   }
 
   function table(head, rows) {
@@ -213,12 +213,12 @@
     html += tile(num(t.files), 'ملف', '🗂');
     html += tile(num(t.subjectsWithContent), 'مادة فيها محتوى', '📚');
     html += tile(num(t.subjects - t.subjectsWithContent), 'مادة فاضية مستنية ملفات', '📥');
-    html += tile(mb(t.size), 'حجم الملفات', '💾');
+    html += tile(String((t.size / (1024 * 1024)).toFixed(1)), 'حجم الملفات (ميجابايت)', '💾');
     html += tile(num(t.pages), 'صفحة PDF', '📄');
     html += tile(num(t.decks), 'محاضرة مسجّلة', '🎬');
     html += tile(num(t.slides), 'سلايد', '🖼');
-    html += tile(mins(t.narrationSeconds) + ' د', 'شرح عربي (' + num(t.narrationSlides) + ' سلايد)', '🎧', true);
-    html += tile(mins(t.originalSeconds) + ' د', 'صوت الدكتور (' + num(t.originalSlides) + ' سلايد)', '🎙');
+    html += tile(mins(t.narrationSeconds), 'دقيقة شرح عربي (' + num(t.narrationSlides) + ' سلايد)', '🎧', true);
+    html += tile(mins(t.originalSeconds), 'دقيقة صوت الدكتور (' + num(t.originalSlides) + ' سلايد)', '🎙');
     html += tile(num(t.questions), 'سؤال في ' + num(t.quizzes) + ' اختبار', '❓', true);
     html += tile(num(t.cards), 'فلاش كارد في ' + num(t.cardFiles) + ' ملف', '🃏');
     html += tile(num(t.mindmaps), 'خريطة ذهنية', '🧭');
@@ -381,10 +381,10 @@
       ? '<p class="admin-note">سلايدات مالهاش صوت أصلي جوّه ملف الدكتور: ' + esc(t.missingOriginal.join(' · ')) + '</p>'
       : '<p class="admin-note">كل السلايدات ليها صوت أصلي.</p>';
     return '<div class="admin-grid">' +
-      tile(mins(t.narrationSeconds) + ' د', 'إجمالي الشرح العربي', '🎧', true) +
-      tile(mins(t.originalSeconds) + ' د', 'إجمالي صوت الدكتور', '🎙', true) +
-      tile(num(t.narrationSlides) + ' / ' + num(t.slides), 'سلايد عليه شرح عربي', '🖼') +
-      tile(num(t.originalSlides) + ' / ' + num(t.slides), 'سلايد عليه صوت الدكتور', '🎬') +
+      tile(mins(t.narrationSeconds), 'دقيقة شرح عربي في المادة', '🎧', true) +
+      tile(mins(t.originalSeconds), 'دقيقة صوت الدكتور', '🎙', true) +
+      tile(num(t.narrationSlides) + ' من ' + num(t.slides), 'سلايد عليه شرح عربي', '🖼') +
+      tile(num(t.originalSlides) + ' من ' + num(t.slides), 'سلايد عليه صوت الدكتور', '🎬') +
       '</div>' +
       '<div class="admin-card"><h3>الصوت محاضرة بمحاضرة</h3>' +
       '<p class="hint">الدقايق محسوبة من مدة كل مقطع زي ما هي مسجّلة في بيانات المحاضرة.</p>' +
