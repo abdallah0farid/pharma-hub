@@ -185,5 +185,22 @@
    "size": 8420,
    "note": "Drawn from the lecture's own headings and points."
   }
+ ],
+ "local-english-lecture-1": [
+  {
+   "label": "PowerPoint + original audio",
+   "kind": "pptx",
+   "deck": "eng-lecture-1",
+   "url": "/derived/eng-lecture-1.pptx",
+   "size": 1701770,
+   "note": "Opens with the doctor's own recording from inside the PowerPoint, with an AI explanation as a second track you can switch to."
+  },
+  {
+   "label": "Mind map",
+   "kind": "mindmap",
+   "url": "/mindmap.html?f=eng-lecture-1",
+   "size": 8420,
+   "note": "Drawn from the lecture's own headings and points."
+  }
  ]
 }

@@ -56,6 +56,11 @@ def apply(library, index):
             "openUrl": e.get("openUrl") or ("/exam.html?f=" + quote(e["path"], safe="") + "&n=" + quote(e["name"])),
             "local": True, "hasText": bool(chunks),
         }
+        dv_path = os.path.join(SITE, "data", "derived.json")
+        if os.path.exists(dv_path):
+            dv = json.load(open(dv_path, encoding="utf-8")).get(e["id"])
+            if dv:
+                entry["derived"] = dv
         for key in ("group", "tag", "order"):
             if e.get(key) is not None:
                 entry[key] = e[key]
@@ -88,6 +93,10 @@ def apply(library, index):
         s["pages"] = sum(f["pages"] or 0 for f in own)
         s["pdf"] = sum(1 for f in own if f["ext"] == "pdf")
         s["pptx"] = sum(1 for f in own if f["ext"] == "pptx")
+    for f in library["files"]:
+        if f.get("local") and not f.get("subjectName"):
+            f["subjectName"] = next((s["name"] for s in library["subjects"]
+                                     if s["slug"] == f["subject"]), "")
     files = library["files"]
     library["stats"].update(
         # the headline numbers stay about the material that really exists
