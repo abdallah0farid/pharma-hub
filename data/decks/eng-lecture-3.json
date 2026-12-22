@@ -1,0 +1,182 @@
+{
+ "slug": "eng-lecture-3",
+ "title": "Session 3 — Report writing",
+ "subject": "English",
+ "subjectSlug": "english",
+ "original": {
+  "name": "lecture 3.pptx",
+  "id": "1FmdD7nm_QDzWnduh2Fth5lEWd7IHxVJ5",
+  "view": "https://drive.google.com/file/d/1FmdD7nm_QDzWnduh2Fth5lEWd7IHxVJ5/view",
+  "download": "https://drive.google.com/uc?export=download&id=1FmdD7nm_QDzWnduh2Fth5lEWd7IHxVJ5"
+ },
+ "deckUrl": "/derived/eng-lecture-3.pptx",
+ "mindmapUrl": "/mindmap.html?f=eng-lecture-3",
+ "narration": {
+  "lang": "ar",
+  "note": "Arabic explanation with the scientific terms kept in English, the way he studies.",
+  "voiceStatus": "pending",
+  "scripts": "tools/narration/eng-lecture-3/"
+ },
+ "slides": [
+  {
+   "n": 1,
+   "image": "/derived/eng-lecture-3/slide-01.jpg",
+   "audio": "",
+   "text": "Session Three Report Writing",
+   "audioOriginal": "/derived/eng-lecture-3/original/slide-01.m4a",
+   "audioOriginalSeconds": 57.7
+  },
+  {
+   "n": 2,
+   "image": "/derived/eng-lecture-3/slide-02.jpg",
+   "audio": "",
+   "text": "Session Objectives",
+   "audioOriginal": "/derived/eng-lecture-3/original/slide-02.m4a",
+   "audioOriginalSeconds": 16.1
+  },
+  {
+   "n": 3,
+   "image": "/derived/eng-lecture-3/slide-03.jpg",
+   "audio": "",
+   "text": "By the end of the session, you will be able to:  Define a formal report  Determine the parts of a report  Determine the common types of reports",
+   "audioOriginal": "/derived/eng-lecture-3/original/slide-03.m4a",
+   "audioOriginalSeconds": 42.1
+  },
+  {
+   "n": 4,
+   "image": "/derived/eng-lecture-3/slide-04.jpg",
+   "audio": "",
+   "text": "?What is a Report .1",
+   "audioOriginal": "/derived/eng-lecture-3/original/slide-04.m4a",
+   "audioOriginalSeconds": 5.0
+  },
+  {
+   "n": 5,
+   "image": "/derived/eng-lecture-3/slide-05.jpg",
+   "audio": "",
+   "text": "…Report Writing continued A report is a formal piece of writing about a person, a process, an activity, a situation, a place, a plan, etc.  It is usually addressed to a superior, to other colleagues, or to members of a committee.",
+   "audioOriginal": "/derived/eng-lecture-3/original/slide-05.m4a",
+   "audioOriginalSeconds": 106.4
+  },
+  {
+   "n": 6,
+   "image": "/derived/eng-lecture-3/slide-06.jpg",
+   "audio": "",
+   "text": "The Parts of a Report .2",
+   "audioOriginal": "/derived/eng-lecture-3/original/slide-06.m4a",
+   "audioOriginalSeconds": 13.2
+  },
+  {
+   "n": 7,
+   "image": "/derived/eng-lecture-3/slide-07.jpg",
+   "audio": "",
+   "text": "…Report Writing continued A report should include: 1. Heading :To :From :Subject :Date 2. Introduction: Paragraph 1, states the purpose and content of the report. 3. Main Body: Paragraph 2-3-4 etc . 4. Conclusion",
+   "audioOriginal": "/derived/eng-lecture-3/original/slide-07.m4a",
+   "audioOriginalSeconds": 165.3
+  },
+  {
+   "n": 8,
+   "image": "/derived/eng-lecture-3/slide-08.jpg",
+   "audio": "",
+   "text": "…Report Writing :Consider the format below ..…………………………… :To ..........……………………… :From ..…………………………… :Subject ..…………………………… :Date Paragraph 1: Introduction State the purpose and content of the report Paragraphs 2-3-4 etc. (Main Body) Final Paragraph (Conclusions) Present all aspects (whether they are positive or negative) of the .subject under suitable subheadings continued",
+   "audioOriginal": "/derived/eng-lecture-3/original/slide-08.m4a",
+   "audioOriginalSeconds": 146.6
+  },
+  {
+   "n": 9,
+   "image": "/derived/eng-lecture-3/slide-09.jpg",
+   "audio": "",
+   "text": "…Report Writing Consider the following language points in :Writing continued 1- You can begin a report in this way: The purpose/aim/intension of this report is to ... As requested, this is a report concerning/regarding ………… This report contains, outlines, examines ……….",
+   "audioOriginal": "/derived/eng-lecture-3/original/slide-09.m4a",
+   "audioOriginalSeconds": 59.7
+  },
+  {
+   "n": 10,
+   "image": "/derived/eng-lecture-3/slide-10.jpg",
+   "audio": "",
+   "text": "…Report Writing continued 2- You can end a report in this way: On the basis of the points mentioned above, it would seem that …………. It is therefore believed/felt/ apparent that …… Our recommendation is that ……… should be ………..",
+   "audioOriginal": "/derived/eng-lecture-3/original/slide-10.m4a",
+   "audioOriginalSeconds": 66.2
+  },
+  {
+   "n": 11,
+   "image": "/derived/eng-lecture-3/slide-11.jpg",
+   "audio": "",
+   "text": "…Report Writing continued 3- Reports should be written in a formal style using colloquial complex English, sentences, passive linking words and phrases non- structures,",
+   "audioOriginal": "/derived/eng-lecture-3/original/slide-11.m4a",
+   "audioOriginalSeconds": 60.3
+  },
+  {
+   "n": 12,
+   "image": "/derived/eng-lecture-3/slide-12.jpg",
+   "audio": "",
+   "text": "Common Types of Reports .3",
+   "audioOriginal": "/derived/eng-lecture-3/original/slide-12.m4a",
+   "audioOriginalSeconds": 13.2
+  },
+  {
+   "n": 13,
+   "image": "/derived/eng-lecture-3/slide-13.jpg",
+   "audio": "",
+   "text": "…Report Writing 1. continued Assessment Reports present and evaluate the positive and negative features of a person, a place or an activity.",
+   "audioOriginal": "/derived/eng-lecture-3/original/slide-13.m4a",
+   "audioOriginalSeconds": 55.3
+  },
+  {
+   "n": 14,
+   "image": "/derived/eng-lecture-3/slide-14.jpg",
+   "audio": "",
+   "text": "…Report Writing continued - Assessment reports usually include our opinions and our recommendations.  Present tenses are normally used in assessment reports.  Past tenses can also be used for reports related to past events, e.g. a report about a summer camp.",
+   "audioOriginal": "/derived/eng-lecture-3/original/slide-14.m4a",
+   "audioOriginalSeconds": 85.4
+  },
+  {
+   "n": 15,
+   "image": "/derived/eng-lecture-3/slide-15.jpg",
+   "audio": "",
+   "text": "…Report Writing continued 2. Informative Reports present information about a meeting that has taken place, or a progress that has been made.",
+   "audioOriginal": "/derived/eng-lecture-3/original/slide-15.m4a",
+   "audioOriginalSeconds": 54.5
+  },
+  {
+   "n": 16,
+   "image": "/derived/eng-lecture-3/slide-16.jpg",
+   "audio": "",
+   "text": "…Report Writing continued 3. Proposal Reports present plans, decisions or suggestions concerning possible futures courses of action. Proposal reports are written for the approval of work superiors, managers, or members of a committee.",
+   "audioOriginal": "/derived/eng-lecture-3/original/slide-16.m4a",
+   "audioOriginalSeconds": 92.8
+  },
+  {
+   "n": 17,
+   "image": "/derived/eng-lecture-3/slide-17.jpg",
+   "audio": "",
+   "text": "…Report Writing continued Components of a Proposal Report Paragraph 1: Introduction where you state the purpose and content of your proposal report. Paragraphs 2-3-4- etc.: Main Body where you present each aspect under separate subheadings. Final Paragraph: Conclusion where you state your general assessment or opinion.",
+   "audioOriginal": "/derived/eng-lecture-3/original/slide-17.m4a",
+   "audioOriginalSeconds": 39.5
+  },
+  {
+   "n": 18,
+   "image": "/derived/eng-lecture-3/slide-18.jpg",
+   "audio": "",
+   "text": "Quiz (2) Define the following: - Informative report - Assessment report - Proposal report",
+   "audioOriginal": "/derived/eng-lecture-3/original/slide-18.m4a",
+   "audioOriginalSeconds": 24.9
+  },
+  {
+   "n": 19,
+   "image": "/derived/eng-lecture-3/slide-19.jpg",
+   "audio": "",
+   "text": "End of Session Three Thank you",
+   "audioOriginal": "/derived/eng-lecture-3/original/slide-19.m4a",
+   "audioOriginalSeconds": 8.0
+  }
+ ],
+ "originalAudio": {
+  "status": "embedded",
+  "note": "The narration recorded inside his own PowerPoint file, one clip per slide, copied byte for byte.",
+  "clips": 19,
+  "seconds": 1112.2,
+  "folder": "/derived/eng-lecture-3/original/",
+  "source": "lecture 3.pptx"
+ }
+}

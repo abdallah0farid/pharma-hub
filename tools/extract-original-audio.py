@@ -27,6 +27,11 @@ DECKS = {
     'org-rec6-solvent-carbocation': '1ovYwQwZzH_AzaUBGI-CJfdNYnB5El1zE',
     'org-rec7-questions': '1jL4UwVIMe3xTypV7NyYAY_a57VTxH6Ep',
     'eng-lecture-1': '1FppHF5psQJWcTO3hO3YcIQ60F0KUBo6M',
+    'eng-lecture-2': '1FlXdwZ2_XtM_qeWELxW8y16YZceh2s-U',
+    'eng-lecture-3': '1FmdD7nm_QDzWnduh2Fth5lEWd7IHxVJ5',
+    'eng-lecture-4': '1FnWSFrZjiROtjWxZXnD9KWErsGrQnaZ4',
+    'eng-lecture-5': '1FpDflL7ANNUNRDA79UfnOC4UVACDtaq-',
+    'eng-lecture-6': '1FpFtxcqTkCVXKp-2Le6NmfYiMW8bXoCH',
 }
 AUDIO_EXT = ('.m4a', '.mp3', '.wav', '.wma', '.aac', '.ogg')
 

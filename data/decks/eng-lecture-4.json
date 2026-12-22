@@ -1,0 +1,206 @@
+{
+ "slug": "eng-lecture-4",
+ "title": "Session 4 — Writing an official e-mail",
+ "subject": "English",
+ "subjectSlug": "english",
+ "original": {
+  "name": "Lecture 4.pptx",
+  "id": "1FnWSFrZjiROtjWxZXnD9KWErsGrQnaZ4",
+  "view": "https://drive.google.com/file/d/1FnWSFrZjiROtjWxZXnD9KWErsGrQnaZ4/view",
+  "download": "https://drive.google.com/uc?export=download&id=1FnWSFrZjiROtjWxZXnD9KWErsGrQnaZ4"
+ },
+ "deckUrl": "/derived/eng-lecture-4.pptx",
+ "mindmapUrl": "/mindmap.html?f=eng-lecture-4",
+ "narration": {
+  "lang": "ar",
+  "note": "Arabic explanation with the scientific terms kept in English, the way he studies.",
+  "voiceStatus": "pending",
+  "scripts": "tools/narration/eng-lecture-4/"
+ },
+ "slides": [
+  {
+   "n": 1,
+   "image": "/derived/eng-lecture-4/slide-01.jpg",
+   "audio": "",
+   "text": "Session Four Writing an Official E-mail",
+   "audioOriginal": "/derived/eng-lecture-4/original/slide-01.m4a",
+   "audioOriginalSeconds": 38.5
+  },
+  {
+   "n": 2,
+   "image": "/derived/eng-lecture-4/slide-02.jpg",
+   "audio": "",
+   "text": "Session Objectives",
+   "audioOriginal": "/derived/eng-lecture-4/original/slide-02.m4a",
+   "audioOriginalSeconds": 6.1
+  },
+  {
+   "n": 3,
+   "image": "/derived/eng-lecture-4/slide-03.jpg",
+   "audio": "",
+   "text": "By the end of the session, you will be able to:  Distinguish between formal and informal e-mails  Use abbreviations for e-mail writing  Write opening and ending for official e-mails  Arrange a meeting in an official e-mail",
+   "audioOriginal": "/derived/eng-lecture-4/original/slide-03.m4a",
+   "audioOriginalSeconds": 50.7
+  },
+  {
+   "n": 4,
+   "image": "/derived/eng-lecture-4/slide-04.jpg",
+   "audio": "",
+   "text": "Formal or Informal Style .1",
+   "audioOriginal": "/derived/eng-lecture-4/original/slide-04.m4a",
+   "audioOriginalSeconds": 5.9
+  },
+  {
+   "n": 5,
+   "image": "/derived/eng-lecture-4/slide-05.jpg",
+   "audio": "",
+   "text": "…Writing an Official E-mail continued Formal e-mail is the style used in old-fashioned letters. Consider the following: Ideas are presented politely and carefully, and there is much use of fixed expressions and long words.",
+   "audioOriginal": "/derived/eng-lecture-4/original/slide-05.m4a",
+   "audioOriginalSeconds": 84.3
+  },
+  {
+   "n": 6,
+   "image": "/derived/eng-lecture-4/slide-06.jpg",
+   "audio": "",
+   "text": "…Writing an Official E-mail continued The language is impersonal. Grammar and punctuation are important. This style is used in email writing when the subject matter is serious.",
+   "audioOriginal": "/derived/eng-lecture-4/original/slide-06.m4a",
+   "audioOriginalSeconds": 65.7
+  },
+  {
+   "n": 7,
+   "image": "/derived/eng-lecture-4/slide-07.jpg",
+   "audio": "",
+   "text": ". …Writing an Official E-mail continued Informal is the common style for emails between friends. Consider the following: The email can be very short and includes personal news and funny comments.",
+   "audioOriginal": "/derived/eng-lecture-4/original/slide-07.m4a",
+   "audioOriginalSeconds": 61.9
+  },
+  {
+   "n": 8,
+   "image": "/derived/eng-lecture-4/slide-08.jpg",
+   "audio": "",
+   "text": "…Writing an Official E-mail continued This style is closest to speech, and includes everyday words and conversation expressions. The reader is usually tolerant of bad grammar. Look at the following list:",
+   "audioOriginal": "/derived/eng-lecture-4/original/slide-08.m4a",
+   "audioOriginalSeconds": 35.0
+  },
+  {
+   "n": 9,
+   "image": "/derived/eng-lecture-4/slide-09.jpg",
+   "audio": "",
+   "text": "Writing an Official E-mail …continued • Key phrases for informal & formal emails Formal Please let us know - Informal ?What do you need - .your requirements Thank you for your - Thanks for the email of - email received 12 ..12 Feb .February I am afraid I will not be - Sorry, I can’t make it …able to attend we regret to advise - I’m sorry to tell you - you that that I can assure you that - .… I promise -",
+   "audioOriginal": "/derived/eng-lecture-4/original/slide-09.m4a",
+   "audioOriginalSeconds": 125.6
+  },
+  {
+   "n": 10,
+   "image": "/derived/eng-lecture-4/slide-10.jpg",
+   "audio": "",
+   "text": "Writing an Official E-mail …continued We would like to remind - Don’t forget - you that ..It is necessary for me to - I need to - ?Would you like me to - ?…Shall - However… /In addition…/ - ..But …/Also…? So - Therefore I was wondering if you - ?Please, could you - could Please, accept our - …I am sorry for - apologies for With regard to (with reference to) .… Re -",
+   "audioOriginal": "/derived/eng-lecture-4/original/slide-10.m4a",
+   "audioOriginalSeconds": 43.3
+  },
+  {
+   "n": 11,
+   "image": "/derived/eng-lecture-4/slide-11.jpg",
+   "audio": "",
+   "text": "Words and abbreviations",
+   "audioOriginal": "/derived/eng-lecture-4/original/slide-11.m4a",
+   "audioOriginalSeconds": 33.2
+  },
+  {
+   "n": 12,
+   "image": "/derived/eng-lecture-4/slide-12.jpg",
+   "audio": "",
+   "text": "Writing an Official E-mail …continued In addition to the table above the following abbreviations are common in formal letters/emails: = i.e. (id est ) -1 I am going to explain what I mean using different .words = e.g. (exempli gratia) -2 .I am going to give an example",
+   "audioOriginal": "/derived/eng-lecture-4/original/slide-12.m4a",
+   "audioOriginalSeconds": 76.1
+  },
+  {
+   "n": 13,
+   "image": "/derived/eng-lecture-4/slide-13.jpg",
+   "audio": "",
+   "text": "Writing an Official E-mail …continued = NB (nota bene) -3 I want you to give special attention to the .following point = PS (Postscript) -4 I am adding some information at the end .that I forgot",
+   "audioOriginal": "/derived/eng-lecture-4/original/slide-13.m4a",
+   "audioOriginalSeconds": 51.2
+  },
+  {
+   "n": 14,
+   "image": "/derived/eng-lecture-4/slide-14.jpg",
+   "audio": "",
+   "text": "Opening and closing",
+   "audioOriginal": "/derived/eng-lecture-4/original/slide-14.m4a",
+   "audioOriginalSeconds": 24.1
+  },
+  {
+   "n": 15,
+   "image": "/derived/eng-lecture-4/slide-15.jpg",
+   "audio": "",
+   "text": "Writing an Official E-mail …continued The following are some examples of how to begin and end a letter/ email: Endings Beginnings I am writing with regard to your recent email. We regret to inform information about room availability, you that there are no double rooms .available for the nights you require .we will be happy to assist you Should you need any further .my regards to your family Thanks so much for the wonderful present. It is exactly the book that I wanted – how did you know? I am .really looking forward to reading it You know you can count on me if I have just read your email. I am so .sorry to hear about what happened Thanks again for the gift and give you need any support. I will call you at the weekend to see how things .are",
+   "audioOriginal": "/derived/eng-lecture-4/original/slide-15.m4a",
+   "audioOriginalSeconds": 134.3
+  },
+  {
+   "n": 16,
+   "image": "/derived/eng-lecture-4/slide-16.jpg",
+   "audio": "",
+   "text": "Anyway, sorry again I cannot I am afraid I will not be able .come, but have a great time to attend your birthday party at Fish Land restaurant because I am .away on that day I am looking forward to I am mailing this via receiving this information as ‘Contract Us’ link on your .soon as possible website. I would like to know a few more details about the anti-virus software that is .listed on the site Please deal with this matter I am writing with reference urgently. I expect a reply to our order number CH67. from you by tomorrow The goods arrived this .morning at the least morning but you only sent 200 pieces instead of the .300 that we ordered It is really great news and I I have just heard from Suzan am sure that it is only the about the Paris contract. It beginning of our work on the is fantastic news – you .French market worked really hard on this and you deserve the success .…",
+   "audioOriginal": "/derived/eng-lecture-4/original/slide-16.m4a",
+   "audioOriginalSeconds": 50.8
+  },
+  {
+   "n": 17,
+   "image": "/derived/eng-lecture-4/slide-17.jpg",
+   "audio": "",
+   "text": "Writing an Official E-mail …continued",
+   "audioOriginal": "/derived/eng-lecture-4/original/slide-17.m4a",
+   "audioOriginalSeconds": 18.8
+  },
+  {
+   "n": 18,
+   "image": "/derived/eng-lecture-4/slide-18.jpg",
+   "audio": "",
+   "text": "Arranging meetings in an official e- .4 mail",
+   "audioOriginal": "/derived/eng-lecture-4/original/slide-18.m4a",
+   "audioOriginalSeconds": 25.0
+  },
+  {
+   "n": 19,
+   "image": "/derived/eng-lecture-4/slide-19.jpg",
+   "audio": "",
+   "text": "…Writing an Official E-mail continued The following sentences are used when we arrange a meeting in an e-mail (official): 1) What time would be convenient for you? ?Are you free any time next week )2 Could we meet on Thursday in the afternoon? )3 ?Perhaps at 3 pm Yes, I think I should be able to make next Friday )4 .morning .I’ll email you later to confirm it )5",
+   "audioOriginal": "/derived/eng-lecture-4/original/slide-19.m4a",
+   "audioOriginalSeconds": 60.1
+  },
+  {
+   "n": 20,
+   "image": "/derived/eng-lecture-4/slide-20.jpg",
+   "audio": "",
+   "text": "…Writing an Official E-mail continued I am out of the office until 2 pm on that day. Any time after )6 .that would be fine .I’m afraid I’m busy all day next Thursday )7 .I’m afraid I can’t make it on that day )8 .Sorry I have already got an appointment on that day )9 ?How about/what about Wednesday instead )10 Would you mind if we put the meeting off to the )11 ?following week .I apologize for any inconvenience caused )12 .I look forward to seeing you next week )13 .Give me a ring if you have any problem )14 .Give my regards to all staff members )15",
+   "audioOriginal": "/derived/eng-lecture-4/original/slide-20.m4a",
+   "audioOriginalSeconds": 84.9
+  },
+  {
+   "n": 21,
+   "image": "/derived/eng-lecture-4/slide-21.jpg",
+   "audio": "",
+   "text": "End of Session Four Thank you",
+   "audioOriginal": "/derived/eng-lecture-4/original/slide-21.m4a",
+   "audioOriginalSeconds": 25.0
+  },
+  {
+   "n": 22,
+   "image": "/derived/eng-lecture-4/slide-22.jpg",
+   "audio": "",
+   "text": "Quiz (3) Answer the following: 1. What is an Email? 2. What is the difference between formal and informal email? 3. What are the most common abbreviations used in a formal email?",
+   "audioOriginal": "/derived/eng-lecture-4/original/slide-22.m4a",
+   "audioOriginalSeconds": 16.3
+  }
+ ],
+ "originalAudio": {
+  "status": "embedded",
+  "note": "The narration recorded inside his own PowerPoint file, one clip per slide, copied byte for byte.",
+  "clips": 22,
+  "seconds": 1116.8,
+  "folder": "/derived/eng-lecture-4/original/",
+  "source": "Lecture 4.pptx"
+ }
+}
