@@ -208,8 +208,14 @@
   function panelOverview() {
     var t = totals();
     var html = '';
+    html += '<div class="admin-visits">' +
+      '<div class="admin-visits-num">' + (state.visits == null ? '—' : num(state.visits)) + '</div>' +
+      '<div class="admin-visits-meta">' +
+      '<b>عدد الزيارات</b>' +
+      '<span>كل مرة حد يفتح الموقع بتتسجّل مرة واحدة، والرقم محفوظ على السيرفر مش في المتصفح.</span>' +
+      (state.visits == null ? '<span class="pill warn">العدّاد مش راجع من السيرفر دلوقتي</span>' : '') +
+      '</div></div>';
     html += '<div class="admin-grid">';
-    html += tile(num(state.visits), 'فتح للموقع (عدّاد السيرفر)', '👁', true);
     html += tile(num(t.files), 'ملف', '🗂');
     html += tile(num(t.subjectsWithContent), 'مادة فيها محتوى', '📚');
     html += tile(num(t.subjects - t.subjectsWithContent), 'مادة فاضية مستنية ملفات', '📥');
