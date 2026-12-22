@@ -3,7 +3,7 @@
    new deploy is visible on the next load instead of the load after it.
    The lecture files are never cached here: they stream from the site, and a
    shelf of whole PDFs would fill the phone's storage for no gain. */
-const CACHE = 'pharma-hub-v113';
+const CACHE = 'pharma-hub-v114';
 const SHELL = [
   '/', '/subjects', '/subject', '/search', '/status', '/about', '/deck', '/404',
   '/guide', '/study', '/quiz', '/cards', '/progress', '/tools', '/sheet', '/grades', '/favs', '/glossary', '/timeline', '/card', '/review', '/mock',
