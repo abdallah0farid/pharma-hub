@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1680 1490" width="100%" preserveAspectRatio="xMidYMid meet" style="display:block;background:#080D1B" font-family="Sora, Inter, Segoe UI, sans-serif">
+<defs>
+<linearGradient id="rootGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0E1B33"/><stop offset="100%" stop-color="#10122A"/></linearGradient>
+<radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#00E5FF" stop-opacity="0.22"/><stop offset="100%" stop-color="#00E5FF" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1680" height="1490" fill="#080D1B"/>
+<ellipse cx="840.0" cy="745.0" rx="880" ry="705.0" fill="url(#glow)"/>
+<rect x="80" y="649.0" width="380" height="192" rx="26" fill="url(#rootGrad)" stroke="#00E5FF" stroke-width="2"/>
+<text x="108" y="707.0" fill="#00E5FF" font-size="15" letter-spacing="3">LECTURE</text>
+<text x="108" y="749.0" fill="#EAF0FF" font-size="30" font-weight="700">Session 3 — Report</text>
+<text x="108" y="783.0" fill="#EAF0FF" font-size="30" font-weight="700">writing</text>
+<text x="108" y="831.0" fill="#8B97BA" font-size="15">English</text>
+<path d="M 460 745.0 C 520 745.0, 540 202.0, 600 202.0" fill="none" stroke="#00E5FF" stroke-width="2.2" opacity="0.55"/>
+<rect x="600" y="173.0" width="330" height="58" rx="14" fill="#00E5FF" fill-opacity="0.12" stroke="#00E5FF" stroke-opacity="0.65" stroke-width="1.6"/>
+<text x="618" y="201.0" fill="#00E5FF" font-size="19" font-weight="600">What a report is</text>
+<path d="M 930 202.0 L 968 202.0" stroke="#00E5FF" stroke-width="1.4" opacity="0.35"/>
+<text x="986" y="128.0" fill="#EAF0FF" font-size="16" opacity="0.92">A formal piece of writing about a person, a</text>
+<text x="986" y="150.0" fill="#EAF0FF" font-size="16" opacity="0.92">process, an activity, a situation, a place or</text>
+<text x="986" y="172.0" fill="#EAF0FF" font-size="16" opacity="0.92">a plan</text>
+<text x="986" y="204.0" fill="#EAF0FF" font-size="16" opacity="0.92">Usually addressed to a superior or to other</text>
+<text x="986" y="226.0" fill="#EAF0FF" font-size="16" opacity="0.92">colleagues</text>
+<text x="986" y="258.0" fill="#EAF0FF" font-size="16" opacity="0.92">Formal in style from the first line to the</text>
+<text x="986" y="280.0" fill="#EAF0FF" font-size="16" opacity="0.92">last</text>
+<path d="M 460 745.0 C 520 745.0, 540 403.0, 600 403.0" fill="none" stroke="#A855F7" stroke-width="2.2" opacity="0.55"/>
+<rect x="600" y="374.0" width="330" height="58" rx="14" fill="#A855F7" fill-opacity="0.12" stroke="#A855F7" stroke-opacity="0.65" stroke-width="1.6"/>
+<text x="618" y="402.0" fill="#A855F7" font-size="19" font-weight="600">Parts of a report</text>
+<path d="M 930 403.0 L 968 403.0" stroke="#A855F7" stroke-width="1.4" opacity="0.35"/>
+<text x="986" y="346.0" fill="#EAF0FF" font-size="16" opacity="0.92">1. Heading: To, From, Subject, Date</text>
+<text x="986" y="378.0" fill="#EAF0FF" font-size="16" opacity="0.92">2. Introduction: paragraph 1 states the</text>
+<text x="986" y="400.0" fill="#EAF0FF" font-size="16" opacity="0.92">purpose and content of the report</text>
+<text x="986" y="432.0" fill="#EAF0FF" font-size="16" opacity="0.92">3. Main body: paragraphs 2, 3, 4 and so on</text>
+<text x="986" y="464.0" fill="#EAF0FF" font-size="16" opacity="0.92">A report should include all three</text>
+<path d="M 460 745.0 C 520 745.0, 540 652.0, 600 652.0" fill="none" stroke="#00FFA3" stroke-width="2.2" opacity="0.55"/>
+<rect x="600" y="623.0" width="330" height="58" rx="14" fill="#00FFA3" fill-opacity="0.12" stroke="#00FFA3" stroke-opacity="0.65" stroke-width="1.6"/>
+<text x="618" y="651.0" fill="#00FFA3" font-size="19" font-weight="600">Language points</text>
+<path d="M 930 652.0 L 968 652.0" stroke="#00FFA3" stroke-width="1.4" opacity="0.35"/>
+<text x="986" y="530.0" fill="#EAF0FF" font-size="16" opacity="0.92">Begin: The purpose / aim / intention of this</text>
+<text x="986" y="552.0" fill="#EAF0FF" font-size="16" opacity="0.92">report is to ...</text>
+<text x="986" y="584.0" fill="#EAF0FF" font-size="16" opacity="0.92">Begin: As requested, this is a report on ...</text>
+<text x="986" y="616.0" fill="#EAF0FF" font-size="16" opacity="0.92">End: On the basis of the points mentioned</text>
+<text x="986" y="638.0" fill="#EAF0FF" font-size="16" opacity="0.92">above, it would seem that ...</text>
+<text x="986" y="670.0" fill="#EAF0FF" font-size="16" opacity="0.92">End: It is therefore believed / felt /</text>
+<text x="986" y="692.0" fill="#EAF0FF" font-size="16" opacity="0.92">apparent that ...</text>
+<text x="986" y="724.0" fill="#EAF0FF" font-size="16" opacity="0.92">End: Our recommendations are ...</text>
+<text x="986" y="756.0" fill="#EAF0FF" font-size="16" opacity="0.92">Formal style: complex sentences, passive</text>
+<text x="986" y="778.0" fill="#EAF0FF" font-size="16" opacity="0.92">structures, linking words and phrases</text>
+<path d="M 460 745.0 C 520 745.0, 540 1005.0, 600 1005.0" fill="none" stroke="#387BFF" stroke-width="2.2" opacity="0.55"/>
+<rect x="600" y="976.0" width="330" height="58" rx="14" fill="#387BFF" fill-opacity="0.12" stroke="#387BFF" stroke-opacity="0.65" stroke-width="1.6"/>
+<text x="618" y="1004.0" fill="#387BFF" font-size="19" font-weight="600">Common types of reports</text>
+<path d="M 930 1005.0 L 968 1005.0" stroke="#387BFF" stroke-width="1.4" opacity="0.35"/>
+<text x="986" y="844.0" fill="#EAF0FF" font-size="16" opacity="0.92">Assessment reports: present and evaluate the</text>
+<text x="986" y="866.0" fill="#EAF0FF" font-size="16" opacity="0.92">positive and negative features of a person, a</text>
+<text x="986" y="888.0" fill="#EAF0FF" font-size="16" opacity="0.92">place or an activity</text>
+<text x="986" y="920.0" fill="#EAF0FF" font-size="16" opacity="0.92">Assessment reports include opinions and</text>
+<text x="986" y="942.0" fill="#EAF0FF" font-size="16" opacity="0.92">recommendations; present tenses, past tenses</text>
+<text x="986" y="964.0" fill="#EAF0FF" font-size="16" opacity="0.92">for what is finished</text>
+<text x="986" y="996.0" fill="#EAF0FF" font-size="16" opacity="0.92">Informative reports: present information about</text>
+<text x="986" y="1018.0" fill="#EAF0FF" font-size="16" opacity="0.92">a meeting that has taken place or progress</text>
+<text x="986" y="1040.0" fill="#EAF0FF" font-size="16" opacity="0.92">that has been made</text>
+<text x="986" y="1072.0" fill="#EAF0FF" font-size="16" opacity="0.92">Proposal reports: present plans, decisions or</text>
+<text x="986" y="1094.0" fill="#EAF0FF" font-size="16" opacity="0.92">suggestions about possible future courses of</text>
+<text x="986" y="1116.0" fill="#EAF0FF" font-size="16" opacity="0.92">action</text>
+<text x="986" y="1148.0" fill="#EAF0FF" font-size="16" opacity="0.92">Proposal reports are written for the approval</text>
+<text x="986" y="1170.0" fill="#EAF0FF" font-size="16" opacity="0.92">of work superiors</text>
+<path d="M 460 745.0 C 520 745.0, 540 1299.0, 600 1299.0" fill="none" stroke="#FF6BD6" stroke-width="2.2" opacity="0.55"/>
+<rect x="600" y="1270.0" width="330" height="58" rx="14" fill="#FF6BD6" fill-opacity="0.12" stroke="#FF6BD6" stroke-opacity="0.65" stroke-width="1.6"/>
+<text x="618" y="1298.0" fill="#FF6BD6" font-size="19" font-weight="600">Proposal report components</text>
+<path d="M 930 1299.0 L 968 1299.0" stroke="#FF6BD6" stroke-width="1.4" opacity="0.35"/>
+<text x="986" y="1236.0" fill="#EAF0FF" font-size="16" opacity="0.92">Paragraph 1: introduction stating the purpose</text>
+<text x="986" y="1258.0" fill="#EAF0FF" font-size="16" opacity="0.92">and content of the proposal</text>
+<text x="986" y="1290.0" fill="#EAF0FF" font-size="16" opacity="0.92">Paragraphs 2-3-4: main body presenting the</text>
+<text x="986" y="1312.0" fill="#EAF0FF" font-size="16" opacity="0.92">plan or suggestion</text>
+<text x="986" y="1344.0" fill="#EAF0FF" font-size="16" opacity="0.92">Quiz (2): define an informative, an assessment</text>
+<text x="986" y="1366.0" fill="#EAF0FF" font-size="16" opacity="0.92">and a proposal report</text>
+<text x="80" y="1456" fill="#8B97BA" font-size="15">PHARMA HUB · created by Abdallah Farid · drawn from lecture 3.pptx (the original is unchanged)</text>
+</svg>

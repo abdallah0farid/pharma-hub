@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1680 1562" width="100%" preserveAspectRatio="xMidYMid meet" style="display:block;background:#080D1B" font-family="Sora, Inter, Segoe UI, sans-serif">
+<defs>
+<linearGradient id="rootGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0E1B33"/><stop offset="100%" stop-color="#10122A"/></linearGradient>
+<radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#00E5FF" stop-opacity="0.22"/><stop offset="100%" stop-color="#00E5FF" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1680" height="1562" fill="#080D1B"/>
+<ellipse cx="840.0" cy="781.0" rx="880" ry="741.0" fill="url(#glow)"/>
+<rect x="80" y="685.0" width="380" height="192" rx="26" fill="url(#rootGrad)" stroke="#00E5FF" stroke-width="2"/>
+<text x="108" y="743.0" fill="#00E5FF" font-size="15" letter-spacing="3">LECTURE</text>
+<text x="108" y="785.0" fill="#EAF0FF" font-size="30" font-weight="700">Session 4 —</text>
+<text x="108" y="819.0" fill="#EAF0FF" font-size="30" font-weight="700">Writing an</text>
+<text x="108" y="853.0" fill="#EAF0FF" font-size="30" font-weight="700">official e-mail</text>
+<text x="108" y="901.0" fill="#8B97BA" font-size="15">English</text>
+<path d="M 460 781.0 C 520 781.0, 540 299.0, 600 299.0" fill="none" stroke="#00E5FF" stroke-width="2.2" opacity="0.55"/>
+<rect x="600" y="270.0" width="330" height="58" rx="14" fill="#00E5FF" fill-opacity="0.12" stroke="#00E5FF" stroke-opacity="0.65" stroke-width="1.6"/>
+<text x="618" y="298.0" fill="#00E5FF" font-size="19" font-weight="600">Formal or informal style</text>
+<path d="M 930 299.0 L 968 299.0" stroke="#00E5FF" stroke-width="1.4" opacity="0.35"/>
+<text x="986" y="128.0" fill="#EAF0FF" font-size="16" opacity="0.92">Formal e-mail is the style used in old-</text>
+<text x="986" y="150.0" fill="#EAF0FF" font-size="16" opacity="0.92">fashioned letters</text>
+<text x="986" y="182.0" fill="#EAF0FF" font-size="16" opacity="0.92">Ideas are presented politely and carefully,</text>
+<text x="986" y="204.0" fill="#EAF0FF" font-size="16" opacity="0.92">with many fixed expressions</text>
+<text x="986" y="236.0" fill="#EAF0FF" font-size="16" opacity="0.92">The language is impersonal; grammar and</text>
+<text x="986" y="258.0" fill="#EAF0FF" font-size="16" opacity="0.92">punctuation are important</text>
+<text x="986" y="290.0" fill="#EAF0FF" font-size="16" opacity="0.92">Formal style is used when the subject matter</text>
+<text x="986" y="312.0" fill="#EAF0FF" font-size="16" opacity="0.92">is serious</text>
+<text x="986" y="344.0" fill="#EAF0FF" font-size="16" opacity="0.92">Informal is the common style for e-mails</text>
+<text x="986" y="366.0" fill="#EAF0FF" font-size="16" opacity="0.92">between friends</text>
+<text x="986" y="398.0" fill="#EAF0FF" font-size="16" opacity="0.92">Informal can be very short, with personal news</text>
+<text x="986" y="420.0" fill="#EAF0FF" font-size="16" opacity="0.92">and funny comments</text>
+<text x="986" y="452.0" fill="#EAF0FF" font-size="16" opacity="0.92">Informal is closest to speech; the reader</text>
+<text x="986" y="474.0" fill="#EAF0FF" font-size="16" opacity="0.92">tolerates bad grammar</text>
+<path d="M 460 781.0 C 520 781.0, 540 651.0, 600 651.0" fill="none" stroke="#A855F7" stroke-width="2.2" opacity="0.55"/>
+<rect x="600" y="610.0" width="330" height="82" rx="14" fill="#A855F7" fill-opacity="0.12" stroke="#A855F7" stroke-opacity="0.65" stroke-width="1.6"/>
+<text x="618" y="638.0" fill="#A855F7" font-size="19" font-weight="600">Key phrases: formal and</text>
+<text x="618" y="662.0" fill="#A855F7" font-size="19" font-weight="600">informal</text>
+<path d="M 930 651.0 L 968 651.0" stroke="#A855F7" stroke-width="1.4" opacity="0.35"/>
+<text x="986" y="540.0" fill="#EAF0FF" font-size="16" opacity="0.92">Please let us know / What do you need - your</text>
+<text x="986" y="562.0" fill="#EAF0FF" font-size="16" opacity="0.92">requirements</text>
+<text x="986" y="594.0" fill="#EAF0FF" font-size="16" opacity="0.92">Thank you for the e-mail / Thanks for the</text>
+<text x="986" y="616.0" fill="#EAF0FF" font-size="16" opacity="0.92">e-mail</text>
+<text x="986" y="648.0" fill="#EAF0FF" font-size="16" opacity="0.92">We would like to remind you that / Don't</text>
+<text x="986" y="670.0" fill="#EAF0FF" font-size="16" opacity="0.92">forget</text>
+<text x="986" y="702.0" fill="#EAF0FF" font-size="16" opacity="0.92">It is necessary for me to / I need to</text>
+<text x="986" y="734.0" fill="#EAF0FF" font-size="16" opacity="0.92">Would you like me to / Shall I</text>
+<text x="986" y="766.0" fill="#EAF0FF" font-size="16" opacity="0.92">However / In addition / But / Also</text>
+<path d="M 460 781.0 C 520 781.0, 540 895.0, 600 895.0" fill="none" stroke="#00FFA3" stroke-width="2.2" opacity="0.55"/>
+<rect x="600" y="866.0" width="330" height="58" rx="14" fill="#00FFA3" fill-opacity="0.12" stroke="#00FFA3" stroke-opacity="0.65" stroke-width="1.6"/>
+<text x="618" y="894.0" fill="#00FFA3" font-size="19" font-weight="600">Words and abbreviations</text>
+<path d="M 930 895.0 L 968 895.0" stroke="#00FFA3" stroke-width="1.4" opacity="0.35"/>
+<text x="986" y="832.0" fill="#EAF0FF" font-size="16" opacity="0.92">i.e. (id est): I am going to explain what I</text>
+<text x="986" y="854.0" fill="#EAF0FF" font-size="16" opacity="0.92">mean using different words</text>
+<text x="986" y="886.0" fill="#EAF0FF" font-size="16" opacity="0.92">NB (nota bene): give special attention to the</text>
+<text x="986" y="908.0" fill="#EAF0FF" font-size="16" opacity="0.92">following point</text>
+<text x="986" y="940.0" fill="#EAF0FF" font-size="16" opacity="0.92">PS (postscript): adding information at the end</text>
+<text x="986" y="962.0" fill="#EAF0FF" font-size="16" opacity="0.92">that I forgot</text>
+<path d="M 460 781.0 C 520 781.0, 540 1096.0, 600 1096.0" fill="none" stroke="#387BFF" stroke-width="2.2" opacity="0.55"/>
+<rect x="600" y="1067.0" width="330" height="58" rx="14" fill="#387BFF" fill-opacity="0.12" stroke="#387BFF" stroke-opacity="0.65" stroke-width="1.6"/>
+<text x="618" y="1095.0" fill="#387BFF" font-size="19" font-weight="600">Opening and closing</text>
+<path d="M 930 1096.0 L 968 1096.0" stroke="#387BFF" stroke-width="1.4" opacity="0.35"/>
+<text x="986" y="1028.0" fill="#EAF0FF" font-size="16" opacity="0.92">Beginnings: I am writing with regard to your</text>
+<text x="986" y="1050.0" fill="#EAF0FF" font-size="16" opacity="0.92">recent e-mail ...</text>
+<text x="986" y="1082.0" fill="#EAF0FF" font-size="16" opacity="0.92">Endings: I am afraid I will not be able to</text>
+<text x="986" y="1104.0" fill="#EAF0FF" font-size="16" opacity="0.92">attend ...</text>
+<text x="986" y="1136.0" fill="#EAF0FF" font-size="16" opacity="0.92">I am looking forward to ...</text>
+<text x="986" y="1168.0" fill="#EAF0FF" font-size="16" opacity="0.92">Keep the ending as polite as the opening</text>
+<path d="M 460 781.0 C 520 781.0, 540 1334.0, 600 1334.0" fill="none" stroke="#FF6BD6" stroke-width="2.2" opacity="0.55"/>
+<rect x="600" y="1305.0" width="330" height="58" rx="14" fill="#FF6BD6" fill-opacity="0.12" stroke="#FF6BD6" stroke-opacity="0.65" stroke-width="1.6"/>
+<text x="618" y="1333.0" fill="#FF6BD6" font-size="19" font-weight="600">Arranging meetings</text>
+<path d="M 930 1334.0 L 968 1334.0" stroke="#FF6BD6" stroke-width="1.4" opacity="0.35"/>
+<text x="986" y="1234.0" fill="#EAF0FF" font-size="16" opacity="0.92">What time would be convenient for you?</text>
+<text x="986" y="1266.0" fill="#EAF0FF" font-size="16" opacity="0.92">Are you free any time next week?</text>
+<text x="986" y="1298.0" fill="#EAF0FF" font-size="16" opacity="0.92">I am out of the office until 2 pm on that day;</text>
+<text x="986" y="1320.0" fill="#EAF0FF" font-size="16" opacity="0.92">any time after that would be fine</text>
+<text x="986" y="1352.0" fill="#EAF0FF" font-size="16" opacity="0.92">I'm afraid I'm busy all day next Thursday</text>
+<text x="986" y="1384.0" fill="#EAF0FF" font-size="16" opacity="0.92">I'm afraid I can't make it on ...</text>
+<text x="986" y="1416.0" fill="#EAF0FF" font-size="16" opacity="0.92">Quiz (3): what is an e-mail, formal vs</text>
+<text x="986" y="1438.0" fill="#EAF0FF" font-size="16" opacity="0.92">informal, the common abbreviations</text>
+<text x="80" y="1528" fill="#8B97BA" font-size="15">PHARMA HUB · created by Abdallah Farid · drawn from lecture 4.pptx (the original is unchanged)</text>
+</svg>

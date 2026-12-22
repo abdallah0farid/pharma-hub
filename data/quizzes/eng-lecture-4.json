@@ -1,0 +1,283 @@
+{
+ "slug": "eng-lecture-4",
+ "title": "Session 4 — Writing an official e-mail",
+ "subject": "English",
+ "subjectSlug": "english",
+ "file": "Lecture 4.pptx",
+ "fileId": "1FnWSFrZjiROtjWxZXnD9KWErsGrQnaZ4",
+ "note": "Questions built from the lecture's own slides, in the doctor's order, with the slide that answers each one. They are practice, not exam questions set by the doctor.",
+ "questions": [
+  {
+   "id": "eng-lecture-4-q1",
+   "n": 1,
+   "keep": true,
+   "q": "The formal e-mail style is the style used in…",
+   "c": [
+    "text messages",
+    "old-fashioned letters",
+    "social media posts",
+    "note-taking"
+   ],
+   "a": 1,
+   "w": "Slide 5: formal e-mail is the style used in old-fashioned letters.",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "eng-lecture-4-q2",
+   "n": 2,
+   "keep": true,
+   "q": "In a formal e-mail…",
+   "c": [
+    "ideas are presented politely and carefully, with many fixed expressions",
+    "there are jokes and funny comments",
+    "grammar does not matter",
+    "the reader tolerates bad grammar"
+   ],
+   "a": 0,
+   "w": "Slide 5: ideas are presented politely and carefully, and there is much use of fixed expressions.",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "eng-lecture-4-q3",
+   "n": 3,
+   "keep": true,
+   "q": "Which statement about formal e-mail language is correct?",
+   "c": [
+    "It is personal and emotional",
+    "It is impersonal, and grammar and punctuation are important",
+    "It is the closest to speech",
+    "It uses only abbreviations"
+   ],
+   "a": 1,
+   "w": "Slide 6: the language is impersonal; grammar and punctuation are important.",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "eng-lecture-4-q4",
+   "n": 4,
+   "keep": true,
+   "q": "The formal style is used when…",
+   "c": [
+    "you write to a friend",
+    "the subject matter is serious",
+    "you are in a hurry",
+    "you want to be funny"
+   ],
+   "a": 1,
+   "w": "Slide 6: this style is used in email writing when the subject matter is serious.",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "eng-lecture-4-q5",
+   "n": 5,
+   "keep": true,
+   "q": "The informal style is the common style for e-mails between…",
+   "c": [
+    "managers and staff",
+    "friends",
+    "companies and clients",
+    "teachers and students"
+   ],
+   "a": 1,
+   "w": "Slide 7: informal is the common style for emails between friends.",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "eng-lecture-4-q6",
+   "n": 6,
+   "keep": true,
+   "q": "An informal e-mail…",
+   "c": [
+    "must be long and formal",
+    "can be very short and includes personal news and funny comments",
+    "cannot contain abbreviations",
+    "needs a heading"
+   ],
+   "a": 1,
+   "w": "Slide 7: the email can be very short and includes personal news and funny comments.",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "eng-lecture-4-q7",
+   "n": 7,
+   "keep": true,
+   "q": "Which formal phrase replaces \"Thanks for the e-mail\"?",
+   "c": [
+    "Cheers for the mail",
+    "Thank you for the e-mail",
+    "Got it, thanks",
+    "Nice one"
+   ],
+   "a": 1,
+   "w": "Slide 9: Thank you for the e-mail / Thanks for the e-mail.",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "eng-lecture-4-q8",
+   "n": 8,
+   "keep": true,
+   "q": "Which formal phrase replaces \"What do you need - your requirements\"?",
+   "c": [
+    "Please let us know",
+    "Tell me now",
+    "Hurry up",
+    "No idea"
+   ],
+   "a": 0,
+   "w": "Slide 9: Please let us know / What do you need - your requirements.",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "eng-lecture-4-q9",
+   "n": 9,
+   "keep": true,
+   "q": "Which formal phrase replaces \"Don't forget\"?",
+   "c": [
+    "Remember, OK?",
+    "We would like to remind you that …",
+    "Don't you forget",
+    "Just a note"
+   ],
+   "a": 1,
+   "w": "Slide 10: We would like to remind you that … / Don't forget.",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "eng-lecture-4-q10",
+   "n": 10,
+   "keep": true,
+   "q": "Which formal phrase replaces \"Shall I …?\"?",
+   "c": [
+    "Want me to?",
+    "Would you like me to …?",
+    "I'll do it",
+    "Shall we?"
+   ],
+   "a": 1,
+   "w": "Slide 10: Would you like me to …? / Shall I …?",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "eng-lecture-4-q11",
+   "n": 11,
+   "keep": true,
+   "q": "Which formal linkers replace \"But … / Also …\"?",
+   "c": [
+    "So … / Then …",
+    "However … / In addition …",
+    "And … / Plus …",
+    "Anyway … / Anyway …"
+   ],
+   "a": 1,
+   "w": "Slide 10: However … / In addition … / But … / Also …",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "eng-lecture-4-q12",
+   "n": 12,
+   "keep": true,
+   "q": "The abbreviation i.e. (id est) means…",
+   "c": [
+    "I am adding information I forgot",
+    "I am going to explain what I mean using different words",
+    "give special attention to this point",
+    "the end of the e-mail"
+   ],
+   "a": 1,
+   "w": "Slide 12: i.e. (id est): I am going to explain what I mean using different words.",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "eng-lecture-4-q13",
+   "n": 13,
+   "keep": true,
+   "q": "The abbreviation NB (nota bene) means…",
+   "c": [
+    "I want you to give special attention to the following point",
+    "please reply soon",
+    "postscript",
+    "for example"
+   ],
+   "a": 0,
+   "w": "Slide 13: NB (nota bene): I want you to give special attention to the following point.",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "eng-lecture-4-q14",
+   "n": 14,
+   "keep": true,
+   "q": "The abbreviation PS (postscript) means…",
+   "c": [
+    "please send",
+    "I am adding some information at the end that I forgot",
+    "personal signature",
+    "private section"
+   ],
+   "a": 1,
+   "w": "Slide 13: PS (postscript): I am adding some information at the end that I forgot.",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "eng-lecture-4-q15",
+   "n": 15,
+   "keep": true,
+   "q": "Which sentence opens a formal e-mail?",
+   "c": [
+    "Hey, what's up?",
+    "I am writing with regard to your recent e-mail.",
+    "Long time no see!",
+    "Just a quick one"
+   ],
+   "a": 1,
+   "w": "Slide 15: beginnings: I am writing with regard to your recent e-mail.",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "eng-lecture-4-q16",
+   "n": 16,
+   "keep": true,
+   "q": "Which sentence is used to arrange a meeting in an official e-mail?",
+   "c": [
+    "What time would be convenient for you?",
+    "Let's just meet sometime",
+    "See you around",
+    "Whenever, I don't care"
+   ],
+   "a": 0,
+   "w": "Slide 19: What time would be convenient for you?",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "eng-lecture-4-q17",
+   "n": 17,
+   "keep": true,
+   "q": "How do you politely say you are unavailable on a day?",
+   "c": [
+    "I'm afraid I'm busy all day next Thursday.",
+    "I can't, sorry, bye.",
+    "No way.",
+    "Not happening."
+   ],
+   "a": 0,
+   "w": "Slide 20: I'm afraid I'm busy all day next Thursday.",
+   "p": null,
+   "t": "mcq"
+  }
+ ]
+}

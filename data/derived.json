@@ -219,5 +219,73 @@
    "size": 7499,
    "note": "Drawn from the lecture's own headings and points."
   }
+ ],
+ "local-english-lecture-3": [
+  {
+   "label": "PowerPoint + original audio",
+   "kind": "pptx",
+   "deck": "eng-lecture-3",
+   "url": "/derived/eng-lecture-3.pptx",
+   "size": 1262365,
+   "note": "Opens with the doctor's own recording from inside the PowerPoint, with an AI explanation as a second track you can switch to."
+  },
+  {
+   "label": "Mind map",
+   "kind": "mindmap",
+   "url": "/mindmap.html?f=eng-lecture-3",
+   "size": 8243,
+   "note": "Drawn from the lecture's own headings and points."
+  }
+ ],
+ "local-english-lecture-4": [
+  {
+   "label": "PowerPoint + original audio",
+   "kind": "pptx",
+   "deck": "eng-lecture-4",
+   "url": "/derived/eng-lecture-4.pptx",
+   "size": 1773581,
+   "note": "Opens with the doctor's own recording from inside the PowerPoint, with an AI explanation as a second track you can switch to."
+  },
+  {
+   "label": "Mind map",
+   "kind": "mindmap",
+   "url": "/mindmap.html?f=eng-lecture-4",
+   "size": 8462,
+   "note": "Drawn from the lecture's own headings and points."
+  }
+ ],
+ "local-english-lecture-5": [
+  {
+   "label": "PowerPoint + original audio",
+   "kind": "pptx",
+   "deck": "eng-lecture-5",
+   "url": "/derived/eng-lecture-5.pptx",
+   "size": 2781539,
+   "note": "Opens with the doctor's own recording from inside the PowerPoint, with an AI explanation as a second track you can switch to."
+  },
+  {
+   "label": "Mind map",
+   "kind": "mindmap",
+   "url": "/mindmap.html?f=eng-lecture-5",
+   "size": 9978,
+   "note": "Drawn from the lecture's own headings and points."
+  }
+ ],
+ "local-english-lecture-6": [
+  {
+   "label": "PowerPoint + original audio",
+   "kind": "pptx",
+   "deck": "eng-lecture-6",
+   "url": "/derived/eng-lecture-6.pptx",
+   "size": 3195845,
+   "note": "Opens with the doctor's own recording from inside the PowerPoint, with an AI explanation as a second track you can switch to."
+  },
+  {
+   "label": "Mind map",
+   "kind": "mindmap",
+   "url": "/mindmap.html?f=eng-lecture-6",
+   "size": 10272,
+   "note": "Drawn from the lecture's own headings and points."
+  }
  ]
 }

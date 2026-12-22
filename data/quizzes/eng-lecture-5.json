@@ -1,0 +1,251 @@
+{
+ "slug": "eng-lecture-5",
+ "title": "Session 5 — Writing a CV",
+ "subject": "English",
+ "subjectSlug": "english",
+ "file": "lecture 5.pptx",
+ "fileId": "1FpDflL7ANNUNRDA79UfnOC4UVACDtaq-",
+ "note": "Questions built from the lecture's own slides, in the doctor's order, with the slide that answers each one. They are practice, not exam questions set by the doctor.",
+ "questions": [
+  {
+   "id": "eng-lecture-5-q1",
+   "n": 1,
+   "keep": true,
+   "q": "The purpose of a CV is to…",
+   "c": [
+    "tell your life story in detail",
+    "highlight professional credentials, distinctions, research projects, technological skills, teaching and educational experience, publications",
+    "replace the interview",
+    "list your hobbies only"
+   ],
+   "a": 1,
+   "w": "Slide 4: the purpose of a CV is to highlight professional credentials, distinctions, research projects, technological skills, teaching and educational experiences, publications.",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "eng-lecture-5-q2",
+   "n": 2,
+   "keep": true,
+   "q": "What is \"the first rule\" of writing a CV?",
+   "c": [
+    "Use one fixed format",
+    "There are no rules, no specific formats and no definitive strategy",
+    "Never write more than one page",
+    "Always add a photo"
+   ],
+   "a": 1,
+   "w": "Slide 5: the first rule is that there are no rules, no specific formats and no definitive strategy.",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "eng-lecture-5-q3",
+   "n": 3,
+   "keep": true,
+   "q": "What goes at the top of a CV?",
+   "c": [
+    "Your hobbies",
+    "Your full name and title, followed by your address and telephone number",
+    "Your references",
+    "Your salary"
+   ],
+   "a": 1,
+   "w": "Slide 7: at the top of your CV you should put your full name and title, followed by your address and telephone number.",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "eng-lecture-5-q4",
+   "n": 4,
+   "keep": true,
+   "q": "What is the profile in a CV?",
+   "c": [
+    "A list of your grades",
+    "A brief introduction to you that mentions relevant skills and achievements",
+    "A letter of reference",
+    "A photograph caption"
+   ],
+   "a": 1,
+   "w": "Slide 11: it is a good idea to write a brief profile of yourself at the beginning; it introduces you and mentions relevant skills and achievements.",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "eng-lecture-5-q5",
+   "n": 5,
+   "keep": true,
+   "q": "A \"specific\" profile is one that…",
+   "c": [
+    "fits any job",
+    "is relevant to the particular position being sought",
+    "lists only qualifications",
+    "is written by the employer"
+   ],
+   "a": 1,
+   "w": "Slide 13: this is relevant to the position that is being sought; words like caring, adaptable and patience are particularly appropriate.",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "eng-lecture-5-q6",
+   "n": 6,
+   "keep": true,
+   "q": "A \"general\" profile describes…",
+   "c": [
+    "one exact job",
+    "an individual with broad abilities, e.g. articulate, forward-looking, with organizational and managerial skills",
+    "the company",
+    "your school"
+   ],
+   "a": 1,
+   "w": "Slide 14: Example 2: general profile — an articulate, forward-looking individual with great organizational ability and managerial skills.",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "eng-lecture-5-q7",
+   "n": 7,
+   "keep": true,
+   "q": "Why include your education in a CV?",
+   "c": [
+    "Because it fills space",
+    "Because the employer wishes to know your educational background",
+    "Because it is required by law",
+    "Because it replaces work experience"
+   ],
+   "a": 1,
+   "w": "Slide 18: your employer wishes to know your educational background, so it is worth including; state briefly the schools and colleges you attended.",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "eng-lecture-5-q8",
+   "n": 8,
+   "keep": true,
+   "q": "What should you do if you have no qualifications?",
+   "c": [
+    "Invent some",
+    "Miss out the section and concentrate on your skills and work experience, however slight",
+    "Leave the CV empty",
+    "Write the section anyway"
+   ],
+   "a": 1,
+   "w": "Slide 20: if you do not have qualifications, miss out this section and concentrate on your skills and work experience however slight.",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "eng-lecture-5-q9",
+   "n": 9,
+   "keep": true,
+   "q": "In the career history section, you should put…",
+   "c": [
+    "your oldest job first",
+    "your most recent job first, then go backwards",
+    "jobs in alphabetical order",
+    "only the job you liked most"
+   ],
+   "a": 1,
+   "w": "Slide 23: put your most recent job first and list your achievements and the skills you have developed; go backwards with your other posts.",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "eng-lecture-5-q10",
+   "n": 10,
+   "keep": true,
+   "q": "Which of these are named as skills developed through life?",
+   "c": [
+    "Verbal, communication and persuasive skills",
+    "Only computer skills",
+    "Only writing skills",
+    "Only languages"
+   ],
+   "a": 0,
+   "w": "Slide 24: verbal skills, communication skills, persuasive skills and others are developed and sharpened throughout our lives.",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "eng-lecture-5-q11",
+   "n": 11,
+   "keep": true,
+   "q": "Why include hobbies and interests?",
+   "c": [
+    "To make the CV longer",
+    "Because they give a rounded picture of you",
+    "Because employers require them",
+    "To hide gaps"
+   ],
+   "a": 1,
+   "w": "Slide 27: this helps to give a 'rounded' picture of you.",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "eng-lecture-5-q12",
+   "n": 12,
+   "keep": true,
+   "q": "What does the lecture warn you about when writing a CV?",
+   "c": [
+    "Playing down your skills and achievements",
+    "Using your full name",
+    "Listing your education",
+    "Writing a profile"
+   ],
+   "a": 0,
+   "w": "Slide 9: your CV is a means of selling yourself and you must avoid the temptation to play down your skills and achievements.",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "eng-lecture-5-q13",
+   "n": 13,
+   "keep": true,
+   "q": "The style example for qualifications in the lecture is…",
+   "c": [
+    "BSc Pharmacy, 2026",
+    "Teaching Diploma, Faculty of Education, Suez Canal University, 2013",
+    "High School Certificate",
+    "MBA, Harvard"
+   ],
+   "a": 1,
+   "w": "Slide 21: Qualifications — Teaching Diploma, Faculty of Education, Suez Canal University, 2013.",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "eng-lecture-5-q14",
+   "n": 14,
+   "keep": true,
+   "q": "In the sample CV studied in the lecture, Mark J. Richardson's objective is…",
+   "c": [
+    "Teaching English",
+    "Corporate finance — planning, analysis, administration and management",
+    "Nursing",
+    "Sales"
+   ],
+   "a": 1,
+   "w": "Slide 29: OBJECTIVE — Corporate Finance: Planning, Analysis, Administration & Management.",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "eng-lecture-5-q15",
+   "n": 15,
+   "keep": true,
+   "q": "There is no right or wrong way to set out a CV, but you should arrange it so that…",
+   "c": [
+    "it looks decorative",
+    "the reader can easily find what matters",
+    "it is as long as possible",
+    "it hides weak points"
+   ],
+   "a": 1,
+   "w": "Slide 16: there is no right or wrong way to set out a CV; remember its aim is to sell yourself, so arrange it so the reader can easily find what matters.",
+   "p": null,
+   "t": "mcq"
+  }
+ ]
+}
