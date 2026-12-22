@@ -67,6 +67,7 @@ def apply(library, index):
         made.append(entry)
         index[e["id"]] = chunks
     if made:
+        made.sort(key=lambda x: (x.get("order") if x.get("order") is not None else 999, x.get("name", "")))
         at = next((i for i, f in enumerate(library["files"])
                    if f["subject"] == made[0]["subject"]), len(library["files"]))
         library["files"][at:at] = made
