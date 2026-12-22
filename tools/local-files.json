@@ -67,5 +67,18 @@
     "modified": "Nov 21, 2024",
     "order": 9,
     "tag": "answers"
+  },
+  {
+    "id": "local-english-lecture-2",
+    "name": "lecture 2.pptx",
+    "subject": "english",
+    "path": "/derived/eng-lecture-2.pptx",
+    "ext": "pptx",
+    "pages": 26,
+    "lecture": 2,
+    "order": 2,
+    "openUrl": "/deck?d=eng-lecture-2",
+    "modifiedISO": "2024-11-21T00:00:00+02:00",
+    "modified": "Nov 21, 2024"
   }
 ]

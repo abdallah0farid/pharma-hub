@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T13:43:20+02:00",
+ "generatedAt": "2026-12-22T13:57:28+02:00",
  "note": "Abdallah's own question banks, kept exactly as he wrote them: his numbering, his options and his answer key. They are not exam questions set by the doctor.",
  "subjects": [
   {
@@ -42,6 +42,14 @@
      "file": "lecture 1 .pptx",
      "fileId": "1FppHF5psQJWcTO3hO3YcIQ60F0KUBo6M",
      "questions": 20,
+     "cards": 10
+    },
+    {
+     "slug": "eng-lecture-2",
+     "title": "Session 2 — Summary writing",
+     "file": "lecture 2.pptx",
+     "fileId": "1FlXdwZ2_XtM_qeWELxW8y16YZceh2s-U",
+     "questions": 18,
      "cards": 10
     }
    ]
@@ -296,8 +304,8 @@
   }
  ],
  "totals": {
-  "lectures": 32,
-  "questions": 325,
-  "cards": 618
+  "lectures": 33,
+  "questions": 343,
+  "cards": 628
  }
 }

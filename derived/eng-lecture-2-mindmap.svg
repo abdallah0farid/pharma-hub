@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1680 1292" width="100%" preserveAspectRatio="xMidYMid meet" style="display:block;background:#080D1B" font-family="Sora, Inter, Segoe UI, sans-serif">
+<defs>
+<linearGradient id="rootGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0E1B33"/><stop offset="100%" stop-color="#10122A"/></linearGradient>
+<radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#00E5FF" stop-opacity="0.22"/><stop offset="100%" stop-color="#00E5FF" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1680" height="1292" fill="#080D1B"/>
+<ellipse cx="840.0" cy="646.0" rx="880" ry="620" fill="url(#glow)"/>
+<rect x="80" y="550.0" width="380" height="192" rx="26" fill="url(#rootGrad)" stroke="#00E5FF" stroke-width="2"/>
+<text x="108" y="608.0" fill="#00E5FF" font-size="15" letter-spacing="3">LECTURE</text>
+<text x="108" y="650.0" fill="#EAF0FF" font-size="30" font-weight="700">Session 2 —</text>
+<text x="108" y="684.0" fill="#EAF0FF" font-size="30" font-weight="700">Summary writing</text>
+<text x="108" y="732.0" fill="#8B97BA" font-size="15">English</text>
+<path d="M 460 646.0 C 520 646.0, 540 169.0, 600 169.0" fill="none" stroke="#00E5FF" stroke-width="2.2" opacity="0.55"/>
+<rect x="600" y="140.0" width="330" height="58" rx="14" fill="#00E5FF" fill-opacity="0.12" stroke="#00E5FF" stroke-opacity="0.65" stroke-width="1.6"/>
+<text x="618" y="168.0" fill="#00E5FF" font-size="19" font-weight="600">Why summarise</text>
+<path d="M 930 169.0 L 968 169.0" stroke="#00E5FF" stroke-width="1.4" opacity="0.35"/>
+<text x="986" y="128.0" fill="#EAF0FF" font-size="16" opacity="0.92">Trains you to write concisely</text>
+<text x="986" y="160.0" fill="#EAF0FF" font-size="16" opacity="0.92">No room for unnecessary words: delete</text>
+<text x="986" y="182.0" fill="#EAF0FF" font-size="16" opacity="0.92">adjectives and adverbs</text>
+<text x="986" y="214.0" fill="#EAF0FF" font-size="16" opacity="0.92">The summary is in your own words</text>
+<path d="M 460 646.0 C 520 646.0, 540 402.0, 600 402.0" fill="none" stroke="#A855F7" stroke-width="2.2" opacity="0.55"/>
+<rect x="600" y="373.0" width="330" height="58" rx="14" fill="#A855F7" fill-opacity="0.12" stroke="#A855F7" stroke-opacity="0.65" stroke-width="1.6"/>
+<text x="618" y="401.0" fill="#A855F7" font-size="19" font-weight="600">Steps</text>
+<path d="M 930 402.0 L 968 402.0" stroke="#A855F7" stroke-width="1.4" opacity="0.35"/>
+<text x="986" y="280.0" fill="#EAF0FF" font-size="16" opacity="0.92">Give the main idea, without unnecessary</text>
+<text x="986" y="302.0" fill="#EAF0FF" font-size="16" opacity="0.92">details, dates or figures</text>
+<text x="986" y="334.0" fill="#EAF0FF" font-size="16" opacity="0.92">Good paragraph structure: topic sentence,</text>
+<text x="986" y="356.0" fill="#EAF0FF" font-size="16" opacity="0.92">supporting sentences, concluding sentence</text>
+<text x="986" y="388.0" fill="#EAF0FF" font-size="16" opacity="0.92">Topic sentence names the title, author or</text>
+<text x="986" y="410.0" fill="#EAF0FF" font-size="16" opacity="0.92">speaker</text>
+<text x="986" y="442.0" fill="#EAF0FF" font-size="16" opacity="0.92">Supporting sentences keep the original order</text>
+<text x="986" y="464.0" fill="#EAF0FF" font-size="16" opacity="0.92">of information</text>
+<text x="986" y="496.0" fill="#EAF0FF" font-size="16" opacity="0.92">Paraphrase rather than quote</text>
+<text x="986" y="528.0" fill="#EAF0FF" font-size="16" opacity="0.92">Be objective and check spelling and grammar</text>
+<path d="M 460 646.0 C 520 646.0, 540 624.0, 600 624.0" fill="none" stroke="#00FFA3" stroke-width="2.2" opacity="0.55"/>
+<rect x="600" y="595.0" width="330" height="58" rx="14" fill="#00FFA3" fill-opacity="0.12" stroke="#00FFA3" stroke-opacity="0.65" stroke-width="1.6"/>
+<text x="618" y="623.0" fill="#00FFA3" font-size="19" font-weight="600">The first sentence</text>
+<path d="M 930 624.0 L 968 624.0" stroke="#00FFA3" stroke-width="1.4" opacity="0.35"/>
+<text x="986" y="594.0" fill="#EAF0FF" font-size="16" opacity="0.92">Two elements: the source and the main idea</text>
+<text x="986" y="626.0" fill="#EAF0FF" font-size="16" opacity="0.92">Source: author or speaker if found</text>
+<text x="986" y="658.0" fill="#EAF0FF" font-size="16" opacity="0.92">Main idea follows in the same sentence</text>
+<path d="M 460 646.0 C 520 646.0, 540 765.0, 600 765.0" fill="none" stroke="#387BFF" stroke-width="2.2" opacity="0.55"/>
+<rect x="600" y="736.0" width="330" height="58" rx="14" fill="#387BFF" fill-opacity="0.12" stroke="#387BFF" stroke-opacity="0.65" stroke-width="1.6"/>
+<text x="618" y="764.0" fill="#387BFF" font-size="19" font-weight="600">Reporting verbs</text>
+<path d="M 930 765.0 L 968 765.0" stroke="#387BFF" stroke-width="1.4" opacity="0.35"/>
+<text x="986" y="724.0" fill="#EAF0FF" font-size="16" opacity="0.92">discuss, state, present, explain, maintain,</text>
+<text x="986" y="746.0" fill="#EAF0FF" font-size="16" opacity="0.92">examine</text>
+<text x="986" y="778.0" fill="#EAF0FF" font-size="16" opacity="0.92">affirm, argue, reveal, presume, assume</text>
+<text x="986" y="810.0" fill="#EAF0FF" font-size="16" opacity="0.92">assert, contend, allege, claim, imply</text>
+<path d="M 460 646.0 C 520 646.0, 540 917.0, 600 917.0" fill="none" stroke="#FF6BD6" stroke-width="2.2" opacity="0.55"/>
+<rect x="600" y="888.0" width="330" height="58" rx="14" fill="#FF6BD6" fill-opacity="0.12" stroke="#FF6BD6" stroke-opacity="0.65" stroke-width="1.6"/>
+<text x="618" y="916.0" fill="#FF6BD6" font-size="19" font-weight="600">That-clauses</text>
+<path d="M 930 917.0 L 968 917.0" stroke="#FF6BD6" stroke-width="1.4" opacity="0.35"/>
+<text x="986" y="876.0" fill="#EAF0FF" font-size="16" opacity="0.92">A reporting verb is followed by a that-clause</text>
+<text x="986" y="908.0" fill="#EAF0FF" font-size="16" opacity="0.92">The clause has a subject and a verb</text>
+<text x="986" y="940.0" fill="#EAF0FF" font-size="16" opacity="0.92">In the example it is the direct object of</text>
+<text x="986" y="962.0" fill="#EAF0FF" font-size="16" opacity="0.92">'states'</text>
+<path d="M 460 646.0 C 520 646.0, 540 1096.0, 600 1096.0" fill="none" stroke="#00E5FF" stroke-width="2.2" opacity="0.55"/>
+<rect x="600" y="1055.0" width="330" height="82" rx="14" fill="#00E5FF" fill-opacity="0.12" stroke="#00E5FF" stroke-opacity="0.65" stroke-width="1.6"/>
+<text x="618" y="1083.0" fill="#00E5FF" font-size="19" font-weight="600">Paraphrase vs direct</text>
+<text x="618" y="1107.0" fill="#00E5FF" font-size="19" font-weight="600">quotation</text>
+<path d="M 930 1096.0 L 968 1096.0" stroke="#00E5FF" stroke-width="1.4" opacity="0.35"/>
+<text x="986" y="1028.0" fill="#EAF0FF" font-size="16" opacity="0.92">Paraphrase = restating the ideas in the</text>
+<text x="986" y="1050.0" fill="#EAF0FF" font-size="16" opacity="0.92">original</text>
+<text x="986" y="1082.0" fill="#EAF0FF" font-size="16" opacity="0.92">Replace words with synonyms, perhaps change</text>
+<text x="986" y="1104.0" fill="#EAF0FF" font-size="16" opacity="0.92">the grammar</text>
+<text x="986" y="1136.0" fill="#EAF0FF" font-size="16" opacity="0.92">Example: uniform patent laws reworded</text>
+<text x="986" y="1168.0" fill="#EAF0FF" font-size="16" opacity="0.92">Napoleon passage: 200 words to about 70</text>
+<text x="80" y="1258" fill="#8B97BA" font-size="15">PHARMA HUB · created by Abdallah Farid · drawn from lecture 2.pptx (the original is unchanged)</text>
+</svg>

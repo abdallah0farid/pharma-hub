@@ -331,6 +331,308 @@
      "type": "mcq"
     }
    ]
+  },
+  {
+   "slug": "eng-lecture-2",
+   "file": "lecture 2.pptx",
+   "fileId": "1FlXdwZ2_XtM_qeWELxW8y16YZceh2s-U",
+   "title": "Session 2 — Summary writing",
+   "cards": [
+    {
+     "f": "Summarising",
+     "b": "An excellent way of training yourself to write concisely: there is no room for unnecessary words, so adjectives and adverbs should be deleted, and the summary is written in your own words."
+    },
+    {
+     "f": "First step: the main idea",
+     "b": "Give the main idea or ideas, and do not give specific details, dates or figures unless they are essential."
+    },
+    {
+     "f": "Paragraph structure",
+     "b": "Begin with a topic sentence, follow with supporting sentences, and close with a concluding sentence."
+    },
+    {
+     "f": "The topic sentence",
+     "b": "Identifies the title, the author or the speaker of the original."
+    },
+    {
+     "f": "Supporting sentences",
+     "b": "Follow the same order of information as the original text."
+    },
+    {
+     "f": "Paraphrase",
+     "b": "Restating the ideas of the original: do not quote directly, and replace words in the source with synonyms, perhaps changing the grammar."
+    },
+    {
+     "f": "Be objective",
+     "b": "Do not include your own opinion in a summary, and check the spelling and the grammar."
+    },
+    {
+     "f": "The first sentence",
+     "b": "A summary often begins with a sentence carrying two elements: the source (author or speaker, if found) and the main idea."
+    },
+    {
+     "f": "Reporting verbs",
+     "b": "Verbs such as discuss, state, present, explain, maintain, examine, affirm, argue, reveal, presume, assume, assert, contend, allege, claim and imply introduce the source's idea."
+    },
+    {
+     "f": "That-clause",
+     "b": "Reporting verbs are followed by a that-clause containing both a subject and a verb; in 'Barinaga states that men and women are indeed different', the that-clause is the direct object of 'states'."
+    }
+   ],
+   "questions": [
+    {
+     "n": 1,
+     "section": "Introduction",
+     "s": "According to the lecture, summarising is an excellent way of training yourself to…",
+     "c": [
+      "write longer texts",
+      "write concisely",
+      "quote directly",
+      "memorise dates"
+     ],
+     "a": 1,
+     "w": "Slide: summarising is an excellent way of training yourself to write concisely.",
+     "type": "mcq"
+    },
+    {
+     "n": 2,
+     "section": "Introduction",
+     "s": "What does the lecture say about adjectives and adverbs in a summary?",
+     "c": [
+      "They should be kept for description",
+      "They should be deleted",
+      "They should be replaced by figures",
+      "They belong in the topic sentence"
+     ],
+     "a": 1,
+     "w": "Slide: there is no room for any unnecessary words, so adjectives and adverbs should be deleted.",
+     "type": "mcq"
+    },
+    {
+     "n": 3,
+     "section": "Introduction",
+     "s": "The final summary should be written…",
+     "c": [
+      "in the author's own words",
+      "in your own words",
+      "with direct quotations",
+      "with your opinion added"
+     ],
+     "a": 1,
+     "w": "Slide: the final summary should be written in your own words.",
+     "type": "mcq"
+    },
+    {
+     "n": 4,
+     "section": "Steps for writing a summary",
+     "s": "What should a summary give first?",
+     "c": [
+      "Specific dates and figures",
+      "The main idea or ideas",
+      "The writer's opinion",
+      "The full list of examples"
+     ],
+     "a": 1,
+     "w": "Slide: give the main idea(s); do not give any specific details, dates or figures unless essential.",
+     "type": "mcq"
+    },
+    {
+     "n": 5,
+     "section": "Steps for writing a summary",
+     "s": "A good paragraph structure in a summary begins with…",
+     "c": [
+      "a concluding sentence",
+      "a topic sentence",
+      "a quotation",
+      "a date"
+     ],
+     "a": 1,
+     "w": "Slide: maintain good paragraph structure, beginning with a topic sentence, followed by supporting sentences, and a concluding sentence.",
+     "type": "mcq"
+    },
+    {
+     "n": 6,
+     "section": "Steps for writing a summary",
+     "s": "What does the topic sentence identify?",
+     "c": [
+      "The number of words",
+      "The title, author or speaker",
+      "The main figures",
+      "Your opinion"
+     ],
+     "a": 1,
+     "w": "Slide: in the topic sentence you should identify the title, author or speaker.",
+     "type": "mcq"
+    },
+    {
+     "n": 7,
+     "section": "Steps for writing a summary",
+     "s": "In the supporting sentences you have to…",
+     "c": [
+      "change the order of information",
+      "follow the same order of information in the original",
+      "add your own examples",
+      "quote directly"
+     ],
+     "a": 1,
+     "w": "Slide: in supporting sentences you have to follow the same order of information in the original.",
+     "type": "mcq"
+    },
+    {
+     "n": 8,
+     "section": "Steps for writing a summary",
+     "s": "What does the lecture tell you to do instead of quoting directly?",
+     "c": [
+      "Paraphrase",
+      "Copy the first sentence",
+      "Add figures",
+      "Use adjectives"
+     ],
+     "a": 0,
+     "w": "Slide: paraphrase: do not quote directly from the original materials.",
+     "type": "mcq"
+    },
+    {
+     "n": 9,
+     "section": "Steps for writing a summary",
+     "s": "What does 'be objective' mean in the lecture?",
+     "c": [
+      "Include your opinion clearly",
+      "Do not include your opinion",
+      "Use only quotations",
+      "Write in the first person"
+     ],
+     "a": 1,
+     "w": "Slide: be objective: do not include your opinion.",
+     "type": "mcq"
+    },
+    {
+     "n": 10,
+     "section": "The first sentence",
+     "s": "A summary often begins with a sentence containing…",
+     "c": [
+      "the date and the figures",
+      "the source and the main idea",
+      "your opinion and the title",
+      "the conclusion only"
+     ],
+     "a": 1,
+     "w": "Slide: a summary often begins with a sentence containing two elements: the source (author, speaker if found) and the main idea.",
+     "type": "mcq"
+    },
+    {
+     "n": 11,
+     "section": "The first sentence",
+     "s": "In the example from the lecture, Marcia Barinaga is…",
+     "c": [
+      "the main idea",
+      "the source",
+      "the reporting verb",
+      "the title of the article"
+     ],
+     "a": 1,
+     "w": "Slide: the source is Marcia Barinaga, in her article 'Is There a Female Style in Science?', and the main idea follows.",
+     "type": "mcq"
+    },
+    {
+     "n": 12,
+     "section": "Reporting verbs",
+     "s": "Which of these is a reporting verb listed in the lecture?",
+     "c": [
+      "Delete",
+      "Allege",
+      "Reduce",
+      "Summarise"
+     ],
+     "a": 1,
+     "w": "Slide: the list includes allege, along with discuss, state, present, explain, maintain, examine, affirm, argue, reveal, presume, assume, assert, contend, claim and imply.",
+     "type": "mcq"
+    },
+    {
+     "n": 13,
+     "section": "Reporting verbs",
+     "s": "Reporting verbs are followed by…",
+     "c": [
+      "an adjective",
+      "a that-clause containing a subject and a verb",
+      "a date",
+      "a direct quotation only"
+     ],
+     "a": 1,
+     "w": "Slide: reporting verbs are followed by a that-clause containing both a subject and a verb.",
+     "type": "mcq"
+    },
+    {
+     "n": 14,
+     "section": "That-clauses",
+     "s": "In 'Barinaga states that men and women are indeed different', the that-clause is…",
+     "c": [
+      "the subject of the sentence",
+      "the direct object of the verb 'states'",
+      "an adjective clause",
+      "the title"
+     ],
+     "a": 1,
+     "w": "Slide: in this sentence the that-clause is the direct object of the verb states.",
+     "type": "mcq"
+    },
+    {
+     "n": 15,
+     "section": "Paraphrase vs direct quotation",
+     "s": "A paraphrase is…",
+     "c": [
+      "a direct quotation",
+      "restating the ideas in the original",
+      "a list of dates",
+      "your own opinion"
+     ],
+     "a": 1,
+     "w": "Slide: a paraphrase is restating the ideas in the original.",
+     "type": "mcq"
+    },
+    {
+     "n": 16,
+     "section": "Paraphrase vs direct quotation",
+     "s": "The most common strategy for paraphrasing, according to the lecture, is…",
+     "c": [
+      "copying the sentence and shortening it",
+      "replacing words in the source with synonyms and perhaps changing the grammar",
+      "adding examples",
+      "changing the order of information"
+     ],
+     "a": 1,
+     "w": "Slide: the most common strategy involves replacing words in the source with synonyms and perhaps changing the grammar.",
+     "type": "mcq"
+    },
+    {
+     "n": 17,
+     "section": "Paraphrase vs direct quotation",
+     "s": "The Napoleon and Josephine example asks you to summarise the passage in…",
+     "c": [
+      "not more than 70 words",
+      "not more than 200 words",
+      "exactly 70 words",
+      "one sentence"
+     ],
+     "a": 0,
+     "w": "Slide: summarise the passage below in not more than 70 words.",
+     "type": "mcq"
+    },
+    {
+     "n": 18,
+     "section": "Paraphrase vs direct quotation",
+     "s": "The model summary of the Napoleon passage is about…",
+     "c": [
+      "half the original",
+      "a third of the original",
+      "the same length as the original",
+      "twice the original"
+     ],
+     "a": 1,
+     "w": "Slide: the model summary is approximately 70 words — a third of the original passage.",
+     "type": "mcq"
+    }
+   ]
   }
  ]
 }

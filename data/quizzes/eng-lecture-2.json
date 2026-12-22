@@ -1,0 +1,299 @@
+{
+ "slug": "eng-lecture-2",
+ "title": "Session 2 — Summary writing",
+ "subject": "English",
+ "subjectSlug": "english",
+ "file": "lecture 2.pptx",
+ "fileId": "1FlXdwZ2_XtM_qeWELxW8y16YZceh2s-U",
+ "note": "Abdallah's own question banks, kept exactly as he wrote them: his numbering, his options and his answer key. They are not exam questions set by the doctor.",
+ "questions": [
+  {
+   "id": "eng-lecture-2-q1",
+   "n": 1,
+   "keep": true,
+   "q": "According to the lecture, summarising is an excellent way of training yourself to…",
+   "c": [
+    "write longer texts",
+    "write concisely",
+    "quote directly",
+    "memorise dates"
+   ],
+   "a": 1,
+   "w": "Slide: summarising is an excellent way of training yourself to write concisely.",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "eng-lecture-2-q2",
+   "n": 2,
+   "keep": true,
+   "q": "What does the lecture say about adjectives and adverbs in a summary?",
+   "c": [
+    "They should be kept for description",
+    "They should be deleted",
+    "They should be replaced by figures",
+    "They belong in the topic sentence"
+   ],
+   "a": 1,
+   "w": "Slide: there is no room for any unnecessary words, so adjectives and adverbs should be deleted.",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "eng-lecture-2-q3",
+   "n": 3,
+   "keep": true,
+   "q": "The final summary should be written…",
+   "c": [
+    "in the author's own words",
+    "in your own words",
+    "with direct quotations",
+    "with your opinion added"
+   ],
+   "a": 1,
+   "w": "Slide: the final summary should be written in your own words.",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "eng-lecture-2-q4",
+   "n": 4,
+   "keep": true,
+   "q": "What should a summary give first?",
+   "c": [
+    "Specific dates and figures",
+    "The main idea or ideas",
+    "The writer's opinion",
+    "The full list of examples"
+   ],
+   "a": 1,
+   "w": "Slide: give the main idea(s); do not give any specific details, dates or figures unless essential.",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "eng-lecture-2-q5",
+   "n": 5,
+   "keep": true,
+   "q": "A good paragraph structure in a summary begins with…",
+   "c": [
+    "a concluding sentence",
+    "a topic sentence",
+    "a quotation",
+    "a date"
+   ],
+   "a": 1,
+   "w": "Slide: maintain good paragraph structure, beginning with a topic sentence, followed by supporting sentences, and a concluding sentence.",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "eng-lecture-2-q6",
+   "n": 6,
+   "keep": true,
+   "q": "What does the topic sentence identify?",
+   "c": [
+    "The number of words",
+    "The title, author or speaker",
+    "The main figures",
+    "Your opinion"
+   ],
+   "a": 1,
+   "w": "Slide: in the topic sentence you should identify the title, author or speaker.",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "eng-lecture-2-q7",
+   "n": 7,
+   "keep": true,
+   "q": "In the supporting sentences you have to…",
+   "c": [
+    "change the order of information",
+    "follow the same order of information in the original",
+    "add your own examples",
+    "quote directly"
+   ],
+   "a": 1,
+   "w": "Slide: in supporting sentences you have to follow the same order of information in the original.",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "eng-lecture-2-q8",
+   "n": 8,
+   "keep": true,
+   "q": "What does the lecture tell you to do instead of quoting directly?",
+   "c": [
+    "Paraphrase",
+    "Copy the first sentence",
+    "Add figures",
+    "Use adjectives"
+   ],
+   "a": 0,
+   "w": "Slide: paraphrase: do not quote directly from the original materials.",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "eng-lecture-2-q9",
+   "n": 9,
+   "keep": true,
+   "q": "What does 'be objective' mean in the lecture?",
+   "c": [
+    "Include your opinion clearly",
+    "Do not include your opinion",
+    "Use only quotations",
+    "Write in the first person"
+   ],
+   "a": 1,
+   "w": "Slide: be objective: do not include your opinion.",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "eng-lecture-2-q10",
+   "n": 10,
+   "keep": true,
+   "q": "A summary often begins with a sentence containing…",
+   "c": [
+    "the date and the figures",
+    "the source and the main idea",
+    "your opinion and the title",
+    "the conclusion only"
+   ],
+   "a": 1,
+   "w": "Slide: a summary often begins with a sentence containing two elements: the source (author, speaker if found) and the main idea.",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "eng-lecture-2-q11",
+   "n": 11,
+   "keep": true,
+   "q": "In the example from the lecture, Marcia Barinaga is…",
+   "c": [
+    "the main idea",
+    "the source",
+    "the reporting verb",
+    "the title of the article"
+   ],
+   "a": 1,
+   "w": "Slide: the source is Marcia Barinaga, in her article 'Is There a Female Style in Science?', and the main idea follows.",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "eng-lecture-2-q12",
+   "n": 12,
+   "keep": true,
+   "q": "Which of these is a reporting verb listed in the lecture?",
+   "c": [
+    "Delete",
+    "Allege",
+    "Reduce",
+    "Summarise"
+   ],
+   "a": 1,
+   "w": "Slide: the list includes allege, along with discuss, state, present, explain, maintain, examine, affirm, argue, reveal, presume, assume, assert, contend, claim and imply.",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "eng-lecture-2-q13",
+   "n": 13,
+   "keep": true,
+   "q": "Reporting verbs are followed by…",
+   "c": [
+    "an adjective",
+    "a that-clause containing a subject and a verb",
+    "a date",
+    "a direct quotation only"
+   ],
+   "a": 1,
+   "w": "Slide: reporting verbs are followed by a that-clause containing both a subject and a verb.",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "eng-lecture-2-q14",
+   "n": 14,
+   "keep": true,
+   "q": "In 'Barinaga states that men and women are indeed different', the that-clause is…",
+   "c": [
+    "the subject of the sentence",
+    "the direct object of the verb 'states'",
+    "an adjective clause",
+    "the title"
+   ],
+   "a": 1,
+   "w": "Slide: in this sentence the that-clause is the direct object of the verb states.",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "eng-lecture-2-q15",
+   "n": 15,
+   "keep": true,
+   "q": "A paraphrase is…",
+   "c": [
+    "a direct quotation",
+    "restating the ideas in the original",
+    "a list of dates",
+    "your own opinion"
+   ],
+   "a": 1,
+   "w": "Slide: a paraphrase is restating the ideas in the original.",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "eng-lecture-2-q16",
+   "n": 16,
+   "keep": true,
+   "q": "The most common strategy for paraphrasing, according to the lecture, is…",
+   "c": [
+    "copying the sentence and shortening it",
+    "replacing words in the source with synonyms and perhaps changing the grammar",
+    "adding examples",
+    "changing the order of information"
+   ],
+   "a": 1,
+   "w": "Slide: the most common strategy involves replacing words in the source with synonyms and perhaps changing the grammar.",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "eng-lecture-2-q17",
+   "n": 17,
+   "keep": true,
+   "q": "The Napoleon and Josephine example asks you to summarise the passage in…",
+   "c": [
+    "not more than 70 words",
+    "not more than 200 words",
+    "exactly 70 words",
+    "one sentence"
+   ],
+   "a": 0,
+   "w": "Slide: summarise the passage below in not more than 70 words.",
+   "p": null,
+   "t": "mcq"
+  },
+  {
+   "id": "eng-lecture-2-q18",
+   "n": 18,
+   "keep": true,
+   "q": "The model summary of the Napoleon passage is about…",
+   "c": [
+    "half the original",
+    "a third of the original",
+    "the same length as the original",
+    "twice the original"
+   ],
+   "a": 1,
+   "w": "Slide: the model summary is approximately 70 words — a third of the original passage.",
+   "p": null,
+   "t": "mcq"
+  }
+ ]
+}
