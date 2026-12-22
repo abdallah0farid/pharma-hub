@@ -78,6 +78,7 @@ def apply(library, index):
 
     for s in library["subjects"]:
         own = [f for f in library["files"] if f["subject"] == s["slug"]]
+        s["empty"] = len(own) == 0
         s["fileCount"] = len(own)
         s["size"] = sum(f["size"] for f in own)
         s["pages"] = sum(f["pages"] or 0 for f in own)
