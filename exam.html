@@ -890,7 +890,15 @@ recEl.addEventListener('click', (e) => { if (e.target === recEl) closeRec(); });
     // and then pdf.js falls back to a system font whose advances do not match the
     // PDF, which spaces the words wrongly on screen. Rendering the outlines
     // directly keeps the page exactly as it looks in any other viewer.
-    pdf = await pdfjsMod.getDocument({ url, disableFontFace: true, useSystemFonts: false }).promise;
+    // A PDF that leaves Times or Arial un-embedded needs the standard font
+    // programs: without them pdf.js has no glyphs to draw and the page comes out
+    // blank. They ship with the site, under /assets/vendor/pdfjs/standard_fonts/.
+    pdf = await pdfjsMod.getDocument({
+      url,
+      disableFontFace: true,
+      useSystemFonts: false,
+      standardFontDataUrl: '/assets/vendor/pdfjs/standard_fonts/'
+    }).promise;
     pagesEl.innerHTML = Array.from({ length: pdf.numPages }, (_, i) =>
       `<div class="ex-page" data-page="${i + 1}"><span class="ex-num">${i + 1}</span><canvas></canvas><div class="ex-marks"></div><div class="ex-text"></div></div>`).join('');
     pageEls = Array.from(pagesEl.children);
