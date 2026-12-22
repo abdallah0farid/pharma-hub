@@ -17,7 +17,7 @@ SRC = os.path.join(ROOT, "tools", "study")
 OUT_Q = os.path.join(ROOT, "data", "quizzes")
 OUT_C = os.path.join(ROOT, "data", "flashcards")
 OUT_S = os.path.join(ROOT, "data", "study")
-SUBJECT_FILES = ["analytical.json", "medicinal.json", "organic.json", "orientation.json", "terminology.json"]
+SUBJECT_FILES = ["analytical.json", "english.json", "medicinal.json", "organic.json", "orientation.json", "terminology.json"]
 
 NOTE = ("Abdallah's own question banks, kept exactly as he wrote them: his numbering, "
         "his options and his answer key. They are not exam questions set by the doctor.")

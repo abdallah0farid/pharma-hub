@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1680 1510" width="100%" preserveAspectRatio="xMidYMid meet" style="display:block;background:#080D1B" font-family="Sora, Inter, Segoe UI, sans-serif">
+<defs>
+<linearGradient id="rootGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0E1B33"/><stop offset="100%" stop-color="#10122A"/></linearGradient>
+<radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#00E5FF" stop-opacity="0.22"/><stop offset="100%" stop-color="#00E5FF" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1680" height="1510" fill="#080D1B"/>
+<ellipse cx="840.0" cy="755.0" rx="880" ry="715.0" fill="url(#glow)"/>
+<rect x="80" y="659.0" width="380" height="192" rx="26" fill="url(#rootGrad)" stroke="#00E5FF" stroke-width="2"/>
+<text x="108" y="717.0" fill="#00E5FF" font-size="15" letter-spacing="3">LECTURE</text>
+<text x="108" y="759.0" fill="#EAF0FF" font-size="30" font-weight="700">Session 1 — Note-</text>
+<text x="108" y="793.0" fill="#EAF0FF" font-size="30" font-weight="700">taking</text>
+<text x="108" y="841.0" fill="#8B97BA" font-size="15">English</text>
+<path d="M 460 755.0 C 520 755.0, 540 191.0, 600 191.0" fill="none" stroke="#00E5FF" stroke-width="2.2" opacity="0.55"/>
+<rect x="600" y="150.0" width="330" height="82" rx="14" fill="#00E5FF" fill-opacity="0.12" stroke="#00E5FF" stroke-opacity="0.65" stroke-width="1.6"/>
+<text x="618" y="178.0" fill="#00E5FF" font-size="19" font-weight="600">Regular writing vs note-</text>
+<text x="618" y="202.0" fill="#00E5FF" font-size="19" font-weight="600">taking</text>
+<path d="M 930 191.0 L 968 191.0" stroke="#00E5FF" stroke-width="1.4" opacity="0.35"/>
+<text x="986" y="128.0" fill="#EAF0FF" font-size="16" opacity="0.92">Regular writing: complete sentences,</text>
+<text x="986" y="150.0" fill="#EAF0FF" font-size="16" opacity="0.92">paragraphs, long essays, accuracy of language</text>
+<text x="986" y="182.0" fill="#EAF0FF" font-size="16" opacity="0.92">Note-taking: a kind of writing you master for</text>
+<text x="986" y="204.0" fill="#EAF0FF" font-size="16" opacity="0.92">academic achievement</text>
+<text x="986" y="236.0" fill="#EAF0FF" font-size="16" opacity="0.92">One of the best study skills and habits for an</text>
+<text x="986" y="258.0" fill="#EAF0FF" font-size="16" opacity="0.92">adult student</text>
+<path d="M 460 755.0 C 520 755.0, 540 446.0, 600 446.0" fill="none" stroke="#A855F7" stroke-width="2.2" opacity="0.55"/>
+<rect x="600" y="417.0" width="330" height="58" rx="14" fill="#A855F7" fill-opacity="0.12" stroke="#A855F7" stroke-opacity="0.65" stroke-width="1.6"/>
+<text x="618" y="445.0" fill="#A855F7" font-size="19" font-weight="600">Strategies</text>
+<path d="M 930 446.0 L 968 446.0" stroke="#A855F7" stroke-width="1.4" opacity="0.35"/>
+<text x="986" y="324.0" fill="#EAF0FF" font-size="16" opacity="0.92">Bring highlighters for what the instructor</text>
+<text x="986" y="346.0" fill="#EAF0FF" font-size="16" opacity="0.92">emphasises</text>
+<text x="986" y="378.0" fill="#EAF0FF" font-size="16" opacity="0.92">Listen carefully and make a conscious effort</text>
+<text x="986" y="400.0" fill="#EAF0FF" font-size="16" opacity="0.92">to pay attention</text>
+<text x="986" y="432.0" fill="#EAF0FF" font-size="16" opacity="0.92">Start each lecture on a new page, dated and</text>
+<text x="986" y="454.0" fill="#EAF0FF" font-size="16" opacity="0.92">numbered</text>
+<text x="986" y="486.0" fill="#EAF0FF" font-size="16" opacity="0.92">Write on one side only, leave blank spaces,</text>
+<text x="986" y="508.0" fill="#EAF0FF" font-size="16" opacity="0.92">keep notes brief</text>
+<text x="986" y="540.0" fill="#EAF0FF" font-size="16" opacity="0.92">Build your own abbreviations and symbols</text>
+<text x="986" y="572.0" fill="#EAF0FF" font-size="16" opacity="0.92">Note unfamiliar vocabulary or concepts</text>
+<path d="M 460 755.0 C 520 755.0, 540 706.0, 600 706.0" fill="none" stroke="#00FFA3" stroke-width="2.2" opacity="0.55"/>
+<rect x="600" y="677.0" width="330" height="58" rx="14" fill="#00FFA3" fill-opacity="0.12" stroke="#00FFA3" stroke-opacity="0.65" stroke-width="1.6"/>
+<text x="618" y="705.0" fill="#00FFA3" font-size="19" font-weight="600">What to write down</text>
+<path d="M 930 706.0 L 968 706.0" stroke="#00FFA3" stroke-width="1.4" opacity="0.35"/>
+<text x="986" y="638.0" fill="#EAF0FF" font-size="16" opacity="0.92">Word-for-word definitions</text>
+<text x="986" y="670.0" fill="#EAF0FF" font-size="16" opacity="0.92">Board or transparency work, drawings and</text>
+<text x="986" y="692.0" fill="#EAF0FF" font-size="16" opacity="0.92">charts</text>
+<text x="986" y="724.0" fill="#EAF0FF" font-size="16" opacity="0.92">Details, facts and explanations of the main</text>
+<text x="986" y="746.0" fill="#EAF0FF" font-size="16" opacity="0.92">points</text>
+<text x="986" y="778.0" fill="#EAF0FF" font-size="16" opacity="0.92">Examples</text>
+<path d="M 460 755.0 C 520 755.0, 540 912.0, 600 912.0" fill="none" stroke="#387BFF" stroke-width="2.2" opacity="0.55"/>
+<rect x="600" y="883.0" width="330" height="58" rx="14" fill="#387BFF" fill-opacity="0.12" stroke="#387BFF" stroke-opacity="0.65" stroke-width="1.6"/>
+<text x="618" y="911.0" fill="#387BFF" font-size="19" font-weight="600">Review and edit</text>
+<path d="M 930 912.0 L 968 912.0" stroke="#387BFF" stroke-width="1.4" opacity="0.35"/>
+<text x="986" y="844.0" fill="#EAF0FF" font-size="16" opacity="0.92">Within 24 hours</text>
+<text x="986" y="876.0" fill="#EAF0FF" font-size="16" opacity="0.92">Fix words and phrases that are illegible or</text>
+<text x="986" y="898.0" fill="#EAF0FF" font-size="16" opacity="0.92">unclear</text>
+<text x="986" y="930.0" fill="#EAF0FF" font-size="16" opacity="0.92">Write out abbreviated words</text>
+<text x="986" y="962.0" fill="#EAF0FF" font-size="16" opacity="0.92">Add key words and questions in the left-hand</text>
+<text x="986" y="984.0" fill="#EAF0FF" font-size="16" opacity="0.92">column</text>
+<path d="M 460 755.0 C 520 755.0, 540 1118.0, 600 1118.0" fill="none" stroke="#FF6BD6" stroke-width="2.2" opacity="0.55"/>
+<rect x="600" y="1089.0" width="330" height="58" rx="14" fill="#FF6BD6" fill-opacity="0.12" stroke="#FF6BD6" stroke-opacity="0.65" stroke-width="1.6"/>
+<text x="618" y="1117.0" fill="#FF6BD6" font-size="19" font-weight="600">The Cornell Method</text>
+<path d="M 930 1118.0 L 968 1118.0" stroke="#FF6BD6" stroke-width="1.4" opacity="0.35"/>
+<text x="986" y="1050.0" fill="#EAF0FF" font-size="16" opacity="0.92">Divide the page into three sections</text>
+<text x="986" y="1082.0" fill="#EAF0FF" font-size="16" opacity="0.92">Right column: the most important ideas of the</text>
+<text x="986" y="1104.0" fill="#EAF0FF" font-size="16" opacity="0.92">class</text>
+<text x="986" y="1136.0" fill="#EAF0FF" font-size="16" opacity="0.92">Left area: definitions, key terms, predicted</text>
+<text x="986" y="1158.0" fill="#EAF0FF" font-size="16" opacity="0.92">test questions, equations</text>
+<text x="986" y="1190.0" fill="#EAF0FF" font-size="16" opacity="0.92">Last section: a short summary of key points</text>
+<path d="M 460 755.0 C 520 755.0, 540 1319.0, 600 1319.0" fill="none" stroke="#00E5FF" stroke-width="2.2" opacity="0.55"/>
+<rect x="600" y="1290.0" width="330" height="58" rx="14" fill="#00E5FF" fill-opacity="0.12" stroke="#00E5FF" stroke-opacity="0.65" stroke-width="1.6"/>
+<text x="618" y="1318.0" fill="#00E5FF" font-size="19" font-weight="600">Content and function words</text>
+<path d="M 930 1319.0 L 968 1319.0" stroke="#00E5FF" stroke-width="1.4" opacity="0.35"/>
+<text x="986" y="1256.0" fill="#EAF0FF" font-size="16" opacity="0.92">Content words carry information and meaning:</text>
+<text x="986" y="1278.0" fill="#EAF0FF" font-size="16" opacity="0.92">nouns, verbs, adjectives, adverbs</text>
+<text x="986" y="1310.0" fill="#EAF0FF" font-size="16" opacity="0.92">Function words are needed for grammar:</text>
+<text x="986" y="1332.0" fill="#EAF0FF" font-size="16" opacity="0.92">auxiliaries, articles, conjunctions, pronouns</text>
+<text x="986" y="1364.0" fill="#EAF0FF" font-size="16" opacity="0.92">In notes: use content words, limit function</text>
+<text x="986" y="1386.0" fill="#EAF0FF" font-size="16" opacity="0.92">words</text>
+<text x="80" y="1476" fill="#8B97BA" font-size="15">PHARMA HUB · created by Abdallah Farid · drawn from lecture 1 .pptx (the original is unchanged)</text>
+</svg>

@@ -12,6 +12,7 @@ import os
 import re
 import shutil
 import subprocess
+import sys
 import tempfile
 import zipfile
 
@@ -25,6 +26,7 @@ DECKS = {
     'org-rec5-reactions': '15R7jFNwnZNH6wDJpUE8WQl13gE-1zOBT',
     'org-rec6-solvent-carbocation': '1ovYwQwZzH_AzaUBGI-CJfdNYnB5El1zE',
     'org-rec7-questions': '1jL4UwVIMe3xTypV7NyYAY_a57VTxH6Ep',
+    'eng-lecture-1': '1FppHF5psQJWcTO3hO3YcIQ60F0KUBo6M',
 }
 AUDIO_EXT = ('.m4a', '.mp3', '.wav', '.wma', '.aac', '.ogg')
 
@@ -109,7 +111,10 @@ def run(slug, fid):
 
 
 def main():
+    want = sys.argv[1:]
     for slug, fid in DECKS.items():
+        if want and slug not in want:
+            continue
         run(slug, fid)
 
 

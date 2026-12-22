@@ -1,5 +1,385 @@
 [
 {
+"id": "eng-lecture-1-q1",
+"slug": "eng-lecture-1",
+"title": "Session 1 — Note-taking",
+"subject": "English",
+"subjectSlug": "english",
+"fileId": "1FppHF5psQJWcTO3hO3YcIQ60F0KUBo6M",
+"q": "Note-taking differs from regular writing mainly because note-taking…",
+"t": "mcq",
+"c": [
+"is written in complete sentences and long essays",
+"conveys ideas briefly rather than in complete paragraphs",
+"requires accuracy of language above all",
+"is only used in exams"
+],
+"a": 1,
+"w": "The lecture defines regular writing as complete sentences, paragraphs and long essays with accuracy of language, and note-taking as a separate kind of writing you master for academic achievement.",
+"p": null
+},
+{
+"id": "eng-lecture-1-q10",
+"slug": "eng-lecture-1",
+"title": "Session 1 — Note-taking",
+"subject": "English",
+"subjectSlug": "english",
+"fileId": "1FppHF5psQJWcTO3hO3YcIQ60F0KUBo6M",
+"q": "When you edit your notes, what does the lecture tell you to do with abbreviated words?",
+"t": "mcq",
+"c": [
+"Delete them",
+"Write them out, because they might be unclear later",
+"Move them to the right column",
+"Highlight them"
+],
+"a": 1,
+"w": "Slide: write out abbreviated words that might be unclear later.",
+"p": null
+},
+{
+"id": "eng-lecture-1-q11",
+"slug": "eng-lecture-1",
+"title": "Session 1 — Note-taking",
+"subject": "English",
+"subjectSlug": "english",
+"fileId": "1FppHF5psQJWcTO3hO3YcIQ60F0KUBo6M",
+"q": "What goes in the left-hand column when you review and edit?",
+"t": "mcq",
+"c": [
+"The date and page number",
+"Key words and questions",
+"The full lecture text",
+"The instructor's name"
+],
+"a": 1,
+"w": "Slide: fill in key words and questions in the left-hand column.",
+"p": null
+},
+{
+"id": "eng-lecture-1-q12",
+"slug": "eng-lecture-1",
+"title": "Session 1 — Note-taking",
+"subject": "English",
+"subjectSlug": "english",
+"fileId": "1FppHF5psQJWcTO3hO3YcIQ60F0KUBo6M",
+"q": "How many sections does the Cornell Method divide your notes into?",
+"t": "mcq",
+"c": [
+"Two",
+"Three",
+"Four",
+"Five"
+],
+"a": 1,
+"w": "Slide: divide up your notes into 3 sections.",
+"p": null
+},
+{
+"id": "eng-lecture-1-q13",
+"slug": "eng-lecture-1",
+"title": "Session 1 — Note-taking",
+"subject": "English",
+"subjectSlug": "english",
+"fileId": "1FppHF5psQJWcTO3hO3YcIQ60F0KUBo6M",
+"q": "In the Cornell Method, the right column is used for…",
+"t": "mcq",
+"c": [
+"definitions and equations",
+"the most important ideas the instructor covered during class",
+"a short summary",
+"predicted test questions"
+],
+"a": 1,
+"w": "Slide: in the right column, keep your most important ideas that the instructor has covered during class.",
+"p": null
+},
+{
+"id": "eng-lecture-1-q14",
+"slug": "eng-lecture-1",
+"title": "Session 1 — Note-taking",
+"subject": "English",
+"subjectSlug": "english",
+"fileId": "1FppHF5psQJWcTO3hO3YcIQ60F0KUBo6M",
+"q": "In the Cornell Method, the left area holds…",
+"t": "mcq",
+"c": [
+"the summary of key points",
+"definitions, key terms, predicted test questions or equations",
+"the date and page number",
+"only drawings"
+],
+"a": 1,
+"w": "Slide: in the left area, write definitions, key terms, predicted test questions, or equations.",
+"p": null
+},
+{
+"id": "eng-lecture-1-q15",
+"slug": "eng-lecture-1",
+"title": "Session 1 — Note-taking",
+"subject": "English",
+"subjectSlug": "english",
+"fileId": "1FppHF5psQJWcTO3hO3YcIQ60F0KUBo6M",
+"q": "The last section of the Cornell page is for…",
+"t": "mcq",
+"c": [
+"the most important ideas of the class",
+"a short summary of key points for greater reflection",
+"definitions",
+"predicted test questions"
+],
+"a": 1,
+"w": "Slide: in the last section, try to develop a short summary of key points for greater reflection of the class notes.",
+"p": null
+},
+{
+"id": "eng-lecture-1-q16",
+"slug": "eng-lecture-1",
+"title": "Session 1 — Note-taking",
+"subject": "English",
+"subjectSlug": "english",
+"fileId": "1FppHF5psQJWcTO3hO3YcIQ60F0KUBo6M",
+"q": "Content words are described as words which…",
+"t": "mcq",
+"c": [
+"are needed only for grammar",
+"contain information and meaning",
+"are always short",
+"never appear in notes"
+],
+"a": 1,
+"w": "Slide: content words are words which contain information and meaning.",
+"p": null
+},
+{
+"id": "eng-lecture-1-q17",
+"slug": "eng-lecture-1",
+"title": "Session 1 — Note-taking",
+"subject": "English",
+"subjectSlug": "english",
+"fileId": "1FppHF5psQJWcTO3hO3YcIQ60F0KUBo6M",
+"q": "Which group belongs to content words?",
+"t": "mcq",
+"c": [
+"Articles, conjunctions, pronouns",
+"Nouns, verbs, adjectives, adverbs",
+"Auxiliary verbs and articles",
+"Conjunctions and pronouns"
+],
+"a": 1,
+"w": "Slide: content words include nouns, verbs, adjectives and adverbs.",
+"p": null
+},
+{
+"id": "eng-lecture-1-q18",
+"slug": "eng-lecture-1",
+"title": "Session 1 — Note-taking",
+"subject": "English",
+"subjectSlug": "english",
+"fileId": "1FppHF5psQJWcTO3hO3YcIQ60F0KUBo6M",
+"q": "Which of these is a function word?",
+"t": "mcq",
+"c": [
+"Heavy",
+"Carefully",
+"The",
+"Expensive"
+],
+"a": 2,
+"w": "Slide: function words include auxiliary verbs, articles, conjunctions and pronouns; 'the' is an article.",
+"p": null
+},
+{
+"id": "eng-lecture-1-q19",
+"slug": "eng-lecture-1",
+"title": "Session 1 — Note-taking",
+"subject": "English",
+"subjectSlug": "english",
+"fileId": "1FppHF5psQJWcTO3hO3YcIQ60F0KUBo6M",
+"q": "Function words are necessary for…",
+"t": "mcq",
+"c": [
+"meaning and information",
+"grammar",
+"examples",
+"definitions only"
+],
+"a": 1,
+"w": "Slide: function words are necessary words for grammar.",
+"p": null
+},
+{
+"id": "eng-lecture-1-q2",
+"slug": "eng-lecture-1",
+"title": "Session 1 — Note-taking",
+"subject": "English",
+"subjectSlug": "english",
+"fileId": "1FppHF5psQJWcTO3hO3YcIQ60F0KUBo6M",
+"q": "Regular writing is described in the lecture as writing in which…",
+"t": "mcq",
+"c": [
+"only key words are written down",
+"ideas are conveyed in complete sentences, paragraphs and long essays",
+"abbreviations replace most words",
+"the left column holds a summary"
+],
+"a": 1,
+"w": "Slide: regular writing is a kind of writing in which ideas are conveyed in the form of complete sentences, paragraph and long essays.",
+"p": null
+},
+{
+"id": "eng-lecture-1-q20",
+"slug": "eng-lecture-1",
+"title": "Session 1 — Note-taking",
+"subject": "English",
+"subjectSlug": "english",
+"fileId": "1FppHF5psQJWcTO3hO3YcIQ60F0KUBo6M",
+"q": "When taking notes, the lecture prefers that you…",
+"t": "mcq",
+"c": [
+"use function words and limit content words",
+"use content words and reduce or limit your use of function words",
+"write everything word for word",
+"avoid both kinds"
+],
+"a": 1,
+"w": "Slide: when we take notes, it is preferable to use content words, and at the same time reduce or limit your use of function words.",
+"p": null
+},
+{
+"id": "eng-lecture-1-q3",
+"slug": "eng-lecture-1",
+"title": "Session 1 — Note-taking",
+"subject": "English",
+"subjectSlug": "english",
+"fileId": "1FppHF5psQJWcTO3hO3YcIQ60F0KUBo6M",
+"q": "Which statement about note-taking is made in the lecture?",
+"t": "mcq",
+"c": [
+"It is only useful in the first year",
+"It is one of the best study skills and habits for an adult student",
+"It replaces reading the textbook",
+"It needs no practice"
+],
+"a": 1,
+"w": "Slide: note-taking is one of the best study skills and habits important for you as an adult student.",
+"p": null
+},
+{
+"id": "eng-lecture-1-q4",
+"slug": "eng-lecture-1",
+"title": "Session 1 — Note-taking",
+"subject": "English",
+"subjectSlug": "english",
+"fileId": "1FppHF5psQJWcTO3hO3YcIQ60F0KUBo6M",
+"q": "Why does the lecture advise bringing highlighters to class?",
+"t": "mcq",
+"c": [
+"To colour the pages for decoration",
+"To highlight the most important notes the instructor emphasises, as a reminder later",
+"To mark the pages you did not read",
+"To write the summary section"
+],
+"a": 1,
+"w": "Slide: bring highlighters in order to highlight the most important notes that the instructor will emphasise; this helps remind you later.",
+"p": null
+},
+{
+"id": "eng-lecture-1-q5",
+"slug": "eng-lecture-1",
+"title": "Session 1 — Note-taking",
+"subject": "English",
+"subjectSlug": "english",
+"fileId": "1FppHF5psQJWcTO3hO3YcIQ60F0KUBo6M",
+"q": "According to the lecture, each new lecture should start…",
+"t": "mcq",
+"c": [
+"in the middle of the previous page",
+"on a new page, dated and numbered",
+"with the summary section",
+"with a list of references"
+],
+"a": 1,
+"w": "Slide: start each new lecture on a new page, and date and number each page.",
+"p": null
+},
+{
+"id": "eng-lecture-1-q6",
+"slug": "eng-lecture-1",
+"title": "Session 1 — Note-taking",
+"subject": "English",
+"subjectSlug": "english",
+"fileId": "1FppHF5psQJWcTO3hO3YcIQ60F0KUBo6M",
+"q": "Which of these is one of the lecture's suggestions for writing notes?",
+"t": "mcq",
+"c": [
+"Write on both sides of the paper",
+"Write on one side of the paper only",
+"Fill every blank space",
+"Avoid abbreviations"
+],
+"a": 1,
+"w": "Slide: write on one side of the paper only, and leave blank spaces.",
+"p": null
+},
+{
+"id": "eng-lecture-1-q7",
+"slug": "eng-lecture-1",
+"title": "Session 1 — Note-taking",
+"subject": "English",
+"subjectSlug": "english",
+"fileId": "1FppHF5psQJWcTO3hO3YcIQ60F0KUBo6M",
+"q": "What does the lecture say about abbreviations?",
+"t": "mcq",
+"c": [
+"They should be avoided completely",
+"You should develop a system of abbreviations and symbols you can use wherever possible",
+"They are only for the summary",
+"They must be written in full in the right column"
+],
+"a": 1,
+"w": "Slide: develop a system of abbreviations and symbols you can use wherever possible.",
+"p": null
+},
+{
+"id": "eng-lecture-1-q8",
+"slug": "eng-lecture-1",
+"title": "Session 1 — Note-taking",
+"subject": "English",
+"subjectSlug": "english",
+"fileId": "1FppHF5psQJWcTO3hO3YcIQ60F0KUBo6M",
+"q": "Which of the following does the lecture list as content to pay attention to?",
+"t": "mcq",
+"c": [
+"Only the instructor's personal stories",
+"Word-for-word definitions, board work, details and examples",
+"Only what is written in the book",
+"Only the date and page number"
+],
+"a": 1,
+"w": "Slide: pay attention to word for word definitions, material written on the chalkboard or on a transparency including drawings or charts, details, facts or explanations that expand the main points, and examples.",
+"p": null
+},
+{
+"id": "eng-lecture-1-q9",
+"slug": "eng-lecture-1",
+"title": "Session 1 — Note-taking",
+"subject": "English",
+"subjectSlug": "english",
+"fileId": "1FppHF5psQJWcTO3hO3YcIQ60F0KUBo6M",
+"q": "Within how long does the lecture say it is extremely important to review your notes?",
+"t": "mcq",
+"c": [
+"Within a week",
+"Within 24 hours",
+"Within the same hour only",
+"Before the final exam"
+],
+"a": 1,
+"w": "Slide: it is extremely important to review your notes within 24 hours.",
+"p": null
+},
+{
 "id": "org-alkene-q1",
 "slug": "org-alkene",
 "title": "Alkenes",

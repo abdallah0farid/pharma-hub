@@ -209,5 +209,18 @@
     "order": 23,
     "pages": 1,
     "tag": "questions"
+  },
+  {
+    "id": "local-english-lecture-1",
+    "name": "lecture 1 .pptx",
+    "subject": "english",
+    "path": "/derived/eng-lecture-1.pptx",
+    "ext": "pptx",
+    "pages": 23,
+    "lecture": 1,
+    "order": 1,
+    "openUrl": "/deck?d=eng-lecture-1",
+    "modifiedISO": "2024-11-21T00:00:00+02:00",
+    "modified": "Nov 21, 2024"
   }
 ]

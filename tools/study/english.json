@@ -1,0 +1,336 @@
+{
+ "subject": "English",
+ "subjectSlug": "english",
+ "lectures": [
+  {
+   "slug": "eng-lecture-1",
+   "file": "lecture 1 .pptx",
+   "fileId": "1FppHF5psQJWcTO3hO3YcIQ60F0KUBo6M",
+   "title": "Session 1 — Note-taking",
+   "cards": [
+    {
+     "f": "Note-taking",
+     "b": "A kind of writing you need to master for your academic achievement, and one of the best study skills and habits for an adult student."
+    },
+    {
+     "f": "Regular writing",
+     "b": "Writing in which ideas are conveyed in complete sentences, paragraphs and long essays, and which requires accuracy of language."
+    },
+    {
+     "f": "Before the lecture",
+     "b": "Bring highlighters to mark what the instructor emphasises, listen carefully, and make a conscious effort to pay attention."
+    },
+    {
+     "f": "A method that works for you",
+     "b": "Start each new lecture on a new page, date and number each page, write on one side only, leave blank spaces, keep notes brief, and build your own abbreviations and symbols."
+    },
+    {
+     "f": "What to write down",
+     "b": "Word-for-word definitions, anything written on the board or a transparency including drawings and charts, details, facts and explanations of the main points, and examples."
+    },
+    {
+     "f": "Review and edit within 24 hours",
+     "b": "Fix words and phrases that are illegible or do not make sense, write out abbreviations, and add key words and questions in the left-hand column."
+    },
+    {
+     "f": "The Cornell Method",
+     "b": "A popular note-taking method: divide the page into three sections, keep the most important class ideas in the right column, definitions, key terms, predicted test questions or equations in the left area, and a short summary of key points in the last section."
+    },
+    {
+     "f": "Content words",
+     "b": "Words that contain information and meaning: nouns, verbs, adjectives and adverbs (house, visit, soft, slowly)."
+    },
+    {
+     "f": "Function words",
+     "b": "Words necessary for grammar: auxiliary verbs, articles, conjunctions and pronouns (do, the, and, we)."
+    },
+    {
+     "f": "Taking notes with both kinds",
+     "b": "Prefer content words and reduce or limit your use of function words, so the notes stay short and still carry the meaning."
+    }
+   ],
+   "questions": [
+    {
+     "n": 1,
+     "section": "Note-taking and regular writing",
+     "s": "Note-taking differs from regular writing mainly because note-taking…",
+     "c": [
+      "is written in complete sentences and long essays",
+      "conveys ideas briefly rather than in complete paragraphs",
+      "requires accuracy of language above all",
+      "is only used in exams"
+     ],
+     "a": 1,
+     "w": "The lecture defines regular writing as complete sentences, paragraphs and long essays with accuracy of language, and note-taking as a separate kind of writing you master for academic achievement.",
+     "type": "mcq"
+    },
+    {
+     "n": 2,
+     "section": "Note-taking and regular writing",
+     "s": "Regular writing is described in the lecture as writing in which…",
+     "c": [
+      "only key words are written down",
+      "ideas are conveyed in complete sentences, paragraphs and long essays",
+      "abbreviations replace most words",
+      "the left column holds a summary"
+     ],
+     "a": 1,
+     "w": "Slide: regular writing is a kind of writing in which ideas are conveyed in the form of complete sentences, paragraph and long essays.",
+     "type": "mcq"
+    },
+    {
+     "n": 3,
+     "section": "Note-taking and regular writing",
+     "s": "Which statement about note-taking is made in the lecture?",
+     "c": [
+      "It is only useful in the first year",
+      "It is one of the best study skills and habits for an adult student",
+      "It replaces reading the textbook",
+      "It needs no practice"
+     ],
+     "a": 1,
+     "w": "Slide: note-taking is one of the best study skills and habits important for you as an adult student.",
+     "type": "mcq"
+    },
+    {
+     "n": 4,
+     "section": "Strategies before and during the lecture",
+     "s": "Why does the lecture advise bringing highlighters to class?",
+     "c": [
+      "To colour the pages for decoration",
+      "To highlight the most important notes the instructor emphasises, as a reminder later",
+      "To mark the pages you did not read",
+      "To write the summary section"
+     ],
+     "a": 1,
+     "w": "Slide: bring highlighters in order to highlight the most important notes that the instructor will emphasise; this helps remind you later.",
+     "type": "mcq"
+    },
+    {
+     "n": 5,
+     "section": "Strategies before and during the lecture",
+     "s": "According to the lecture, each new lecture should start…",
+     "c": [
+      "in the middle of the previous page",
+      "on a new page, dated and numbered",
+      "with the summary section",
+      "with a list of references"
+     ],
+     "a": 1,
+     "w": "Slide: start each new lecture on a new page, and date and number each page.",
+     "type": "mcq"
+    },
+    {
+     "n": 6,
+     "section": "Strategies before and during the lecture",
+     "s": "Which of these is one of the lecture's suggestions for writing notes?",
+     "c": [
+      "Write on both sides of the paper",
+      "Write on one side of the paper only",
+      "Fill every blank space",
+      "Avoid abbreviations"
+     ],
+     "a": 1,
+     "w": "Slide: write on one side of the paper only, and leave blank spaces.",
+     "type": "mcq"
+    },
+    {
+     "n": 7,
+     "section": "Strategies before and during the lecture",
+     "s": "What does the lecture say about abbreviations?",
+     "c": [
+      "They should be avoided completely",
+      "You should develop a system of abbreviations and symbols you can use wherever possible",
+      "They are only for the summary",
+      "They must be written in full in the right column"
+     ],
+     "a": 1,
+     "w": "Slide: develop a system of abbreviations and symbols you can use wherever possible.",
+     "type": "mcq"
+    },
+    {
+     "n": 8,
+     "section": "What to write down",
+     "s": "Which of the following does the lecture list as content to pay attention to?",
+     "c": [
+      "Only the instructor's personal stories",
+      "Word-for-word definitions, board work, details and examples",
+      "Only what is written in the book",
+      "Only the date and page number"
+     ],
+     "a": 1,
+     "w": "Slide: pay attention to word for word definitions, material written on the chalkboard or on a transparency including drawings or charts, details, facts or explanations that expand the main points, and examples.",
+     "type": "mcq"
+    },
+    {
+     "n": 9,
+     "section": "Reviewing notes",
+     "s": "Within how long does the lecture say it is extremely important to review your notes?",
+     "c": [
+      "Within a week",
+      "Within 24 hours",
+      "Within the same hour only",
+      "Before the final exam"
+     ],
+     "a": 1,
+     "w": "Slide: it is extremely important to review your notes within 24 hours.",
+     "type": "mcq"
+    },
+    {
+     "n": 10,
+     "section": "Reviewing notes",
+     "s": "When you edit your notes, what does the lecture tell you to do with abbreviated words?",
+     "c": [
+      "Delete them",
+      "Write them out, because they might be unclear later",
+      "Move them to the right column",
+      "Highlight them"
+     ],
+     "a": 1,
+     "w": "Slide: write out abbreviated words that might be unclear later.",
+     "type": "mcq"
+    },
+    {
+     "n": 11,
+     "section": "Reviewing notes",
+     "s": "What goes in the left-hand column when you review and edit?",
+     "c": [
+      "The date and page number",
+      "Key words and questions",
+      "The full lecture text",
+      "The instructor's name"
+     ],
+     "a": 1,
+     "w": "Slide: fill in key words and questions in the left-hand column.",
+     "type": "mcq"
+    },
+    {
+     "n": 12,
+     "section": "The Cornell Method",
+     "s": "How many sections does the Cornell Method divide your notes into?",
+     "c": [
+      "Two",
+      "Three",
+      "Four",
+      "Five"
+     ],
+     "a": 1,
+     "w": "Slide: divide up your notes into 3 sections.",
+     "type": "mcq"
+    },
+    {
+     "n": 13,
+     "section": "The Cornell Method",
+     "s": "In the Cornell Method, the right column is used for…",
+     "c": [
+      "definitions and equations",
+      "the most important ideas the instructor covered during class",
+      "a short summary",
+      "predicted test questions"
+     ],
+     "a": 1,
+     "w": "Slide: in the right column, keep your most important ideas that the instructor has covered during class.",
+     "type": "mcq"
+    },
+    {
+     "n": 14,
+     "section": "The Cornell Method",
+     "s": "In the Cornell Method, the left area holds…",
+     "c": [
+      "the summary of key points",
+      "definitions, key terms, predicted test questions or equations",
+      "the date and page number",
+      "only drawings"
+     ],
+     "a": 1,
+     "w": "Slide: in the left area, write definitions, key terms, predicted test questions, or equations.",
+     "type": "mcq"
+    },
+    {
+     "n": 15,
+     "section": "The Cornell Method",
+     "s": "The last section of the Cornell page is for…",
+     "c": [
+      "the most important ideas of the class",
+      "a short summary of key points for greater reflection",
+      "definitions",
+      "predicted test questions"
+     ],
+     "a": 1,
+     "w": "Slide: in the last section, try to develop a short summary of key points for greater reflection of the class notes.",
+     "type": "mcq"
+    },
+    {
+     "n": 16,
+     "section": "Content and function words",
+     "s": "Content words are described as words which…",
+     "c": [
+      "are needed only for grammar",
+      "contain information and meaning",
+      "are always short",
+      "never appear in notes"
+     ],
+     "a": 1,
+     "w": "Slide: content words are words which contain information and meaning.",
+     "type": "mcq"
+    },
+    {
+     "n": 17,
+     "section": "Content and function words",
+     "s": "Which group belongs to content words?",
+     "c": [
+      "Articles, conjunctions, pronouns",
+      "Nouns, verbs, adjectives, adverbs",
+      "Auxiliary verbs and articles",
+      "Conjunctions and pronouns"
+     ],
+     "a": 1,
+     "w": "Slide: content words include nouns, verbs, adjectives and adverbs.",
+     "type": "mcq"
+    },
+    {
+     "n": 18,
+     "section": "Content and function words",
+     "s": "Which of these is a function word?",
+     "c": [
+      "Heavy",
+      "Carefully",
+      "The",
+      "Expensive"
+     ],
+     "a": 2,
+     "w": "Slide: function words include auxiliary verbs, articles, conjunctions and pronouns; 'the' is an article.",
+     "type": "mcq"
+    },
+    {
+     "n": 19,
+     "section": "Content and function words",
+     "s": "Function words are necessary for…",
+     "c": [
+      "meaning and information",
+      "grammar",
+      "examples",
+      "definitions only"
+     ],
+     "a": 1,
+     "w": "Slide: function words are necessary words for grammar.",
+     "type": "mcq"
+    },
+    {
+     "n": 20,
+     "section": "Content and function words",
+     "s": "When taking notes, the lecture prefers that you…",
+     "c": [
+      "use function words and limit content words",
+      "use content words and reduce or limit your use of function words",
+      "write everything word for word",
+      "avoid both kinds"
+     ],
+     "a": 1,
+     "w": "Slide: when we take notes, it is preferable to use content words, and at the same time reduce or limit your use of function words.",
+     "type": "mcq"
+    }
+   ]
+  }
+ ]
+}

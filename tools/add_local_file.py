@@ -39,9 +39,13 @@ def apply(library, index):
         if not os.path.exists(local):
             continue
         library["files"] = [f for f in library["files"] if f["id"] != e["id"]]
-        pages, chunks = page_text(local)
+        ext = e.get("ext", "pdf")
+        if ext == "pdf":
+            pages, chunks = page_text(local)
+        else:
+            pages, chunks = e.get("pages"), []
         entry = {
-            "id": e["id"], "name": e["name"], "ext": "pdf",
+            "id": e["id"], "name": e["name"], "ext": ext,
             "size": os.path.getsize(local), "pages": pages,
             "modifiedISO": e["modifiedISO"], "modified": e["modified"],
             "subject": e["subject"],
@@ -49,7 +53,7 @@ def apply(library, index):
                                  if s["slug"] == e["subject"]), ""),
             "lecture": e.get("lecture"),
             "view": e["path"], "preview": e["path"], "download": e["path"],
-            "openUrl": "/exam.html?f=" + quote(e["path"], safe="") + "&n=" + quote(e["name"]),
+            "openUrl": e.get("openUrl") or ("/exam.html?f=" + quote(e["path"], safe="") + "&n=" + quote(e["name"])),
             "local": True, "hasText": bool(chunks),
         }
         for key in ("group", "tag", "order"):
