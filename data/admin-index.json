@@ -1,0 +1,331 @@
+{
+ "generatedAt": "2026-12-22T23:17:06+02:00",
+ "quizzes": [
+  {
+   "slug": "eng-lecture-1",
+   "questions": 20
+  },
+  {
+   "slug": "eng-lecture-2",
+   "questions": 18
+  },
+  {
+   "slug": "eng-lecture-3",
+   "questions": 16
+  },
+  {
+   "slug": "eng-lecture-4",
+   "questions": 17
+  },
+  {
+   "slug": "eng-lecture-5",
+   "questions": 15
+  },
+  {
+   "slug": "eng-lecture-6",
+   "questions": 20
+  },
+  {
+   "slug": "org-alkene",
+   "questions": 60
+  },
+  {
+   "slug": "org-alkyne",
+   "questions": 60
+  },
+  {
+   "slug": "org-atomic-structure-alkanes",
+   "questions": 85
+  },
+  {
+   "slug": "org-stereochemistry",
+   "questions": 100
+  }
+ ],
+ "cards": [
+  {
+   "slug": "anl-anions",
+   "cards": 12
+  },
+  {
+   "slug": "anl-gravimetry",
+   "cards": 14
+  },
+  {
+   "slug": "anl-introduction",
+   "cards": 14
+  },
+  {
+   "slug": "eng-lecture-1",
+   "cards": 10
+  },
+  {
+   "slug": "eng-lecture-2",
+   "cards": 10
+  },
+  {
+   "slug": "eng-lecture-3",
+   "cards": 10
+  },
+  {
+   "slug": "eng-lecture-4",
+   "cards": 10
+  },
+  {
+   "slug": "eng-lecture-5",
+   "cards": 10
+  },
+  {
+   "slug": "eng-lecture-6",
+   "cards": 10
+  },
+  {
+   "slug": "med-adulteration",
+   "cards": 15
+  },
+  {
+   "slug": "med-collection-drying",
+   "cards": 13
+  },
+  {
+   "slug": "med-phytotherapy",
+   "cards": 13
+  },
+  {
+   "slug": "org-alkene",
+   "cards": 38
+  },
+  {
+   "slug": "org-alkyne",
+   "cards": 38
+  },
+  {
+   "slug": "org-atomic-structure-alkanes",
+   "cards": 73
+  },
+  {
+   "slug": "org-rec2-isomerism",
+   "cards": 21
+  },
+  {
+   "slug": "org-rec3-stereoisomerism",
+   "cards": 24
+  },
+  {
+   "slug": "org-rec4-optical-activity",
+   "cards": 22
+  },
+  {
+   "slug": "org-rec5-reactions",
+   "cards": 24
+  },
+  {
+   "slug": "org-rec6-solvent-carbocation",
+   "cards": 24
+  },
+  {
+   "slug": "org-rec7-questions",
+   "cards": 12
+  },
+  {
+   "slug": "org-stereochemistry",
+   "cards": 65
+  },
+  {
+   "slug": "ori-history",
+   "cards": 16
+  },
+  {
+   "slug": "ori-organizations-information",
+   "cards": 10
+  },
+  {
+   "slug": "ori-pharmacopoeias-scope",
+   "cards": 9
+  },
+  {
+   "slug": "ori-pharmacy-education",
+   "cards": 10
+  },
+  {
+   "slug": "ori-prescription",
+   "cards": 13
+  },
+  {
+   "slug": "ori-routes",
+   "cards": 11
+  },
+  {
+   "slug": "ori-what-is-pharmacy",
+   "cards": 11
+  },
+  {
+   "slug": "summary-organic-chemistry",
+   "cards": 36
+  },
+  {
+   "slug": "term-blood",
+   "cards": 11
+  },
+  {
+   "slug": "term-body-fluids-numbers",
+   "cards": 16
+  },
+  {
+   "slug": "term-cardiovascular",
+   "cards": 13
+  },
+  {
+   "slug": "term-introduction",
+   "cards": 9
+  },
+  {
+   "slug": "term-musculoskeletal",
+   "cards": 15
+  },
+  {
+   "slug": "term-nervous-system",
+   "cards": 15
+  },
+  {
+   "slug": "term-respiratory-digestive",
+   "cards": 12
+  },
+  {
+   "slug": "term-specialists",
+   "cards": 15
+  }
+ ],
+ "decks": [
+  {
+   "slug": "eng-lecture-1",
+   "slides": 23
+  },
+  {
+   "slug": "eng-lecture-2",
+   "slides": 26
+  },
+  {
+   "slug": "eng-lecture-3",
+   "slides": 19
+  },
+  {
+   "slug": "eng-lecture-4",
+   "slides": 22
+  },
+  {
+   "slug": "eng-lecture-5",
+   "slides": 32
+  },
+  {
+   "slug": "eng-lecture-6",
+   "slides": 36
+  },
+  {
+   "slug": "lecture-3-alkene",
+   "slides": 15
+  },
+  {
+   "slug": "org-alkyne",
+   "slides": 22
+  },
+  {
+   "slug": "org-atomic-structure-alkanes",
+   "slides": 39
+  },
+  {
+   "slug": "org-rec2-isomerism",
+   "slides": 18
+  },
+  {
+   "slug": "org-rec3-stereoisomerism",
+   "slides": 10
+  },
+  {
+   "slug": "org-rec4-optical-activity",
+   "slides": 6
+  },
+  {
+   "slug": "org-rec5-reactions",
+   "slides": 6
+  },
+  {
+   "slug": "org-rec6-solvent-carbocation",
+   "slides": 10
+  },
+  {
+   "slug": "org-rec7-questions",
+   "slides": 6
+  },
+  {
+   "slug": "org-stereochemistry",
+   "slides": 53
+  }
+ ],
+ "mindmaps": [
+  {
+   "slug": "eng-lecture-1",
+   "branches": 6
+  },
+  {
+   "slug": "eng-lecture-2",
+   "branches": 6
+  },
+  {
+   "slug": "eng-lecture-3",
+   "branches": 5
+  },
+  {
+   "slug": "eng-lecture-4",
+   "branches": 5
+  },
+  {
+   "slug": "eng-lecture-5",
+   "branches": 7
+  },
+  {
+   "slug": "eng-lecture-6",
+   "branches": 7
+  },
+  {
+   "slug": "lecture-3-alkene",
+   "branches": 8
+  },
+  {
+   "slug": "org-alkyne",
+   "branches": 6
+  },
+  {
+   "slug": "org-atomic-structure-alkanes",
+   "branches": 10
+  },
+  {
+   "slug": "org-rec2-isomerism",
+   "branches": 9
+  },
+  {
+   "slug": "org-rec3-stereoisomerism",
+   "branches": 7
+  },
+  {
+   "slug": "org-rec4-optical-activity",
+   "branches": 4
+  },
+  {
+   "slug": "org-rec5-reactions",
+   "branches": 6
+  },
+  {
+   "slug": "org-rec6-solvent-carbocation",
+   "branches": 6
+  },
+  {
+   "slug": "org-rec7-questions",
+   "branches": 6
+  },
+  {
+   "slug": "org-stereochemistry",
+   "branches": 11
+  }
+ ]
+}

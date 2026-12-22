@@ -12,7 +12,7 @@
   var $$ = function (sel, root) { return Array.prototype.slice.call((root || document).querySelectorAll(sel)); };
 
   var state = {
-    library: null, study: null, glossary: null, search: null, visits: null,
+    library: null, study: null, glossary: null, search: null, visits: null, index: null,
     decks: [], quizzes: {}, cards: {}, health: null, loadedAt: null
   };
 
@@ -93,6 +93,7 @@
     var glossary = await getJSON('/data/glossary.json');
     var search = await getJSON('/data/search-index.json');
     var visits = await getJSON('/api/visits');
+    var index = await getJSON('/data/admin-index.json');
 
     try {
       var swr = await fetch('/sw.js', { cache: 'no-store' });
@@ -115,13 +116,19 @@
     });
     decks.sort(function (a, b) { return String(a.slug).localeCompare(String(b.slug)); });
 
-    /* every quiz and card file, not only the ones a lecture deck links to */
+    /* every quiz and card file that exists on disk, from the index the build
+       writes (the browser cannot list a directory) */
     var all = slugs.slice();
     ((study && study.subjects) || []).forEach(function (sub) {
       (sub.lectures || []).forEach(function (l) {
         if (l.slug && all.indexOf(l.slug) === -1) all.push(l.slug);
       });
     });
+    if (index) {
+      (index.quizzes || []).concat(index.cards || []).forEach(function (x) {
+        if (x.slug && all.indexOf(x.slug) === -1) all.push(x.slug);
+      });
+    }
 
     var quizzes = {}, cards = {};
     await pool(all, 4, async function (slug) {
@@ -136,6 +143,7 @@
     state.glossary = glossary || { count: 0, terms: [] };
     state.search = search || {};
     state.visits = visits && typeof visits.count === 'number' ? visits.count : null;
+    state.index = index || null;
     state.decks = decks;
     state.quizzes = quizzes;
     state.cards = cards;
@@ -168,7 +176,8 @@
     });
     Object.keys(state.quizzes).forEach(function (k) { t.questions += state.quizzes[k]; t.quizzes += 1; });
     Object.keys(state.cards).forEach(function (k) { t.cards += state.cards[k]; t.cardFiles += 1; });
-    files.forEach(function (f) {
+    if (state.index && state.index.mindmaps) t.mindmaps = state.index.mindmaps.length;
+    else files.forEach(function (f) {
       (f.derived || []).forEach(function (d) { if (d.kind === 'mindmap') t.mindmaps += 1; });
     });
     t.terms = state.glossary.count || (state.glossary.terms || []).length || 0;
@@ -202,7 +211,8 @@
     html += '<div class="admin-grid">';
     html += tile(num(state.visits), 'فتح للموقع (عدّاد السيرفر)', '👁', true);
     html += tile(num(t.files), 'ملف', '🗂');
-    html += tile(num(t.subjectsWithContent) + ' / ' + num(t.subjects), 'مادة فيها محتوى', '📚');
+    html += tile(num(t.subjectsWithContent), 'مادة فيها محتوى', '📚');
+    html += tile(num(t.subjects - t.subjectsWithContent), 'مادة فاضية مستنية ملفات', '📥');
     html += tile(mb(t.size), 'حجم الملفات', '💾');
     html += tile(num(t.pages), 'صفحة PDF', '📄');
     html += tile(num(t.decks), 'محاضرة مسجّلة', '🎬');
