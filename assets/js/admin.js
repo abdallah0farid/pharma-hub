@@ -190,7 +190,7 @@
   function tile(value, label, icon, key) {
     return '<div class="admin-tile' + (key ? ' is-key' : '') + '">' +
       '<i aria-hidden="true">' + (icon || '') + '</i>' +
-      '<b>' + value + '</b><span>' + esc(label) + '</span></div>';
+      '<b dir="ltr">' + value + '</b><span>' + esc(label) + '</span></div>';
   }
 
   function table(head, rows) {
@@ -444,32 +444,33 @@
 
   function panelHealth() {
     var h = state.health;
-    var html = '<div class="admin-card"><h3>فحص الملفات <span class="pill">' +
-      (h ? (h.bad.length ? 'فيه مشاكل' : 'كله تمام') : 'لسه') + '</span></h3>' +
-      '<p class="hint">بيفتح كل ملف صوت وكل نسخة PowerPoint وخريطة ذهنية بطلب حقيقي، ويتأكد إن السيرفر بيرجّعهم.</p>';
-    if (!h) {
-      html += '<p class="admin-empty">بيفحص… <button class="btn btn-sm" type="button" data-health-run>ابدأ الفحص</button></p></div>';
-      return html;
+    var html = '<div class="admin-card"><h3>فحص الملفات ' +
+      (h ? (h.bad.length ? '<span class="pill bad">فيه مشاكل</span>' : '<span class="pill ok">كله تمام</span>')
+         : '<span class="pill">لسه ما اتعملش</span>') + '</h3>' +
+      '<p class="hint">بيفتح كل ملف صوت وكل نسخة PowerPoint وخريطة ذهنية بطلب حقيقي على السيرفر، ويتأكد إنه بيرجّعهم.</p>';
+    if (h && h.error) html += '<p class="admin-empty">الفحص وقف: ' + esc(h.error) + '</p>';
+    if (h && h.checked) {
+      html += table(['الحاجة', 'النتيجة'], [
+        row(['ملفات اتفحصت', { v: num(h.checked), cls: 'num' }]),
+        row(['ملفات مش موجودة', { v: h.bad.length ? '<span class="pill bad">' + num(h.bad.length) + '</span>' : '<span class="pill ok">صفر</span>' }]),
+        row(['آخر فحص', h.at ? h.at.toLocaleString('ar-EG') : '—'])
+      ]);
+      if (h.bad.length) {
+        html += table(['الملف الناقص', 'الرابط'], h.bad.slice(0, 40).map(function (b) {
+          return row([esc(b.label), '<code class="small" dir="ltr">' + esc(b.url) + '</code>']);
+        }));
+      }
+    } else {
+      html += '<p class="admin-empty">لسه ما اتعملش فحص. اضغط الزرار وهيفحص ' + num(260) + ' ملف بالكتير.</p>';
     }
-    html += table(['الحاجة', 'النتيجة'], [
-      row(['ملفات اتفحصت', { v: num(h.checked), cls: 'num' }]),
-      row(['ملفات راجعة 404 أو مش موجودة', { v: h.bad.length ? '<span class="pill bad">' + num(h.bad.length) + '</span>' : '<span class="pill ok">صفر</span>' }]),
-      row(['آخر فحص', h.at.toLocaleString('ar-EG')])
-    ]);
-    if (h.bad.length) {
-      html += table(['الملف الناقص', 'الرابط'], h.bad.slice(0, 40).map(function (b) {
-        return row([esc(b.label), '<code class="small">' + esc(b.url) + '</code>']);
-      }));
-    }
-    html += '<p class="admin-note"><button class="btn btn-sm" type="button" data-health-run>أعد الفحص</button></p></div>';
+    html += '<p class="admin-note"><button class="btn btn-sm" type="button" data-health-run>' + (h && h.checked ? 'أعد الفحص' : 'ابدأ الفحص') + '</button></p></div>';
 
     html += '<div class="admin-card"><h3>حالة الموقع</h3>' + table(['الحاجة', 'القيمة'], [
-      row(['نسخة الموقع (service worker)', '<code>' + esc(window.__SW_VERSION || 'من sw.js') + '</code>']),
-      row(['عدد صفحات الموقع', num(20)]),
+      row(['نسخة الموقع (service worker)', '<code dir="ltr">' + esc(window.__SW_VERSION || '—') + '</code>']),
       row(['عدّاد الزيارات', state.visits == null ? '<span class="pill warn">مش راجع من السيرفر</span>' : num(state.visits)]),
-      row(['المتصفح', esc(navigator.userAgent.slice(0, 80))]),
-      row(['اللغة', esc(document.documentElement.lang)])
-    ]) + '<p class="admin-note">نسخة الموقع بتتقرا من ملف الـservice worker اللي المتصفح شايله دلوقتي.</p></div>';
+      row(['الرابط', '<code dir="ltr">' + esc(location.origin) + '</code>']),
+      row(['المتصفح', '<span dir="ltr">' + esc(navigator.userAgent.slice(0, 90)) + '</span>'])
+    ]) + '<p class="admin-note">النسخة بتتقرا من ملف الـservice worker اللي المتجر شايله دلوقتي.</p></div>';
     return html;
   }
 
@@ -526,8 +527,14 @@
     var run = $('[data-health-run]');
     if (run) run.onclick = async function () {
       run.disabled = true;
-      state.health = await runHealth();
-      $('[data-panel="health"]').innerHTML = panelHealth();
+      run.textContent = 'بيفحص…';
+      try {
+        state.health = await runHealth();
+      } catch (e) {
+        state.health = { checked: 0, bad: [], at: new Date(), error: e && e.message ? e.message : 'خطأ' };
+      }
+      var host = $('[data-panel="health"]');
+      if (host) host.innerHTML = panelHealth();
       wirePanels();
     };
     $$('[data-tool]').forEach(function (b) {
@@ -616,9 +623,7 @@
       btn.onclick = function () {
         $$('[data-tab]').forEach(function (b) { b.setAttribute('aria-selected', b === btn ? 'true' : 'false'); });
         $$('[data-panel]').forEach(function (p) { p.hidden = p.dataset.panel !== btn.dataset.tab; });
-        if (btn.dataset.tab === 'health' && !state.health) {
-          state.health = { checked: 0, bad: [], at: new Date() };
-        }
+
       };
     });
   }
