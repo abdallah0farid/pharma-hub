@@ -690,7 +690,8 @@
       refresh.disabled = false;
     };
 
-    if (!(await sessionValid())) { showLogin(); return; }
+    var demo = document.body.hasAttribute('data-demo');
+    if (!demo && !(await sessionValid())) { showLogin(); return; }
     showDashboard();
     var sub = $('[data-admin-sub]');
     if (sub) sub.textContent = T.ar.loading;
