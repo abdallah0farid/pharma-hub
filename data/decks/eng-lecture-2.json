@@ -14,217 +14,243 @@
  "narration": {
   "lang": "ar",
   "note": "Arabic explanation with the scientific terms kept in English, the way he studies.",
-  "voiceStatus": "pending",
+  "voiceStatus": "generated",
   "scripts": "tools/narration/eng-lecture-2/"
  },
  "slides": [
   {
    "n": 1,
    "image": "/derived/eng-lecture-2/slide-01.jpg",
-   "audio": "",
+   "audio": "/derived/eng-lecture-2/slide-01.mp3",
    "text": "General English Skills",
    "audioOriginal": "/derived/eng-lecture-2/original/slide-01.m4a",
-   "audioOriginalSeconds": 42.2
+   "audioOriginalSeconds": 42.2,
+   "audioSeconds": 24.4
   },
   {
    "n": 2,
    "image": "/derived/eng-lecture-2/slide-02.jpg",
-   "audio": "",
+   "audio": "/derived/eng-lecture-2/slide-02.mp3",
    "text": "Session Two Summary Writing",
    "audioOriginal": "/derived/eng-lecture-2/original/slide-02.m4a",
-   "audioOriginalSeconds": 55.8
+   "audioOriginalSeconds": 55.8,
+   "audioSeconds": 34.4
   },
   {
    "n": 3,
    "image": "/derived/eng-lecture-2/slide-03.jpg",
-   "audio": "",
+   "audio": "/derived/eng-lecture-2/slide-03.mp3",
    "text": "Session Objectives",
    "audioOriginal": "/derived/eng-lecture-2/original/slide-03.m4a",
-   "audioOriginalSeconds": 9.5
+   "audioOriginalSeconds": 9.5,
+   "audioSeconds": 22.4
   },
   {
    "n": 4,
    "image": "/derived/eng-lecture-2/slide-04.jpg",
-   "audio": "",
+   "audio": "/derived/eng-lecture-2/slide-04.mp3",
    "text": "By the end of the session, you will be able to:  Determine the steps for writing a summary  Determine the first sentence in a summary  Use reporting verbs in summary writing  Use “that-clause”  Differentiate between paraphrase and direct quotation",
    "audioOriginal": "/derived/eng-lecture-2/original/slide-04.m4a",
-   "audioOriginalSeconds": 100.6
+   "audioOriginalSeconds": 100.6,
+   "audioSeconds": 41.6
   },
   {
    "n": 5,
    "image": "/derived/eng-lecture-2/slide-05.jpg",
-   "audio": "",
+   "audio": "/derived/eng-lecture-2/slide-05.mp3",
    "text": "…Summary Writing continued Introduction - Summarizing is an excellent way of training yourself to write concisely. - There is no room for any unnecessary words. So, adjectives and adverbs should be deleted. - The final summary should be written in your own words.",
    "audioOriginal": "/derived/eng-lecture-2/original/slide-05.m4a",
-   "audioOriginalSeconds": 113.7
+   "audioOriginalSeconds": 113.7,
+   "audioSeconds": 29.7
   },
   {
    "n": 6,
    "image": "/derived/eng-lecture-2/slide-06.jpg",
-   "audio": "",
+   "audio": "/derived/eng-lecture-2/slide-06.mp3",
    "text": "Steps for Writing a Summary .1",
    "audioOriginal": "/derived/eng-lecture-2/original/slide-06.m4a",
-   "audioOriginalSeconds": 17.7
+   "audioOriginalSeconds": 17.7,
+   "audioSeconds": 28.4
   },
   {
    "n": 7,
    "image": "/derived/eng-lecture-2/slide-07.jpg",
-   "audio": "",
+   "audio": "/derived/eng-lecture-2/slide-07.mp3",
    "text": "…Summary Writing continued  The following are some useful tips when you write a summary: 1- Give the main idea(s). (Do not give any specific details, dates, or figures unless essential).",
    "audioOriginal": "/derived/eng-lecture-2/original/slide-07.m4a",
-   "audioOriginalSeconds": 56.0
+   "audioOriginalSeconds": 56.0,
+   "audioSeconds": 30.8
   },
   {
    "n": 8,
    "image": "/derived/eng-lecture-2/slide-08.jpg",
-   "audio": "",
+   "audio": "/derived/eng-lecture-2/slide-08.mp3",
    "text": "Maintain good paragraph-2 structure, (beginning with a topic sentence, followed by supporting .sentences, and a concluding sentence) - In the topic sentence you should identify the title, author or speaker.  In supporting sentences you have to follow the same order of information in the original.",
    "audioOriginal": "/derived/eng-lecture-2/original/slide-08.m4a",
-   "audioOriginalSeconds": 146.1
+   "audioOriginalSeconds": 146.1,
+   "audioSeconds": 30.8
   },
   {
    "n": 9,
    "image": "/derived/eng-lecture-2/slide-09.jpg",
-   "audio": "",
+   "audio": "/derived/eng-lecture-2/slide-09.mp3",
    "text": "…Summary Writing continued 3- Paraphrase: (Do not quote directly from the original materials). 4- Be objective: (Do not include your opinion). 5- Check for spelling and grammar.",
    "audioOriginal": "/derived/eng-lecture-2/original/slide-09.m4a",
-   "audioOriginalSeconds": 74.4
+   "audioOriginalSeconds": 74.4,
+   "audioSeconds": 31.5
   },
   {
    "n": 10,
    "image": "/derived/eng-lecture-2/slide-10.jpg",
-   "audio": "",
+   "audio": "/derived/eng-lecture-2/slide-10.mp3",
    "text": "The First sentence in a Summary .2",
    "audioOriginal": "/derived/eng-lecture-2/original/slide-10.m4a",
-   "audioOriginalSeconds": 15.1
+   "audioOriginalSeconds": 15.1,
+   "audioSeconds": 25.0
   },
   {
    "n": 11,
    "image": "/derived/eng-lecture-2/slide-11.jpg",
-   "audio": "",
+   "audio": "/derived/eng-lecture-2/slide-11.mp3",
    "text": "…Summary Writing continued A summary often begins with a sentence containing two elements:  the source (author, speaker if found) and - the main idea:",
    "audioOriginal": "/derived/eng-lecture-2/original/slide-11.m4a",
-   "audioOriginalSeconds": 56.4
+   "audioOriginalSeconds": 56.4,
+   "audioSeconds": 25.2
   },
   {
    "n": 12,
    "image": "/derived/eng-lecture-2/slide-12.jpg",
-   "audio": "",
+   "audio": "/derived/eng-lecture-2/slide-12.mp3",
    "text": "…Summary Writing continued :Consider the following examples 1- (source) Marcia Barinaga in her article \"Is There a Female Style in Science?\" (main idea) alleges that men and women exhibit differences in the way they pursue science.",
    "audioOriginal": "/derived/eng-lecture-2/original/slide-12.m4a",
-   "audioOriginalSeconds": 50.2
+   "audioOriginalSeconds": 50.2,
+   "audioSeconds": 29.4
   },
   {
    "n": 13,
    "image": "/derived/eng-lecture-2/slide-13.jpg",
-   "audio": "",
+   "audio": "/derived/eng-lecture-2/slide-13.mp3",
    "text": "…Summary Writing continued 2- (source) Marcia Barinaga in her article \"Is There a Female Style in Science?\" (main idea) assumes that men and women exhibit differences in the way they pursue science.",
    "audioOriginal": "/derived/eng-lecture-2/original/slide-13.m4a",
-   "audioOriginalSeconds": 55.0
+   "audioOriginalSeconds": 55.0,
+   "audioSeconds": 28.6
   },
   {
    "n": 14,
    "image": "/derived/eng-lecture-2/slide-14.jpg",
-   "audio": "",
+   "audio": "/derived/eng-lecture-2/slide-14.mp3",
    "text": "Using Reporting Verbs .3",
    "audioOriginal": "/derived/eng-lecture-2/original/slide-14.m4a",
-   "audioOriginalSeconds": 3.9
+   "audioOriginalSeconds": 3.9,
+   "audioSeconds": 26.8
   },
   {
    "n": 15,
    "image": "/derived/eng-lecture-2/slide-15.jpg",
-   "audio": "",
+   "audio": "/derived/eng-lecture-2/slide-15.mp3",
    "text": "…Summary Writing continued The underlined verbs in the examples above are reporting verbs that can be used in summary writing. The following is a list of the reporting verbs used in the first sentence of a summary: discuss, state, present, explain, maintain, examine, affirm, argue, reveal, presume, assume, assert, contend, allege, claim, imply",
    "audioOriginal": "/derived/eng-lecture-2/original/slide-15.m4a",
-   "audioOriginalSeconds": 57.7
+   "audioOriginalSeconds": 57.7,
+   "audioSeconds": 36.4
   },
   {
    "n": 16,
    "image": "/derived/eng-lecture-2/slide-16.jpg",
-   "audio": "",
+   "audio": "/derived/eng-lecture-2/slide-16.mp3",
    "text": "That-Clauses .4",
    "audioOriginal": "/derived/eng-lecture-2/original/slide-16.m4a",
-   "audioOriginalSeconds": 23.7
+   "audioOriginalSeconds": 23.7,
+   "audioSeconds": 24.4
   },
   {
    "n": 17,
    "image": "/derived/eng-lecture-2/slide-17.jpg",
-   "audio": "",
+   "audio": "/derived/eng-lecture-2/slide-17.mp3",
    "text": "…Summary Writing Reporting continued verbs are followed by a that- clause containing both a subject and a verb. That-clauses have a variety of functions. In the following sentence, the that-clause is the direct object of the verb states.",
    "audioOriginal": "/derived/eng-lecture-2/original/slide-17.m4a",
-   "audioOriginalSeconds": 53.0
+   "audioOriginalSeconds": 53.0,
+   "audioSeconds": 27.0
   },
   {
    "n": 18,
    "image": "/derived/eng-lecture-2/slide-18.jpg",
-   "audio": "",
+   "audio": "/derived/eng-lecture-2/slide-18.mp3",
    "text": "…Summary Writing continued :Consider the following examples Marcia Barinaga in her article \"Is There a Female Style in Science?\" states that men and women are indeed different. He insisted that I complete the report by the next day, no matter what happened.",
    "audioOriginal": "/derived/eng-lecture-2/original/slide-18.m4a",
-   "audioOriginalSeconds": 73.6
+   "audioOriginalSeconds": 73.6,
+   "audioSeconds": 30.0
   },
   {
    "n": 19,
    "image": "/derived/eng-lecture-2/slide-19.jpg",
-   "audio": "",
+   "audio": "/derived/eng-lecture-2/slide-19.mp3",
    "text": "Paraphrase vs Direct Quotation .5",
    "audioOriginal": "/derived/eng-lecture-2/original/slide-19.m4a",
-   "audioOriginalSeconds": 22.0
+   "audioOriginalSeconds": 22.0,
+   "audioSeconds": 27.7
   },
   {
    "n": 20,
    "image": "/derived/eng-lecture-2/slide-20.jpg",
-   "audio": "",
+   "audio": "/derived/eng-lecture-2/slide-20.mp3",
    "text": "…Summary Writing A continued good way to write a summary is to paraphrase the original. A paraphrase is restating the ideas in the original. The most common strategy used to accomplish this involves replacing words in the source with synonyms and perhaps changing the grammar.",
    "audioOriginal": "/derived/eng-lecture-2/original/slide-20.m4a",
-   "audioOriginalSeconds": 72.1
+   "audioOriginalSeconds": 72.1,
+   "audioSeconds": 25.6
   },
   {
    "n": 21,
    "image": "/derived/eng-lecture-2/slide-21.jpg",
-   "audio": "",
+   "audio": "/derived/eng-lecture-2/slide-21.mp3",
    "text": "…Summary Writing continued :Consider the following example Although it would be beneficial for the world economy to have uniform patent laws, each country has its own laws. A paraphrase of this could be: Every country has unique patent laws, even though the world economy would be improved if they were consistent.",
    "audioOriginal": "/derived/eng-lecture-2/original/slide-21.m4a",
-   "audioOriginalSeconds": 65.0
+   "audioOriginalSeconds": 65.0,
+   "audioSeconds": 29.6
   },
   {
    "n": 22,
    "image": "/derived/eng-lecture-2/slide-22.jpg",
-   "audio": "",
+   "audio": "/derived/eng-lecture-2/slide-22.mp3",
    "text": "…Summary Writing continued :Study the following example Summarize the passage below in not more than 70 words: Napoleon and Josephine were married at a civil ceremony on 9 March 1796 after the bridegroom had kept his bride waiting for two hours. Josephine, who was thirty-two, was older than Napoleon and as her birth certificate was in Martinique, she conveniently took four years off her age.",
    "audioOriginal": "/derived/eng-lecture-2/original/slide-22.m4a",
-   "audioOriginalSeconds": 14.9
+   "audioOriginalSeconds": 14.9,
+   "audioSeconds": 25.4
   },
   {
    "n": 23,
    "image": "/derived/eng-lecture-2/slide-23.jpg",
-   "audio": "",
+   "audio": "/derived/eng-lecture-2/slide-23.mp3",
    "text": "…Summary Writing continued The bridegroom gallantly added a year to his so on the marriage certificate they both appeared as twenty-eight. No relations on either side were present and the Bonapartes, bitterly opposed to the marriage, pursued a vendetta against Josephine that lasted almost to the end of her life. Napoleon soon found that he could not dominate his new wife as he could his soldiers. On their wedding night, she refused to let him remove her little dog, Fortune, from her bed where he always slept.",
    "audioOriginal": "/derived/eng-lecture-2/original/slide-23.m4a",
-   "audioOriginalSeconds": 0.8
+   "audioOriginalSeconds": 0.8,
+   "audioSeconds": 26.8
   },
   {
    "n": 24,
    "image": "/derived/eng-lecture-2/slide-24.jpg",
-   "audio": "",
+   "audio": "/derived/eng-lecture-2/slide-24.mp3",
    "text": "…Summary Writing continued Later her husband ruefully wrote, ‘I was told that I had the choice of sleeping in another bed or sharing that one with Fortune.’ The dog made his mark in history by biting the General in the leg. The honeymoon was brief as two days after the wedding Napoleon left his new wife in Paris while he took up his post as Commander-in-Chief of the Army of Italy. From there he sent passionate love letters to her and she wrote back to him though not as frequently. (Approximately 200 words)",
    "audioOriginal": "/derived/eng-lecture-2/original/slide-24.m4a",
-   "audioOriginalSeconds": 2.0
+   "audioOriginalSeconds": 2.0,
+   "audioSeconds": 25.2
   },
   {
    "n": 25,
    "image": "/derived/eng-lecture-2/slide-25.jpg",
-   "audio": "",
+   "audio": "/derived/eng-lecture-2/slide-25.mp3",
    "text": "…Summary Writing continued The Summary Napoleon married Josephine on 9 March 1796. Each gave false ages so they were both registered as twenty-eight. The Bonapartes hated Josephine and objected to the marriage. Napoleon soon found he could not dominate his new wife as he did his soldiers. Two days after the wedding he left his wife in Paris and went to Italy as Commander-in-Chief of the army. From there he sent her frequent love letters but she did not reply very often. (Approximately 70 words – a third of the original passage)",
    "audioOriginal": "/derived/eng-lecture-2/original/slide-25.m4a",
-   "audioOriginalSeconds": 24.3
+   "audioOriginalSeconds": 24.3,
+   "audioSeconds": 27.9
   },
   {
    "n": 26,
    "image": "/derived/eng-lecture-2/slide-26.jpg",
-   "audio": "",
+   "audio": "/derived/eng-lecture-2/slide-26.mp3",
    "text": "End of Session Two Thank you",
    "audioOriginal": "/derived/eng-lecture-2/original/slide-26.m4a",
-   "audioOriginalSeconds": 5.8
+   "audioOriginalSeconds": 5.8,
+   "audioSeconds": 28.0
   }
  ],
  "originalAudio": {
