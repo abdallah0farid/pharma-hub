@@ -20,9 +20,6 @@ const HEADERS = {
   'x-robots-tag': 'noindex, nofollow'
 };
 
-const ADMIN_COOKIE = 'ph_admin';
-const ADMIN_DAYS = 30;
-
 const FREE_TRIES = 3;          // wrong pairs allowed before the first lockout
 const FIRST_WAIT_MS = 60 * 1000;
 const MAX_WAIT_MS = 15 * 60 * 1000;
@@ -64,49 +61,6 @@ async function unlock(secret, credential) {
   return text;
 }
 
-
-/* ------------------------------ admin session ------------------------------
-   A correct password sets a signed cookie so the control centre does not ask
-   again on that device for 30 days. The cookie carries no data: an expiry and
-   an HMAC over it, keyed by the same Pages secret. Without that secret nothing
-   verifies, so a deployment that forgets it fails closed. */
-
-function b64url(bytes) {
-  let s = '';
-  const arr = new Uint8Array(bytes);
-  for (let i = 0; i < arr.length; i += 1) s += String.fromCharCode(arr[i]);
-  return btoa(s).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
-}
-
-async function sessionSig(secret, exp) {
-  const key = await crypto.subtle.importKey('raw', encoder.encode(secret), { name: 'HMAC', hash: 'SHA-256' }, false, ['sign']);
-  return b64url(await crypto.subtle.sign('HMAC', key, encoder.encode('admin.v1.' + exp)));
-}
-
-function cookieValue(request, name) {
-  const raw = request.headers.get('cookie') || '';
-  const parts = raw.split(';');
-  for (let i = 0; i < parts.length; i += 1) {
-    const p = parts[i].trim();
-    if (p.startsWith(name + '=')) return p.slice(name.length + 1);
-  }
-  return '';
-}
-
-async function sessionOk(request, secret) {
-  if (!secret) return false;
-  const v = cookieValue(request, ADMIN_COOKIE);
-  const dot = v.lastIndexOf('.');
-  if (dot < 1) return false;
-  const exp = Number(v.slice(0, dot));
-  if (!exp || exp < Math.floor(Date.now() / 1000)) return false;
-  const want = await sessionSig(secret, exp);
-  const got = v.slice(dot + 1);
-  if (got.length !== want.length) return false;
-  let diff = 0;
-  for (let i = 0; i < want.length; i += 1) diff |= want.charCodeAt(i) ^ got.charCodeAt(i);
-  return diff === 0;
-}
 
 /* ------------------------------- lockout store ------------------------------ */
 
@@ -183,15 +137,9 @@ export async function onRequestPost(context) {
   try {
     const board = await unlock(secret, user + ':' + pass);
     if (state) await clearState(host, id);
-    const exp = Math.floor(Date.now() / 1000) + ADMIN_DAYS * 24 * 60 * 60;
-    const sig = await sessionSig(secret, exp);
-    return new Response(board, {
-      status: 200,
-      headers: {
-        ...HEADERS,
-        'set-cookie': ADMIN_COOKIE + '=' + exp + '.' + sig + '; Path=/; HttpOnly; Secure; SameSite=Lax; Max-Age=' + (ADMIN_DAYS * 24 * 60 * 60)
-      }
-    });
+    /* No cookie and no session: the answer is the board, once. Every reload
+       starts locked again, which is what he asked for. */
+    return new Response(board, { status: 200, headers: HEADERS });
   } catch (e) {
     const fails = ((state && state.fails) || 0) + 1;
     let until = 0;
@@ -213,20 +161,12 @@ export async function onRequestPost(context) {
   }
 }
 
-/* GET answers whether this device already holds a valid admin session, and
-   clears it on sign-out. The board itself is never served here: the control
-   centre reads the site's own data files, which the gate already protects. */
-export async function onRequestGet(context) {
-  const secret = context.env && context.env.STATUS_PAYLOAD_KEY;
-  if (!secret) return deny(503, { error: 'unavailable' });
-  const ok = await sessionOk(context.request, secret);
-  if (!ok) return deny(401, { error: 'locked' });
-  return new Response(JSON.stringify({ ok: true }), { status: 200, headers: HEADERS });
+/* There is no session to check: the board opens only inside the request that
+   carries the right password, and a reload asks again. */
+export function onRequestGet() {
+  return deny(401, { error: 'locked' });
 }
 
-export async function onRequestDelete(context) {
-  const secret = context.env && context.env.STATUS_PAYLOAD_KEY;
-  const headers = { ...HEADERS, 'set-cookie': ADMIN_COOKIE + '=; Path=/; HttpOnly; Secure; SameSite=Lax; Max-Age=0' };
-  if (!secret) return deny(503, { error: 'unavailable' });
-  return new Response(JSON.stringify({ ok: true }), { status: 200, headers });
+export function onRequestDelete() {
+  return deny(401, { error: 'locked' });
 }

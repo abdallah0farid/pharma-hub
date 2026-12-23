@@ -617,13 +617,6 @@
     if (d) d.hidden = false;
   }
 
-  async function sessionValid() {
-    try {
-      var r = await fetch('/api/status', { method: 'GET', cache: 'no-store' });
-      return r.ok;
-    } catch (e) { return false; }
-  }
-
   function wireTabs() {
     $$('[data-tab]').forEach(function (btn) {
       btn.onclick = function () {
@@ -652,7 +645,11 @@
         });
         if (r.ok) {
           if (err) err.hidden = true;
-          await boot(true);
+          showDashboard();
+          var sub = $('[data-admin-sub]');
+          if (sub) sub.textContent = T.ar.loading;
+          await load();
+          render();
           return;
         }
         var j = null;
@@ -677,10 +674,10 @@
     wireTabs();
     wireLogin();
     var out = $('[data-admin-out]');
-    if (out) out.onclick = async function () {
-      try { await fetch('/api/status', { method: 'DELETE', cache: 'no-store' }); } catch (e) {}
+    if (out) out.onclick = function () {
       showLogin();
-      location.reload();
+      var form = $('[data-admin-form]');
+      if (form) { form.reset(); var u = $('#a-user'); if (u) u.focus(); }
     };
     var refresh = $('[data-admin-refresh]');
     if (refresh) refresh.onclick = async function () {
@@ -690,7 +687,10 @@
       refresh.disabled = false;
     };
 
-    if (!(await sessionValid())) { showLogin(); return; }
+    /* The page always starts locked: there is no stored session to trust, and a
+       reload asks for the password again. */
+    showLogin();
+    return;
     showDashboard();
     var sub = $('[data-admin-sub]');
     if (sub) sub.textContent = T.ar.loading;
