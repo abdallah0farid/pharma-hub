@@ -142,6 +142,42 @@ def main():
             total_c += len(carddeck["cards"])
         subjects.append(subj)
 
+    # Lectures built by their own scripts (a deck added later, say) are still part of
+    # the index: without them the subject page shows no cards and no questions chip.
+    known = {l["slug"] for sub in subjects for l in sub["lectures"]}
+    extras = []
+    for name in sorted(os.listdir(OUT_Q)):
+        if not name.endswith(".json"):
+            continue
+        slug = name[:-5]
+        if slug in known:
+            continue
+        deck = json.load(open(os.path.join(OUT_Q, name), encoding="utf-8"))
+        cards = 0
+        cp = os.path.join(OUT_C, name)
+        if os.path.exists(cp):
+            cards = len(json.load(open(cp, encoding="utf-8")).get("cards", []))
+        extras.append({
+            "slug": slug,
+            "title": deck.get("title", slug),
+            "file": deck.get("file", ""),
+            "fileId": deck.get("fileId", ""),
+            "questions": len(deck.get("questions", [])),
+            "cards": cards,
+            "_subject": deck.get("subjectSlug", ""),
+            "_subjectName": deck.get("subject", ""),
+        })
+        total_q += len(deck.get("questions", []))
+        total_c += cards
+    for e in extras:
+        sub = next((x for x in subjects if x["slug"] == e["_subject"]), None)
+        if sub is None:
+            sub = {"slug": e["_subject"], "name": e["_subjectName"] or e["_subject"], "lectures": []}
+            subjects.append(sub)
+        sub["lectures"].append({k: v for k, v in e.items() if not k.startswith("_")})
+    for sub in subjects:
+        sub["lectures"].sort(key=lambda l: l["slug"])
+
     subjects.sort(key=lambda s: s["name"])
     os.makedirs(OUT_S, exist_ok=True)
     index = {

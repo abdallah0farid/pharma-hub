@@ -520,6 +520,9 @@ const PH = (() => {
     'subj.planLine': 'About {n} file(s) a day',
     'subj.setDate': 'Set the exam date',
     'subj.quickQuiz': 'Quick quiz · 10',
+    'subj.cardsLine': '{n} cards, one lecture at a time',
+    'subj.questionsLine': '{n} questions with the answer shown',
+
     'plan.title': 'Exam countdown and plan',
     'plan.lead': 'Pick the exam date for a subject. The site counts the days left and splits the files you have not marked done over them.',
     'plan.date': 'Exam date',
@@ -582,6 +585,9 @@ const PH = (() => {
     'subj.planLine': 'حوالي {n} ملف في اليوم',
     'subj.setDate': 'حدد تاريخ الامتحان',
     'subj.quickQuiz': 'كويز سريع · 10',
+    'subj.cardsLine': '{n} كارت، محاضرة محاضرة',
+    'subj.questionsLine': '{n} سؤال مع الإجابة الصح',
+
     'plan.title': 'العد التنازلي وخطة المراجعة',
     'plan.lead': 'حدد تاريخ امتحان المادة، والموقع بيحسب الأيام الباقية ويقسم الملفات اللي لسه مخلصتهاش عليها.',
     'plan.date': 'تاريخ الامتحان',
@@ -815,7 +821,10 @@ const PH = (() => {
       .then((d) => {
         const map = {};
         (d.subjects || []).forEach((sub) => (sub.lectures || []).forEach((l) => {
-          map[l.fileId] = { slug: l.slug, questions: l.questions, cards: l.cards };
+          const rec = { slug: l.slug, questions: l.questions, cards: l.cards, title: l.title, subject: sub.slug };
+          if (l.fileId) map[l.fileId] = rec;
+          if (l.file) map[studyKey(l.file)] = rec;
+          map['slug:' + l.slug] = rec;
         }));
         state.study = map;
         return map;
@@ -824,8 +833,19 @@ const PH = (() => {
     return state.studyPromise;
   }
 
+  const studyKey = (name) => String(name || '').toLowerCase().replace(/\s+/g, ' ').trim();
+
+  /* One lecture's practice sets. The index can be keyed by the Drive id or, for a
+     lecture served from this site, by its file name; either one finds it. */
+  function studyOf(f) {
+    if (!f || !state.study) return null;
+    return state.study[f.id] || state.study[studyKey(f.name)] || null;
+  }
+
+  const studyBySlug = (slug) => (state.study && state.study['slug:' + slug]) || null;
+
   function studyRow(f) {
-    const s = state.study && state.study[f.id];
+    const s = studyOf(f);
     if (!s) return '';
     const bits = [];
     // A lecture only shows the Questions chip once a question set exists for it.
@@ -1282,17 +1302,32 @@ const PH = (() => {
       <div class="toolbar" style="margin-top:20px;margin-bottom:0">
         ${s.folderUrl ? `<a class="btn btn-sm" href="${s.folderUrl}" target="_blank" rel="noopener">${icon('folder')}${t('subject.filesFolder')}</a>` : ''}
         ${files.length ? `<a class="btn btn-sm btn-primary" href="/review?s=${esc(s.slug)}">${icon('spark')}${t('subject.review')}</a>` : ''}
-        ${files.some((f) => state.study && state.study[f.id] && state.study[f.id].questions > 0)
+        ${files.some((f) => { const st = studyOf(f); return st && st.questions > 0; })
           ? `<a class="btn btn-sm btn-primary" href="/mock?s=${esc(s.slug)}">${icon('quiz')}${t('subject.mock')}</a>` : ''}
         ${files.length ? `<a class="btn btn-sm btn-ghost" href="/search?s=${s.slug}">${icon('search')}${t('subject.searchInside')}</a>` : ''}
         ${files.length ? `<a class="btn btn-sm btn-ghost" href="/quiz?s=${s.slug}">${icon('quiz')}${t('subject.exam')}</a>` : ''}
         ${files.length ? `<a class="btn btn-sm btn-ghost" href="/quiz?s=${s.slug}&quick=1">${icon('quiz')}${t('subj.quickQuiz')}</a>` : ''}
+        ${cardCount > 0 ? `<a class="btn btn-sm btn-primary" href="/cards?s=${esc(s.slug)}" data-cards-link>${icon('cards')}${t('file.cards')} · ${cardCount}</a>` : ''}
         ${files.length ? `<a class="btn btn-sm btn-ghost" href="/glossary?s=${s.slug}">${icon('book')}${t('subject.glossary')}</a>` : ''}
         ${files.length ? `<a class="btn btn-sm btn-ghost" href="/card?s=${s.slug}">${icon('spark')}${t('subject.card')}</a>` : ''}
       </div>
-      <p class="study-note" data-study-note></p>`;
+      <p class="study-note" data-study-note></p>
+      ${cardCount > 0 ? `<div class="study-strip">
+        <a class="study-tile" href="/cards?s=${esc(s.slug)}">
+          <span class="study-tile-ico">${icon('cards')}</span>
+          <span class="study-tile-body"><b>${t('file.cards')}</b><em>${tv('subj.cardsLine', { n: cardCount })}</em></span>
+          <span class="study-tile-go">${icon('arrow')}</span>
+        </a>
+        <a class="study-tile" href="/quiz?s=${esc(s.slug)}">
+          <span class="study-tile-ico">${icon('quiz')}</span>
+          <span class="study-tile-body"><b>${t('subject.exam')}</b><em>${tv('subj.questionsLine', { n: quizCount })}</em></span>
+          <span class="study-tile-go">${icon('arrow')}</span>
+        </a>
+      </div>` : ''}`;
 
-    const withStudy = files.filter((f) => state.study && state.study[f.id]).length;
+    const withStudy = files.filter((f) => studyOf(f)).length;
+    const cardCount = files.reduce((n, f) => { const st = studyOf(f); return n + (st ? st.cards || 0 : 0); }, 0);
+    const quizCount = files.reduce((n, f) => { const st = studyOf(f); return n + (st ? st.questions || 0 : 0); }, 0);
     const drawStudyNote = () => {
       const noteEl = $('[data-study-note]');
       if (noteEl) {
@@ -1740,7 +1775,10 @@ const PH = (() => {
     }
     function drawLinks() {
       if (!linksEl) return;
+      const st = studyBySlug(deck.slug);
       linksEl.innerHTML = `
+        ${st && st.cards ? `<a class="btn btn-sm btn-primary" href="/cards?f=${encodeURIComponent(deck.slug)}">${icon('cards')}${esc(t('file.cards'))} · ${st.cards}</a>` : ''}
+        ${st && st.questions ? `<a class="btn btn-sm" href="/quiz?f=${encodeURIComponent(deck.slug)}">${icon('quiz')}${esc(t('subject.exam'))} · ${st.questions}</a>` : ''}
         <a class="btn btn-sm" href="${deck.deckUrl}" download>${icon('download')}PowerPoint</a>
         ${deck.mindmapUrl ? `<a class="btn btn-sm" href="${deck.mindmapUrl}" target="_blank" rel="noopener">${icon('spark')}${esc(t('deck.mindmap'))}</a>` : ''}
         ${deck.original.download ? `<a class="btn btn-sm btn-ghost" href="${deck.original.download}">${icon('download')}${esc(t('deck.originalFile'))}</a>` : ''}`;
@@ -2252,7 +2290,7 @@ const PH = (() => {
   function openFileMenu(id) {
     const f = state.lib && state.lib.files.find((x) => x.id === id);
     if (!f) return;
-    const st = state.study && state.study[id];
+    const st = studyOf(f);
     const slug = st ? st.slug : '';
     closeFileMenu();
     const items = [];
@@ -2507,7 +2545,7 @@ const PH = (() => {
     buildShare();
     buildEmblem();
     const page = document.body.dataset.page;
-    if (page === 'home' || page === 'subject' || page === 'search') await loadStudyIndex();
+    if (page === 'home' || page === 'subject' || page === 'search' || page === 'deck') await loadStudyIndex();
     try {
       if (page === 'home') await renderHome();
       else if (page === 'subjects') await renderSubjects();

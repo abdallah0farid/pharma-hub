@@ -1652,3 +1652,22 @@ html[data-theme="light"] .hero-credit-name::after{
     rgba(10,127,168,0) 344deg,
     rgba(10,127,168,0) 360deg);
 }
+
+/* the two study tiles on a subject page: flashcards and the subject exam, so
+   neither is hidden behind a menu on a lecture row */
+.study-strip { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 18px; }
+.study-tile { display: flex; align-items: center; gap: 12px; padding: 14px 16px; border-radius: 16px; border: 1px solid rgba(0, 229, 255, 0.28); background: linear-gradient(160deg, rgba(0, 229, 255, 0.10), rgba(168, 85, 247, 0.07)); text-decoration: none; color: var(--text); transition: border-color .15s ease, transform .15s ease; }
+.study-tile:hover { border-color: var(--cyan); transform: translateY(-1px); }
+.study-tile-ico { display: inline-flex; align-items: center; justify-content: center; width: 38px; height: 38px; flex: 0 0 38px; border-radius: 12px; background: rgba(0, 229, 255, 0.14); color: var(--cyan); }
+.study-tile-ico svg { width: 20px; height: 20px; }
+.study-tile-body { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
+.study-tile-body b { font-size: 0.98rem; }
+.study-tile-body em { font-style: normal; font-size: 0.76rem; color: var(--muted); }
+.study-tile-go { margin-inline-start: auto; color: var(--cyan); display: inline-flex; }
+.study-tile-go svg { width: 16px; height: 16px; }
+@media (max-width: 520px) {
+  .study-strip { grid-template-columns: 1fr; gap: 10px; }
+  .study-tile { padding: 12px 13px; }
+  .study-tile-body b { font-size: 0.92rem; }
+}
+html[data-theme="light"] .study-tile { border-color: rgba(0, 150, 190, 0.3); background: linear-gradient(160deg, rgba(0, 150, 190, 0.1), rgba(140, 80, 200, 0.06)); color: #0C1524; }

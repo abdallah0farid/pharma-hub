@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T14:20:12+02:00",
+ "generatedAt": "2026-12-25T20:47:59+02:00",
  "note": "Abdallah's own question banks, kept exactly as he wrote them: his numbering, his options and his answer key. They are not exam questions set by the doctor.",
  "subjects": [
   {
@@ -7,12 +7,12 @@
    "name": "Analytical chemistry 1",
    "lectures": [
     {
-     "slug": "anl-introduction",
-     "title": "Introduction to qualitative inorganic analysis",
-     "file": "introduction_finalRED1.pdf",
-     "fileId": "1WcoJsdpO95kR81PYGaajnpk0H4vkzxf-",
+     "slug": "anl-anions",
+     "title": "Qualitative analysis of anions",
+     "file": "Anions متعدل.pdf",
+     "fileId": "1l9LvHvW6WozkI8nNfgyWcMmQPQc_S_lX",
      "questions": 0,
-     "cards": 14
+     "cards": 12
     },
     {
      "slug": "anl-gravimetry",
@@ -23,12 +23,12 @@
      "cards": 14
     },
     {
-     "slug": "anl-anions",
-     "title": "Qualitative analysis of anions",
-     "file": "Anions متعدل.pdf",
-     "fileId": "1l9LvHvW6WozkI8nNfgyWcMmQPQc_S_lX",
+     "slug": "anl-introduction",
+     "title": "Introduction to qualitative inorganic analysis",
+     "file": "introduction_finalRED1.pdf",
+     "fileId": "1WcoJsdpO95kR81PYGaajnpk0H4vkzxf-",
      "questions": 0,
-     "cards": 12
+     "cards": 14
     }
    ]
   },
@@ -51,6 +51,38 @@
      "fileId": "1FlXdwZ2_XtM_qeWELxW8y16YZceh2s-U",
      "questions": 18,
      "cards": 10
+    },
+    {
+     "slug": "eng-lecture-3",
+     "title": "Session 3 — Report writing",
+     "file": "lecture 3.pptx",
+     "fileId": "1FmdD7nm_QDzWnduh2Fth5lEWd7IHxVJ5",
+     "questions": 16,
+     "cards": 10
+    },
+    {
+     "slug": "eng-lecture-4",
+     "title": "Session 4 — Writing an official e-mail",
+     "file": "Lecture 4.pptx",
+     "fileId": "1FnWSFrZjiROtjWxZXnD9KWErsGrQnaZ4",
+     "questions": 17,
+     "cards": 10
+    },
+    {
+     "slug": "eng-lecture-5",
+     "title": "Session 5 — Writing a CV",
+     "file": "lecture 5.pptx",
+     "fileId": "1FpDflL7ANNUNRDA79UfnOC4UVACDtaq-",
+     "questions": 15,
+     "cards": 10
+    },
+    {
+     "slug": "eng-lecture-6",
+     "title": "Session 6 — Presenting in English",
+     "file": "lecture 6.pptx",
+     "fileId": "1FpFtxcqTkCVXKp-2Le6NmfYiMW8bXoCH",
+     "questions": 20,
+     "cards": 10
     }
    ]
   },
@@ -67,18 +99,18 @@
      "cards": 15
     },
     {
-     "slug": "med-phytotherapy",
-     "title": "Introduction to phytotherapy",
-     "file": "Lecture 7.pdf",
-     "fileId": "1ybVKOmndJKjzhtvaviRIg03eC9vRVnpD",
-     "questions": 0,
-     "cards": 13
-    },
-    {
      "slug": "med-collection-drying",
      "title": "Collection and drying of medicinal plants",
      "file": "collection and drying lect 2 dina.pdf",
      "fileId": "1rLEMtJ7_jW5eALvJ94N8NU7Toh6tCJZu",
+     "questions": 0,
+     "cards": 13
+    },
+    {
+     "slug": "med-phytotherapy",
+     "title": "Introduction to phytotherapy",
+     "file": "Lecture 7.pdf",
+     "fileId": "1ybVKOmndJKjzhtvaviRIg03eC9vRVnpD",
      "questions": 0,
      "cards": 13
     }
@@ -103,14 +135,6 @@
      "fileId": "1nbCd75YNlfoG1X3irIoxHZEfxDlb5bzJ",
      "questions": 60,
      "cards": 38
-    },
-    {
-     "slug": "org-stereochemistry",
-     "title": "Stereochemistry",
-     "file": "Stereo part.pdf",
-     "fileId": "1ukwdmrcC8XMXwpmZSNPHvm-VX7LCeSwh",
-     "questions": 100,
-     "cards": 65
     },
     {
      "slug": "org-atomic-structure-alkanes",
@@ -167,6 +191,14 @@
      "fileId": "1jL4UwVIMe3xTypV7NyYAY_a57VTxH6Ep",
      "questions": 0,
      "cards": 12
+    },
+    {
+     "slug": "org-stereochemistry",
+     "title": "Stereochemistry",
+     "file": "Stereo part.pdf",
+     "fileId": "1ukwdmrcC8XMXwpmZSNPHvm-VX7LCeSwh",
+     "questions": 100,
+     "cards": 65
     }
    ]
   },
@@ -175,36 +207,12 @@
    "name": "Orientation 1",
    "lectures": [
     {
-     "slug": "ori-what-is-pharmacy",
-     "title": "What is pharmacy",
-     "file": "1- Orientation to Pharmacy -1.pdf",
-     "fileId": "1LidrUu2cYHez8I7OYdR1rlPoAH3G1HJN",
-     "questions": 0,
-     "cards": 11
-    },
-    {
-     "slug": "ori-routes",
-     "title": "Routes of drug administration",
-     "file": "5- Routes of drug administrations.pdf",
-     "fileId": "1m686WnJOWROVTrpbxLTTxZEzLSocxK6b",
-     "questions": 0,
-     "cards": 11
-    },
-    {
      "slug": "ori-history",
      "title": "History of pharmacy",
      "file": "7- History of Pharmacy.pdf",
      "fileId": "1htd8CYfW12YhYLauWcqIBAInW77-1naJ",
      "questions": 0,
      "cards": 16
-    },
-    {
-     "slug": "ori-pharmacy-education",
-     "title": "Pharmacy education and the departments of the faculty",
-     "file": "2- Orientation to Pharmacy -2.pdf",
-     "fileId": "1J5f5hv7nqPpNfwyK9w4Suek25ERIHXop",
-     "questions": 0,
-     "cards": 10
     },
     {
      "slug": "ori-organizations-information",
@@ -223,12 +231,36 @@
      "cards": 9
     },
     {
+     "slug": "ori-pharmacy-education",
+     "title": "Pharmacy education and the departments of the faculty",
+     "file": "2- Orientation to Pharmacy -2.pdf",
+     "fileId": "1J5f5hv7nqPpNfwyK9w4Suek25ERIHXop",
+     "questions": 0,
+     "cards": 10
+    },
+    {
      "slug": "ori-prescription",
      "title": "The prescription",
      "file": "6- Prescription -.pdf",
      "fileId": "1M2PnAVEpgfNhM67bMr4vEeJ669kiBtRf",
      "questions": 0,
      "cards": 13
+    },
+    {
+     "slug": "ori-routes",
+     "title": "Routes of drug administration",
+     "file": "5- Routes of drug administrations.pdf",
+     "fileId": "1m686WnJOWROVTrpbxLTTxZEzLSocxK6b",
+     "questions": 0,
+     "cards": 11
+    },
+    {
+     "slug": "ori-what-is-pharmacy",
+     "title": "What is pharmacy",
+     "file": "1- Orientation to Pharmacy -1.pdf",
+     "fileId": "1LidrUu2cYHez8I7OYdR1rlPoAH3G1HJN",
+     "questions": 0,
+     "cards": 11
     }
    ]
   },
@@ -236,6 +268,38 @@
    "slug": "terminology-1",
    "name": "Terminology 1",
    "lectures": [
+    {
+     "slug": "term-blood",
+     "title": "Disorders of the blood and blood forming organs",
+     "file": "04. Disorders of Blood and Blood Forming Organs.pdf",
+     "fileId": "11Rq6wjc2BxmsjB9ggTiy5PzVjGstM48U",
+     "questions": 0,
+     "cards": 11
+    },
+    {
+     "slug": "term-body-fluids-numbers",
+     "title": "Body fluids, substances, colours, numbers and abbreviations",
+     "file": "MD 101 lec 5 body fluids +substances+numbers.pdf",
+     "fileId": "1JwfKfj4BPS8Z4Rb2wdkKrF2v2DgK0gpV",
+     "questions": 0,
+     "cards": 16
+    },
+    {
+     "slug": "term-cardiovascular",
+     "title": "Disorders of the cardiovascular system",
+     "file": "03. Disorders of Cardiovascular System.pdf",
+     "fileId": "1-5KoNV9AWgzaUq-mCXAy19Umz4mH7CqH",
+     "questions": 0,
+     "cards": 13
+    },
+    {
+     "slug": "term-introduction",
+     "title": "Introduction to medical terminology",
+     "file": "MD 101 lec 1 and 2 SCU.pdf",
+     "fileId": "1u_M4xc2sSlOjoO-3P0NQtJ5o822oHiax",
+     "questions": 0,
+     "cards": 9
+    },
     {
      "slug": "term-musculoskeletal",
      "title": "Disorders of the musculoskeletal system",
@@ -253,44 +317,12 @@
      "cards": 15
     },
     {
-     "slug": "term-cardiovascular",
-     "title": "Disorders of the cardiovascular system",
-     "file": "03. Disorders of Cardiovascular System.pdf",
-     "fileId": "1-5KoNV9AWgzaUq-mCXAy19Umz4mH7CqH",
-     "questions": 0,
-     "cards": 13
-    },
-    {
-     "slug": "term-blood",
-     "title": "Disorders of the blood and blood forming organs",
-     "file": "04. Disorders of Blood and Blood Forming Organs.pdf",
-     "fileId": "11Rq6wjc2BxmsjB9ggTiy5PzVjGstM48U",
-     "questions": 0,
-     "cards": 11
-    },
-    {
      "slug": "term-respiratory-digestive",
      "title": "Disorders of the respiratory and digestive systems",
      "file": "05. Disorders Respiratory & Digestive Systems.pdf",
      "fileId": "1mfHEi9zSZINzqecGT_msNwHv4FSFhEMl",
      "questions": 0,
      "cards": 12
-    },
-    {
-     "slug": "term-body-fluids-numbers",
-     "title": "Body fluids, substances, colours, numbers and abbreviations",
-     "file": "MD 101 lec 5 body fluids +substances+numbers.pdf",
-     "fileId": "1JwfKfj4BPS8Z4Rb2wdkKrF2v2DgK0gpV",
-     "questions": 0,
-     "cards": 16
-    },
-    {
-     "slug": "term-introduction",
-     "title": "Introduction to medical terminology",
-     "file": "MD 101 lec 1 and 2 SCU.pdf",
-     "fileId": "1u_M4xc2sSlOjoO-3P0NQtJ5o822oHiax",
-     "questions": 0,
-     "cards": 9
     },
     {
      "slug": "term-specialists",
@@ -304,8 +336,8 @@
   }
  ],
  "totals": {
-  "lectures": 33,
-  "questions": 343,
-  "cards": 628
+  "lectures": 37,
+  "questions": 411,
+  "cards": 668
  }
 }

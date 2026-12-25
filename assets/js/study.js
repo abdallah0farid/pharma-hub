@@ -92,6 +92,7 @@ const STUDY = (() => {
       'cards.onlyUnknown': 'Only the ones I missed',
       'cards.shuffle': 'Shuffle',
       'cards.done': 'Deck finished',
+      'cards.none': 'No flashcards for this subject yet.',
       'cards.progress': '{i} / {n} · {k} known',
       'prog.title': 'Progress and mistakes',
       'prog.bySubject': 'Accuracy by subject',
@@ -200,6 +201,7 @@ const STUDY = (() => {
       'cards.onlyUnknown': 'اللي غلطت فيه بس',
       'cards.shuffle': 'اخلط',
       'cards.done': 'خلصت الكروت',
+      'cards.none': 'مفيش فلاش كاردز للمادة دي لسه.',
       'cards.progress': '{i} / {n} · {k} عرفتها',
       'prog.title': 'التقدم والأخطاء',
       'prog.bySubject': 'نسبة الصح لكل مادة',
@@ -798,7 +800,9 @@ const STUDY = (() => {
     const idx = await data();
     if (qs.get('f')) return cardsStart(qs.get('f'));
     const s = read();
-    const subjHtml = idx.subjects.map((sub) => {
+    const only = qs.get('s');
+    const list = only ? idx.subjects.filter((x) => x.slug === only) : idx.subjects;
+    const subjHtml = list.map((sub) => {
       const rows = sub.lectures.map((l) => {
         const known = (s.cards[l.slug] && s.cards[l.slug].known || []).length;
         return `<div class="study-row">
@@ -808,7 +812,7 @@ const STUDY = (() => {
       }).join('');
       return `<div class="study-subject"><div class="study-subject-head"><h3>${esc(sub.name)}</h3></div>${rows}</div>`;
     }).join('');
-    root.innerHTML = `<div class="quiz-setup">${subjHtml}</div>`;
+    root.innerHTML = `<div class="quiz-setup">${subjHtml || `<p class="note-line">${esc(t('cards.none'))}</p>`}</div>`;
   }
 
   async function cardsStart(slug) {
