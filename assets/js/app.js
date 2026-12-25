@@ -528,6 +528,8 @@ const PH = (() => {
     'rev.chip': 'Revision',
     'subj.lectures': 'Lectures',
     'file.narration': '{m} min of narration',
+    'file.narrationOne': '1 min of narration',
+    'file.narrationTwo': '2 min of narration',
     'subj.lecturesLead': '{n} lectures, each with its pages and its own narration.',
     'subj.questionsLine': '20 random questions out of {n}, answered one by one',
 
@@ -599,6 +601,8 @@ const PH = (() => {
     'rev.chip': 'المراجعة',
     'subj.lectures': 'المحاضرات',
     'file.narration': 'شرح {m} دقايق',
+    'file.narrationOne': 'شرح دقيقة واحدة',
+    'file.narrationTwo': 'شرح دقيقتين',
     'subj.lecturesLead': '{n} محاضرة، كل واحدة بصفحاتها وشرحها لوحدها.',
     'subj.questionsLine': '٢٠ سؤال عشوائي من {n}، إجابة ورا إجابة',
 
@@ -1035,7 +1039,9 @@ const PH = (() => {
     const favOn = S ? S.isFav(f.id) : false;
     const favLabel = t(favOn ? 'fav.remove' : 'fav.add');
     const pagesLabel = f.pages ? `<span>${fmtNum(f.pages)} ${isPptx ? t('file.slides') : t('file.pages')}</span>` : '';
-    const narrLabel = f.narrationSeconds ? `<span>${tv('file.narration', { m: Math.max(1, Math.round(f.narrationSeconds / 60)) })}</span>` : '';
+    const narrMins = f.narrationSeconds ? Math.max(1, Math.round(f.narrationSeconds / 60)) : 0;
+    const narrKey = narrMins === 1 ? 'file.narrationOne' : narrMins === 2 ? 'file.narrationTwo' : 'file.narration';
+    const narrLabel = f.narrationSeconds ? `<span>${tv(narrKey, { m: narrMins })}</span>` : '';
     const lec = f.lecture ? `<span class="lecture-tag">${t('file.lecture')} ${f.lecture}</span>` : '';
     const subj = opts.showSubject && state.lib
       ? `<span>${esc((state.lib.subjects.find((s) => s.slug === f.subject) || {}).name || '')}</span>` : '';
