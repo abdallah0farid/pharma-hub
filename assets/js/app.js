@@ -1277,6 +1277,9 @@ const PH = (() => {
     document.title = s.name + ' · PHARMA HUB';
     document.body.style.setProperty('--accent', s.color);
     const files = filesOf(slug);
+    /* counts the hero shows before the file list: cards and questions across the subject */
+    const cardCount = files.reduce((n, f) => { const st = studyOf(f); return n + (st ? st.cards || 0 : 0); }, 0);
+    const quizCount = files.reduce((n, f) => { const st = studyOf(f); return n + (st ? st.questions || 0 : 0); }, 0);
 
     const hero = $('[data-subject-hero]');
     hero.style.setProperty('--accent', s.color);
@@ -1326,8 +1329,6 @@ const PH = (() => {
       </div>` : ''}`;
 
     const withStudy = files.filter((f) => studyOf(f)).length;
-    const cardCount = files.reduce((n, f) => { const st = studyOf(f); return n + (st ? st.cards || 0 : 0); }, 0);
-    const quizCount = files.reduce((n, f) => { const st = studyOf(f); return n + (st ? st.questions || 0 : 0); }, 0);
     const drawStudyNote = () => {
       const noteEl = $('[data-study-note]');
       if (noteEl) {
