@@ -1,0 +1,118 @@
+{
+ "slug": "cs-week-4-word-processors",
+ "title": "Week 4 — Word Processors",
+ "subject": "Computer science",
+ "subjectSlug": "computer-science",
+ "original": {
+  "name": "cs-week-4-word-processors.pdf",
+  "download": "/files/cs-week-4-word-processors.pdf"
+ },
+ "deckUrl": "/files/cs-week-4-word-processors.pdf",
+ "deckLabel": "PDF",
+ "mindmapUrl": null,
+ "narration": {
+  "lang": "ar",
+  "note": "Arabic explanation with the technical terms kept in English, the way he studies.",
+  "voiceStatus": "ready"
+ },
+ "slides": [
+  {
+   "n": 1,
+   "image": "/derived/cs-week-4-word-processors/page-01.jpg",
+   "audio": "/derived/cs-week-4-word-processors/page-01.mp3",
+   "text": "السلايد دي غلاف المحاضرة. الكورس اسمه CS50's Introduction to Computer Science، والمحاضرة من إعداد د. سارة شبايك من قسم الميكروبيولوجي والمناعة، والشرائح معمولة على Microsoft 365. الكورس نفسه تبع جامعة هارفارد ومتاح تحت رخصة Creative Commons، يعني مسموح يتشارك ويتعدّل بشرط ذكر المصدر ومن غير استخدام تجاري. من السلايد الجاية نبدأ ندخل في الموضوع نفسه.",
+   "audioSeconds": 26.6
+  },
+  {
+   "n": 2,
+   "image": "/derived/cs-week-4-word-processors/page-02.jpg",
+   "audio": "/derived/cs-week-4-word-processors/page-02.mp3",
+   "text": "عنوان المحاضرة: الـ Word Processors، يعني برامج معالجة النصوص. إحنا بنستخدم البرامج دي كل يوم من غير ما نفكر إنها برامج كاملة، والكلام الجاي هيوريك إيه اللي جواها، وإزاي اتطورت من مكنة شبه الآلة الكاتبة لحد تطبيق على الموبايل.",
+   "audioSeconds": 16.5
+  },
+  {
+   "n": 3,
+   "image": "/derived/cs-week-4-word-processors/page-03.jpg",
+   "audio": "/derived/cs-week-4-word-processors/page-03.mp3",
+   "text": "تعريف: الـ Word Processor برنامج كمبيوتر بتكتب بيه المستندات وتعدّلها، وترتّب شكل النص، وتشوف على الشاشة شكل الورقة قبل الطباعة. آخر حاجة دي اسمها WYSIWYG، اختصار What You See Is What You Get، يعني اللي بتشوفه على الشاشة هو نفسه اللي هيطلع في الورقة. الفكرة دي هي أهم فرق بينه وبين برامج الكتابة القديمة اللي كانت بتكتب نص من غير شكل.",
+   "audioSeconds": 25.7
+  },
+  {
+   "n": 4,
+   "image": "/derived/cs-week-4-word-processors/page-04.jpg",
+   "audio": "/derived/cs-week-4-word-processors/page-04.mp3",
+   "text": "التاريخ: البرامج دي عمرها طويل. أول الأجهزة كانت مكنات مستقلة شبه الآلة الكاتبة، ظهرت في الستينات. ميزتها الكبيرة إنك تعدّل من غير ما تعيد كتابة الورقة كلها. بعدها بقى فيها حفظ على قرص، وتنسيق أشكال، وتصحيح إملائي. وفي التمانينات اتنقلت من المكنات المستقلة للكمبيوتر الشخصي، ومعاها بدأت الحكاية اللي إحنا عايشينها دلوقتي.",
+   "audioSeconds": 25.6
+  },
+  {
+   "n": 5,
+   "image": "/derived/cs-week-4-word-processors/page-05.jpg",
+   "audio": "/derived/cs-week-4-word-processors/page-05.mp3",
+   "text": "بداية الكمبيوتر: في أول أيام الـ PC كانت برامج تحرير النصوص بتعمل التحرير الأساسي بس، من غير WYSIWYG. وبعدها ظهر WordPerfect وبقى من أشهر البرامج في العالم. ومع الوقت كسبت برامج الـ WYSIWYG زي Microsoft Word وبقت هي المسيطرة في التسعينات. والـ WYSIWYG نفسه بيعتمد على شاشات جرافيك عالية الدقة اسمها bit-mapped displays، من غيرها مكنش ينفع تشوف الشكل النهائي.",
+   "audioSeconds": 31.5
+  },
+  {
+   "n": 6,
+   "image": "/derived/cs-week-4-word-processors/page-06.jpg",
+   "audio": "/derived/cs-week-4-word-processors/page-06.mp3",
+   "text": "المميزات: المعالجات بتسهّل الكتابة والتعديل، وأهمها إنك تقص وتلزق النص. وفيها قاموس للتصحيح الإملائي، ومدقق نحوي، ومكتبة خطوط وأحجام، وتنسيق للفقرات والصفحات، وبحث واستبدال، وعدّ كلمات. وكمان قوالب جاهزة للخطابات والمذكرات والـ résumé، وميزة الـ mail merge اللي بتطلع نسخ كتير بأسماء وعناوين مختلفة من ليستة واحدة، زي دعوات لمجموعة ناس في مرة واحدة.",
+   "audioSeconds": 31.8
+  },
+  {
+   "n": 7,
+   "image": "/derived/cs-week-4-word-processors/page-07.jpg",
+   "audio": "/derived/cs-week-4-word-processors/page-07.mp3",
+   "text": "الاستخدامات: ممكن تكتب بيه كتاب كامل، أو مستند محتاج تنسيق، أو توثيق مساعدة لمنتج، أو يومياتك، أو خطاب لشخص أو لأكتر، أو خطة تسويق، أو مذكرة للموظفين، أو تقرير، أو الـ résumé بتاعك. يعني أي حاجة مكتوبة ومحتاجة شكل مرتب، البرنامج ده هو المكان الطبيعي ليها، وده اللي يخليه من أكتر البرامج استخدامًا في الدنيا.",
+   "audioSeconds": 28.2
+  },
+  {
+   "n": 8,
+   "image": "/derived/cs-week-4-word-processors/page-08.jpg",
+   "audio": "/derived/cs-week-4-word-processors/page-08.mp3",
+   "text": "السحابة: مع الـ cloud computing بقى ممكن تفتح معالج نصوص من المتصفح، وتخزّن ملفاتك على سيرفر بعيد وتوصلها من أي جهاز متصل بالإنترنت. والميزة الكبيرة إن فريق متفرق في بلاد مختلفة يقدر يشتغل على نفس الملف في نفس الوقت. أشهر الأمثلة Google Docs وMicrosoft Word Online اللي جوه Office 365، والاتنين مجانيين بأساسيات كافية لأي طالب.",
+   "audioSeconds": 27.4
+  },
+  {
+   "n": 9,
+   "image": "/derived/cs-week-4-word-processors/page-09.jpg",
+   "audio": "/derived/cs-week-4-word-processors/page-09.mp3",
+   "text": "الموبايل: نفس الفكرة وصلت للموبايل. فيه تطبيقات معالجة نصوص للـ iOS والـ Android على الموبايل والتابلت، فتقدر تفتح ملفك وتعدّل فيه وإنت مش قاعد على الكمبيوتر. ملاحظة صغيرة: السلايد مكتوب فيها Spreedsheet وده غلطة كتابة في الشرائح، والمقصود معالجات النصوص على الموبايل، مش الجداول.",
+   "audioSeconds": 21.9
+  },
+  {
+   "n": 10,
+   "image": "/derived/cs-week-4-word-processors/page-10.jpg",
+   "audio": "/derived/cs-week-4-word-processors/page-10.mp3",
+   "text": "بدائل مجانية: لو مش عايز Microsoft Word، فيه بدائل مفتوحة المصدر شغالة كويس: Zoho Writer وLibreOffice Writer وWPS Office Writer. مصطلح open source يعني الكود متاح للكل، وعادةً البرامج دي مجانية وبتفتح نفس صيغ الملفات، فممكن تفتح شغل زميلك وتكمّل عليه من غير ما تدفع اشتراك.",
+   "audioSeconds": 22.6
+  },
+  {
+   "n": 11,
+   "image": "/derived/cs-week-4-word-processors/page-11.jpg",
+   "audio": "/derived/cs-week-4-word-processors/page-11.mp3",
+   "text": "المقارنة: السلايد دي بتقارن أربع حاجات: الـ Word Processor، والـ Text Editor، والـ Text Formatter، والـ Desktop Publishing System. الأربعة بيكتبوا نص، لكن كل واحد فيهم مستواه مختلف في التحكم في الشكل. السلايدات الجاية بتشرح كل واحد لوحده، والفرق بينهم هو سؤال امتحان متكرر، فخد بالك من الترتيب.",
+   "audioSeconds": 25.0
+  },
+  {
+   "n": 12,
+   "image": "/derived/cs-week-4-word-processors/page-12.jpg",
+   "audio": "/derived/cs-week-4-word-processors/page-12.mp3",
+   "text": "محررات النصوص: الـ Text Editor برنامج فيه المميزات الأساسية بس، بيشتغل على النص العادي من غير تنسيق، وبيضيف ويشيل ويغيّر حروف في الملف. أكتر ناس بتستخدمه المبرمجين، لأن فيه إضافات بتساعد على كتابة الكود. أمثلة: Notepad وNotepad++ وVisual Studio Code وVIM وAtom وNano. يعني هو أخف وأبسط من معالج النصوص، ومش بديل عنه في الشغل المكتبي.",
+   "audioSeconds": 32.4
+  },
+  {
+   "n": 13,
+   "image": "/derived/cs-week-4-word-processors/page-13.jpg",
+   "audio": "/derived/cs-week-4-word-processors/page-13.mp3",
+   "text": "منسّقات النصوص: الـ Text Formatter برنامج بيديك تحكم أكبر في شكل المستند، وده مهم في الأبحاث والملفات العلمية والرياضية اللي فيها معادلات. عيبه إنه أصعب في التعلم، لأنك بتكتب أوامر التنسيق جوه النص بنفسك، مش البرنامج هو اللي بيخبيها زي معالج النصوص. أشهر مثالين: TeX وLaTeX، والاتنين مستخدمين في الجامعات في الأبحاث والكتب العلمية.",
+   "audioSeconds": 28.2
+  },
+  {
+   "n": 14,
+   "image": "/derived/cs-week-4-word-processors/page-14.jpg",
+   "audio": "/derived/cs-week-4-word-processors/page-14.mp3",
+   "text": "النشر المكتبي: الـ Desktop Publishing أقوى وأعقد من معالج النصوص. بيديك تحكم أدق في التصميم، خصوصًا للمستندات اللي فيها جرافيك كتير، وبيدعم الطباعة بالألوان الكاملة. فيه مميزات الكتابة، وزيادة عليها تصميم حر بيجمع النص والصورة مع بعض للإعلانات والمجلات والكتب. أمثلة: Adobe InDesign وCanva وMicrosoft Publisher. بكده تكون خدت الفرق بين الأربعة أنواع.",
+   "audioSeconds": 28.9
+  }
+ ]
+}

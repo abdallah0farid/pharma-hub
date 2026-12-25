@@ -938,10 +938,21 @@
    "view": "/files/cs-week-4-word-processors.pdf",
    "preview": "/files/cs-week-4-word-processors.pdf",
    "download": "/files/cs-week-4-word-processors.pdf",
-   "openUrl": "/exam.html?f=%2Ffiles%2Fcs-week-4-word-processors.pdf&n=Week_4_Word_Processors_note.pdf",
+   "openUrl": "/deck?d=cs-week-4-word-processors",
    "local": true,
    "hasText": false,
-   "order": 1
+   "order": 1,
+   "narrationSeconds": 372,
+   "derived": [
+    {
+     "label": "الشرح الصوتي",
+     "kind": "deck",
+     "deck": "cs-week-4-word-processors",
+     "url": "/deck?d=cs-week-4-word-processors",
+     "size": 0,
+     "note": "شرح عربي لكل صفحة، يتشغّل لوحده."
+    }
+   ]
   },
   {
    "id": "local-english-lecture-1",
@@ -993,10 +1004,21 @@
    "view": "/files/cs-week-5-powerpoint.pdf",
    "preview": "/files/cs-week-5-powerpoint.pdf",
    "download": "/files/cs-week-5-powerpoint.pdf",
-   "openUrl": "/exam.html?f=%2Ffiles%2Fcs-week-5-powerpoint.pdf&n=Week_5_PowerPoint_note.pdf",
+   "openUrl": "/deck?d=cs-week-5-powerpoint",
    "local": true,
    "hasText": false,
-   "order": 2
+   "order": 2,
+   "narrationSeconds": 172,
+   "derived": [
+    {
+     "label": "الشرح الصوتي",
+     "kind": "deck",
+     "deck": "cs-week-5-powerpoint",
+     "url": "/deck?d=cs-week-5-powerpoint",
+     "size": 0,
+     "note": "شرح عربي لكل صفحة، يتشغّل لوحده."
+    }
+   ]
   },
   {
    "id": "local-english-lecture-2",

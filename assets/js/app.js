@@ -150,7 +150,7 @@ const PH = (() => {
       'menu.download': 'Download the original',
       'menu.downloadSub': 'Same file, same bytes',
       'menu.close': 'Close',
-      'file.studyNote': 'Practice questions and flashcards are ready for {a} of {b} files.',
+      'file.studyNote': 'Questions and flashcards on {a} of {b} files.',
       'subject.exam': 'Subject exam',
 
       'subject.back': 'All subjects',
@@ -382,7 +382,7 @@ const PH = (() => {
       'menu.download': 'حمّل الأصل',
       'menu.downloadSub': 'نفس الملف ونفس البايتات',
       'menu.close': 'قفل',
-      'file.studyNote': 'الأسئلة والفلاش كاردز جاهزة لـ {a} من {b} ملف.',
+      'file.studyNote': 'الأسئلة والفلاش كاردز على {a} من {b} ملف.',
       'subject.exam': 'امتحان المادة',
 
       'subject.back': 'كل المواد',
@@ -522,9 +522,10 @@ const PH = (() => {
     'subj.quickQuiz': 'Quick quiz · 10',
     'subj.cardsLine': '{n} cards, one lecture at a time',
     'rev.title': 'Questions and revision',
-    'rev.lead': '{n} papers, opened and downloaded exactly as they were sent. No AI narration on these.',
+    'rev.lead': '{n} revision and exam papers.',
     'rev.chip': 'Revision',
     'subj.lectures': 'Lectures',
+    'file.narration': '{m} min narration',
     'subj.lecturesLead': '{n} lectures, each with its pages and its own narration.',
     'subj.questionsLine': '20 random questions out of {n}, answered one by one',
 
@@ -592,9 +593,10 @@ const PH = (() => {
     'subj.quickQuiz': 'كويز سريع · 10',
     'subj.cardsLine': '{n} كارت، محاضرة محاضرة',
     'rev.title': 'الأسئلة والمراجعة',
-    'rev.lead': '{n} ملفات، بتتفتح وتتنزّل زي ما اتبعتت بالظبط، من غير شرح صوتي.',
+    'rev.lead': '{n} ملفات مراجعة وامتحان.',
     'rev.chip': 'المراجعة',
     'subj.lectures': 'المحاضرات',
+    'file.narration': 'شرح {m} دقيقة',
     'subj.lecturesLead': '{n} محاضرة، كل واحدة بصفحاتها وشرحها لوحدها.',
     'subj.questionsLine': '٢٠ سؤال عشوائي من {n}، إجابة ورا إجابة',
 
@@ -1027,6 +1029,7 @@ const PH = (() => {
     const favOn = S ? S.isFav(f.id) : false;
     const favLabel = t(favOn ? 'fav.remove' : 'fav.add');
     const pagesLabel = f.pages ? `<span>${fmtNum(f.pages)} ${isPptx ? t('file.slides') : t('file.pages')}</span>` : '';
+    const narrLabel = f.narrationSeconds ? `<span>${tv('file.narration', { m: Math.max(1, Math.round(f.narrationSeconds / 60)) })}</span>` : '';
     const lec = f.lecture ? `<span class="lecture-tag">${t('file.lecture')} ${f.lecture}</span>` : '';
     const subj = opts.showSubject && state.lib
       ? `<span>${esc((state.lib.subjects.find((s) => s.slug === f.subject) || {}).name || '')}</span>` : '';
@@ -1038,6 +1041,7 @@ const PH = (() => {
           <div class="file-meta">
             ${subj}
             ${pagesLabel}
+            ${narrLabel}
             <span>${fmtSize(f.size)}</span>
             <span>${t('file.added')} ${esc(f.modified)}</span>
             ${lec}
@@ -1825,7 +1829,7 @@ const PH = (() => {
       linksEl.innerHTML = `
         ${st && st.cards ? `<a class="btn btn-sm btn-primary" href="/cards?f=${encodeURIComponent(deck.slug)}">${icon('cards')}${esc(t('file.cards'))} · ${st.cards}</a>` : ''}
         ${st && st.questions ? `<a class="btn btn-sm" href="/quiz?f=${encodeURIComponent(deck.slug)}">${icon('quiz')}${esc(t('subject.exam'))} · ${st.questions}</a>` : ''}
-        <a class="btn btn-sm" href="${deck.deckUrl}" download>${icon('download')}PowerPoint</a>
+        <a class="btn btn-sm" href="${deck.deckUrl}" download>${icon('download')}${esc(deck.deckLabel || 'PowerPoint')}</a>
         ${deck.mindmapUrl ? `<a class="btn btn-sm" href="${deck.mindmapUrl}" target="_blank" rel="noopener">${icon('spark')}${esc(t('deck.mindmap'))}</a>` : ''}
         ${deck.original.download ? `<a class="btn btn-sm btn-ghost" href="${deck.original.download}">${icon('download')}${esc(t('deck.originalFile'))}</a>` : ''}`;
     }

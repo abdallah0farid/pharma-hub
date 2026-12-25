@@ -1,0 +1,69 @@
+{
+ "slug": "cs-week-5-powerpoint",
+ "title": "Week 5 — PowerPoint",
+ "subject": "Computer science",
+ "subjectSlug": "computer-science",
+ "original": {
+  "name": "cs-week-5-powerpoint.pdf",
+  "download": "/files/cs-week-5-powerpoint.pdf"
+ },
+ "deckUrl": "/files/cs-week-5-powerpoint.pdf",
+ "deckLabel": "PDF",
+ "mindmapUrl": null,
+ "narration": {
+  "lang": "ar",
+  "note": "Arabic explanation with the technical terms kept in English, the way he studies.",
+  "voiceStatus": "ready"
+ },
+ "slides": [
+  {
+   "n": 1,
+   "image": "/derived/cs-week-5-powerpoint/page-01.jpg",
+   "audio": "/derived/cs-week-5-powerpoint/page-01.mp3",
+   "text": "غلاف محاضرة PowerPoint، وبرضه من نفس الكورس CS50's Introduction to Computer Science، إعداد د. سارة شبايك، قسم الميكروبيولوجي والمناعة، والشرائح على Microsoft 365. الرخصة Creative Commons بتسمح بالمشاركة والتعديل بشرط ذكر المصدر ومن غير استخدام تجاري. المحاضرة دي مكمّلة للي فاتت: هناك اتكلمنا عن معالجة النصوص، وهنا عن العروض التقديمية.",
+   "audioSeconds": 25.8
+  },
+  {
+   "n": 2,
+   "image": "/derived/cs-week-5-powerpoint/page-02.jpg",
+   "audio": "/derived/cs-week-5-powerpoint/page-02.mp3",
+   "text": "عنوان المحاضرة: PowerPoint، يعني برنامج العروض التقديمية. الفكرة كلها إنك بدل ما تشرح بكلام متصل، بتقسم كلامك شرائح، كل شريحة فيها عنوان وصورة أو رسم، وإنت بتتكلم فوقها. البرنامج ده بقى لغة الشغل والدراسة، ومحاضرتك دي أصلها في بيئة الشركات.",
+   "audioSeconds": 22.0
+  },
+  {
+   "n": 3,
+   "image": "/derived/cs-week-5-powerpoint/page-03.jpg",
+   "audio": "/derived/cs-week-5-powerpoint/page-03.mp3",
+   "text": "التاريخ: PowerPoint اتصمم سنة ١٩٨٧ على إيد Dennis Austin وTom Rudkin وBob Gaskins، والشركة اللي عملته اسمها Forethought Inc.، وبعدها اشترتها مايكروسوفت. في الصورة شكل البرنامج القديم جدًا، أيام ما كان بيشتغل على ويندوز القديم بقوايم File وEdit وView فوق. من هنا بدأت فكرة إن العرض يتعمل على الكمبيوتر بدل الشرائح الشفافة والبروجيكتور.",
+   "audioSeconds": 27.2
+  },
+  {
+   "n": 4,
+   "image": "/derived/cs-week-5-powerpoint/page-04.jpg",
+   "audio": "/derived/cs-week-5-powerpoint/page-04.mp3",
+   "text": "الوظيفة: البرنامج اتصمم أصلًا عشان يسهّل العروض البصرية للشرح الجماعي في بيئة الشغل. العرض بيتبني كسلسلة شرائح، كل شريحة متصممة لوحدها وفيها صور أو نص أو أي عنصر تاني. وفي سنة ١٩٩٢ نزل PowerPoint 3.0 وقدم الـ virtual slideshow، يعني العرض على الشاشة بدل الشفافات، وبقت دي الطريقة القياسية. والنسخ اللي بعده زوّدت مميزات أكتر.",
+   "audioSeconds": 28.6
+  },
+  {
+   "n": 5,
+   "image": "/derived/cs-week-5-powerpoint/page-05.jpg",
+   "audio": "/derived/cs-week-5-powerpoint/page-05.mp3",
+   "text": "السحابة: مع الـ cloud computing بقى ممكن تستخدم PowerPoint من المتصفح، وتخزّن العرض على سيرفر بعيد وتوصله من أي جهاز متصل. وكمان فريق متفرق جغرافيًا يقدر يشتغل على نفس العرض في نفس الوقت. أشهر الأمثلة Google Slides وMicrosoft PowerPoint Online جوه Office 365. ملاحظة: السلايد مكتوب فيها spreadsheet وده نقل من سلايد تانية، والمقصود هنا العروض.",
+   "audioSeconds": 28.3
+  },
+  {
+   "n": 6,
+   "image": "/derived/cs-week-5-powerpoint/page-06.jpg",
+   "audio": "/derived/cs-week-5-powerpoint/page-06.mp3",
+   "text": "الموبايل: PowerPoint كمان موجود للموبايل، على iOS وAndroid، على الموبايل والتابلت. تقدر تفتح العرض وتعدّل فيه، وكمان تعرضه من الموبايل على بروجيكتور أو شاشة، وده مفيد جدًا في المراجعة قبل المحاضرة أو في العرض نفسه لو مفيش لابتوب.",
+   "audioSeconds": 18.1
+  },
+  {
+   "n": 7,
+   "image": "/derived/cs-week-5-powerpoint/page-07.jpg",
+   "audio": "/derived/cs-week-5-powerpoint/page-07.mp3",
+   "text": "بدائل مجانية: فيه بدائل مفتوحة المصدر لـ PowerPoint: Zoho Show وLibreOffice Impress وWPS Office Presentation. كلهم بيعملوا شرائح وعروض، وبيعرضوا الملفات بصيغة pptx، فتقدر تفتح شغل زميلك وتعدّل عليه من غير ما تدفع اشتراك، وبعدين تسلّمه تاني بصيغة PowerPoint عادي.",
+   "audioSeconds": 21.5
+  }
+ ]
+}
