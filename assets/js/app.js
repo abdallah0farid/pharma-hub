@@ -124,6 +124,7 @@ const PH = (() => {
       'file.copy': 'copy',
       'file.original': 'PDF',
       'file.options': 'Options',
+      'file.readOriginal': 'Read the original',
       'comp.eyebrow': 'Comprehensive questions',
       'comp.title': 'The whole course, question by question',
       'comp.lead': 'The questions file, and its answers right under it. Open either one inside the site, or download it exactly as it is.',
@@ -356,6 +357,7 @@ const PH = (() => {
       'file.copy': 'نسخة',
       'file.original': 'PDF',
       'file.options': 'خيارات',
+      'file.readOriginal': 'اقرأ الأصل',
       'comp.eyebrow': 'الأسئلة الشاملة',
       'comp.title': 'المنهج كله أسئلة',
       'comp.lead': 'ملف الأسئلة، وتحته الحل بتاعه على طول. تفتح أي واحد فيهم جوه الموقع، أو تنزّله زي ما هو بالظبط.',
@@ -525,7 +527,7 @@ const PH = (() => {
     'rev.lead': '{n} revision and exam papers.',
     'rev.chip': 'Revision',
     'subj.lectures': 'Lectures',
-    'file.narration': '{m} min narration',
+    'file.narration': '{m} min of narration',
     'subj.lecturesLead': '{n} lectures, each with its pages and its own narration.',
     'subj.questionsLine': '20 random questions out of {n}, answered one by one',
 
@@ -596,7 +598,7 @@ const PH = (() => {
     'rev.lead': '{n} ملفات مراجعة وامتحان.',
     'rev.chip': 'المراجعة',
     'subj.lectures': 'المحاضرات',
-    'file.narration': 'شرح {m} دقيقة',
+    'file.narration': 'شرح {m} دقايق',
     'subj.lecturesLead': '{n} محاضرة، كل واحدة بصفحاتها وشرحها لوحدها.',
     'subj.questionsLine': '٢٠ سؤال عشوائي من {n}، إجابة ورا إجابة',
 
@@ -955,9 +957,13 @@ const PH = (() => {
     // A file the site serves itself has no copies to offer, so it gets the same
     // row controls in their own form: the original, its download, and the menu.
     if (f.local) {
+      // The open and download buttons already sit at the end of the row, so these
+      // are only the things they do not cover: reading the original in place, and the menu.
+      const read = f.ext === 'pdf'
+        ? `<a class="derived-chip" href="/exam.html?f=${encodeURIComponent(f.view)}&n=${encodeURIComponent(f.name)}">${icon('book')}<span>${t('file.readOriginal')}</span></a>`
+        : '';
       return `<div class="derived-row">
-          <a class="derived-chip" href="${esc(f.openUrl || f.view)}">${icon('open')}<span>${t('file.original')}</span><em>${t('file.orig')}</em></a>
-          <a class="derived-chip" href="${esc(f.download)}" data-download="${f.id}" download>${icon('download')}<span>${t('file.download')}</span><em>${t('file.original')}</em></a>
+          ${read}
           <button class="derived-chip" data-study-menu="${f.id}" aria-haspopup="dialog">${icon('folder')}<span>${t('file.options')}</span></button>
         </div>`;
     }
