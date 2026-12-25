@@ -521,7 +521,7 @@ const PH = (() => {
     'subj.setDate': 'Set the exam date',
     'subj.quickQuiz': 'Quick quiz · 10',
     'subj.cardsLine': '{n} cards, one lecture at a time',
-    'subj.questionsLine': '{n} questions with the answer shown',
+    'subj.questionsLine': '20 random questions out of {n}, answered one by one',
 
     'plan.title': 'Exam countdown and plan',
     'plan.lead': 'Pick the exam date for a subject. The site counts the days left and splits the files you have not marked done over them.',
@@ -586,7 +586,7 @@ const PH = (() => {
     'subj.setDate': 'حدد تاريخ الامتحان',
     'subj.quickQuiz': 'كويز سريع · 10',
     'subj.cardsLine': '{n} كارت، محاضرة محاضرة',
-    'subj.questionsLine': '{n} سؤال مع الإجابة الصح',
+    'subj.questionsLine': '٢٠ سؤال عشوائي من {n}، إجابة ورا إجابة',
 
     'plan.title': 'العد التنازلي وخطة المراجعة',
     'plan.lead': 'حدد تاريخ امتحان المادة، والموقع بيحسب الأيام الباقية ويقسم الملفات اللي لسه مخلصتهاش عليها.',
