@@ -1136,10 +1136,21 @@
    "view": "/files/cs-week-7-the-internet.pdf",
    "preview": "/files/cs-week-7-the-internet.pdf",
    "download": "/files/cs-week-7-the-internet.pdf",
-   "openUrl": "/exam.html?f=%2Ffiles%2Fcs-week-7-the-internet.pdf&n=Week_7_The_internet_note.pdf",
+   "openUrl": "/deck?d=cs-week-7-the-internet",
    "local": true,
    "hasText": false,
-   "order": 4
+   "order": 4,
+   "narrationSeconds": 568,
+   "derived": [
+    {
+     "label": "الشرح الصوتي",
+     "kind": "deck",
+     "deck": "cs-week-7-the-internet",
+     "url": "/deck?d=cs-week-7-the-internet",
+     "size": 0,
+     "note": "شرح عربي لكل صفحة، يتشغّل لوحده."
+    }
+   ]
   },
   {
    "id": "local-english-lecture-4",

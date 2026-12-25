@@ -1,0 +1,181 @@
+{
+ "slug": "cs-week-7-the-internet",
+ "title": "Week 7 — The internet",
+ "subject": "Computer science",
+ "subjectSlug": "computer-science",
+ "original": {
+  "name": "Week_7_The_internet_note.pdf",
+  "download": ""
+ },
+ "deckUrl": "/files/cs-week-7-the-internet.pdf",
+ "deckLabel": "PDF",
+ "mindmapUrl": null,
+ "narration": {
+  "lang": "ar",
+  "note": "Arabic explanation with the technical terms kept in English, the way he studies.",
+  "voiceStatus": "ready"
+ },
+ "slides": [
+  {
+   "n": 1,
+   "image": "/derived/cs-week-7-the-internet/page-01.jpg",
+   "audio": "/derived/cs-week-7-the-internet/page-01.mp3",
+   "text": "غلاف محاضرة The Internet، من نفس كورس CS50's Introduction to Computer Science، إعداد د. سارة شبايك من قسم الميكروبيولوجي والمناعة، والشرائح على Microsoft 365. في الغلاف كمان شعارات نسختين من الكورس، واحدة Programming with Scratch وواحدة Programming with Python. المحاضرة دي عن الإنترنت: يعني إيه، وإزاي بيشتغل من جوه.",
+   "audioSeconds": 27.2
+  },
+  {
+   "n": 2,
+   "image": "/derived/cs-week-7-the-internet/page-02.jpg",
+   "audio": "/derived/cs-week-7-the-internet/page-02.mp3",
+   "text": "عنوان المحاضرة: The Internet، والخلفية صورة كوكب الأرض بإضاءة زرقا وشبكة من النقط، وده تعبير عن إن الإنترنت شبكة عالمية بتوصل كل حاجة ببعضها. من هنا لآخر المحاضرة هنتكلم عن الشبكة نفسها، مش عن المواقع بس.",
+   "audioSeconds": 19.2
+  },
+  {
+   "n": 3,
+   "image": "/derived/cs-week-7-the-internet/page-03.jpg",
+   "audio": "/derived/cs-week-7-the-internet/page-03.mp3",
+   "text": "تعريف: الإنترنت شبكة عالمية من مليارات الكمبيوترات والأجهزة الإلكترونية. بيه تقدر توصل لأي معلومة تقريبًا، وتكلّم أي حد في العالم، وتعمل حاجات كتير تانية. وهو شبكة مترابطة فعليًا connected network، بتستخدم بروتوكولات TCP/IP عشان تنقل البيانات عبر وسايط مختلفة زي الكابل والنحاس والواي فاي.",
+   "audioSeconds": 27.6
+  },
+  {
+   "n": 4,
+   "image": "/derived/cs-week-7-the-internet/page-04.jpg",
+   "audio": "/derived/cs-week-7-the-internet/page-04.mp3",
+   "text": "بروتوكول TCP/IP: اختصار Transmission Control Protocol / Internet Protocol، ومعناها بروتوكول التحكم في الإرسال وبروتوكول الإنترنت. دي البروتوكولات القياسية اللي بتخلي الكمبيوترات تتكلم مع بعضها على مسافات بعيدة. الإنترنت شبكة packet-switched، يعني المعلومات بتتقسّم باكيتات صغيرة، كل واحد بيمشي في طريق مختلف في نفس الوقت، وبيتجمّع تاني عند المستقبل. TCP بيلم ويجمّع الباكيتات، وIP بيتأكد إنها راحت للمكان الصح.",
+   "audioSeconds": 34.2
+  },
+  {
+   "n": 5,
+   "image": "/derived/cs-week-7-the-internet/page-05.jpg",
+   "audio": "/derived/cs-week-7-the-internet/page-05.mp3",
+   "text": "الـ going online: كل ده بيحصل لما توصّل الكمبيوتر بالإنترنت، واللي بنسميه going online. لما حد يقول إن الجهاز online، يعني بس إنه متصل بالإنترنت. الكلمة بسيطة لكن وراها كل الشبكة اللي شرحناها في السلايد اللي فاتت.",
+   "audioSeconds": 15.5
+  },
+  {
+   "n": 6,
+   "image": "/derived/cs-week-7-the-internet/page-06.jpg",
+   "audio": "/derived/cs-week-7-the-internet/page-06.mp3",
+   "text": "الويب: الـ World Wide Web، أو الويب باختصار، هو مجموعة المواقع اللي بتوصلها من خلال الإنترنت. الموقع نفسه مكوّن من نص وصور وموارد مترابطة. المواقع ممكن تكون شبه الجرانيد أو برامج التليفزيون، أو تفاعلية بطريقة خاصة بالكمبيوتر. والهدف ممكن يكون أي حاجة: منصة أخبار، إعلان، مكتبة أونلاين، منتدى صور، أو موقع تعليمي.",
+   "audioSeconds": 26.0
+  },
+  {
+   "n": 7,
+   "image": "/derived/cs-week-7-the-internet/page-07.jpg",
+   "audio": "/derived/cs-week-7-the-internet/page-07.mp3",
+   "text": "المتصفح: لما تكون متصل بالإنترنت، بتفتح المواقع ببرنامج اسمه web browser. خد بالك من الفرق: المتصفح نفسه مش هو الإنترنت، هو بس بيعرض مواقع محفوظة على الإنترنت. أشهر الأمثلة: Safari من Apple، وFirefox من Mozilla، وChrome من Google، وEdge من Microsoft، وOpera.",
+   "audioSeconds": 25.1
+  },
+  {
+   "n": 8,
+   "image": "/derived/cs-week-7-the-internet/page-08.jpg",
+   "audio": "/derived/cs-week-7-the-internet/page-08.mp3",
+   "text": "دورة الطلب والرد: السلايد دي رسمة بتوضّح إزاي البيانات بتتحرك. المتصفح بيبعت request، يعني طلب، للإنترنت، والإنترنت بيوصّله للسيرفر، والسيرفر بيرد بـ response، يعني رد، فيه الصفحة المطلوبة. الفكرة دي هي أساس أي حاجة بتعملها على النت: تطلب، وتستقبل.",
+   "audioSeconds": 23.5
+  },
+  {
+   "n": 9,
+   "image": "/derived/cs-week-7-the-internet/page-09.jpg",
+   "audio": "/derived/cs-week-7-the-internet/page-09.mp3",
+   "text": "عنوان IP: رقم بيميّز كل كمبيوتر على الإنترنت تمييز فريد. IP اختصار Internet Protocol address. العنوان ممكن يكون ثابت دايمًا، أو ياخده الجهاز كل مرة يتصل بالإنترنت من مزوّد الخدمة ISP، فالفرق بين dynamic وstatic. المثال في السلايد: 192.168.1.1.",
+   "audioSeconds": 28.4
+  },
+  {
+   "n": 10,
+   "image": "/derived/cs-week-7-the-internet/page-10.jpg",
+   "audio": "/derived/cs-week-7-the-internet/page-10.mp3",
+   "text": "تعرف عنوانك: السلايد دي بتوريك موقع whatismyipaddress.com اللي بيقولك عنوان الـ IP بتاعك. في الصورة عنوان تجريبي 123.456.7.89. الفكرة إن عنوانك بيتغيّر حسب الشبكة اللي متصل بيها، وده اللي بيخلي الـ IP الديناميك بيتغير كل شوية.",
+   "audioSeconds": 25.7
+  },
+  {
+   "n": 11,
+   "image": "/derived/cs-week-7-the-internet/page-11.jpg",
+   "audio": "/derived/cs-week-7-the-internet/page-11.mp3",
+   "text": "الـ URL: اختصار Uniform Resource Locator، يعني عنوان المورد على الإنترنت أو على جهازك. المورد ممكن يكون أي ملف على سيرفر: صفحة ويب، ملف نص، صورة، أو برنامج. العنوان فيه تلات عناصر: البروتوكول زي HTTP، واسم الدومين أو عنوان IP للسيرفر، واختياري مسار الملف. مثال: http://www.britannica.com/heritage.",
+   "audioSeconds": 32.9
+  },
+  {
+   "n": 12,
+   "image": "/derived/cs-week-7-the-internet/page-12.jpg",
+   "audio": "/derived/cs-week-7-the-internet/page-12.mp3",
+   "text": "السيرفر: السيرفر جهاز أو برنامج أو جهاز شبكة بيعالج الطلبات اللي جاية من العميل client. على الويب، سيرفر الويب بيستخدم HTTP عشان يبعت الصفحات للعميل لما يطلبها. والعملاء عادةً على أجهزة شخصية. وفي الشبكة المحلية فيه print server بيدير الطابعات، وكمان network servers وfile servers.",
+   "audioSeconds": 23.7
+  },
+  {
+   "n": 13,
+   "image": "/derived/cs-week-7-the-internet/page-13.jpg",
+   "audio": "/derived/cs-week-7-the-internet/page-13.mp3",
+   "text": "صورة: السلايد دي صورة لممر طويل في داتا سنتر مليان رفوف سيرفرات بإضاءة زرقا. الفكرة إن السيرفر مش جهاز سحري، ده كمبيوتر حقيقي قاعد في مكان بتبريد وكهرباء، والمواقع بتتخزن عليه. الصورة دي هي الشكل الحقيقي لكلمة «السحابة» اللي بنقولها كل يوم.",
+   "audioSeconds": 19.0
+  },
+  {
+   "n": 14,
+   "image": "/derived/cs-week-7-the-internet/page-14.jpg",
+   "audio": "/derived/cs-week-7-the-internet/page-14.mp3",
+   "text": "إزاي الإنترنت بيشتغل: الإنترنت شبكة كابلات فيزيائية، نحاس تليفونات، كابل تليفزيون، وألياف بصرية fiber optic. وحتى الواي فاي و3G/4G بيرجعوا في الآخر لكابلات فيزيائية. لما تزور موقع، جهازك بيبعت request على الأسلاك دي لسيرفر، والسيرفر بيجيب الموقع ويبعت البيانات الصح لجهازك.",
+   "audioSeconds": 26.2
+  },
+  {
+   "n": 15,
+   "image": "/derived/cs-week-7-the-internet/page-15.jpg",
+   "audio": "/derived/cs-week-7-the-internet/page-15.mp3",
+   "text": "نظام أسماء الدومين DNS: السلايد دي بتشرح إيه هو الدومين نيم وإزاي الـ URL بيتقسم. الدومين هو عنوان موقعك على النت، والـ URL فيه البروتوكول واسم السيرفر والمسار. الفكرة إن DNS هو اللي بيحوّل الاسم اللي بنكتبه لعنوان IP، عشان الكمبيوتر بيتكلم أرقام مش أسماء.",
+   "audioSeconds": 23.0
+  },
+  {
+   "n": 16,
+   "image": "/derived/cs-week-7-the-internet/page-16.jpg",
+   "audio": "/derived/cs-week-7-the-internet/page-16.mp3",
+   "text": "أنواع الدومين: فيه gTLD وده Generic Top Level Domain زي com وnet وorg، وفيه ccTLD وده Country Code Top Level Domain زي br للبرازيل وuk لبريطانيا وpt للبرتغال. المثال في السلايد http://registro.br/dominio/، وده بيوضّح إن الحروف الأخيرة في العنوان هي اللي بتقول نوع الموقع أو بلده.",
+   "audioSeconds": 31.8
+  },
+  {
+   "n": 17,
+   "image": "/derived/cs-week-7-the-internet/page-17.jpg",
+   "audio": "/derived/cs-week-7-the-internet/page-17.mp3",
+   "text": "بنية أسماء الدومين: الجدول ده بيربط كل Top-Level Domain بجهة معينة. com للمنظمات التجارية، edu للمؤسسات التعليمية، gov للحكومة، mil للجيش، net لمراكز الشبكات، org لأي منظمة تانية، arpa دومين قديم لـ ARPA، int للمنظمات الدولية، وكود الدولة لأي بلد.",
+   "audioSeconds": 27.4
+  },
+  {
+   "n": 18,
+   "image": "/derived/cs-week-7-the-internet/page-18.jpg",
+   "audio": "/derived/cs-week-7-the-internet/page-18.mp3",
+   "text": "دومين الدولة: أغلب الـ TLDs أصلها أمريكي US-centric، فبقى فيه دومينات جغرافية للبلاد التانية: uk لبريطانيا، fr لفرنسا، ye لليمن. وكل دولة بتحدد تقسيمها الداخلي بنفسها، فاليمن مثلًا عندها gov.ye وorg.ye وnet.ye وedu.ye وcom.ye.",
+   "audioSeconds": 24.0
+  },
+  {
+   "n": 19,
+   "image": "/derived/cs-week-7-the-internet/page-19.jpg",
+   "audio": "/derived/cs-week-7-the-internet/page-19.mp3",
+   "text": "صورة: السلايد دي بطاقة عنوان عليها «History Of The Internet»، والخلفية رسمة فيها كمبيوتر وأيقونات إنترنت. هي فاصل بين الجزء التقني والجزء التاريخي: بعد ما عرفنا الإنترنت بيشتغل إزاي، هنعرف جاي منين.",
+   "audioSeconds": 16.0
+  },
+  {
+   "n": 20,
+   "image": "/derived/cs-week-7-the-internet/page-20.jpg",
+   "audio": "/derived/cs-week-7-the-internet/page-20.mp3",
+   "text": "بداية الإنترنت: الإنترنت اتبنى من دمج أجندتين مختلفتين، والتاريخ بيرجع للحرب الباردة. أول أجندة بترجع لسنة ١٩٧٣، لما وكالة DARPA حاولت تعمل شبكة اتصالات تنقل ملفات كبيرة بين الحكومة ومعامل البحث العلمي. النتيجة كانت ARPANET، شبكة لامركزية قوية بتدعم أجهزة كمبيوتر مختلفة كتير.",
+   "audioSeconds": 25.0
+  },
+  {
+   "n": 21,
+   "image": "/derived/cs-week-7-the-internet/page-21.jpg",
+   "audio": "/derived/cs-week-7-the-internet/page-21.mp3",
+   "text": "تاريخ الإنترنت: الخط الزمني في السلايد بيبدأ من ١٩٧٠ على إيد Ray Tomlinson، وبعده ١٩٨٩ نهاية شبكة ARPANET، وفي ١٩٩٤–١٩٩٨ ظهرت Yahoo وPizza Hut وeBay وHotmail وGoogle، وظهر Internet2. يعني من شبكة عسكرية لتطبيقات في بيت كل واحد في أقل من تلاتين سنة.",
+   "audioSeconds": 27.0
+  },
+  {
+   "n": 22,
+   "image": "/derived/cs-week-7-the-internet/page-22.jpg",
+   "audio": "/derived/cs-week-7-the-internet/page-22.mp3",
+   "text": "خريطة ARPANET: السلايد دي خريطة قديمة بتوريك شكل الشبكة في أولها، نقاط ومربعات متوصلة بخطوط، كل نقطة جهاز أو جامعة. الشكل ده هو أصل فكرة الشبكة اللامركزية: لو خط وقع، باقي الشبكة تفضل شغالة، وده كان أهم هدف من تصميمها.",
+   "audioSeconds": 20.0
+  },
+  {
+   "n": 23,
+   "image": "/derived/cs-week-7-the-internet/page-23.jpg",
+   "audio": "/derived/cs-week-7-the-internet/page-23.mp3",
+   "text": "مين اخترع الإنترنت: الإنترنت مش اختراع شخص واحد، هو تكنولوجيات من ناس ومؤسسات مختلفة. من أهم الأسماء: Robert W. Taylor اللي قاد تطوير ARPANET، وVinton Cerf وRobert Kahn اللي عملوا بروتوكولات TCP/IP اللي شرحناها في أول المحاضرة.",
+   "audioSeconds": 19.7
+  }
+ ]
+}
