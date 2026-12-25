@@ -1486,7 +1486,8 @@
    "local": true,
    "hasText": true,
    "group": "revision",
-   "order": 101
+   "order": 101,
+   "revFor": "local-cs-week-4-word-processors"
   },
   {
    "id": "local-cs-rev-virtual-presentations",
@@ -1506,7 +1507,8 @@
    "local": true,
    "hasText": true,
    "group": "revision",
-   "order": 102
+   "order": 102,
+   "revFor": "local-cs-week-5-powerpoint"
   },
   {
    "id": "local-cs-rev-spreadsheets",
@@ -1526,7 +1528,8 @@
    "local": true,
    "hasText": true,
    "group": "revision",
-   "order": 103
+   "order": 103,
+   "revFor": "local-cs-week-6-spreadsheets"
   },
   {
    "id": "local-cs-rev-the-internet",
@@ -1546,7 +1549,8 @@
    "local": true,
    "hasText": true,
    "group": "revision",
-   "order": 104
+   "order": 104,
+   "revFor": "local-cs-week-7-the-internet"
   },
   {
    "id": "local-cs-rev-the-internet-cloud",
@@ -1566,7 +1570,8 @@
    "local": true,
    "hasText": true,
    "group": "revision",
-   "order": 105
+   "order": 105,
+   "revFor": "local-cs-week-8-internet-cloud"
   },
   {
    "id": "local-cs-rev-internet-of-things",
@@ -1586,7 +1591,8 @@
    "local": true,
    "hasText": true,
    "group": "revision",
-   "order": 106
+   "order": 106,
+   "revFor": "local-cs-week-9-iot"
   },
   {
    "id": "local-cs-rev-operating-systems-linux",
@@ -1606,7 +1612,8 @@
    "local": true,
    "hasText": true,
    "group": "revision",
-   "order": 107
+   "order": 107,
+   "revFor": "local-cs-linux-based-commands"
   },
   {
    "id": "local-cs-rev-scratch",
@@ -1626,7 +1633,8 @@
    "local": true,
    "hasText": true,
    "group": "revision",
-   "order": 108
+   "order": 108,
+   "revFor": "local-cs-scratch-note"
   },
   {
    "id": "local-cs-rev-binary-quantum",
@@ -1646,7 +1654,8 @@
    "local": true,
    "hasText": true,
    "group": "revision",
-   "order": 109
+   "order": 109,
+   "revFor": "local-cs-binary-system-note-lec2"
   },
   {
    "id": "local-cs-rev-artificial-intelligence",
@@ -1666,7 +1675,8 @@
    "local": true,
    "hasText": true,
    "group": "revision",
-   "order": 110
+   "order": 110,
+   "revFor": "local-cs-ai"
   },
   {
    "id": "local-answers",

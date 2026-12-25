@@ -61,7 +61,7 @@ def apply(library, index):
             dv = json.load(open(dv_path, encoding="utf-8")).get(e["id"])
             if dv:
                 entry["derived"] = dv
-        for key in ("group", "tag", "order"):
+        for key in ("group", "tag", "order", "revFor"):
             if e.get(key) is not None:
                 entry[key] = e[key]
         made.append(entry)
