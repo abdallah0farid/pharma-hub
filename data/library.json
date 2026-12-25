@@ -1202,10 +1202,21 @@
    "view": "/files/cs-week-8-internet-cloud.pdf",
    "preview": "/files/cs-week-8-internet-cloud.pdf",
    "download": "/files/cs-week-8-internet-cloud.pdf",
-   "openUrl": "/exam.html?f=%2Ffiles%2Fcs-week-8-internet-cloud.pdf&n=Week_8_Internet_Cloud_note.pdf",
+   "openUrl": "/deck?d=cs-week-8-internet-cloud",
    "local": true,
    "hasText": false,
-   "order": 5
+   "order": 5,
+   "narrationSeconds": 435,
+   "derived": [
+    {
+     "label": "الشرح الصوتي",
+     "kind": "deck",
+     "deck": "cs-week-8-internet-cloud",
+     "url": "/deck?d=cs-week-8-internet-cloud",
+     "size": 0,
+     "note": "شرح عربي لكل صفحة، يتشغّل لوحده."
+    }
+   ]
   },
   {
    "id": "local-english-lecture-5",

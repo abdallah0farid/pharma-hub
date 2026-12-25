@@ -1,0 +1,167 @@
+{
+ "slug": "cs-week-8-internet-cloud",
+ "title": "Week 8 — Internet Cloud",
+ "subject": "Computer science",
+ "subjectSlug": "computer-science",
+ "original": {
+  "name": "Week_8_Internet_Cloud_note.pdf",
+  "download": ""
+ },
+ "deckUrl": "/files/cs-week-8-internet-cloud.pdf",
+ "deckLabel": "PDF",
+ "mindmapUrl": null,
+ "narration": {
+  "lang": "ar",
+  "note": "Arabic explanation with the technical terms kept in English, the way he studies.",
+  "voiceStatus": "ready"
+ },
+ "slides": [
+  {
+   "n": 1,
+   "image": "/derived/cs-week-8-internet-cloud/page-01.jpg",
+   "audio": "/derived/cs-week-8-internet-cloud/page-01.mp3",
+   "text": "غلاف محاضرة Internet Cloud، من كورس CS50's Introduction to Computer Science، إعداد د. سارة شبايك من قسم الميكروبيولوجي والمناعة، والشرائح على Microsoft 365. المحاضرة دي مكمّلة للي فاتت: هناك عرفنا الإنترنت نفسه، والنهاردة هنعرف الجزء اللي بنستخدمه كل يوم من غير ما نحس، وهو السحابة.",
+   "audioSeconds": 23.5
+  },
+  {
+   "n": 2,
+   "image": "/derived/cs-week-8-internet-cloud/page-02.jpg",
+   "audio": "/derived/cs-week-8-internet-cloud/page-02.mp3",
+   "text": "عنوان المحاضرة: Internet Cloud. الخلفية صورة سحابة معمولة من أيقونات صغيرة: بريد، صور، ملفات، خرائط، موسيقى، كاميرا، وشبكة. وتحت السحابة كابلات ووصلات، والمعنى إن كل الأيقونات دي بتشتغل من خلال الشبكة الحقيقية اللي تحت.",
+   "audioSeconds": 21.1
+  },
+  {
+   "n": 3,
+   "image": "/derived/cs-week-8-internet-cloud/page-03.jpg",
+   "audio": "/derived/cs-week-8-internet-cloud/page-03.mp3",
+   "text": "تعريف: الـ internet cloud هو كل حاجة بتوصلها من بعيد عن طريق الإنترنت. لما نقول إن حاجة في السحابة، معناها إنها متخزنة على سيرفرات على الإنترنت، مش على الهارد ديسك بتاع جهازك. يعني الملف بتاعك موجود في مكان تاني، وإنت بتوصله من أي جهاز.",
+   "audioSeconds": 19.0
+  },
+  {
+   "n": 4,
+   "image": "/derived/cs-week-8-internet-cloud/page-04.jpg",
+   "audio": "/derived/cs-week-8-internet-cloud/page-04.mp3",
+   "text": "ليه نستخدم السحابة: من أهم الأسباب السهولة والاعتمادية convenience و reliability. مثال بسيط: لو استخدمت بريد ويب زي Gmail أو Yahoo Mail، فإنت أصلًا بتستخدم السحابة. كل الإيميلات متخزنة على سيرفرات مش على جهازك، فتقدر تفتح بريدك من أي كمبيوتر متصل، وتلاقي رسايلك لو حصل حاجة لجهازك.",
+   "audioSeconds": 25.0
+  },
+  {
+   "n": 5,
+   "image": "/derived/cs-week-8-internet-cloud/page-05.jpg",
+   "audio": "/derived/cs-week-8-internet-cloud/page-05.mp3",
+   "text": "السلايد دي فاصل: «خلّينا نشوف أشهر أسباب استخدام السحابة». اللي جاي أربع حالات عملية: تخزين الملفات، مشاركة الصور، النسخ الاحتياطي، وتطبيقات الويب. كل حالة منهم هي سبب من الأسباب اللي بتخلي الناس تسيب الملفات على جهازها وتستخدم السحابة.",
+   "audioSeconds": 20.4
+  },
+  {
+   "n": 6,
+   "image": "/derived/cs-week-8-internet-cloud/page-06.jpg",
+   "audio": "/derived/cs-week-8-internet-cloud/page-06.mp3",
+   "text": "تخزين الملفات: Google Drive وDropbox من أشهر الأمثلة. تقدر تخزن في السحابة أي نوع معلومات، ملفات وإيميلات. يعني توصلها من أي كمبيوتر أو موبايل متصل بالإنترنت، مش من كمبيوتر البيت بس. وده اللي بيخلي الشغل يكمّل معاك في أي مكان.",
+   "audioSeconds": 19.5
+  },
+  {
+   "n": 7,
+   "image": "/derived/cs-week-8-internet-cloud/page-07.jpg",
+   "audio": "/derived/cs-week-8-internet-cloud/page-07.mp3",
+   "text": "مشاركة الصور: السحابة بتسهّل مشاركة الملفات مع كذا شخص في نفس الوقت. مثال: ترفع صور على خدمة سحابية زي Flickr أو iCloud Photos، وبعدها تبعتها لأصحابك وأهلك بسرعة. المشاركة بقت مسألة لينك، مش فلاشة ولا إيميل كبير.",
+   "audioSeconds": 19.4
+  },
+  {
+   "n": 8,
+   "image": "/derived/cs-week-8-internet-cloud/page-08.jpg",
+   "audio": "/derived/cs-week-8-internet-cloud/page-08.mp3",
+   "text": "النسخ الاحتياطي: ممكن تستخدم السحابة كمان لحماية ملفاتك. فيه تطبيقات زي Carbonite بتعمل backup أوتوماتيك لبياناتك على السحابة. الفايدة إنك لو الجهاز ضاع أو اتسرق أو اتكسر، تقدر ترجّع الملفات من السحابة. في الصورة: نسخة احتياطية ٦٤.٨ جيجا اتعملت من ١٠ دقايق.",
+   "audioSeconds": 21.1
+  },
+  {
+   "n": 9,
+   "image": "/derived/cs-week-8-internet-cloud/page-09.jpg",
+   "audio": "/derived/cs-week-8-internet-cloud/page-09.mp3",
+   "text": "السلايد دي سؤال: «إيه هو الـ web app؟» المصطلح ده هو المفتاح للجزء الجاي. تطبيق الويب برنامج بيشتغل من المتصفح، مش بيتثبّت على جهازك، وبيتعامل مع بياناته على السيرفر. السلايدات اللي بعدها هتوضّح الفرق بينه وبين برامج الكمبيوتر العادية.",
+   "audioSeconds": 18.2
+  },
+  {
+   "n": 10,
+   "image": "/derived/cs-week-8-internet-cloud/page-10.jpg",
+   "audio": "/derived/cs-week-8-internet-cloud/page-10.mp3",
+   "text": "الفرق بين التطبيقات: الـ desktop applications بتشتغل على جهازك وبتتعمل عليها المهام محليًا. في المقابل الـ web apps بتشتغل في السحابة ومش محتاجة تثبيت على جهازك. وكثير من أشهر المواقع على الإنترنت هي أصلًا تطبيقات ويب، وده اللي بيفسّر إنك بتستخدمها من أي جهاز.",
+   "audioSeconds": 19.9
+  },
+  {
+   "n": 11,
+   "image": "/derived/cs-week-8-internet-cloud/page-11.jpg",
+   "audio": "/derived/cs-week-8-internet-cloud/page-11.mp3",
+   "text": "مثال: CS50 IDE على ide.cs50.io. ده integrated development environment، يعني بيئة تطوير متكاملة فيها برامج ومميزات لكتابة الكود، بس cloud-based، يعني شغالة من المتصفح، ومعاها مميزات تعليمية وتخصيص زيادة. يعني إنت بتكتب كود على سيرفر من غير ما تثبّت أي حاجة.",
+   "audioSeconds": 25.2
+  },
+  {
+   "n": 12,
+   "image": "/derived/cs-week-8-internet-cloud/page-12.jpg",
+   "audio": "/derived/cs-week-8-internet-cloud/page-12.mp3",
+   "text": "فيسبوك: مثال على تطبيق ويب. بتعمل بروفايل أونلاين وتتفاعل مع أصحابك، والبروفايل والمحادثات بيتحدّثوا في أي وقت. عشان كده فيسبوك بيستخدم تكنولوجيات تطبيقات الويب عشان يخلي المعلومة محدّثة دايمًا لأي حد يفتح من أي جهاز.",
+   "audioSeconds": 19.6
+  },
+  {
+   "n": 13,
+   "image": "/derived/cs-week-8-internet-cloud/page-13.jpg",
+   "audio": "/derived/cs-week-8-internet-cloud/page-13.mp3",
+   "text": "Pixlr: تطبيق تعديل صور بيشتغل في المتصفح. شبه Adobe Photoshop وفيه مميزات متقدمة زي تصحيح الألوان وأدوات التحديد sharpening. الموقع بيقول إنه بيفتح صيغ كتير زي PSD وJPEG وPNG وSVG، وفيه أدوات مدعومة بالـ AI. يعني محرر صور كامل من غير تثبيت.",
+   "audioSeconds": 25.2
+  },
+  {
+   "n": 14,
+   "image": "/derived/cs-week-8-internet-cloud/page-14.jpg",
+   "audio": "/derived/cs-week-8-internet-cloud/page-14.mp3",
+   "text": "Google Docs: حزمة أوفيس بتشتغل في المتصفح. زي Microsoft Office، بتعمل مستندات وجداول وعروض تقديمية وأكتر، وبما إن الملفات متخزنة في السحابة فمشاركتها مع الناس سهلة. الصورة في السلايد بتبيّن مستند مفتوح بأدوات التنسيق فوق.",
+   "audioSeconds": 19.8
+  },
+  {
+   "n": 15,
+   "image": "/derived/cs-week-8-internet-cloud/page-15.jpg",
+   "audio": "/derived/cs-week-8-internet-cloud/page-15.mp3",
+   "text": "صورة: دي صفحة بحث جوجل الفاضية، فيها شريط البحث بس. الفكرة إن البحث نفسه تطبيق ويب: مفيش برنامج متثبت عندك، إنت بتكتب في المتصفح والنتيجة جاية من سيرفرات جوجل. ودي أبسط صورة للسحابة في حياتك اليومية.",
+   "audioSeconds": 17.0
+  },
+  {
+   "n": 16,
+   "image": "/derived/cs-week-8-internet-cloud/page-16.jpg",
+   "audio": "/derived/cs-week-8-internet-cloud/page-16.mp3",
+   "text": "صورة: قائمة تطبيقات جوجل مفتوحة من المتصفح: Gmail وYouTube وTranslate وContacts وغيرها. كل واحدة فيهم تطبيق ويب شغال من نفس الحساب، وكل بياناتها على السيرفر، وده اللي بيخليك تفتحهم من أي جهاز بمجرد إنك تسجّل دخول.",
+   "audioSeconds": 19.3
+  },
+  {
+   "n": 17,
+   "image": "/derived/cs-week-8-internet-cloud/page-17.jpg",
+   "audio": "/derived/cs-week-8-internet-cloud/page-17.mp3",
+   "text": "صورة: شبكة تطبيقات جوجل كاملة: Arts and Culture، Finance، Books، News، Meet، Chat، Keep، Translate، Classroom، Earth وغيرها. اللي يهمنا هنا إن كل المربعات دي تطبيقات ويب، مش برامج متثبتة، وده شكل «السحابة» اللي بنستخدمها كل يوم.",
+   "audioSeconds": 22.6
+  },
+  {
+   "n": 18,
+   "image": "/derived/cs-week-8-internet-cloud/page-18.jpg",
+   "audio": "/derived/cs-week-8-internet-cloud/page-18.mp3",
+   "text": "البريد الجامعي: السلايد دي بتوريك شكل البريد المؤسسي للجامعة، UGS ثم رقم الطالب ثم @pharm.suez.edu.eg. يعني بريدك الجامعي نفسه خدمة سحابية بتقدمها الجامعة، بتفتحه من المتصفح، ومش متخزن على جهازك.",
+   "audioSeconds": 19.6
+  },
+  {
+   "n": 19,
+   "image": "/derived/cs-week-8-internet-cloud/page-19.jpg",
+   "audio": "/derived/cs-week-8-internet-cloud/page-19.mp3",
+   "text": "Office 365: صورة الصفحة الرئيسية لـ Office 365 بعد تسجيل الدخول. فيها Recommended وMariam's poster وAll/My recent/Shared، يعني ملفات متخزنة على سيرفرات مايكروسوفت ومشاركة مع ناس تانية. ودي نفس فكرة السحابة بس في بيئة الجامعة.",
+   "audioSeconds": 21.0
+  },
+  {
+   "n": 20,
+   "image": "/derived/cs-week-8-internet-cloud/page-20.jpg",
+   "audio": "/derived/cs-week-8-internet-cloud/page-20.mp3",
+   "text": "تطبيقات Office: نفس الحساب بيفتح قائمة تطبيقات Office 365 من المتصفح. كل تطبيق (Word وExcel وPowerPoint وغيرهم) بيشتغل من غير تثبيت، والملف بيتخزن على السحابة، فتقدر تكمّل شغل بدأته على جهاز تاني.",
+   "audioSeconds": 17.9
+  },
+  {
+   "n": 21,
+   "image": "/derived/cs-week-8-internet-cloud/page-21.jpg",
+   "audio": "/derived/cs-week-8-internet-cloud/page-21.mp3",
+   "text": "صورة: متصفح فيه كذا تاب مفتوح في نفس الوقت: مواقع عن IoT، وأساسيات الإنترنت، وتعريف السحابة، وOffice، وGmail. الفكرة إن كل تاب ده تطبيق ويب مستقل شغال على السيرفر، والمتصفح عنده هو الواجهة بس، وده ملخص المحاضرة كلها في لقطة واحدة.",
+   "audioSeconds": 20.6
+  }
+ ]
+}
