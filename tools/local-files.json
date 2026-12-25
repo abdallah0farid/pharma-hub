@@ -142,5 +142,223 @@
   "openUrl": "/deck?d=eng-lecture-6",
   "modifiedISO": "2024-11-21T00:00:00+02:00",
   "modified": "Nov 21, 2024"
+ },
+ {
+  "id": "local-cs-week-4-word-processors",
+  "name": "Week_4_Word_Processors_note.pdf",
+  "subject": "computer-science",
+  "path": "/files/cs-week-4-word-processors.pdf",
+  "modifiedISO": "2026-12-25T00:00:00+02:00",
+  "modified": "Dec 25, 2026",
+  "order": 1
+ },
+ {
+  "id": "local-cs-week-5-powerpoint",
+  "name": "Week_5_PowerPoint_note.pdf",
+  "subject": "computer-science",
+  "path": "/files/cs-week-5-powerpoint.pdf",
+  "modifiedISO": "2026-12-25T00:00:00+02:00",
+  "modified": "Dec 25, 2026",
+  "order": 2
+ },
+ {
+  "id": "local-cs-week-6-spreadsheets",
+  "name": "Week_6_SpreedSheets_note.pdf",
+  "subject": "computer-science",
+  "path": "/files/cs-week-6-spreadsheets.pdf",
+  "modifiedISO": "2026-12-25T00:00:00+02:00",
+  "modified": "Dec 25, 2026",
+  "order": 3
+ },
+ {
+  "id": "local-cs-week-7-the-internet",
+  "name": "Week_7_The_internet_note.pdf",
+  "subject": "computer-science",
+  "path": "/files/cs-week-7-the-internet.pdf",
+  "modifiedISO": "2026-12-25T00:00:00+02:00",
+  "modified": "Dec 25, 2026",
+  "order": 4
+ },
+ {
+  "id": "local-cs-week-8-internet-cloud",
+  "name": "Week_8_Internet_Cloud_note.pdf",
+  "subject": "computer-science",
+  "path": "/files/cs-week-8-internet-cloud.pdf",
+  "modifiedISO": "2026-12-25T00:00:00+02:00",
+  "modified": "Dec 25, 2026",
+  "order": 5
+ },
+ {
+  "id": "local-cs-week-9-iot",
+  "name": "Week_9_Internet_of_Things_IoT_note.pdf",
+  "subject": "computer-science",
+  "path": "/files/cs-week-9-iot.pdf",
+  "modifiedISO": "2026-12-25T00:00:00+02:00",
+  "modified": "Dec 25, 2026",
+  "order": 6
+ },
+ {
+  "id": "local-cs-binary-system-note-lec2",
+  "name": "Binary_System_Note lec.2.pdf",
+  "subject": "computer-science",
+  "path": "/files/cs-binary-system-note-lec2.pdf",
+  "modifiedISO": "2026-12-25T00:00:00+02:00",
+  "modified": "Dec 25, 2026",
+  "order": 7
+ },
+ {
+  "id": "local-cs-quantum-computers",
+  "name": "Quantum_Computers.pdf",
+  "subject": "computer-science",
+  "path": "/files/cs-quantum-computers.pdf",
+  "modifiedISO": "2026-12-25T00:00:00+02:00",
+  "modified": "Dec 25, 2026",
+  "order": 8
+ },
+ {
+  "id": "local-cs-operating-system-linux-command-line",
+  "name": "Operating_System_and_Linux_based_comand_line_note.pdf",
+  "subject": "computer-science",
+  "path": "/files/cs-operating-system-linux-command-line.pdf",
+  "modifiedISO": "2026-12-25T00:00:00+02:00",
+  "modified": "Dec 25, 2026",
+  "order": 9
+ },
+ {
+  "id": "local-cs-linux-based-commands",
+  "name": "Linux-based commands.pdf",
+  "subject": "computer-science",
+  "path": "/files/cs-linux-based-commands.pdf",
+  "modifiedISO": "2026-12-25T00:00:00+02:00",
+  "modified": "Dec 25, 2026",
+  "order": 10
+ },
+ {
+  "id": "local-cs-scratch-note",
+  "name": "Scratch_Note.pdf",
+  "subject": "computer-science",
+  "path": "/files/cs-scratch-note.pdf",
+  "modifiedISO": "2026-12-25T00:00:00+02:00",
+  "modified": "Dec 25, 2026",
+  "order": 11
+ },
+ {
+  "id": "local-cs-ai",
+  "name": "AI.pdf",
+  "subject": "computer-science",
+  "path": "/files/cs-ai.pdf",
+  "modifiedISO": "2026-12-25T00:00:00+02:00",
+  "modified": "Dec 25, 2026",
+  "order": 12
+ },
+ {
+  "id": "local-cs-rev-word-processors",
+  "name": "Word processors Revision.pdf",
+  "subject": "computer-science",
+  "path": "/files/cs-rev-word-processors.pdf",
+  "modifiedISO": "2026-12-25T00:00:00+02:00",
+  "modified": "Dec 25, 2026",
+  "order": 101,
+  "group": "revision",
+  "revFor": "local-cs-week-4-word-processors"
+ },
+ {
+  "id": "local-cs-rev-virtual-presentations",
+  "name": "Virtual Presentations Revision.pdf",
+  "subject": "computer-science",
+  "path": "/files/cs-rev-virtual-presentations.pdf",
+  "modifiedISO": "2026-12-25T00:00:00+02:00",
+  "modified": "Dec 25, 2026",
+  "order": 102,
+  "group": "revision",
+  "revFor": "local-cs-week-5-powerpoint"
+ },
+ {
+  "id": "local-cs-rev-spreadsheets",
+  "name": "Spreadsheets Revision.pdf",
+  "subject": "computer-science",
+  "path": "/files/cs-rev-spreadsheets.pdf",
+  "modifiedISO": "2026-12-25T00:00:00+02:00",
+  "modified": "Dec 25, 2026",
+  "order": 103,
+  "group": "revision",
+  "revFor": "local-cs-week-6-spreadsheets"
+ },
+ {
+  "id": "local-cs-rev-the-internet",
+  "name": "The internet Revision.pdf",
+  "subject": "computer-science",
+  "path": "/files/cs-rev-the-internet.pdf",
+  "modifiedISO": "2026-12-25T00:00:00+02:00",
+  "modified": "Dec 25, 2026",
+  "order": 104,
+  "group": "revision",
+  "revFor": "local-cs-week-7-the-internet"
+ },
+ {
+  "id": "local-cs-rev-the-internet-cloud",
+  "name": "The internet cloud Revision.pdf",
+  "subject": "computer-science",
+  "path": "/files/cs-rev-the-internet-cloud.pdf",
+  "modifiedISO": "2026-12-25T00:00:00+02:00",
+  "modified": "Dec 25, 2026",
+  "order": 105,
+  "group": "revision",
+  "revFor": "local-cs-week-8-internet-cloud"
+ },
+ {
+  "id": "local-cs-rev-internet-of-things",
+  "name": "Internet of things Revision.pdf",
+  "subject": "computer-science",
+  "path": "/files/cs-rev-internet-of-things.pdf",
+  "modifiedISO": "2026-12-25T00:00:00+02:00",
+  "modified": "Dec 25, 2026",
+  "order": 106,
+  "group": "revision",
+  "revFor": "local-cs-week-9-iot"
+ },
+ {
+  "id": "local-cs-rev-operating-systems-linux",
+  "name": "Operating systems and Linux command Revision.pdf",
+  "subject": "computer-science",
+  "path": "/files/cs-rev-operating-systems-linux.pdf",
+  "modifiedISO": "2026-12-25T00:00:00+02:00",
+  "modified": "Dec 25, 2026",
+  "order": 107,
+  "group": "revision",
+  "revFor": "local-cs-linux-based-commands"
+ },
+ {
+  "id": "local-cs-rev-scratch",
+  "name": "Scratch Revision.pdf",
+  "subject": "computer-science",
+  "path": "/files/cs-rev-scratch.pdf",
+  "modifiedISO": "2026-12-25T00:00:00+02:00",
+  "modified": "Dec 25, 2026",
+  "order": 108,
+  "group": "revision",
+  "revFor": "local-cs-scratch-note"
+ },
+ {
+  "id": "local-cs-rev-binary-quantum",
+  "name": "Binary language and Quantum computers Revision.pdf",
+  "subject": "computer-science",
+  "path": "/files/cs-rev-binary-quantum.pdf",
+  "modifiedISO": "2026-12-25T00:00:00+02:00",
+  "modified": "Dec 25, 2026",
+  "order": 109,
+  "group": "revision",
+  "revFor": "local-cs-binary-system-note-lec2"
+ },
+ {
+  "id": "local-cs-rev-artificial-intelligence",
+  "name": "Artificial intelligence Revision.pdf",
+  "subject": "computer-science",
+  "path": "/files/cs-rev-artificial-intelligence.pdf",
+  "modifiedISO": "2026-12-25T00:00:00+02:00",
+  "modified": "Dec 25, 2026",
+  "order": 110,
+  "group": "revision",
+  "revFor": "local-cs-ai"
  }
 ]

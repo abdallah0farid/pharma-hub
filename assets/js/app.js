@@ -521,6 +521,9 @@ const PH = (() => {
     'subj.setDate': 'Set the exam date',
     'subj.quickQuiz': 'Quick quiz · 10',
     'subj.cardsLine': '{n} cards, one lecture at a time',
+    'rev.title': 'Revision and exam',
+    'rev.lead': '{n} revision papers, kept as they were sent.',
+    'rev.chip': 'Revision',
     'subj.questionsLine': '20 random questions out of {n}, answered one by one',
 
     'plan.title': 'Exam countdown and plan',
@@ -586,6 +589,9 @@ const PH = (() => {
     'subj.setDate': 'حدد تاريخ الامتحان',
     'subj.quickQuiz': 'كويز سريع · 10',
     'subj.cardsLine': '{n} كارت، محاضرة محاضرة',
+    'rev.title': 'المراجعة والامتحان',
+    'rev.lead': '{n} ملف مراجعة، زي ما اتبعتوا بالظبط.',
+    'rev.chip': 'المراجعة',
     'subj.questionsLine': '٢٠ سؤال عشوائي من {n}، إجابة ورا إجابة',
 
     'plan.title': 'العد التنازلي وخطة المراجعة',
@@ -861,6 +867,13 @@ const PH = (() => {
     return bits.length ? `<div class="study-actions">${bits.join('')}</div>` : '';
   }
 
+  /* A lecture with its own revision paper carries a chip straight to it. */
+  function revRow(f) {
+    const rev = state.lib && state.lib.files.find((x) => x.revFor === f.id);
+    if (!rev) return '';
+    return `<div class="study-actions"><button class="study-chip rev-chip" type="button" data-preview="${esc(rev.id)}">${icon('book')}${t('rev.chip')}</button></div>`;
+  }
+
   function subjectCard(s) {
     const accent = s.color;
     const pinned = isPinned(s.slug);
@@ -1028,6 +1041,7 @@ const PH = (() => {
           ${markRow(f)}
           ${derivedRow(f)}
           ${studyRow(f)}
+          ${revRow(f)}
         </div>
         <div class="file-actions">
           <button class="fav-btn${favOn ? ' is-on' : ''}" type="button" data-fav="${f.id}" aria-pressed="${favOn}" aria-label="${esc(favLabel)}" title="${esc(favLabel)}">${icon('star')}</button>
@@ -1277,6 +1291,9 @@ const PH = (() => {
     document.title = s.name + ' · PHARMA HUB';
     document.body.style.setProperty('--accent', s.color);
     const files = filesOf(slug);
+    /* revision and exam papers sit in their own section, not mixed into the lectures */
+    const revFiles = files.filter((f) => f.group === 'revision');
+    const mainFiles = files.filter((f) => f.group !== 'revision');
     /* counts the hero shows before the file list: cards and questions across the subject */
     const cardCount = files.reduce((n, f) => { const st = studyOf(f); return n + (st ? st.cards || 0 : 0); }, 0);
     const quizCount = files.reduce((n, f) => { const st = studyOf(f); return n + (st ? st.questions || 0 : 0); }, 0);
@@ -1380,7 +1397,7 @@ const PH = (() => {
     const listWrap = $('[data-file-list]');
     const chipsWrap = $('[data-filters]');
     const countWrap = $('[data-count]');
-    const typeCounts = { all: files.length, pdf: s.pdf, pptx: s.pptx };
+    const typeCounts = { all: mainFiles.length, pdf: mainFiles.filter((f) => f.ext === 'pdf').length, pptx: mainFiles.filter((f) => f.ext === 'pptx').length };
 
     const types = [
       { key: 'all', label: 'filter.all' },
@@ -1396,11 +1413,11 @@ const PH = (() => {
     let activeLecture = 'all';
 
     function draw() {
-      const shown = files.filter((f) => (activeType === 'all' || f.ext === activeType) &&
+      const shown = mainFiles.filter((f) => (activeType === 'all' || f.ext === activeType) &&
         (activeLecture === 'all' || String(f.lecture) === String(activeLecture)));
       listWrap.innerHTML = shown.length
         ? shown.map((f) => fileRow(f)).join('')
-        : (!files.length
+        : (!mainFiles.length
           ? `<div class="empty"><span class="empty-icon">${icon('folder')}</span><h3>${t('subject.empty.title')}</h3><p>${t('subject.empty.body')}</p><div class="empty-actions"><a class="btn btn-sm" href="/subjects">${t('subject.empty.back')}</a>${waButtonHtml('btn btn-sm btn-primary', s.name)}</div></div>`
           : `<div class="empty"><span class="empty-icon">${icon('folder')}</span><h3>${t('search.none.title')}</h3><p>${t('filter.empty.hint')}</p></div>`);
       if (countWrap) countWrap.textContent = `${shown.length} ${t('subject.count')}`;
@@ -1426,7 +1443,24 @@ const PH = (() => {
     });
 
     drawChips(); draw();
-    document.addEventListener('ph:lang', () => { drawChips(); draw(); });
+
+    /* the revision papers: one section of their own, under the lectures */
+    let revWrap = null;
+    const drawRevision = () => {
+      if (!revFiles.length) return;
+      if (!revWrap) {
+        revWrap = document.createElement('div');
+        revWrap.className = 'rev-section';
+        if (listWrap && listWrap.parentNode) listWrap.parentNode.insertBefore(revWrap, listWrap.nextSibling);
+      }
+      revWrap.innerHTML = `<div class="rev-head">
+          <h2>${t('rev.title')}</h2>
+          <p>${tv('rev.lead', { n: revFiles.length })}</p>
+        </div>
+        <div class="rev-list">${revFiles.map((f) => fileRow(f)).join('')}</div>`;
+    };
+    drawRevision();
+    document.addEventListener('ph:lang', () => { drawChips(); draw(); drawRevision(); });
   }
 
   async function renderSearchPage() {
