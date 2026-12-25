@@ -1070,10 +1070,21 @@
    "view": "/files/cs-week-6-spreadsheets.pdf",
    "preview": "/files/cs-week-6-spreadsheets.pdf",
    "download": "/files/cs-week-6-spreadsheets.pdf",
-   "openUrl": "/exam.html?f=%2Ffiles%2Fcs-week-6-spreadsheets.pdf&n=Week_6_SpreedSheets_note.pdf",
+   "openUrl": "/deck?d=cs-week-6-spreadsheets",
    "local": true,
    "hasText": false,
-   "order": 3
+   "order": 3,
+   "narrationSeconds": 209,
+   "derived": [
+    {
+     "label": "الشرح الصوتي",
+     "kind": "deck",
+     "deck": "cs-week-6-spreadsheets",
+     "url": "/deck?d=cs-week-6-spreadsheets",
+     "size": 0,
+     "note": "شرح عربي لكل صفحة، يتشغّل لوحده."
+    }
+   ]
   },
   {
    "id": "local-english-lecture-3",

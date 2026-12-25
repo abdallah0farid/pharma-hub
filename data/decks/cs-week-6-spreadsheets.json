@@ -1,0 +1,83 @@
+{
+ "slug": "cs-week-6-spreadsheets",
+ "title": "Week 6 — Spreadsheets",
+ "subject": "Computer science",
+ "subjectSlug": "computer-science",
+ "original": {
+  "name": "Week_6_SpreedSheets_note.pdf",
+  "download": ""
+ },
+ "deckUrl": "/files/cs-week-6-spreadsheets.pdf",
+ "deckLabel": "PDF",
+ "mindmapUrl": null,
+ "narration": {
+  "lang": "ar",
+  "note": "Arabic explanation with the technical terms kept in English, the way he studies.",
+  "voiceStatus": "ready"
+ },
+ "slides": [
+  {
+   "n": 1,
+   "image": "/derived/cs-week-6-spreadsheets/page-01.jpg",
+   "audio": "/derived/cs-week-6-spreadsheets/page-01.mp3",
+   "text": "غلاف محاضرة الجداول الحسابية، من نفس كورس CS50's Introduction to Computer Science، إعداد د. سارة شبايك من قسم الميكروبيولوجي والمناعة، والشرائح على Microsoft 365 تحت رخصة Creative Commons. إحنا خلّصنا معالجة النصوص والعروض، والنهاردة بندخل على أداة تانية من أدوات الأوفيس، وهي الـ Spreadsheets، يعني الجداول الإلكترونية.",
+   "audioSeconds": 25.8
+  },
+  {
+   "n": 2,
+   "image": "/derived/cs-week-6-spreadsheets/page-02.jpg",
+   "audio": "/derived/cs-week-6-spreadsheets/page-02.mp3",
+   "text": "عنوان المحاضرة: Spreadsheets، وفي الشرائح جنبه شعار Excel على إنه أشهر مثال. الفكرة الجاية إن الجدول مش مجرد جدول أرقام، ده برنامج بيحسب لوحده، وده اللي هيوضّح الفرق بينه وبين أي ورقة عادية.",
+   "audioSeconds": 15.9
+  },
+  {
+   "n": 3,
+   "image": "/derived/cs-week-6-spreadsheets/page-03.jpg",
+   "audio": "/derived/cs-week-6-spreadsheets/page-03.mp3",
+   "text": "تعريف: الـ Spreadsheet برنامج بيعرض المعلومات في شبكة ثنائية الأبعاد، يعني صفوف وأعمدة، ومعاها معادلات formulas بتربط البيانات ببعضها. تاريخيًا، الجدول كان صفحة دفتر محاسبة بتوريك أرقام كمية تفيد في إدارة مشروع. النسخ الإلكترونية استبدلت الورق والقلم في آخر القرن العشرين. والجداول مش للفلوس بس، بتُستخدم في البيانات العلمية والحسابات.",
+   "audioSeconds": 27.6
+  },
+  {
+   "n": 4,
+   "image": "/derived/cs-week-6-spreadsheets/page-04.jpg",
+   "audio": "/derived/cs-week-6-spreadsheets/page-04.mp3",
+   "text": "أول برنامج: اسمه VisiCalc، اتعمل لكمبيوتر Apple II سنة ١٩٧٩. البرنامج ده هو اللي ورّى الناس فايدة الكمبيوتر الشخصي في الشغل الصغير، لأنه حوّل شغل محاسبة بياخد ٢٠ ساعة في الأسبوع لدقايق إدخال بيانات. مثال بسيط: جدول مرتبات فيه الاسم والعنوان والرقم القومي وأجر الساعة والساعات والضرايب، والخانة الأخيرة فيها معادلة بتحسب الصافي لوحدها، ولو نسبة الضريبة اتغيرت كل الصافي بيتحسب من جديد.",
+   "audioSeconds": 34.2
+  },
+  {
+   "n": 5,
+   "image": "/derived/cs-week-6-spreadsheets/page-05.jpg",
+   "audio": "/derived/cs-week-6-spreadsheets/page-05.mp3",
+   "text": "التطور: ٤٠ سنة من التطور، من VisiCalc لحد Excel. ولأن الجداول ممكن تبرمجها، بقت تُستخدم في حسابات عامة، وفي النمذجة modeling في العلوم والهندسة، وفي التعليم كمان، زي إنك تعرض تركيب الصوت من موجات بسيطة. والبرامج الحديثة بتحوّل البيانات لرسومات بيانية زي الـ pie charts والـ bar charts بضغطة.",
+   "audioSeconds": 25.5
+  },
+  {
+   "n": 6,
+   "image": "/derived/cs-week-6-spreadsheets/page-06.jpg",
+   "audio": "/derived/cs-week-6-spreadsheets/page-06.mp3",
+   "text": "السحابة: مع الـ cloud computing بقى ممكن تستخدم الجداول من المتصفح، وتخزّن الملف على سيرفر بعيد وتوصله من أي جهاز متصل. وكمان فريق متفرق جغرافيًا يشتغل على نفس الجدول في نفس الوقت. أشهر الأمثلة Google Sheets وMicrosoft Excel Online جوه Office 365، والاتنين مجانيين بأساسيات كافية لأي طالب.",
+   "audioSeconds": 23.2
+  },
+  {
+   "n": 7,
+   "image": "/derived/cs-week-6-spreadsheets/page-07.jpg",
+   "audio": "/derived/cs-week-6-spreadsheets/page-07.mp3",
+   "text": "الموبايل: برامج الجداول موجودة كمان على الموبايل والتابلت، على iOS وAndroid. تقدر تفتح الجدول وتعدّل فيه وتشوف الأرقام، وده مفيد لو عايز تراجع أرقام تجربة أو تحسب حاجة بسرعة وإنت مش على الكمبيوتر.",
+   "audioSeconds": 15.0
+  },
+  {
+   "n": 8,
+   "image": "/derived/cs-week-6-spreadsheets/page-08.jpg",
+   "audio": "/derived/cs-week-6-spreadsheets/page-08.mp3",
+   "text": "بدائل مجانية: فيه بدائل مفتوحة المصدر لـ Excel: Zoho Office Sheet وLibreOffice Calc وWPS Office Spreadsheet. كلهم بيعملوا معادلات ورسومات، وبيعرضوا ملفات xlsx، فتقدر تفتح شغل زميلك وتعدّل عليه من غير اشتراك، وبعدين تسلّمه بصيغة Excel عادي.",
+   "audioSeconds": 20.7
+  },
+  {
+   "n": 9,
+   "image": "/derived/cs-week-6-spreadsheets/page-09.jpg",
+   "audio": "/derived/cs-week-6-spreadsheets/page-09.mp3",
+   "text": "فيديو: السلايد دي فيها فيديو TED لـ Dan Bricklin، مخترع الجدول الإلكتروني، ومشاهداته فوق المليون وأربعمية ألف. بيتكلم عن إزاي الفكرة جاتله وهو في قاعة محاضرات، وإنه تخيّل دفتر محاسبة على شاشة الكمبيوتر بيتحدّث لوحده. لو حابب تشوفه، الفيديو مدمج في السلايد نفسها.",
+   "audioSeconds": 21.6
+  }
+ ]
+}
