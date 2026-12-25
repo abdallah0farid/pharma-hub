@@ -521,9 +521,11 @@ const PH = (() => {
     'subj.setDate': 'Set the exam date',
     'subj.quickQuiz': 'Quick quiz · 10',
     'subj.cardsLine': '{n} cards, one lecture at a time',
-    'rev.title': 'Revision and exam',
-    'rev.lead': '{n} revision papers, kept as they were sent.',
+    'rev.title': 'Questions and revision',
+    'rev.lead': '{n} papers, opened and downloaded exactly as they were sent. No AI narration on these.',
     'rev.chip': 'Revision',
+    'subj.lectures': 'Lectures',
+    'subj.lecturesLead': '{n} lectures, each with its pages and its own narration.',
     'subj.questionsLine': '20 random questions out of {n}, answered one by one',
 
     'plan.title': 'Exam countdown and plan',
@@ -589,9 +591,11 @@ const PH = (() => {
     'subj.setDate': 'حدد تاريخ الامتحان',
     'subj.quickQuiz': 'كويز سريع · 10',
     'subj.cardsLine': '{n} كارت، محاضرة محاضرة',
-    'rev.title': 'المراجعة والامتحان',
-    'rev.lead': '{n} ملف مراجعة، زي ما اتبعتوا بالظبط.',
+    'rev.title': 'الأسئلة والمراجعة',
+    'rev.lead': '{n} ملفات، بتتفتح وتتنزّل زي ما اتبعتت بالظبط، من غير شرح صوتي.',
     'rev.chip': 'المراجعة',
+    'subj.lectures': 'المحاضرات',
+    'subj.lecturesLead': '{n} محاضرة، كل واحدة بصفحاتها وشرحها لوحدها.',
     'subj.questionsLine': '٢٠ سؤال عشوائي من {n}، إجابة ورا إجابة',
 
     'plan.title': 'العد التنازلي وخطة المراجعة',
@@ -1395,6 +1399,13 @@ const PH = (() => {
     setInterval(tickSubject, 1000);
 
     const listWrap = $('[data-file-list]');
+    /* a heading of its own, so the lectures read as one block and the papers as another */
+    if (listWrap && mainFiles.length) {
+      const head = document.createElement('div');
+      head.className = 'list-head';
+      head.innerHTML = `<h2>${t('subj.lectures')}</h2><p>${tv('subj.lecturesLead', { n: mainFiles.length })}</p>`;
+      listWrap.parentNode.insertBefore(head, listWrap);
+    }
     const chipsWrap = $('[data-filters]');
     const countWrap = $('[data-count]');
     const typeCounts = { all: mainFiles.length, pdf: mainFiles.filter((f) => f.ext === 'pdf').length, pptx: mainFiles.filter((f) => f.ext === 'pptx').length };
