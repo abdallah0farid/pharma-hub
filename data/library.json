@@ -1268,10 +1268,21 @@
    "view": "/files/cs-week-9-iot.pdf",
    "preview": "/files/cs-week-9-iot.pdf",
    "download": "/files/cs-week-9-iot.pdf",
-   "openUrl": "/exam.html?f=%2Ffiles%2Fcs-week-9-iot.pdf&n=Week_9_Internet_of_Things_IoT_note.pdf",
+   "openUrl": "/deck?d=cs-week-9-iot",
    "local": true,
    "hasText": false,
-   "order": 6
+   "order": 6,
+   "narrationSeconds": 453,
+   "derived": [
+    {
+     "label": "الشرح الصوتي",
+     "kind": "deck",
+     "deck": "cs-week-9-iot",
+     "url": "/deck?d=cs-week-9-iot",
+     "size": 0,
+     "note": "شرح عربي لكل صفحة، يتشغّل لوحده."
+    }
+   ]
   },
   {
    "id": "local-english-lecture-6",
