@@ -1,0 +1,27 @@
+{
+ "slug": "cs-linux-based-commands",
+ "title": "Linux-based commands",
+ "subject": "Computer science",
+ "subjectSlug": "computer-science",
+ "original": {
+  "name": "Linux-based commands.pdf",
+  "download": ""
+ },
+ "deckUrl": "/files/cs-linux-based-commands.pdf",
+ "deckLabel": "PDF",
+ "mindmapUrl": null,
+ "narration": {
+  "lang": "ar",
+  "note": "Arabic explanation with the technical terms kept in English, the way he studies.",
+  "voiceStatus": "ready"
+ },
+ "slides": [
+  {
+   "n": 1,
+   "image": "/derived/cs-linux-based-commands/page-01.jpg",
+   "audio": "/derived/cs-linux-based-commands/page-01.mp3",
+   "text": "الصفحة دي كلها قائمة أوامر لينكس اللي بنكتبها في الطرفية، وكل أمر معاه مثال. mkdir معناه make directory، يعني اعمل مجلد، وبيتكتب mkdir hello. وcd معناه change directory، يعني غيّر المجلد، وبيتنقّل بيه. وls بيعرض الملفات والمجلدات في المكان اللي إنت فيه. وrmdir بيمسح مجلد، وtouch بيعمل ملف جديد فاضي، وrm بيمسح ملف. وmv بيغيّر اسم ملف أو ينقله لمجلد. والنقطتين .. معناهم المجلد الأب، فـcd .. معناها اطلع خطوة لفوق، والنقطة الواحدة معناها المجلد الحالي. وpwd بتطبع المسار الكامل، وcd ~ بترجّعك لمجلد الهوم بتاعك.",
+   "audioSeconds": 45.1
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "slug": "cs-scratch-note",
+ "title": "Scratch",
+ "subject": "Computer science",
+ "subjectSlug": "computer-science",
+ "original": {
+  "name": "Scratch_Note.pdf",
+  "download": ""
+ },
+ "deckUrl": "/files/cs-scratch-note.pdf",
+ "deckLabel": "PDF",
+ "mindmapUrl": null,
+ "narration": {
+  "lang": "ar",
+  "note": "Arabic explanation with the technical terms kept in English, the way he studies.",
+  "voiceStatus": "ready"
+ },
+ "slides": [
+  {
+   "n": 1,
+   "image": "/derived/cs-scratch-note/page-01.jpg",
+   "audio": "/derived/cs-scratch-note/page-01.mp3",
+   "text": "الملف ده صفحة واحدة عن Scratch، ولغة البرمجة دي اسمها high-level block-based visual، يعني لغة عالية المستوى مبنية على البلوكات وبصرية. الفكرة إنك بتبرمج بإنك تسحب بلوكات وتركّبها زي المكعبات، مش بتكتب أسطر كود، وده اللي بيخلّيها graphic-based، يعني مبنية على الرسومات. ومفيهاش command lines زي اللغات التانية. بتستخدمها تعمل animations، يعني رسوم متحركة، وdigital stories، يعني قصص رقمية، وألعاب. والبلوكات دي بتعبّر عن نفس المكوّنات الأساسية: functions وconditions وBoolean expressions وloops. وفكرة الـabstraction إننا نبني حاجة كبيرة من قطع صغيرة مفهومة، ومش بس تكون صح، تكون كمان كفء وسريعة.",
+   "audioSeconds": 47.8
+  }
+ ]
+}

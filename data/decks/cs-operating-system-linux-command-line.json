@@ -1,0 +1,132 @@
+{
+ "slug": "cs-operating-system-linux-command-line",
+ "title": "Operating System and Linux command line",
+ "subject": "Computer science",
+ "subjectSlug": "computer-science",
+ "original": {
+  "name": "Operating_System_and_Linux_based_comand_line_note.pdf",
+  "download": ""
+ },
+ "deckUrl": "/files/cs-operating-system-linux-command-line.pdf",
+ "deckLabel": "PDF",
+ "mindmapUrl": null,
+ "narration": {
+  "lang": "ar",
+  "note": "Arabic explanation with the technical terms kept in English, the way he studies.",
+  "voiceStatus": "ready"
+ },
+ "slides": [
+  {
+   "n": 1,
+   "image": "/derived/cs-operating-system-linux-command-line/page-01.jpg",
+   "audio": "/derived/cs-operating-system-linux-command-line/page-01.mp3",
+   "text": "أول صفحة في الملف هي صفحة الغلاف المعتادة: اسم الدكتورة Sarah Shabayek من قسم Microbiology and Immunology، وشعارات كورسات CS50 وترخيص Creative Commons، ومعاها Britannica كمصدر. يعني الملف ده جزء من نفس سلسلة المحاضرات، بس المرة دي الموضوع مختلف: هننتقل من إزاي الكمبيوتر بيمثّل المعلومات، لإزاي بنتعامل مع الجهاز نفسه. الصفحة مفيهاش محتوى علمي، هي بس مدخل للموضوع. وكمان المصدر Britannica موجود في الصفحة، وده بيوضّح إن المحتوى مأخوذ من مرجع موسوعي مش من كلام عام.",
+   "audioSeconds": 50.4
+  },
+  {
+   "n": 2,
+   "image": "/derived/cs-operating-system-linux-command-line/page-02.jpg",
+   "audio": "/derived/cs-operating-system-linux-command-line/page-02.mp3",
+   "text": "الصفحة دي عنوان بس: Operating Systems، يعني أنظمة التشغيل. الكلمة operating معناها تشغيلي، وsystem معناها نظام. النظام ده هو البرنامج اللي بيدير الجهاز كله، وهنشوف في الصفحات الجاية إنه أهم برنامج في الكمبيوتر، لدرجة إنك ممكن تعتبره الوسيط بينك وبين الهاردوير. خلّي السؤال ده معاك: من غير نظام تشغيل، هل الجهاز هيعرف يعمل أي حاجة لوحده؟ ولو النظام ده وقع أو اتشال، الجهاز كله بيبقى مجرد قطع معدنية مش بتعمل حاجة.",
+   "audioSeconds": 33.7
+  },
+  {
+   "n": 3,
+   "image": "/derived/cs-operating-system-linux-command-line/page-03.jpg",
+   "audio": "/derived/cs-operating-system-linux-command-line/page-03.mp3",
+   "text": "هنا التعريف الرسمي: نظام التشغيل هو برنامج بيعمل كـ interface، يعني واجهة أو وسيط، بين المستخدم وهاردوير الكمبيوتر، وبيتحكم في تنفيذ كل أنواع البرامج. وهو أهم برنامج بيشتغل على الجهاز، لأنه بيدير الذاكرة والعمليات memory and processes، وكمان كل السوفتوير والهاردوير. والرسم اللي في الصفحة بيوضّح الترتيب من تحت لفوق: الهاردوير، وفوقه نظام التشغيل، وفوقه الـsystem softwares، وفي القمة الـapplication softwares اللي إحنا بنستخدمها.",
+   "audioSeconds": 36.3
+  },
+  {
+   "n": 4,
+   "image": "/derived/cs-operating-system-linux-command-line/page-04.jpg",
+   "audio": "/derived/cs-operating-system-linux-command-line/page-04.mp3",
+   "text": "أنظمة التشغيل بتتعامل معاها من أول يوم. أي كمبيوتر بتشتريه بييجي نظام التشغيل متحمّل عليه من المصنع، أو pre-loaded، ومعظم الناس بتستخدم اللي جه مع الجهاز. بس ممكن كمان تعمل upgrade، يعني تحديث لنظام أحدث، أو تغيّره خالص. وأشهر تلات أنظمة للديسكتوب واللابتوب هم Microsoft Windows وmacOS وLinux، وده اللي هنفصّله في الصفحات الجاية، واحد واحد. وخد بالك إن الفرق بين الأنظمة مش في الشكل بس، ده بيفرق كمان في البرامج اللي تقدر تشتغل عليها.",
+   "audioSeconds": 34.2
+  },
+  {
+   "n": 5,
+   "image": "/derived/cs-operating-system-linux-command-line/page-05.jpg",
+   "audio": "/derived/cs-operating-system-linux-command-line/page-05.mp3",
+   "text": "المستخدم بيتعامل مع نظام التشغيل من خلال user interface، يعني واجهة مستخدم، وليها نوعين. الأول graphical user interface أو GUI، يعني واجهة رسومية، ودي اللي بتستخدم فيها الماوس وتدوس على الأيقونات والأزرار والقوائم، وكل حاجة معروضة على الشاشة بمزيج من الرسومات والنص. والتاني command-line interface أو CLI، يعني واجهة سطر الأوامر، ودي بتكتب فيها أوامر نصية. الصورة فيها لابتوب ويندوز وسطح مكتب ماك، وده شكل الـGUI.",
+   "audioSeconds": 35.2
+  },
+  {
+   "n": 6,
+   "image": "/derived/cs-operating-system-linux-command-line/page-06.jpg",
+   "audio": "/derived/cs-operating-system-linux-command-line/page-06.mp3",
+   "text": "أول نظام بالتفصيل: Microsoft Windows. شركة مايكروسوفت عملته في نص التمانينات، يعني حوالي سنة 1985، ومن ساعتها طلعت نسخ كتير، وأحدثهم Windows 10 وWindows 11. وأهم سبب إنه أشهر نظام في العالم إنه بييجي متحمّل على معظم أجهزة الـPC الجديدة، فالمستخدم بيلاقيه جاهز ومش محتاج يختار. وده مثال كويس على إن انتشار النظام مش دايمًا بسبب إنه الأفضل تقنيًا، أحيانًا بسبب إنه موجود على الجهاز من الأول.",
+   "audioSeconds": 34.1
+  },
+  {
+   "n": 7,
+   "image": "/derived/cs-operating-system-linux-command-line/page-07.jpg",
+   "audio": "/derived/cs-operating-system-linux-command-line/page-07.mp3",
+   "text": "macOS هو نظام تشغيل من إنتاج Apple، وبييجي متحمّل على كل أجهزة Macintosh، أو Macs. وله نسخ معروفة زي Mojave اللي نزلت 2018، وHigh Sierra سنة 2017، وSierra سنة 2016. ومستخدمينه أقل من 10% من أنظمة التشغيل في العالم، مقابل أكتر من 80% لويندوز، وواحد من الأسباب إن أجهزة Apple أغلى في الغالب. لاحظ إن الفرق في النسبة مش معناه إن النظام أقل جودة، هو بس مرتبط بسعر الجهاز نفسه.",
+   "audioSeconds": 34.2
+  },
+  {
+   "n": 8,
+   "image": "/derived/cs-operating-system-linux-command-line/page-08.jpg",
+   "audio": "/derived/cs-operating-system-linux-command-line/page-08.mp3",
+   "text": "Linux مختلف عن الاتنين اللي فاتوا. هو عائلة من أنظمة التشغيل open-source، يعني مفتوحة المصدر، وأي حد في العالم يقدر يعدّل فيها ويوزّعها. وده عكس الـproprietary software، يعني البرامج المملوكة، زي ويندوز، اللي مالكها بس هو اللي يقدر يعدّل فيها. مزايا Linux إنه مجاني، وفيه distributions كتير، يعني توزيعات أو نسخ، تختار منها، وأشهرهم Ubuntu وFedora. وده اللي بيخلّيه شائع جدًا في السيرفرات والمجال الأكاديمي.",
+   "audioSeconds": 34.0
+  },
+  {
+   "n": 9,
+   "image": "/derived/cs-operating-system-linux-command-line/page-09.jpg",
+   "audio": "/derived/cs-operating-system-linux-command-line/page-09.mp3",
+   "text": "الموبايلات والتابلت ليها نوع تاني من أنظمة التشغيل، مصمّم مخصوص للأجهزة المحمولة. أشهر مثالين: Apple iOS وGoogle Android. والأنظمة دي في العادة مش كاملة المزايا زي أنظمة الديسكتوب، ومش بتقدر تشغّل كل البرامج اللي بتشتغل على الكمبيوتر. السبب واضح: مساحة أقل، بطارية محدودة، وطريقة تحكّم باللمس مش بالماوس والكيبورد، فالتصميم بيتغيّر حسب الجهاز. وده سبب إن تطبيقات الموبايل بتتكتب بنسخة مختلفة عن نسخة الكمبيوتر، وكل نظام له متجر تطبيقات خاص بيه.",
+   "audioSeconds": 35.1
+  },
+  {
+   "n": 10,
+   "image": "/derived/cs-operating-system-linux-command-line/page-10.jpg",
+   "audio": "/derived/cs-operating-system-linux-command-line/page-10.mp3",
+   "text": "الصفحة دي عنوان للجزء التاني من الملف: Linux-based command line، يعني سطر الأوامر الخاص بلينكس. لحد هنا كنا بنتكلم عن أنظمة التشغيل بشكل عام، ودلوقتي هنشوف الـCLI عمليًا. الفكرة إنك بدل ما تدوس على أيقونات، بتكتب أمر نصي قصير والجهاز ينفّذه. ده أسرع بكتير لما تتعلمه، ومهم في الشغل الحقيقي على السيرفرات، لأن كتير منها ملهاش شاشة أصلًا. وكمان لما تكتب أمر إنت شايف بالظبط إيه اللي بيحصل، مفيش حاجة مخبّية ورا الأيقونات.",
+   "audioSeconds": 34.7
+  },
+  {
+   "n": 11,
+   "image": "/derived/cs-operating-system-linux-command-line/page-11.jpg",
+   "audio": "/derived/cs-operating-system-linux-command-line/page-11.mp3",
+   "text": "الأداة اللي هنستخدمها اسمها CS50 IDE، والرابط ide.cs50.io. كلمة IDE اختصار integrated development environment، يعني بيئة تطوير متكاملة، وهي برنامج فيه كل الأدوات اللي محتاجها لكتابة الكود وتشغيله. والـCS50 IDE خصوصًا cloud-based، يعني شغال على السحابة، مش على جهازك، وفيه مزايا تعليمية وإعدادات جاهزة. يعني تقدر تفتحه من أي متصفح من غير ما تنزّل أي حاجة على جهازك. وكمان كل الشغل بيتحفظ على حسابك، فتقدر تكمّل من أي جهاز تاني بنفس الملفات.",
+   "audioSeconds": 39.4
+  },
+  {
+   "n": 12,
+   "image": "/derived/cs-operating-system-linux-command-line/page-12.jpg",
+   "audio": "/derived/cs-operating-system-linux-command-line/page-12.mp3",
+   "text": "دي صورة من المتصفح بعد ما فتحنا CS50 IDE. فوق فيه شريط التابات والمواقع، وتحته اسم الصفحة: integrated development environment for students and teachers. وفي برنامج التحرير مكتوب كود C بسيط: include للسطر stdio.h، وبعدها int main، وجوّه printf بيكتب hello, world. يعني البرنامج الكلاسيكي اللي بيطبع hello, world. لاحظ إن فيه شجرة ملفات على الشمال، ومكان للطرفية تحت، وده اللي هنكتب فيه أوامر لينكس.",
+   "audioSeconds": 34.2
+  },
+  {
+   "n": 13,
+   "image": "/derived/cs-operating-system-linux-command-line/page-13.jpg",
+   "audio": "/derived/cs-operating-system-linux-command-line/page-13.mp3",
+   "text": "دي صورة تانية لنفس الصفحة بس في مرحلة التحميل، ومكتوب في النص Preparing your IDE، يعني بيجهّز بيئة التطوير. اللينك فوق طويل لأنه فيه معرّف الجلسة الخاصة بيك. الفكرة إن الـIDE بياخد شوية ثواني عشان يفتح ويركّب الملفات، بعدها بتبقى جاهز للشغل. الصفحة دي مفيهاش محتوى علمي، هي بس توثيق لخطوة عملية في استخدام الأداة. وبعد ما تجهّز، الصفحة بتتحوّل لبيئة الشغل الكاملة اللي فيها الملفات والمحرر والطرفية.",
+   "audioSeconds": 31.8
+  },
+  {
+   "n": 14,
+   "image": "/derived/cs-operating-system-linux-command-line/page-14.jpg",
+   "audio": "/derived/cs-operating-system-linux-command-line/page-14.mp3",
+   "text": "الصورة دي بتوريك شجرة الملفات، أو file tree، جوه الـIDE على الشمال. فيها مجلدات بأسماء المشاريع: cash وhello وpset3. والمجلد المفتوح دلوقتي هو pset3. الشجرة دي هي نفسها اللي بتشوفها لما تكتب ls في الطرفية، بس بشكل رسومي. ووجود ملفات جوه مجلدات هو أساس فكرة الـdirectory structure اللي هنستخدمها في الأوامر الجاية، لأن كل أمر بيتعامل مع مكان معيّن في الشجرة دي.",
+   "audioSeconds": 29.2
+  },
+  {
+   "n": 15,
+   "image": "/derived/cs-operating-system-linux-command-line/page-15.jpg",
+   "audio": "/derived/cs-operating-system-linux-command-line/page-15.mp3",
+   "text": "دي الصفحة الأهم في الجزء العملي، فيها قائمة أوامر لينكس: mkdir لعمل مجلد جديد، cd للتنقّل بين المجلدات، ls لعرض الملفات والمجلدات، rmdir لمسح مجلد، rm لمسح ملف، وmv لتغيير اسم ملف أو نقله لمجلد. وكمان نقطتين معناهم المجلد الأب، ونقطة واحدة معناها المجلد الحالي، وpwd بتطبع المسار اللي إنت واقف فيه. الأوامر دي قصيرة جدًا، بس كل واحد منهم بيعمل عملية كاملة في نظام الملفات.",
+   "audioSeconds": 38.6
+  },
+  {
+   "n": 16,
+   "image": "/derived/cs-operating-system-linux-command-line/page-16.jpg",
+   "audio": "/derived/cs-operating-system-linux-command-line/page-16.mp3",
+   "text": "آخر صفحة شاشة ختام: Thank You، يعني شكرًا، ومفيهاش محتوى. خلاصة الملف: نظام التشغيل هو الوسيط بين المستخدم والهاردوير، وبيشغّل البرامج ويدير الذاكرة، وأشهر تلاتة ويندوز وماك ولينكس، والفرق بين الـGUI والـCLI، ولينكس مفتوح المصدر ومجاني، وبعدين اشتغلنا على الـIDE وشفنا أهم أوامر الطرفية. وده اللي هيبني عليه الملف اللي بعده. ولو عايز تحفظ حاجة واحدة من الملف ده، احفظ إن الأوامر النصية هي اللي بتشغّل العالم الحقيقي.",
+   "audioSeconds": 36.8
+  }
+ ]
+}

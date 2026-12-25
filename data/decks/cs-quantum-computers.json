@@ -1,0 +1,90 @@
+{
+ "slug": "cs-quantum-computers",
+ "title": "Quantum Computers",
+ "subject": "Computer science",
+ "subjectSlug": "computer-science",
+ "original": {
+  "name": "Quantum_Computers.pdf",
+  "download": ""
+ },
+ "deckUrl": "/files/cs-quantum-computers.pdf",
+ "deckLabel": "PDF",
+ "mindmapUrl": null,
+ "narration": {
+  "lang": "ar",
+  "note": "Arabic explanation with the technical terms kept in English, the way he studies.",
+  "voiceStatus": "ready"
+ },
+ "slides": [
+  {
+   "n": 1,
+   "image": "/derived/cs-quantum-computers/page-01.jpg",
+   "audio": "/derived/cs-quantum-computers/page-01.mp3",
+   "text": "أول صفحة في الملف ده هي نفس صفحة الغلاف بتاعة المحاضرات: Introduction to Computer Science، يعني مقدمة في علوم الحاسب، ومعاها اسم الدكتورة Sarah Shabayek من قسم Microbiology and Immunology، وشعارات كورسات CS50 من هارفارد وترخيص Creative Commons. يعني الملف ده جزء من نفس السلسلة اللي بدأت بالثنائي والـASCII والصور، بس المرة دي هنتكلم عن نوع مختلف تمامًا من الكمبيوترات. الصفحة دي مفيهاش محتوى علمي، هي بس بتقول لنا إحنا فين في الكورس.",
+   "audioSeconds": 33.0
+  },
+  {
+   "n": 2,
+   "image": "/derived/cs-quantum-computers/page-02.jpg",
+   "audio": "/derived/cs-quantum-computers/page-02.mp3",
+   "text": "الصفحة دي عنوانها Quantum Computers، يعني الكمبيوترات الكمّية، وتحتها المراجع اللي الكلام مبني عليها: ورقة في مجلة Nature سنة 2023 بالـdoi، وصفحة شرح من New Scientist اسمها What is a quantum computer. وجود المراجع مهم لأنه معناه إن اللي جاي مش كلام مرسل، ده محتوى علمي منشور ومتاح ترجع له. المصطلح الأساسي هنا quantum، ومعناه كمّي، يعني متعلّق بفيزياء الكم، وهي الفيزياء اللي بتحكم الجزيئات الصغيرة جدًا زي الذرات والإلكترونات.",
+   "audioSeconds": 34.6
+  },
+  {
+   "n": 3,
+   "image": "/derived/cs-quantum-computers/page-03.jpg",
+   "audio": "/derived/cs-quantum-computers/page-03.mp3",
+   "text": "هنا تعريف مباشر: الكمبيوتر الكمّي هو جهاز بيستخدم خصائص quantum physics، يعني فيزياء الكم، عشان يخزّن البيانات وينفّذ العمليات الحسابية. ومش أي عمليات، فيه مهام معيّنة بيقدر يعملها بسرعة أكبر بكتير من أقوى supercomputers، يعني أجهزة الكمبيوتر العملاقة اللي بتاخد أوض كبيرة أوي. بس خد بالك من كلمة \"معيّنة\" دي، لأن الكمبيوتر الكمّي مش بديل للكمبيوتر العادي في كل حاجة، هو أسرع في مسائل محددة جدًا.",
+   "audioSeconds": 33.3
+  },
+  {
+   "n": 4,
+   "image": "/derived/cs-quantum-computers/page-04.jpg",
+   "audio": "/derived/cs-quantum-computers/page-04.mp3",
+   "text": "الصفحة دي بتقارن بين الاتنين. الكمبيوتر العادي، أو classical computer، واللي منه الموبايل واللابتوب، بيشفّر المعلومات في binary bits، يعني بتات ثنائية، وكل bit يا 0 يا 1 زي ما اتعلمنا. أما في الكمبيوتر الكمّي فالوحدة الأساسية للذاكرة اسمها quantum bit، أو qubit، يعني كيوبت. والفرق الجوهري إن الـqubit مش مجبر يكون 0 ولا 1، ده ممكن يكون الاتنين مع بعض في نفس الوقت، وهنشوف ليه في الصفحة الجاية.",
+   "audioSeconds": 34.4
+  },
+  {
+   "n": 5,
+   "image": "/derived/cs-quantum-computers/page-05.jpg",
+   "audio": "/derived/cs-quantum-computers/page-05.mp3",
+   "text": "الصفحة دي رسم توضيحي مفيهاش كلام كتير، وفيها تلات أجزاء. على الشمال شكل موجة اسمه AMPLITUDE، يعني السعة، وده بيمثّل احتمال كل حالة قبل القياس. وفي النص رسم دايرة تخطيطية للبوابات الكمّية، يعني quantum circuit، وده الشكل اللي بيوصفوا بيه العمليات على الكيوبتات. وعلى اليمين كرتين، أو Bloch sphere، واحدة مكتوب عليها 1 والتانية 0، وفوقهم كلمة MEASURED، يعني بعد القياس. الفكرة إن الكيوبت قبل القياس في حالة مختلطة، وبعد ما تقيسه بيقع على 0 أو 1.",
+   "audioSeconds": 38.6
+  },
+  {
+   "n": 6,
+   "image": "/derived/cs-quantum-computers/page-06.jpg",
+   "audio": "/derived/cs-quantum-computers/page-06.mp3",
+   "text": "هنا المصطلحين الأساسيين. الأول quantum superposition، يعني التراكب الكمّي، ومعناه إن الكيوبت ممكن يكون في كذا ترتيب أو كذا حالة في نفس الوقت. والتاني quantum entanglement، يعني التشابك الكمّي، ومعناه إن كيوبتات ممكن تبقى مرتبطة ببعض بشكل ما ينفعش تفصلهم، فتعرف حالة واحد تعرف التاني. والنتيجة إن سلسلة من الكيوبتات تقدر تمثّل حاجات مختلفة في نفس اللحظة، وده اللي بيدّي الكمبيوتر الكمّي قوته.",
+   "audioSeconds": 31.7
+  },
+  {
+   "n": 7,
+   "image": "/derived/cs-quantum-computers/page-07.jpg",
+   "audio": "/derived/cs-quantum-computers/page-07.mp3",
+   "text": "الصفحة دي بتوضّح الفرق بمثال رقمي. 8 bits في كمبيوتر عادي معناهم إنك تقدر تمثّل رقم واحد بس، أي رقم من 0 لـ255. أما 8 qubits في كمبيوتر كمّي فمعناهم إنك تقدر تمثّل كل الأرقام من 0 لـ255 في نفس الوقت. يعني الكمبيوتر العادي بيمشي على احتمال واحد، والكمّي بيمسك الـ256 احتمال مع بعض. ده مش سرعة أكبر في التنفيذ بس، ده عدد حالات أكبر بكتير في نفس المساحة.",
+   "audioSeconds": 32.7
+  },
+  {
+   "n": 8,
+   "image": "/derived/cs-quantum-computers/page-08.jpg",
+   "audio": "/derived/cs-quantum-computers/page-08.mp3",
+   "text": "الصورة دي بتكبّر المثال: 2 أس 10 يساوي 1,024 قيمة. على الشمال 10 كرات، وكل كرة كيوبت، ومكتوب تحتها 10 QUBITS. وعلى اليمين شبكة كبيرة من النقط مكتوب تحتها 16,000 BITS، يعني عشان كمبيوتر عادي يوصل لنفس عدد الحالات محتاج حوالي 16 ألف بت. الفرق في الحجم ده هو اللي بيخلّي الناس مهتمة بالكمبيوتر الكمّي، لأن عدد الحالات بينمو أسّي، يعني بيتضاعف مع كل كيوبت جديدة.",
+   "audioSeconds": 32.8
+  },
+  {
+   "n": 9,
+   "image": "/derived/cs-quantum-computers/page-09.jpg",
+   "audio": "/derived/cs-quantum-computers/page-09.mp3",
+   "text": "نفس الفكرة بس أوضح: 10 qubits، ومكتوب فوق 2^10 = 1,024 values، وتحتها جملة It could store 2^10 values in parallel، يعني يقدر يخزّن 1024 قيمة على التوازي، مش واحدة ورا التانية. كلمة parallel هنا هي المفتاح، ومعناها متوازي، يعني الحالات موجودة كلها في نفس الوقت. وطبعًا كل كيوبت بتزوّد الرقم بيتضاعف، فـ20 كيوبت معناها مليون قيمة تقريبًا، وده اللي بيخلّي المسألة مثيرة للجدل والاهتمام.",
+   "audioSeconds": 34.7
+  },
+  {
+   "n": 10,
+   "image": "/derived/cs-quantum-computers/page-10.jpg",
+   "audio": "/derived/cs-quantum-computers/page-10.mp3",
+   "text": "آخر صفحة شاشة ختام: Thank You، يعني شكرًا، ومفيهاش محتوى علمي. خلاصة الملف اللي تاخدها معاك: الكمبيوتر العادي بيشتغل بـbits يا 0 يا 1، والكمبيوتر الكمّي بيشتغل بـqubits اللي بتستخدم superposition وentanglement، فتقدر تمثّل حالات كتير في نفس الوقت. وده ميزة في مسائل معيّنة بس، مش في كل حاجة، ومازال مجال بحث مش جهاز بنستخدمه كل يوم. ولو حبّيت تفتكر الفرق في جملة واحدة: العادي بيعدّ احتمال واحد، والكمّي بيحسب على كل الاحتمالات مرة واحدة.",
+   "audioSeconds": 32.7
+  }
+ ]
+}
