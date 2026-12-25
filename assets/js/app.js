@@ -1837,7 +1837,7 @@ const PH = (() => {
         ${st && st.questions ? `<a class="btn btn-sm" href="/quiz?f=${encodeURIComponent(deck.slug)}">${icon('quiz')}${esc(t('subject.exam'))} · ${st.questions}</a>` : ''}
         <a class="btn btn-sm" href="${deck.deckUrl}" download>${icon('download')}${esc(deck.deckLabel || 'PowerPoint')}</a>
         ${deck.mindmapUrl ? `<a class="btn btn-sm" href="${deck.mindmapUrl}" target="_blank" rel="noopener">${icon('spark')}${esc(t('deck.mindmap'))}</a>` : ''}
-        ${deck.original.download ? `<a class="btn btn-sm btn-ghost" href="${deck.original.download}">${icon('download')}${esc(t('deck.originalFile'))}</a>` : ''}`;
+        ${deck.original && deck.original.download ? `<a class="btn btn-sm btn-ghost" href="${deck.original.download}">${icon('download')}${esc(t('deck.originalFile'))}</a>` : ''}`;
     }
     drawLinks();
 
