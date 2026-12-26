@@ -881,7 +881,8 @@ const PH = (() => {
 
   /* A lecture with its own revision paper carries a chip straight to it. */
   function revRow(f) {
-    const rev = state.lib && state.lib.files.find((x) => x.revFor === f.id);
+    // A revision paper can belong to more than one lecture (e.g. binary + quantum).
+    const rev = state.lib && state.lib.files.find((x) => (Array.isArray(x.revFor) ? x.revFor.indexOf(f.id) !== -1 : x.revFor === f.id));
     if (!rev) return '';
     return `<div class="study-actions"><button class="study-chip rev-chip" type="button" data-preview="${esc(rev.id)}">${icon('book')}${t('rev.chip')}</button></div>`;
   }
