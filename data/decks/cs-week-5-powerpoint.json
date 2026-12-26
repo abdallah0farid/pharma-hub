@@ -68,8 +68,9 @@
   {
    "n": 8,
    "image": "/derived/cs-week-5-powerpoint/page-08.jpg",
-   "audio": "",
-   "text": "آخر صفحة شاشة ختام: Thank You، يعني شكرًا، ومفيهاش محتوى علمي. خلاصة المحاضرة: الـ PowerPoint برنامج عروض تقديمية، بيقسّم كلامك لشرائح slides، كل شريحة فيها عنوان وصورة أو رسم، وبتتفرج عليها في الـ slide show شريحة ورا شريحة. عرفنا إنه اتصمم سنة ١٩٨٧ على إيد Dennis Austin وTom Rudkin وBob Gaskins في شركة Forethought، وبعدها اشترتها مايكروسوفت. وشوفنا إنه بقى يشتغل من المتصفح مع الـ cloud computing، ومن الموبايل على iOS وAndroid، وفيه بدائل مفتوحة المصدر زي Zoho Show وLibreOffice Impress. لو افتكرت إن الشريحة أداة تساعدك مش مكان النص كله، تكون فهمت."
+   "audio": "/derived/cs-week-5-powerpoint/page-08.mp3",
+   "text": "آخر صفحة شاشة ختام: Thank You، يعني شكرًا، ومفيهاش محتوى علمي. خلاصة المحاضرة: الـ PowerPoint برنامج عروض تقديمية، بيقسّم كلامك لشرائح slides، كل شريحة فيها عنوان وصورة أو رسم، وبتتفرج عليها في الـ slide show شريحة ورا شريحة. عرفنا إنه اتصمم سنة ١٩٨٧ على إيد Dennis Austin وTom Rudkin وBob Gaskins في شركة Forethought، وبعدها اشترتها مايكروسوفت. وشوفنا إنه بقى يشتغل من المتصفح مع الـ cloud computing، ومن الموبايل على iOS وAndroid، وفيه بدائل مفتوحة المصدر زي Zoho Show وLibreOffice Impress. لو افتكرت إن الشريحة أداة تساعدك مش مكان النص كله، تكون فهمت.",
+   "audioSeconds": 43.1
   }
  ]
 }
