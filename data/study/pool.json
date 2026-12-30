@@ -6728,6 +6728,538 @@
 "p": 8
 },
 {
+"id": "term-body-fluids-numbers-q1",
+"slug": "term-body-fluids-numbers",
+"title": "Body fluids, substances, colours, numbers and abbreviations",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "1JwfKfj4BPS8Z4Rb2wdkKrF2v2DgK0gpV",
+"q": "Body fluids in the adult human body are about:",
+"t": "mcq",
+"c": [
+"50-65% of body composition",
+"10-20%",
+"80-90%",
+"5%"
+],
+"a": 0,
+"w": "The adult human body is ⁓50-65% composed of fluids, distributed intracellular and extracellular.",
+"p": 2
+},
+{
+"id": "term-body-fluids-numbers-q10",
+"slug": "term-body-fluids-numbers",
+"title": "Body fluids, substances, colours, numbers and abbreviations",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "1JwfKfj4BPS8Z4Rb2wdkKrF2v2DgK0gpV",
+"q": "Which colour root set means white?",
+"t": "mcq",
+"c": [
+"Albus, Candidus, Leuco-",
+"Niger, Melano-",
+"Erythro-, Rubra",
+"Cyano-, Xantho-"
+],
+"a": 0,
+"w": "White = albus (albinism), candidus (candidiasis), leuco-/leuko- (leukocytes).",
+"p": 7
+},
+{
+"id": "term-body-fluids-numbers-q11",
+"slug": "term-body-fluids-numbers",
+"title": "Body fluids, substances, colours, numbers and abbreviations",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "1JwfKfj4BPS8Z4Rb2wdkKrF2v2DgK0gpV",
+"q": "Melano- and Niger refer to which colour?",
+"t": "mcq",
+"c": [
+"Black",
+"White",
+"Red",
+"Green"
+],
+"a": 0,
+"w": "Black = niger/nigra/nigrum (substantia nigra) and melano- (melanocytes).",
+"p": 7
+},
+{
+"id": "term-body-fluids-numbers-q12",
+"slug": "term-body-fluids-numbers",
+"title": "Body fluids, substances, colours, numbers and abbreviations",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "1JwfKfj4BPS8Z4Rb2wdkKrF2v2DgK0gpV",
+"q": "Erythrocytes are red blood cells; the colour root erythro- means:",
+"t": "mcq",
+"c": [
+"Red",
+"Blue",
+"Purple",
+"Grey"
+],
+"a": 0,
+"w": "Erythro- = red (erythrocytes = RBCs)؛ Cyano- = blue.",
+"p": 7
+},
+{
+"id": "term-body-fluids-numbers-q13",
+"slug": "term-body-fluids-numbers",
+"title": "Body fluids, substances, colours, numbers and abbreviations",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "1JwfKfj4BPS8Z4Rb2wdkKrF2v2DgK0gpV",
+"q": "Cyano- means:",
+"t": "mcq",
+"c": [
+"Blue",
+"Green",
+"Yellow",
+"Purple"
+],
+"a": 0,
+"w": "Cyano- = blue (cyanobacteria, cyanoderma).",
+"p": 9
+},
+{
+"id": "term-body-fluids-numbers-q14",
+"slug": "term-body-fluids-numbers",
+"title": "Body fluids, substances, colours, numbers and abbreviations",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "1JwfKfj4BPS8Z4Rb2wdkKrF2v2DgK0gpV",
+"q": "Xanthoma and corpus luteum both carry a root meaning:",
+"t": "mcq",
+"c": [
+"Yellow",
+"White",
+"Black",
+"Red"
+],
+"a": 0,
+"w": "Yellow = xantho- (xanthoma), luteus (corpus luteum), cirrho- (cirrhosis), jaund- (jaundice).",
+"p": 9
+},
+{
+"id": "term-body-fluids-numbers-q15",
+"slug": "term-body-fluids-numbers",
+"title": "Body fluids, substances, colours, numbers and abbreviations",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "1JwfKfj4BPS8Z4Rb2wdkKrF2v2DgK0gpV",
+"q": "Purpura and porphyria carry a root meaning:",
+"t": "mcq",
+"c": [
+"Purple",
+"Grey",
+"Green",
+"Blue"
+],
+"a": 0,
+"w": "Purple = porphyro- (porphyria) and purpur- (purpura).",
+"p": 9
+},
+{
+"id": "term-body-fluids-numbers-q16",
+"slug": "term-body-fluids-numbers",
+"title": "Body fluids, substances, colours, numbers and abbreviations",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "1JwfKfj4BPS8Z4Rb2wdkKrF2v2DgK0gpV",
+"q": "Poliomyelitis and glaucoma carry roots meaning:",
+"t": "mcq",
+"c": [
+"Grey, silver",
+"Yellow",
+"Red",
+"Black"
+],
+"a": 0,
+"w": "Grey/silver = poli(o)- (poliomyelitis) and glauc(o)- (glaucoma).",
+"p": 9
+},
+{
+"id": "term-body-fluids-numbers-q17",
+"slug": "term-body-fluids-numbers",
+"title": "Body fluids, substances, colours, numbers and abbreviations",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "1JwfKfj4BPS8Z4Rb2wdkKrF2v2DgK0gpV",
+"q": "In Greek, the number four is expressed by:",
+"t": "mcq",
+"c": [
+"Tetra-",
+"Quadri-",
+"Quinque",
+"Deca-"
+],
+"a": 0,
+"w": "Four: quadri-/quatre (Latin), tetra-/tetr- (Greek).",
+"p": 11
+},
+{
+"id": "term-body-fluids-numbers-q18",
+"slug": "term-body-fluids-numbers",
+"title": "Body fluids, substances, colours, numbers and abbreviations",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "1JwfKfj4BPS8Z4Rb2wdkKrF2v2DgK0gpV",
+"q": "Five is quinque in Latin and ____ in Greek:",
+"t": "mcq",
+"c": [
+"Penta-",
+"Hexa-",
+"Hepta-",
+"Ennea-"
+],
+"a": 0,
+"w": "Five: quinque (Latin), pent-/penta- (Greek).",
+"p": 11
+},
+{
+"id": "term-body-fluids-numbers-q19",
+"slug": "term-body-fluids-numbers",
+"title": "Body fluids, substances, colours, numbers and abbreviations",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "1JwfKfj4BPS8Z4Rb2wdkKrF2v2DgK0gpV",
+"q": "AC (ante cibum) means:",
+"t": "mcq",
+"c": [
+"Before meals",
+"After meals",
+"Twice a day",
+"At bedtime"
+],
+"a": 0,
+"w": "AC = before meals؛ PC (post cibum) = after meals.",
+"p": 12
+},
+{
+"id": "term-body-fluids-numbers-q2",
+"slug": "term-body-fluids-numbers",
+"title": "Body fluids, substances, colours, numbers and abbreviations",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "1JwfKfj4BPS8Z4Rb2wdkKrF2v2DgK0gpV",
+"q": "Besides water, body fluids contain all of these EXCEPT:",
+"t": "mcq",
+"c": [
+"Bone matrix crystals",
+"Electrolytes such as Na and K",
+"Metabolites such as glucose and urea",
+"Proteins such as hormones and albumin"
+],
+"a": 0,
+"w": "المكونات المذكورة: electrolytes، metabolites، proteins، وغيرها؛ البلورات العظمية مش من مكونات السوائل.",
+"p": 2
+},
+{
+"id": "term-body-fluids-numbers-q20",
+"slug": "term-body-fluids-numbers",
+"title": "Body fluids, substances, colours, numbers and abbreviations",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "1JwfKfj4BPS8Z4Rb2wdkKrF2v2DgK0gpV",
+"q": "bid or bd means:",
+"t": "mcq",
+"c": [
+"Twice a day",
+"Four times a day",
+"Three times a day",
+"Every other day"
+],
+"a": 0,
+"w": "bid/bd = twice a day؛ tid = three times a day؛ qid = four times a day.",
+"p": 12
+},
+{
+"id": "term-body-fluids-numbers-q21",
+"slug": "term-body-fluids-numbers",
+"title": "Body fluids, substances, colours, numbers and abbreviations",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "1JwfKfj4BPS8Z4Rb2wdkKrF2v2DgK0gpV",
+"q": "HS and qHS mean:",
+"t": "mcq",
+"c": [
+"At bedtime, every night at bedtime",
+"Before meals",
+"Every other day",
+"As needed"
+],
+"a": 0,
+"w": "HS (hora somni) = at bedtime؛ qHS = every night at bedtime.",
+"p": 13
+},
+{
+"id": "term-body-fluids-numbers-q22",
+"slug": "term-body-fluids-numbers",
+"title": "Body fluids, substances, colours, numbers and abbreviations",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "1JwfKfj4BPS8Z4Rb2wdkKrF2v2DgK0gpV",
+"q": "IDDM and NIDDM mean:",
+"t": "mcq",
+"c": [
+"Insulin-dependent and non-insulin-dependent diabetes mellitus",
+"Two types of insulin",
+"Intravenous and intramuscular drugs",
+"Two blood pressure readings"
+],
+"a": 0,
+"w": "IDDM = insulin-dependent diabetes mellitus (Type I)؛ NIDDM = non-insulin-dependent diabetes mellitus.",
+"p": 13
+},
+{
+"id": "term-body-fluids-numbers-q23",
+"slug": "term-body-fluids-numbers",
+"title": "Body fluids, substances, colours, numbers and abbreviations",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "1JwfKfj4BPS8Z4Rb2wdkKrF2v2DgK0gpV",
+"q": "OD, OS and OU refer to:",
+"t": "mcq",
+"c": [
+"Right eye, left eye, both eyes",
+"Once, twice, three times a day",
+"Before, with, after meals",
+"Oral, subcutaneous, intravenous"
+],
+"a": 0,
+"w": "OD = oculus dexter (right eye)، OS = oculus sinister (left eye)، OU = oculus uterque (both eyes).",
+"p": 14
+},
+{
+"id": "term-body-fluids-numbers-q24",
+"slug": "term-body-fluids-numbers",
+"title": "Body fluids, substances, colours, numbers and abbreviations",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "1JwfKfj4BPS8Z4Rb2wdkKrF2v2DgK0gpV",
+"q": "Prn (pro re nata) means:",
+"t": "mcq",
+"c": [
+"As needed, as the circumstance arises",
+"Every day",
+"At bedtime",
+"After meals"
+],
+"a": 0,
+"w": "Prn = as needed (as the circumstance arise)؛ o.d. = every day/once a day.",
+"p": 14
+},
+{
+"id": "term-body-fluids-numbers-q25",
+"slug": "term-body-fluids-numbers",
+"title": "Body fluids, substances, colours, numbers and abbreviations",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "1JwfKfj4BPS8Z4Rb2wdkKrF2v2DgK0gpV",
+"q": "PO (per os) means:",
+"t": "mcq",
+"c": [
+"By mouth, orally",
+"After meals",
+"In the vein",
+"Under the skin"
+],
+"a": 0,
+"w": "PO = by mouth/orally؛ SC = subcutaneous؛ IV = intravenous.",
+"p": 14
+},
+{
+"id": "term-body-fluids-numbers-q26",
+"slug": "term-body-fluids-numbers",
+"title": "Body fluids, substances, colours, numbers and abbreviations",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "1JwfKfj4BPS8Z4Rb2wdkKrF2v2DgK0gpV",
+"q": "Rx means:",
+"t": "mcq",
+"c": [
+"Prescription / the treatment",
+"Tablet",
+"Syrup",
+"Vital signs"
+],
+"a": 0,
+"w": "Rx = prescription/the treatment.",
+"p": 15
+},
+{
+"id": "term-body-fluids-numbers-q27",
+"slug": "term-body-fluids-numbers",
+"title": "Body fluids, substances, colours, numbers and abbreviations",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "1JwfKfj4BPS8Z4Rb2wdkKrF2v2DgK0gpV",
+"q": "SOB means:",
+"t": "mcq",
+"c": [
+"Shortness of breath",
+"Small of back",
+"Short of blood",
+"Subcutaneous oxygen bag"
+],
+"a": 0,
+"w": "SOB = shortness of breath.",
+"p": 15
+},
+{
+"id": "term-body-fluids-numbers-q28",
+"slug": "term-body-fluids-numbers",
+"title": "Body fluids, substances, colours, numbers and abbreviations",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "1JwfKfj4BPS8Z4Rb2wdkKrF2v2DgK0gpV",
+"q": "Qad (quoque alternis die) means:",
+"t": "mcq",
+"c": [
+"Every other day",
+"Four times a day",
+"Once a day",
+"Every hour"
+],
+"a": 0,
+"w": "Qad = every other day؛ qid = four times a day.",
+"p": 15
+},
+{
+"id": "term-body-fluids-numbers-q3",
+"slug": "term-body-fluids-numbers",
+"title": "Body fluids, substances, colours, numbers and abbreviations",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "1JwfKfj4BPS8Z4Rb2wdkKrF2v2DgK0gpV",
+"q": "Which term means tears?",
+"t": "mcq",
+"c": [
+"Dacryo- / Lacri-",
+"Hidro-",
+"Chyle-",
+"Lact-"
+],
+"a": 0,
+"w": "Dacryo-/Lacri- = tears؛ Hidro- = sweat.",
+"p": 3
+},
+{
+"id": "term-body-fluids-numbers-q4",
+"slug": "term-body-fluids-numbers",
+"title": "Body fluids, substances, colours, numbers and abbreviations",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "1JwfKfj4BPS8Z4Rb2wdkKrF2v2DgK0gpV",
+"q": "Hidro- means:",
+"t": "mcq",
+"c": [
+"Sweat",
+"Water",
+"Milk",
+"Bile"
+],
+"a": 0,
+"w": "Hidro- = sweat؛ Hydr-/hydro- = water/hydrogen.",
+"p": 3
+},
+{
+"id": "term-body-fluids-numbers-q5",
+"slug": "term-body-fluids-numbers",
+"title": "Body fluids, substances, colours, numbers and abbreviations",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "1JwfKfj4BPS8Z4Rb2wdkKrF2v2DgK0gpV",
+"q": "The suffix -emia means:",
+"t": "mcq",
+"c": [
+"Blood",
+"Urine",
+"Milk",
+"Pus"
+],
+"a": 0,
+"w": "-emia = blood؛ Ur-/Uro- = urine.",
+"p": 3
+},
+{
+"id": "term-body-fluids-numbers-q6",
+"slug": "term-body-fluids-numbers",
+"title": "Body fluids, substances, colours, numbers and abbreviations",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "1JwfKfj4BPS8Z4Rb2wdkKrF2v2DgK0gpV",
+"q": "Pyo- or pus means:",
+"t": "mcq",
+"c": [
+"Liquid inflammatory product",
+"Semen",
+"Plasma",
+"Mucus"
+],
+"a": 0,
+"w": "Pyo-/Pus = liquid inflammatory product.",
+"p": 4
+},
+{
+"id": "term-body-fluids-numbers-q7",
+"slug": "term-body-fluids-numbers",
+"title": "Body fluids, substances, colours, numbers and abbreviations",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "1JwfKfj4BPS8Z4Rb2wdkKrF2v2DgK0gpV",
+"q": "The main supportive protein of skin and connective tissue is:",
+"t": "mcq",
+"c": [
+"Collagen",
+"Heme",
+"Lipos",
+"Oleo"
+],
+"a": 0,
+"w": "Collagen = the main supportive protein of skin and connective tissues.",
+"p": 5
+},
+{
+"id": "term-body-fluids-numbers-q8",
+"slug": "term-body-fluids-numbers",
+"title": "Body fluids, substances, colours, numbers and abbreviations",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "1JwfKfj4BPS8Z4Rb2wdkKrF2v2DgK0gpV",
+"q": "Ferrum refers to:",
+"t": "mcq",
+"c": [
+"Iron (ferrous Fe2+, ferric Fe3+)",
+"Sodium",
+"Potassium",
+"Calcium"
+],
+"a": 0,
+"w": "Ferrum = iron, ferrous Fe2+ and ferric Fe3+؛ Natrium = sodium وKalium = potassium.",
+"p": 5
+},
+{
+"id": "term-body-fluids-numbers-q9",
+"slug": "term-body-fluids-numbers",
+"title": "Body fluids, substances, colours, numbers and abbreviations",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "1JwfKfj4BPS8Z4Rb2wdkKrF2v2DgK0gpV",
+"q": "Natrium and Kalium mean:",
+"t": "mcq",
+"c": [
+"Sodium and potassium",
+"Potassium and sodium",
+"Iron and calcium",
+"Water and hydrogen"
+],
+"a": 0,
+"w": "Natrium = sodium Na؛ Kalium = potassium K.",
+"p": 6
+},
+{
 "id": "term-cardiovascular-q1",
 "slug": "term-cardiovascular",
 "title": "Disorders of the cardiovascular system",
@@ -7543,6 +8075,519 @@
 "a": 0,
 "w": "-logy = study of: pharmacology is the study of drugs, pathology the study of diseases.",
 "p": 9
+},
+{
+"id": "term-md101-lec3-4-q1",
+"slug": "term-md101-lec3-4",
+"title": "Types of suffixes and types of roots",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "1PVkMK_F0JXjObt4AdLnziRBSjy5jrZa4",
+"q": "Which suffix means inflammation?",
+"t": "mcq",
+"c": [
+"-itis",
+"-osis",
+"-ectomy",
+"-algia"
+],
+"a": 0,
+"w": "-itis = inflammation (gastritis = inflammation of the stomach).",
+"p": 3
+},
+{
+"id": "term-md101-lec3-4-q10",
+"slug": "term-md101-lec3-4",
+"title": "Types of suffixes and types of roots",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "1PVkMK_F0JXjObt4AdLnziRBSjy5jrZa4",
+"q": "The suffix -megaly means:",
+"t": "mcq",
+"c": [
+"Enlargement",
+"Tumour",
+"Disease",
+"Lack"
+],
+"a": 0,
+"w": "-megaly = enlargement (splenomegaly, cardiomegaly).",
+"p": 8
+},
+{
+"id": "term-md101-lec3-4-q11",
+"slug": "term-md101-lec3-4",
+"title": "Types of suffixes and types of roots",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "1PVkMK_F0JXjObt4AdLnziRBSjy5jrZa4",
+"q": "The suffix -penia means:",
+"t": "mcq",
+"c": [
+"Lack of",
+"Loving",
+"Fear of",
+"Body"
+],
+"a": 0,
+"w": "-penia = lack of (leukopenia = lack of white blood cells).",
+"p": 9
+},
+{
+"id": "term-md101-lec3-4-q12",
+"slug": "term-md101-lec3-4",
+"title": "Types of suffixes and types of roots",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "1PVkMK_F0JXjObt4AdLnziRBSjy5jrZa4",
+"q": "Which suffix means 'disease'?",
+"t": "mcq",
+"c": [
+"-pathy",
+"-plasm",
+"-poiesis",
+"-pnea"
+],
+"a": 0,
+"w": "-pathy = disease (neuropathy = disease of the nervous system).",
+"p": 9
+},
+{
+"id": "term-md101-lec3-4-q13",
+"slug": "term-md101-lec3-4",
+"title": "Types of suffixes and types of roots",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "1PVkMK_F0JXjObt4AdLnziRBSjy5jrZa4",
+"q": "Paralysis of three limbs is triplegia; the suffix is:",
+"t": "mcq",
+"c": [
+"-plegia",
+"-pnea",
+"-spasm",
+"-trophy"
+],
+"a": 0,
+"w": "-plegia = paralysis (triplegia, hemiplegia).",
+"p": 10
+},
+{
+"id": "term-md101-lec3-4-q14",
+"slug": "term-md101-lec3-4",
+"title": "Types of suffixes and types of roots",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "1PVkMK_F0JXjObt4AdLnziRBSjy5jrZa4",
+"q": "The suffix -rhea means:",
+"t": "mcq",
+"c": [
+"To flow",
+"Discharge of blood",
+"Surgical opening",
+"Pressure"
+],
+"a": 0,
+"w": "-rhea = to flow (rhinorrhea = increased mucus flow from the nose)؛ -rhage = discharge.",
+"p": 10
+},
+{
+"id": "term-md101-lec3-4-q15",
+"slug": "term-md101-lec3-4",
+"title": "Types of suffixes and types of roots",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "1PVkMK_F0JXjObt4AdLnziRBSjy5jrZa4",
+"q": "A surgical opening into the stomach, gastrostomy, uses the suffix:",
+"t": "mcq",
+"c": [
+"-stomy",
+"-tomy",
+"-scopy",
+"-ectomy"
+],
+"a": 0,
+"w": "-stomy = surgical opening (gastrostomy)؛ -tomy = cutting into.",
+"p": 11
+},
+{
+"id": "term-md101-lec3-4-q16",
+"slug": "term-md101-lec3-4",
+"title": "Types of suffixes and types of roots",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "1PVkMK_F0JXjObt4AdLnziRBSjy5jrZa4",
+"q": "Hypertrophy uses the suffix -trophy, which means:",
+"t": "mcq",
+"c": [
+"State related to growth",
+"Cutting into",
+"Pressure",
+"Urine condition"
+],
+"a": 0,
+"w": "-trophy = state related to growth (hypertrophy = excessive growth of an organ).",
+"p": 11
+},
+{
+"id": "term-md101-lec3-4-q17",
+"slug": "term-md101-lec3-4",
+"title": "Types of suffixes and types of roots",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "1PVkMK_F0JXjObt4AdLnziRBSjy5jrZa4",
+"q": "Which suffix refers to a urine condition?",
+"t": "mcq",
+"c": [
+"-urea",
+"-emia",
+"-uria only",
+"-pnea"
+],
+"a": 0,
+"w": "-urea refers to urine condition (proteinurea = protein in the urine).",
+"p": 11
+},
+{
+"id": "term-md101-lec3-4-q18",
+"slug": "term-md101-lec3-4",
+"title": "Types of suffixes and types of roots",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "1PVkMK_F0JXjObt4AdLnziRBSjy5jrZa4",
+"q": "A medical term's suffix:",
+"t": "mcq",
+"c": [
+"Always comes at the end of the term, though it often comes first in the definition",
+"Always comes first in the definition",
+"Is optional and may be absent",
+"Is always a single letter"
+],
+"a": 0,
+"w": "Medical terms always end with a suffix, and although it appears at the end it often comes first in the definition, so unfamiliar terms are sometimes read right to left.",
+"p": 2
+},
+{
+"id": "term-md101-lec3-4-q19",
+"slug": "term-md101-lec3-4",
+"title": "Types of suffixes and types of roots",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "1PVkMK_F0JXjObt4AdLnziRBSjy5jrZa4",
+"q": "The root Cardi- means:",
+"t": "mcq",
+"c": [
+"Heart",
+"Wrist",
+"Head",
+"Neck"
+],
+"a": 0,
+"w": "Card- = heart (cardiology = study of the heart and related blood vessels).",
+"p": 19
+},
+{
+"id": "term-md101-lec3-4-q2",
+"slug": "term-md101-lec3-4",
+"title": "Types of suffixes and types of roots",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "1PVkMK_F0JXjObt4AdLnziRBSjy5jrZa4",
+"q": "Which suffix means removal or cutting out?",
+"t": "mcq",
+"c": [
+"-ectomy",
+"-stomy",
+"-tomy",
+"-scopy"
+],
+"a": 0,
+"w": "-ectomy = a cutting out (appendectomy = removal of the appendix)؛ -stomy فتحة جراحية و-tomy شق.",
+"p": 4
+},
+{
+"id": "term-md101-lec3-4-q20",
+"slug": "term-md101-lec3-4",
+"title": "Types of suffixes and types of roots",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "1PVkMK_F0JXjObt4AdLnziRBSjy5jrZa4",
+"q": "The root Nephr- means:",
+"t": "mcq",
+"c": [
+"Kidney",
+"Nerve",
+"Nose",
+"Night"
+],
+"a": 0,
+"w": "Nephr- = nephron/kidney (nephritis = kidney inflammation).",
+"p": 23
+},
+{
+"id": "term-md101-lec3-4-q21",
+"slug": "term-md101-lec3-4",
+"title": "Types of suffixes and types of roots",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "1PVkMK_F0JXjObt4AdLnziRBSjy5jrZa4",
+"q": "The root Hepat- means:",
+"t": "mcq",
+"c": [
+"Liver",
+"Lung",
+"Blood",
+"Bone"
+],
+"a": 0,
+"w": "Hepat- = liver (hepatitis = liver inflammation).",
+"p": 23
+},
+{
+"id": "term-md101-lec3-4-q22",
+"slug": "term-md101-lec3-4",
+"title": "Types of suffixes and types of roots",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "1PVkMK_F0JXjObt4AdLnziRBSjy5jrZa4",
+"q": "The root Oste(o)- means:",
+"t": "mcq",
+"c": [
+"Bone",
+"Ear",
+"Eye",
+"Egg"
+],
+"a": 0,
+"w": "Oste(o)- = bone (osteoma = bone tumour).",
+"p": 25
+},
+{
+"id": "term-md101-lec3-4-q23",
+"slug": "term-md101-lec3-4",
+"title": "Types of suffixes and types of roots",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "1PVkMK_F0JXjObt4AdLnziRBSjy5jrZa4",
+"q": "The root Oto- means:",
+"t": "mcq",
+"c": [
+"Ear",
+"Eye",
+"Nose",
+"Foot"
+],
+"a": 0,
+"w": "Oto- = ear (otosclerosis = hardening of the ear)؛ Ophthalm- وOcul- للعين.",
+"p": 25
+},
+{
+"id": "term-md101-lec3-4-q24",
+"slug": "term-md101-lec3-4",
+"title": "Types of suffixes and types of roots",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "1PVkMK_F0JXjObt4AdLnziRBSjy5jrZa4",
+"q": "The root Phleb- means:",
+"t": "mcq",
+"c": [
+"Vein",
+"Artery",
+"Vessel in general",
+"Pus"
+],
+"a": 0,
+"w": "Phleb- = vein (phlebitis = vein inflammation)؛ Arteri- للشريان وAngi- للوعاء عمومًا.",
+"p": 27
+},
+{
+"id": "term-md101-lec3-4-q25",
+"slug": "term-md101-lec3-4",
+"title": "Types of suffixes and types of roots",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "1PVkMK_F0JXjObt4AdLnziRBSjy5jrZa4",
+"q": "The root Pyro- means:",
+"t": "mcq",
+"c": [
+"Heat, fever",
+"Pus",
+"Poison",
+"Pressure"
+],
+"a": 0,
+"w": "Pyro- = heat/fever (pyrogen = fever production)؛ Pyo- = pus.",
+"p": 27
+},
+{
+"id": "term-md101-lec3-4-q26",
+"slug": "term-md101-lec3-4",
+"title": "Types of suffixes and types of roots",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "1PVkMK_F0JXjObt4AdLnziRBSjy5jrZa4",
+"q": "A root in medical terminology is:",
+"t": "mcq",
+"c": [
+"The fundamental unit of the word, describing an anatomical structure, tissue, fluid or element",
+"Always the last part of the word",
+"Optional in every term",
+"A vowel linking word parts"
+],
+"a": 0,
+"w": "الـ root هو الوحدة الأساسية، وبيوصف تركيب تشريحي أو مكوّن نسيجي أو سائل أو عنصر، وتقريبًا كل المصطلحات فيها root.",
+"p": 15
+},
+{
+"id": "term-md101-lec3-4-q27",
+"slug": "term-md101-lec3-4",
+"title": "Types of suffixes and types of roots",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "1PVkMK_F0JXjObt4AdLnziRBSjy5jrZa4",
+"q": "Cardio-pulmo-nary means:",
+"t": "mcq",
+"c": [
+"Pertaining to the heart and lungs",
+"Study of the heart",
+"Inflammation of heart and lungs",
+"Removal of the heart and lungs"
+],
+"a": 0,
+"w": "A medical word may include multiple roots: cardio-pulmo-nary = pertaining to the heart and lungs; gastro-entero-logy = study of the stomach and intestines.",
+"p": 30
+},
+{
+"id": "term-md101-lec3-4-q3",
+"slug": "term-md101-lec3-4",
+"title": "Types of suffixes and types of roots",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "1PVkMK_F0JXjObt4AdLnziRBSjy5jrZa4",
+"q": "The suffix -algia means:",
+"t": "mcq",
+"c": [
+"Pain",
+"Softening",
+"Enlargement",
+"Fear"
+],
+"a": 0,
+"w": "-algia = pain (neuralgia, arthralgia).",
+"p": 3
+},
+{
+"id": "term-md101-lec3-4-q4",
+"slug": "term-md101-lec3-4",
+"title": "Types of suffixes and types of roots",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "1PVkMK_F0JXjObt4AdLnziRBSjy5jrZa4",
+"q": "-clast and -blast in osteoclast and osteoblast mean respectively:",
+"t": "mcq",
+"c": [
+"break/destroy and make/maker",
+"make and break",
+"cell and tissue",
+"bone and joint"
+],
+"a": 0,
+"w": "-clast = break/destroy (bone breaker)؛ -blast = make/maker (bone maker).",
+"p": 3
+},
+{
+"id": "term-md101-lec3-4-q5",
+"slug": "term-md101-lec3-4",
+"title": "Types of suffixes and types of roots",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "1PVkMK_F0JXjObt4AdLnziRBSjy5jrZa4",
+"q": "The suffix -ase signifies:",
+"t": "mcq",
+"c": [
+"An enzyme",
+"A condition",
+"A tumour",
+"A specialist"
+],
+"a": 0,
+"w": "-ase signifies an enzyme (lipase = enzyme that acts on lipid).",
+"p": 3
+},
+{
+"id": "term-md101-lec3-4-q6",
+"slug": "term-md101-lec3-4",
+"title": "Types of suffixes and types of roots",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "1PVkMK_F0JXjObt4AdLnziRBSjy5jrZa4",
+"q": "Electrocardiograph and electrocardiogram differ because -graph means ____ and -gram means ____:",
+"t": "mcq",
+"c": [
+"the apparatus that records; the record itself",
+"the record; the apparatus",
+"the heart; the chest",
+"drawing; cutting"
+],
+"a": 0,
+"w": "-graph = to draw/the apparatus (electrocardiograph)؛ -gram = something written/the record (electrocardiogram).",
+"p": 6
+},
+{
+"id": "term-md101-lec3-4-q7",
+"slug": "term-md101-lec3-4",
+"title": "Types of suffixes and types of roots",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "1PVkMK_F0JXjObt4AdLnziRBSjy5jrZa4",
+"q": "Which suffix means 'pertaining to'?",
+"t": "mcq",
+"c": [
+"-ic",
+"-ism",
+"-oid",
+"-penia"
+],
+"a": 0,
+"w": "-ic / -iac = pertaining to (cardiac, gastric).",
+"p": 7
+},
+{
+"id": "term-md101-lec3-4-q8",
+"slug": "term-md101-lec3-4",
+"title": "Types of suffixes and types of roots",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "1PVkMK_F0JXjObt4AdLnziRBSjy5jrZa4",
+"q": "The suffix -lysis means:",
+"t": "mcq",
+"c": [
+"Dissolution, breaking down",
+"Softening",
+"Production",
+"Discharge"
+],
+"a": 0,
+"w": "-lysis = dissolution/dissolve (hemolysis = breaking down of red blood cells).",
+"p": 7
+},
+{
+"id": "term-md101-lec3-4-q9",
+"slug": "term-md101-lec3-4",
+"title": "Types of suffixes and types of roots",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "1PVkMK_F0JXjObt4AdLnziRBSjy5jrZa4",
+"q": "Softening of the bone, osteomalacia, uses the suffix:",
+"t": "mcq",
+"c": [
+"-malacia",
+"-megaly",
+"-mania",
+"-oma"
+],
+"a": 0,
+"w": "-malacia = softening (osteomalacia = softening of the bone).",
+"p": 8
 },
 {
 "id": "term-musculoskeletal-q1",

@@ -2189,6 +2189,644 @@
     {
      "f": "Rx",
      "b": "Prescription / the treatment"
+    },
+    {
+     "f": "Bili- / Chol- / chole- / cholo-",
+     "b": "Bile"
+    },
+    {
+     "f": "Chyle-",
+     "b": "Juice"
+    },
+    {
+     "f": "Lact- / Galact-",
+     "b": "Milk"
+    },
+    {
+     "f": "Hem- / hema- / hemo- / hemato-",
+     "b": "Blood"
+    },
+    {
+     "f": "Hydr- / hydro-",
+     "b": "Water / hydrogen"
+    },
+    {
+     "f": "Mucus",
+     "b": "Secretion of mucus membranes"
+    },
+    {
+     "f": "Pyo- / Pus",
+     "b": "Liquid inflammatory product"
+    },
+    {
+     "f": "Semen",
+     "b": "The testicular secretion that contains sperms"
+    },
+    {
+     "f": "Ur- / Uro- / Urono- / -urea",
+     "b": "Urine / urinary tract / urination"
+    },
+    {
+     "f": "Collagen",
+     "b": "The main supportive protein of skin and connective tissues"
+    },
+    {
+     "f": "Glyco- / Gluc-",
+     "b": "Sugar"
+    },
+    {
+     "f": "Heme",
+     "b": "Iron-containing blood protein; haemoglobin"
+    },
+    {
+     "f": "Kalium",
+     "b": "Potassium, K"
+    },
+    {
+     "f": "Lipos / lipo",
+     "b": "Lipid"
+    },
+    {
+     "f": "Natrium",
+     "b": "Sodium, Na"
+    },
+    {
+     "f": "Oleo",
+     "b": "Oil"
+    },
+    {
+     "f": "Sperm",
+     "b": "Male spermatozoa in testicular fluid"
+    },
+    {
+     "f": "Body fluids",
+     "b": "Substances in liquid form within the human body; the adult body is about 50-65% fluid, inside cells (intracellular) and outside them (extracellular)"
+    },
+    {
+     "f": "Albus / Candidus / Leuco- (white)",
+     "b": "White: albinism, candidiasis, leukocytes"
+    },
+    {
+     "f": "Niger / Melano- (black)",
+     "b": "Black: substantia nigra, melanocytes"
+    },
+    {
+     "f": "Erythro- / Rubra / Eiosino / Rube (red)",
+     "b": "Red: erythrocytes, miliaria rubra, eiosinophils, rubella"
+    },
+    {
+     "f": "Chloro- / Virdis (green)",
+     "b": "Green: chlorophyll, Amaranthus viridis"
+    },
+    {
+     "f": "Cyano- (blue)",
+     "b": "Blue: cyanobacteria, cyanoderma"
+    },
+    {
+     "f": "Xantho- / luteus / Cirrho- / Jaund- (yellow)",
+     "b": "Yellow: xanthoma, corpus luteum, liver cirrhosis, jaundice"
+    },
+    {
+     "f": "Porphyro- / Purpur- (purple)",
+     "b": "Purple: porphyria, purpura"
+    },
+    {
+     "f": "Poli(o)- / Glauc(o)- (grey, silver)",
+     "b": "Grey/silver: poliomyelitis, glaucoma"
+    },
+    {
+     "f": "Numbers: one",
+     "b": "Uni- (Latin), Mono-/mon- (Greek)"
+    },
+    {
+     "f": "Numbers: two",
+     "b": "Duo- (Latin), Dyo-/dy- (Greek)"
+    },
+    {
+     "f": "Numbers: three",
+     "b": "Tri- (Latin and Greek)"
+    },
+    {
+     "f": "Numbers: four",
+     "b": "Quadri-/quatre (Latin), Tetra-/tetr- (Greek)"
+    },
+    {
+     "f": "Numbers: five",
+     "b": "Quinque (Latin), Pent-/penta- (Greek)"
+    },
+    {
+     "f": "Numbers: six",
+     "b": "Sex- (Latin), Hex-/hexa- (Greek)"
+    },
+    {
+     "f": "Numbers: seven",
+     "b": "Sept-/septi- (Latin), Hept-/hepta- (Greek)"
+    },
+    {
+     "f": "Numbers: eight",
+     "b": "Octo- (Latin and Greek)"
+    },
+    {
+     "f": "Numbers: nine",
+     "b": "Novem-/nonus- (Latin), Ennea- (Greek)"
+    },
+    {
+     "f": "Numbers: ten",
+     "b": "Decan-/deca- (Latin), Deka-/dek- (Greek)"
+    },
+    {
+     "f": "ad lib (ad libitum)",
+     "b": "At will, as desired"
+    },
+    {
+     "f": "AC (ante cibum)",
+     "b": "Before meals"
+    },
+    {
+     "f": "Am (ante meridiem)",
+     "b": "Morning, before noon"
+    },
+    {
+     "f": "ASAP",
+     "b": "As soon as possible"
+    },
+    {
+     "f": "bid (bis in die) / bd",
+     "b": "Twice a day"
+    },
+    {
+     "f": "BP",
+     "b": "Blood pressure"
+    },
+    {
+     "f": "Cap / Caps",
+     "b": "Capsules"
+    },
+    {
+     "f": "Cr / Crm",
+     "b": "Cream"
+    },
+    {
+     "f": "ECG",
+     "b": "Electrocardiogram"
+    },
+    {
+     "f": "EEG",
+     "b": "Electroencephalogram"
+    },
+    {
+     "f": "ER",
+     "b": "Emergency room"
+    },
+    {
+     "f": "HR",
+     "b": "Heart rate"
+    },
+    {
+     "f": "Hr",
+     "b": "Hour"
+    },
+    {
+     "f": "HS (hora somni) / qHS",
+     "b": "At bedtime, every night at bedtime"
+    },
+    {
+     "f": "Inj.",
+     "b": "Injection"
+    },
+    {
+     "f": "IDDM (Type I DM)",
+     "b": "Insulin-dependent diabetes mellitus"
+    },
+    {
+     "f": "IV",
+     "b": "Intravenous"
+    },
+    {
+     "f": "IM",
+     "b": "Intramuscular"
+    },
+    {
+     "f": "mg",
+     "b": "Milligram"
+    },
+    {
+     "f": "ml",
+     "b": "Millilitre"
+    },
+    {
+     "f": "NIDDM",
+     "b": "Non-insulin-dependent diabetes mellitus"
+    },
+    {
+     "f": "o.d. (omni die)",
+     "b": "Every day, once a day"
+    },
+    {
+     "f": "OD (oculus dexter)",
+     "b": "Right eye"
+    },
+    {
+     "f": "OS (oculus sinister)",
+     "b": "Left eye"
+    },
+    {
+     "f": "OU (oculus uterque)",
+     "b": "Both eyes"
+    },
+    {
+     "f": "Oint",
+     "b": "Ointment"
+    },
+    {
+     "f": "Post-op",
+     "b": "Post-operative, after surgery"
+    },
+    {
+     "f": "Pre-op",
+     "b": "Pre-operative, before surgery"
+    },
+    {
+     "f": "PC (post cibum)",
+     "b": "After meals"
+    },
+    {
+     "f": "Pt",
+     "b": "Patient"
+    },
+    {
+     "f": "Qad (quoque alternis die)",
+     "b": "Every other day"
+    },
+    {
+     "f": "Qid (quatre in die) / qds",
+     "b": "Four times a day"
+    },
+    {
+     "f": "SC",
+     "b": "Subcutaneous"
+    },
+    {
+     "f": "SOB",
+     "b": "Shortness of breath"
+    },
+    {
+     "f": "Syr",
+     "b": "Syrup"
+    },
+    {
+     "f": "tab",
+     "b": "Tablet"
+    },
+    {
+     "f": "Tid (tri in die) / tds",
+     "b": "Three times a day"
+    },
+    {
+     "f": "Vs",
+     "b": "Vital signs"
+    },
+    {
+     "f": "> and < and ~",
+     "b": "Greater than, less than, approximately"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Body fluids in the adult human body are about:",
+     "c": [
+      "50-65% of body composition",
+      "10-20%",
+      "80-90%",
+      "5%"
+     ],
+     "a": 0,
+     "w": "The adult human body is ⁓50-65% composed of fluids, distributed intracellular and extracellular.",
+     "p": 2
+    },
+    {
+     "q": "Besides water, body fluids contain all of these EXCEPT:",
+     "c": [
+      "Bone matrix crystals",
+      "Electrolytes such as Na and K",
+      "Metabolites such as glucose and urea",
+      "Proteins such as hormones and albumin"
+     ],
+     "a": 0,
+     "w": "المكونات المذكورة: electrolytes، metabolites، proteins، وغيرها؛ البلورات العظمية مش من مكونات السوائل.",
+     "p": 2
+    },
+    {
+     "q": "Which term means tears?",
+     "c": [
+      "Dacryo- / Lacri-",
+      "Hidro-",
+      "Chyle-",
+      "Lact-"
+     ],
+     "a": 0,
+     "w": "Dacryo-/Lacri- = tears؛ Hidro- = sweat.",
+     "p": 3
+    },
+    {
+     "q": "Hidro- means:",
+     "c": [
+      "Sweat",
+      "Water",
+      "Milk",
+      "Bile"
+     ],
+     "a": 0,
+     "w": "Hidro- = sweat؛ Hydr-/hydro- = water/hydrogen.",
+     "p": 3
+    },
+    {
+     "q": "The suffix -emia means:",
+     "c": [
+      "Blood",
+      "Urine",
+      "Milk",
+      "Pus"
+     ],
+     "a": 0,
+     "w": "-emia = blood؛ Ur-/Uro- = urine.",
+     "p": 3
+    },
+    {
+     "q": "Pyo- or pus means:",
+     "c": [
+      "Liquid inflammatory product",
+      "Semen",
+      "Plasma",
+      "Mucus"
+     ],
+     "a": 0,
+     "w": "Pyo-/Pus = liquid inflammatory product.",
+     "p": 4
+    },
+    {
+     "q": "The main supportive protein of skin and connective tissue is:",
+     "c": [
+      "Collagen",
+      "Heme",
+      "Lipos",
+      "Oleo"
+     ],
+     "a": 0,
+     "w": "Collagen = the main supportive protein of skin and connective tissues.",
+     "p": 5
+    },
+    {
+     "q": "Ferrum refers to:",
+     "c": [
+      "Iron (ferrous Fe2+, ferric Fe3+)",
+      "Sodium",
+      "Potassium",
+      "Calcium"
+     ],
+     "a": 0,
+     "w": "Ferrum = iron, ferrous Fe2+ and ferric Fe3+؛ Natrium = sodium وKalium = potassium.",
+     "p": 5
+    },
+    {
+     "q": "Natrium and Kalium mean:",
+     "c": [
+      "Sodium and potassium",
+      "Potassium and sodium",
+      "Iron and calcium",
+      "Water and hydrogen"
+     ],
+     "a": 0,
+     "w": "Natrium = sodium Na؛ Kalium = potassium K.",
+     "p": 6
+    },
+    {
+     "q": "Which colour root set means white?",
+     "c": [
+      "Albus, Candidus, Leuco-",
+      "Niger, Melano-",
+      "Erythro-, Rubra",
+      "Cyano-, Xantho-"
+     ],
+     "a": 0,
+     "w": "White = albus (albinism), candidus (candidiasis), leuco-/leuko- (leukocytes).",
+     "p": 7
+    },
+    {
+     "q": "Melano- and Niger refer to which colour?",
+     "c": [
+      "Black",
+      "White",
+      "Red",
+      "Green"
+     ],
+     "a": 0,
+     "w": "Black = niger/nigra/nigrum (substantia nigra) and melano- (melanocytes).",
+     "p": 7
+    },
+    {
+     "q": "Erythrocytes are red blood cells; the colour root erythro- means:",
+     "c": [
+      "Red",
+      "Blue",
+      "Purple",
+      "Grey"
+     ],
+     "a": 0,
+     "w": "Erythro- = red (erythrocytes = RBCs)؛ Cyano- = blue.",
+     "p": 7
+    },
+    {
+     "q": "Cyano- means:",
+     "c": [
+      "Blue",
+      "Green",
+      "Yellow",
+      "Purple"
+     ],
+     "a": 0,
+     "w": "Cyano- = blue (cyanobacteria, cyanoderma).",
+     "p": 9
+    },
+    {
+     "q": "Xanthoma and corpus luteum both carry a root meaning:",
+     "c": [
+      "Yellow",
+      "White",
+      "Black",
+      "Red"
+     ],
+     "a": 0,
+     "w": "Yellow = xantho- (xanthoma), luteus (corpus luteum), cirrho- (cirrhosis), jaund- (jaundice).",
+     "p": 9
+    },
+    {
+     "q": "Purpura and porphyria carry a root meaning:",
+     "c": [
+      "Purple",
+      "Grey",
+      "Green",
+      "Blue"
+     ],
+     "a": 0,
+     "w": "Purple = porphyro- (porphyria) and purpur- (purpura).",
+     "p": 9
+    },
+    {
+     "q": "Poliomyelitis and glaucoma carry roots meaning:",
+     "c": [
+      "Grey, silver",
+      "Yellow",
+      "Red",
+      "Black"
+     ],
+     "a": 0,
+     "w": "Grey/silver = poli(o)- (poliomyelitis) and glauc(o)- (glaucoma).",
+     "p": 9
+    },
+    {
+     "q": "In Greek, the number four is expressed by:",
+     "c": [
+      "Tetra-",
+      "Quadri-",
+      "Quinque",
+      "Deca-"
+     ],
+     "a": 0,
+     "w": "Four: quadri-/quatre (Latin), tetra-/tetr- (Greek).",
+     "p": 11
+    },
+    {
+     "q": "Five is quinque in Latin and ____ in Greek:",
+     "c": [
+      "Penta-",
+      "Hexa-",
+      "Hepta-",
+      "Ennea-"
+     ],
+     "a": 0,
+     "w": "Five: quinque (Latin), pent-/penta- (Greek).",
+     "p": 11
+    },
+    {
+     "q": "AC (ante cibum) means:",
+     "c": [
+      "Before meals",
+      "After meals",
+      "Twice a day",
+      "At bedtime"
+     ],
+     "a": 0,
+     "w": "AC = before meals؛ PC (post cibum) = after meals.",
+     "p": 12
+    },
+    {
+     "q": "bid or bd means:",
+     "c": [
+      "Twice a day",
+      "Four times a day",
+      "Three times a day",
+      "Every other day"
+     ],
+     "a": 0,
+     "w": "bid/bd = twice a day؛ tid = three times a day؛ qid = four times a day.",
+     "p": 12
+    },
+    {
+     "q": "HS and qHS mean:",
+     "c": [
+      "At bedtime, every night at bedtime",
+      "Before meals",
+      "Every other day",
+      "As needed"
+     ],
+     "a": 0,
+     "w": "HS (hora somni) = at bedtime؛ qHS = every night at bedtime.",
+     "p": 13
+    },
+    {
+     "q": "IDDM and NIDDM mean:",
+     "c": [
+      "Insulin-dependent and non-insulin-dependent diabetes mellitus",
+      "Two types of insulin",
+      "Intravenous and intramuscular drugs",
+      "Two blood pressure readings"
+     ],
+     "a": 0,
+     "w": "IDDM = insulin-dependent diabetes mellitus (Type I)؛ NIDDM = non-insulin-dependent diabetes mellitus.",
+     "p": 13
+    },
+    {
+     "q": "OD, OS and OU refer to:",
+     "c": [
+      "Right eye, left eye, both eyes",
+      "Once, twice, three times a day",
+      "Before, with, after meals",
+      "Oral, subcutaneous, intravenous"
+     ],
+     "a": 0,
+     "w": "OD = oculus dexter (right eye)، OS = oculus sinister (left eye)، OU = oculus uterque (both eyes).",
+     "p": 14
+    },
+    {
+     "q": "Prn (pro re nata) means:",
+     "c": [
+      "As needed, as the circumstance arises",
+      "Every day",
+      "At bedtime",
+      "After meals"
+     ],
+     "a": 0,
+     "w": "Prn = as needed (as the circumstance arise)؛ o.d. = every day/once a day.",
+     "p": 14
+    },
+    {
+     "q": "PO (per os) means:",
+     "c": [
+      "By mouth, orally",
+      "After meals",
+      "In the vein",
+      "Under the skin"
+     ],
+     "a": 0,
+     "w": "PO = by mouth/orally؛ SC = subcutaneous؛ IV = intravenous.",
+     "p": 14
+    },
+    {
+     "q": "Rx means:",
+     "c": [
+      "Prescription / the treatment",
+      "Tablet",
+      "Syrup",
+      "Vital signs"
+     ],
+     "a": 0,
+     "w": "Rx = prescription/the treatment.",
+     "p": 15
+    },
+    {
+     "q": "SOB means:",
+     "c": [
+      "Shortness of breath",
+      "Small of back",
+      "Short of blood",
+      "Subcutaneous oxygen bag"
+     ],
+     "a": 0,
+     "w": "SOB = shortness of breath.",
+     "p": 15
+    },
+    {
+     "q": "Qad (quoque alternis die) means:",
+     "c": [
+      "Every other day",
+      "Four times a day",
+      "Once a day",
+      "Every hour"
+     ],
+     "a": 0,
+     "w": "Qad = every other day؛ qid = four times a day.",
+     "p": 15
     }
    ]
   },
@@ -3524,6 +4162,912 @@
      "a": 0,
      "w": "Mastoplasty / mammaplasty = surgical reconstruction of the breast؛ Mastectomy = removal of the breast.",
      "p": 13
+    }
+   ]
+  },
+  {
+   "slug": "term-md101-lec3-4",
+   "file": "MD 101 lec 3  and 4.pdf",
+   "fileId": "1PVkMK_F0JXjObt4AdLnziRBSjy5jrZa4",
+   "title": "Types of suffixes and types of roots",
+   "cards": [
+    {
+     "f": "-able",
+     "b": "Capable of (viable = capable of living)"
+    },
+    {
+     "f": "-algia",
+     "b": "Pain (neuralgia = nerve pain; arthralgia = joint pain)"
+    },
+    {
+     "f": "-ase",
+     "b": "Signifies an enzyme (lipase = enzyme acting on lipid)"
+    },
+    {
+     "f": "-asis",
+     "b": "Condition, state of (hemostasis = stopping of bleeding)"
+    },
+    {
+     "f": "-blast",
+     "b": "Make, maker (osteoblast = bone maker)"
+    },
+    {
+     "f": "-cide",
+     "b": "To kill (fungicide = fungus killer)"
+    },
+    {
+     "f": "-clast",
+     "b": "Break, destroy (osteoclast = bone breaker)"
+    },
+    {
+     "f": "-crine",
+     "b": "Release, secrete (endocrine = gland secreting internally into the circulation)"
+    },
+    {
+     "f": "-ectomy",
+     "b": "A cutting out, removal (appendectomy = removal of the appendix)"
+    },
+    {
+     "f": "-emesis",
+     "b": "Vomiting (hematemesis = bloody vomiting)"
+    },
+    {
+     "f": "-emia",
+     "b": "Blood (anaemia = disease in red blood cell number or function)"
+    },
+    {
+     "f": "-flux",
+     "b": "Flow (reflux = back flow)"
+    },
+    {
+     "f": "-form",
+     "b": "Shape (fusiform = spindle shape)"
+    },
+    {
+     "f": "-gen",
+     "b": "Agent that produces (lactogen = milk producer)"
+    },
+    {
+     "f": "-genesis",
+     "b": "Creation, production (oogenesis = egg production)"
+    },
+    {
+     "f": "-genic",
+     "b": "Origin (myogenic = originating from the muscle)"
+    },
+    {
+     "f": "-gram",
+     "b": "Something written, a record (electrocardiogram = record of the heart's electrical activity)"
+    },
+    {
+     "f": "-graph",
+     "b": "To draw; the apparatus that records (electrocardiograph)"
+    },
+    {
+     "f": "-gogue",
+     "b": "Leading (cholagogue = drug that leads to increased bile flow)"
+    },
+    {
+     "f": "-hydrate",
+     "b": "Containing water (dehydrate = removal or loss of water)"
+    },
+    {
+     "f": "-ian, -ist",
+     "b": "Specialist (ophthalmologist)"
+    },
+    {
+     "f": "-ic, -iac",
+     "b": "Pertaining to (cardiac = pertaining to the heart; gastric = pertaining to the stomach)"
+    },
+    {
+     "f": "-ism",
+     "b": "Symptom, condition (gigantism, dwarfism)"
+    },
+    {
+     "f": "-itis",
+     "b": "Inflammation of (gastritis = inflammation of the stomach)"
+    },
+    {
+     "f": "-logy",
+     "b": "Study of (pharmacology = study of drugs)"
+    },
+    {
+     "f": "-lysis",
+     "b": "Dissolution, breaking down (hemolysis = breaking down of red blood cells)"
+    },
+    {
+     "f": "-malacia",
+     "b": "Softening (osteomalacia = softening of the bone)"
+    },
+    {
+     "f": "-mania",
+     "b": "Madness (hypomania = a mild form of mania)"
+    },
+    {
+     "f": "-megaly",
+     "b": "Enlargement (splenomegaly, cardiomegaly)"
+    },
+    {
+     "f": "-oid",
+     "b": "Similar (lipoid = fat-like)"
+    },
+    {
+     "f": "-oma",
+     "b": "Tumour (nephroma = tumour of the kidney; adenoma = gland tumour)"
+    },
+    {
+     "f": "-osis",
+     "b": "Disease, condition (dermatosis = skin condition; nephrosis = kidney disease)"
+    },
+    {
+     "f": "-pathy",
+     "b": "Disease (neuropathy = disease of the nervous system)"
+    },
+    {
+     "f": "-philic",
+     "b": "Loving (hydrophilic = water loving)"
+    },
+    {
+     "f": "-penia",
+     "b": "Lack of (leukopenia = lack of white blood cells)"
+    },
+    {
+     "f": "-phobic",
+     "b": "Fearing of, repelling (hydrophobic = water-fearing)"
+    },
+    {
+     "f": "-phobia",
+     "b": "Fear (hydrophobia = fear of drinking water in rabies)"
+    },
+    {
+     "f": "-plasm",
+     "b": "Substance, matter (neoplasm = new matter)"
+    },
+    {
+     "f": "-plegia",
+     "b": "Paralysis (triplegia = paralysis of three limbs; hemiplegia = paralysis of half the body)"
+    },
+    {
+     "f": "-pnea",
+     "b": "Breathing (apnea = cessation of breathing)"
+    },
+    {
+     "f": "-poiesis",
+     "b": "Production (hematopoiesis = formation of red blood cells)"
+    },
+    {
+     "f": "-rhage",
+     "b": "Discharge (hemorrhage = blood discharge)"
+    },
+    {
+     "f": "-rhea",
+     "b": "To flow (rhinorrhea = increased mucus flow from the nose)"
+    },
+    {
+     "f": "-some",
+     "b": "Body (chromosome = stained body)"
+    },
+    {
+     "f": "-scopy",
+     "b": "Visual examination (endoscopy = visual examination of internal body organs)"
+    },
+    {
+     "f": "-spasm",
+     "b": "Abnormal contraction (cardiospasm = contraction of the cardiac sphincter of the stomach)"
+    },
+    {
+     "f": "-stomy",
+     "b": "Surgical opening (gastrostomy = opening into the stomach)"
+    },
+    {
+     "f": "-tension",
+     "b": "Pressure (hypertension = high blood pressure)"
+    },
+    {
+     "f": "-tomy",
+     "b": "Cutting into (tracheotomy = incision into the trachea)"
+    },
+    {
+     "f": "-trophy",
+     "b": "State related to growth (hypertrophy = excessive growth of an organ)"
+    },
+    {
+     "f": "-urea",
+     "b": "Refers to urine condition (proteinurea = protein in the urine)"
+    },
+    {
+     "f": "Acr-",
+     "b": "Extremity (acromegaly = enlargement of extremities)"
+    },
+    {
+     "f": "Aden-",
+     "b": "Gland (adenoma = tumour of glandular tissue)"
+    },
+    {
+     "f": "Adip-",
+     "b": "Fat, fatty tissue (adipocyte = fat cell)"
+    },
+    {
+     "f": "Alveol-",
+     "b": "Small hollow, cavity (alveolus = small air sac in the lung)"
+    },
+    {
+     "f": "Angi-",
+     "b": "Vessel (angioplasty = reshaping a vessel; angiogenesis = formation of new blood vessel)"
+    },
+    {
+     "f": "Arthr-",
+     "b": "Joint (arthritis = joint inflammation)"
+    },
+    {
+     "f": "Asthen-",
+     "b": "Weakness, loss of strength (myasthenia = muscle weakness)"
+    },
+    {
+     "f": "Arteri-",
+     "b": "Artery (arterioles = small arteries)"
+    },
+    {
+     "f": "Append-",
+     "b": "Appendix (appendectomy = removal of appendix)"
+    },
+    {
+     "f": "Bar-",
+     "b": "Pressure (baroceptor = pressure receptor on carotid arteries; barometer)"
+    },
+    {
+     "f": "Bili-",
+     "b": "Bile (bilirubin = orange-yellow bile pigment)"
+    },
+    {
+     "f": "Bio-",
+     "b": "Life (biochemistry, biology)"
+    },
+    {
+     "f": "Branchi-",
+     "b": "Arm (branchial vein = arm main vein)"
+    },
+    {
+     "f": "Bronch(i)-",
+     "b": "Air passage (bronchitis = inflammation of bronchi)"
+    },
+    {
+     "f": "Bucc(o)-",
+     "b": "Cheek (buccal mucosa = the lining of the cheeks)"
+    },
+    {
+     "f": "Card-",
+     "b": "Heart (cardiology = study of the heart and related blood vessels)"
+    },
+    {
+     "f": "Carp-",
+     "b": "Wrist (carpal tunnel)"
+    },
+    {
+     "f": "Cephal-",
+     "b": "Head, brain (encephalitis = brain inflammation; hydrocephalus = accumulation of CSF within the brain)"
+    },
+    {
+     "f": "Cervic-",
+     "b": "Neck (cervical vertebrae = neck vertebrae)"
+    },
+    {
+     "f": "Chem-",
+     "b": "Chemical (chemotherapy = chemical treatment)"
+    },
+    {
+     "f": "Chol-",
+     "b": "Bile (cholecyst = gallbladder; cholecystectomy = removal of gallbladder)"
+    },
+    {
+     "f": "Chrom-",
+     "b": "Colour (chromosome = stained body)"
+    },
+    {
+     "f": "Col-, Colo-",
+     "b": "Colon (colonoscopy = visual examination of the colon)"
+    },
+    {
+     "f": "Crani-",
+     "b": "Skull (cranium = bones enclosing the brain)"
+    },
+    {
+     "f": "Corp-",
+     "b": "Body (corpus luteum = yellow body of the ovaries)"
+    },
+    {
+     "f": "Cost-",
+     "b": "Rib (intercostal muscles = muscles between ribs)"
+    },
+    {
+     "f": "Cutan-",
+     "b": "Skin (transcutaneous = through the skin)"
+    },
+    {
+     "f": "Cyst-",
+     "b": "Bladder (cystitis = urinary bladder inflammation; cholecystitis = inflammation of the gallbladder)"
+    },
+    {
+     "f": "Cyt-",
+     "b": "Cell (cytotoxin = cell poison)"
+    },
+    {
+     "f": "Dent-",
+     "b": "Tooth (dentalgia = toothache)"
+    },
+    {
+     "f": "Derm-",
+     "b": "Skin (dermatitis = skin inflammation)"
+    },
+    {
+     "f": "Diastole-",
+     "b": "Relax, stand apart (diastole = relaxation phase of the heart; diastolic BP)"
+    },
+    {
+     "f": "Ejacul-",
+     "b": "To throw out (ejaculation = expulsion of semen)"
+    },
+    {
+     "f": "Electr-",
+     "b": "Electrical (electrocardiogram = record of the electrical activity of the heart)"
+    },
+    {
+     "f": "Enter-",
+     "b": "Intestine (enteritis = intestinal inflammation)"
+    },
+    {
+     "f": "Esthe-",
+     "b": "Sensation (anesthesia = condition of loss of sensation)"
+    },
+    {
+     "f": "Gastr-",
+     "b": "Stomach (gastritis = stomach inflammation)"
+    },
+    {
+     "f": "Gest-",
+     "b": "To bear, carry (gestation = pregnancy)"
+    },
+    {
+     "f": "Gingiv-",
+     "b": "Gums (gingivitis = gum inflammation)"
+    },
+    {
+     "f": "Gloss-",
+     "b": "Tongue (hypoglossal = under the tongue)"
+    },
+    {
+     "f": "Gluc-",
+     "b": "Glucose, sugar (glucosuria = glucose in urine)"
+    },
+    {
+     "f": "Hemat/o-",
+     "b": "Blood (hematoma = localised collection of blood outside the blood vessels)"
+    },
+    {
+     "f": "Hepat-",
+     "b": "Liver (hepatitis = liver inflammation)"
+    },
+    {
+     "f": "Hist-",
+     "b": "Tissue (histology = study of tissue)"
+    },
+    {
+     "f": "Kal-",
+     "b": "Potassium (hyperkalemia = elevated potassium blood level)"
+    },
+    {
+     "f": "Lig-",
+     "b": "To tie, bind (ligament = tissue that binds bones together in joints)"
+    },
+    {
+     "f": "Lingua-",
+     "b": "Tongue (sublingual = under the tongue)"
+    },
+    {
+     "f": "Lys-",
+     "b": "Break apart (hemolysis = breaking of blood cells)"
+    },
+    {
+     "f": "Men-, mens-",
+     "b": "Month (amenorrhea = absence of monthly blood flow)"
+    },
+    {
+     "f": "Metr-",
+     "b": "Uterus (endometrium = uterine lining)"
+    },
+    {
+     "f": "My-, myo-",
+     "b": "Muscle (myopathy = muscle disease; myositis = inflammation of muscles)"
+    },
+    {
+     "f": "Nat-",
+     "b": "Birth (neonatal = newborn)"
+    },
+    {
+     "f": "Natr-",
+     "b": "Sodium (natriuresis = elevated sodium in urine)"
+    },
+    {
+     "f": "Nephr-",
+     "b": "Nephron, kidney (nephritis = kidney inflammation)"
+    },
+    {
+     "f": "Neur-",
+     "b": "Nerve (neuralgia = nerve pain)"
+    },
+    {
+     "f": "Noct-",
+     "b": "Night (nocturia = urination at night)"
+    },
+    {
+     "f": "Ocul-",
+     "b": "Eye (binocular = two eyes)"
+    },
+    {
+     "f": "Onco-",
+     "b": "Cancer (oncogene = cancer gene)"
+    },
+    {
+     "f": "Ophthalm-",
+     "b": "Eye, eyeball (ophthalmotomy = surgical incision of the eyeball)"
+    },
+    {
+     "f": "Oste(o)-",
+     "b": "Bone (osteoma = bone tumour)"
+    },
+    {
+     "f": "Oto-",
+     "b": "Ear (otosclerosis = hardening of the ear)"
+    },
+    {
+     "f": "Ov-, oo-",
+     "b": "Egg (oogenesis = egg production)"
+    },
+    {
+     "f": "Oxy-",
+     "b": "Oxygen (oxyhaemoglobin = oxygenated haemoglobin)"
+    },
+    {
+     "f": "Ped(i)-, Pedo-",
+     "b": "Children (pediatrics = medical care of infants, children, adolescents and young adults)"
+    },
+    {
+     "f": "Phag-",
+     "b": "Eat (phagocytosis = cell eating)"
+    },
+    {
+     "f": "Pharm-",
+     "b": "Drug (pharmacology = study of drugs)"
+    },
+    {
+     "f": "Phleb-",
+     "b": "Vein (phlebitis = vein inflammation)"
+    },
+    {
+     "f": "Photo-",
+     "b": "Light (photopigment = light-sensitive pigment)"
+    },
+    {
+     "f": "Physio-",
+     "b": "Nature of, function of (physiology = study of biological function)"
+    },
+    {
+     "f": "Pod-",
+     "b": "Foot (pseudopodia = false feet)"
+    },
+    {
+     "f": "Psych-",
+     "b": "Mind (psychiatry = treatment of the mind)"
+    },
+    {
+     "f": "Pulmo-, Pulmon-",
+     "b": "Lung (pulmonary oedema = excessive fluid accumulation in the tissue of the lungs)"
+    },
+    {
+     "f": "Pyo-",
+     "b": "Pus (pyogenic = pus-producing)"
+    },
+    {
+     "f": "Pyro-",
+     "b": "Heat, fever (pyrogen = fever production)"
+    },
+    {
+     "f": "Rhin(o)-",
+     "b": "Nose (rhinorrhea = excessive passage of mucus through the nose)"
+    },
+    {
+     "f": "Systol-",
+     "b": "Contract (systole = contraction phase of the heart; systolic BP)"
+    },
+    {
+     "f": "Therm-",
+     "b": "Heat (thermoreceptor = heat receptor)"
+    },
+    {
+     "f": "Thromb-",
+     "b": "Clot (thrombosis = abnormal blood clotting)"
+    },
+    {
+     "f": "Tox-",
+     "b": "Poison (cytotoxin = cell poison)"
+    },
+    {
+     "f": "Varic-",
+     "b": "Enlarged vessel (varicose vein = enlarged vein)"
+    },
+    {
+     "f": "Vas-",
+     "b": "Vessel, duct (vasoconstriction = vessel narrowing)"
+    },
+    {
+     "f": "Enceph-",
+     "b": "Brain (from the summary table of head roots)"
+    },
+    {
+     "f": "Tympan-, myring-",
+     "b": "Eardrum (from the summary table of head roots)"
+    },
+    {
+     "f": "Faci-",
+     "b": "Face (from the summary table of head roots)"
+    },
+    {
+     "f": "Odont-",
+     "b": "Tooth (from the summary table of head roots)"
+    },
+    {
+     "f": "Ren-",
+     "b": "Kidney (from the summary table of system roots)"
+    },
+    {
+     "f": "Ven-",
+     "b": "Vein (from the summary table of system roots)"
+    },
+    {
+     "f": "Brachi-",
+     "b": "Arm (from the summary table of system roots)"
+    },
+    {
+     "f": "Dorsa-",
+     "b": "Back (from the summary table of system roots)"
+    },
+    {
+     "f": "Scapul-",
+     "b": "Shoulder (from the summary table of system roots)"
+    },
+    {
+     "f": "Carci-",
+     "b": "Cancer (from the summary table of other common roots)"
+    },
+    {
+     "f": "Gnos-",
+     "b": "Knowledge (from the summary table of other common roots)"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Which suffix means inflammation?",
+     "c": [
+      "-itis",
+      "-osis",
+      "-ectomy",
+      "-algia"
+     ],
+     "a": 0,
+     "w": "-itis = inflammation (gastritis = inflammation of the stomach).",
+     "p": 3
+    },
+    {
+     "q": "Which suffix means removal or cutting out?",
+     "c": [
+      "-ectomy",
+      "-stomy",
+      "-tomy",
+      "-scopy"
+     ],
+     "a": 0,
+     "w": "-ectomy = a cutting out (appendectomy = removal of the appendix)؛ -stomy فتحة جراحية و-tomy شق.",
+     "p": 4
+    },
+    {
+     "q": "The suffix -algia means:",
+     "c": [
+      "Pain",
+      "Softening",
+      "Enlargement",
+      "Fear"
+     ],
+     "a": 0,
+     "w": "-algia = pain (neuralgia, arthralgia).",
+     "p": 3
+    },
+    {
+     "q": "-clast and -blast in osteoclast and osteoblast mean respectively:",
+     "c": [
+      "break/destroy and make/maker",
+      "make and break",
+      "cell and tissue",
+      "bone and joint"
+     ],
+     "a": 0,
+     "w": "-clast = break/destroy (bone breaker)؛ -blast = make/maker (bone maker).",
+     "p": 3
+    },
+    {
+     "q": "The suffix -ase signifies:",
+     "c": [
+      "An enzyme",
+      "A condition",
+      "A tumour",
+      "A specialist"
+     ],
+     "a": 0,
+     "w": "-ase signifies an enzyme (lipase = enzyme that acts on lipid).",
+     "p": 3
+    },
+    {
+     "q": "Electrocardiograph and electrocardiogram differ because -graph means ____ and -gram means ____:",
+     "c": [
+      "the apparatus that records; the record itself",
+      "the record; the apparatus",
+      "the heart; the chest",
+      "drawing; cutting"
+     ],
+     "a": 0,
+     "w": "-graph = to draw/the apparatus (electrocardiograph)؛ -gram = something written/the record (electrocardiogram).",
+     "p": 6
+    },
+    {
+     "q": "Which suffix means 'pertaining to'?",
+     "c": [
+      "-ic",
+      "-ism",
+      "-oid",
+      "-penia"
+     ],
+     "a": 0,
+     "w": "-ic / -iac = pertaining to (cardiac, gastric).",
+     "p": 7
+    },
+    {
+     "q": "The suffix -lysis means:",
+     "c": [
+      "Dissolution, breaking down",
+      "Softening",
+      "Production",
+      "Discharge"
+     ],
+     "a": 0,
+     "w": "-lysis = dissolution/dissolve (hemolysis = breaking down of red blood cells).",
+     "p": 7
+    },
+    {
+     "q": "Softening of the bone, osteomalacia, uses the suffix:",
+     "c": [
+      "-malacia",
+      "-megaly",
+      "-mania",
+      "-oma"
+     ],
+     "a": 0,
+     "w": "-malacia = softening (osteomalacia = softening of the bone).",
+     "p": 8
+    },
+    {
+     "q": "The suffix -megaly means:",
+     "c": [
+      "Enlargement",
+      "Tumour",
+      "Disease",
+      "Lack"
+     ],
+     "a": 0,
+     "w": "-megaly = enlargement (splenomegaly, cardiomegaly).",
+     "p": 8
+    },
+    {
+     "q": "The suffix -penia means:",
+     "c": [
+      "Lack of",
+      "Loving",
+      "Fear of",
+      "Body"
+     ],
+     "a": 0,
+     "w": "-penia = lack of (leukopenia = lack of white blood cells).",
+     "p": 9
+    },
+    {
+     "q": "Which suffix means 'disease'?",
+     "c": [
+      "-pathy",
+      "-plasm",
+      "-poiesis",
+      "-pnea"
+     ],
+     "a": 0,
+     "w": "-pathy = disease (neuropathy = disease of the nervous system).",
+     "p": 9
+    },
+    {
+     "q": "Paralysis of three limbs is triplegia; the suffix is:",
+     "c": [
+      "-plegia",
+      "-pnea",
+      "-spasm",
+      "-trophy"
+     ],
+     "a": 0,
+     "w": "-plegia = paralysis (triplegia, hemiplegia).",
+     "p": 10
+    },
+    {
+     "q": "The suffix -rhea means:",
+     "c": [
+      "To flow",
+      "Discharge of blood",
+      "Surgical opening",
+      "Pressure"
+     ],
+     "a": 0,
+     "w": "-rhea = to flow (rhinorrhea = increased mucus flow from the nose)؛ -rhage = discharge.",
+     "p": 10
+    },
+    {
+     "q": "A surgical opening into the stomach, gastrostomy, uses the suffix:",
+     "c": [
+      "-stomy",
+      "-tomy",
+      "-scopy",
+      "-ectomy"
+     ],
+     "a": 0,
+     "w": "-stomy = surgical opening (gastrostomy)؛ -tomy = cutting into.",
+     "p": 11
+    },
+    {
+     "q": "Hypertrophy uses the suffix -trophy, which means:",
+     "c": [
+      "State related to growth",
+      "Cutting into",
+      "Pressure",
+      "Urine condition"
+     ],
+     "a": 0,
+     "w": "-trophy = state related to growth (hypertrophy = excessive growth of an organ).",
+     "p": 11
+    },
+    {
+     "q": "Which suffix refers to a urine condition?",
+     "c": [
+      "-urea",
+      "-emia",
+      "-uria only",
+      "-pnea"
+     ],
+     "a": 0,
+     "w": "-urea refers to urine condition (proteinurea = protein in the urine).",
+     "p": 11
+    },
+    {
+     "q": "A medical term's suffix:",
+     "c": [
+      "Always comes at the end of the term, though it often comes first in the definition",
+      "Always comes first in the definition",
+      "Is optional and may be absent",
+      "Is always a single letter"
+     ],
+     "a": 0,
+     "w": "Medical terms always end with a suffix, and although it appears at the end it often comes first in the definition, so unfamiliar terms are sometimes read right to left.",
+     "p": 2
+    },
+    {
+     "q": "The root Cardi- means:",
+     "c": [
+      "Heart",
+      "Wrist",
+      "Head",
+      "Neck"
+     ],
+     "a": 0,
+     "w": "Card- = heart (cardiology = study of the heart and related blood vessels).",
+     "p": 19
+    },
+    {
+     "q": "The root Nephr- means:",
+     "c": [
+      "Kidney",
+      "Nerve",
+      "Nose",
+      "Night"
+     ],
+     "a": 0,
+     "w": "Nephr- = nephron/kidney (nephritis = kidney inflammation).",
+     "p": 23
+    },
+    {
+     "q": "The root Hepat- means:",
+     "c": [
+      "Liver",
+      "Lung",
+      "Blood",
+      "Bone"
+     ],
+     "a": 0,
+     "w": "Hepat- = liver (hepatitis = liver inflammation).",
+     "p": 23
+    },
+    {
+     "q": "The root Oste(o)- means:",
+     "c": [
+      "Bone",
+      "Ear",
+      "Eye",
+      "Egg"
+     ],
+     "a": 0,
+     "w": "Oste(o)- = bone (osteoma = bone tumour).",
+     "p": 25
+    },
+    {
+     "q": "The root Oto- means:",
+     "c": [
+      "Ear",
+      "Eye",
+      "Nose",
+      "Foot"
+     ],
+     "a": 0,
+     "w": "Oto- = ear (otosclerosis = hardening of the ear)؛ Ophthalm- وOcul- للعين.",
+     "p": 25
+    },
+    {
+     "q": "The root Phleb- means:",
+     "c": [
+      "Vein",
+      "Artery",
+      "Vessel in general",
+      "Pus"
+     ],
+     "a": 0,
+     "w": "Phleb- = vein (phlebitis = vein inflammation)؛ Arteri- للشريان وAngi- للوعاء عمومًا.",
+     "p": 27
+    },
+    {
+     "q": "The root Pyro- means:",
+     "c": [
+      "Heat, fever",
+      "Pus",
+      "Poison",
+      "Pressure"
+     ],
+     "a": 0,
+     "w": "Pyro- = heat/fever (pyrogen = fever production)؛ Pyo- = pus.",
+     "p": 27
+    },
+    {
+     "q": "A root in medical terminology is:",
+     "c": [
+      "The fundamental unit of the word, describing an anatomical structure, tissue, fluid or element",
+      "Always the last part of the word",
+      "Optional in every term",
+      "A vowel linking word parts"
+     ],
+     "a": 0,
+     "w": "الـ root هو الوحدة الأساسية، وبيوصف تركيب تشريحي أو مكوّن نسيجي أو سائل أو عنصر، وتقريبًا كل المصطلحات فيها root.",
+     "p": 15
+    },
+    {
+     "q": "Cardio-pulmo-nary means:",
+     "c": [
+      "Pertaining to the heart and lungs",
+      "Study of the heart",
+      "Inflammation of heart and lungs",
+      "Removal of the heart and lungs"
+     ],
+     "a": 0,
+     "w": "A medical word may include multiple roots: cardio-pulmo-nary = pertaining to the heart and lungs; gastro-entero-logy = study of the stomach and intestines.",
+     "p": 30
     }
    ]
   }

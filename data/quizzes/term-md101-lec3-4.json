@@ -1,0 +1,443 @@
+{
+ "slug": "term-md101-lec3-4",
+ "title": "Types of suffixes and types of roots",
+ "subject": "Terminology 1",
+ "subjectSlug": "terminology-1",
+ "file": "MD 101 lec 3  and 4.pdf",
+ "fileId": "1PVkMK_F0JXjObt4AdLnziRBSjy5jrZa4",
+ "note": "Abdallah's own question banks, kept exactly as he wrote them: his numbering, his options and his answer key. They are not exam questions set by the doctor.",
+ "questions": [
+  {
+   "id": "term-md101-lec3-4-q1",
+   "n": 1,
+   "keep": false,
+   "q": "Which suffix means inflammation?",
+   "c": [
+    "-itis",
+    "-osis",
+    "-ectomy",
+    "-algia"
+   ],
+   "a": 0,
+   "w": "-itis = inflammation (gastritis = inflammation of the stomach).",
+   "p": 3,
+   "t": "mcq"
+  },
+  {
+   "id": "term-md101-lec3-4-q2",
+   "n": 2,
+   "keep": false,
+   "q": "Which suffix means removal or cutting out?",
+   "c": [
+    "-ectomy",
+    "-stomy",
+    "-tomy",
+    "-scopy"
+   ],
+   "a": 0,
+   "w": "-ectomy = a cutting out (appendectomy = removal of the appendix)؛ -stomy فتحة جراحية و-tomy شق.",
+   "p": 4,
+   "t": "mcq"
+  },
+  {
+   "id": "term-md101-lec3-4-q3",
+   "n": 3,
+   "keep": false,
+   "q": "The suffix -algia means:",
+   "c": [
+    "Pain",
+    "Softening",
+    "Enlargement",
+    "Fear"
+   ],
+   "a": 0,
+   "w": "-algia = pain (neuralgia, arthralgia).",
+   "p": 3,
+   "t": "mcq"
+  },
+  {
+   "id": "term-md101-lec3-4-q4",
+   "n": 4,
+   "keep": false,
+   "q": "-clast and -blast in osteoclast and osteoblast mean respectively:",
+   "c": [
+    "break/destroy and make/maker",
+    "make and break",
+    "cell and tissue",
+    "bone and joint"
+   ],
+   "a": 0,
+   "w": "-clast = break/destroy (bone breaker)؛ -blast = make/maker (bone maker).",
+   "p": 3,
+   "t": "mcq"
+  },
+  {
+   "id": "term-md101-lec3-4-q5",
+   "n": 5,
+   "keep": false,
+   "q": "The suffix -ase signifies:",
+   "c": [
+    "An enzyme",
+    "A condition",
+    "A tumour",
+    "A specialist"
+   ],
+   "a": 0,
+   "w": "-ase signifies an enzyme (lipase = enzyme that acts on lipid).",
+   "p": 3,
+   "t": "mcq"
+  },
+  {
+   "id": "term-md101-lec3-4-q6",
+   "n": 6,
+   "keep": false,
+   "q": "Electrocardiograph and electrocardiogram differ because -graph means ____ and -gram means ____:",
+   "c": [
+    "the apparatus that records; the record itself",
+    "the record; the apparatus",
+    "the heart; the chest",
+    "drawing; cutting"
+   ],
+   "a": 0,
+   "w": "-graph = to draw/the apparatus (electrocardiograph)؛ -gram = something written/the record (electrocardiogram).",
+   "p": 6,
+   "t": "mcq"
+  },
+  {
+   "id": "term-md101-lec3-4-q7",
+   "n": 7,
+   "keep": false,
+   "q": "Which suffix means 'pertaining to'?",
+   "c": [
+    "-ic",
+    "-ism",
+    "-oid",
+    "-penia"
+   ],
+   "a": 0,
+   "w": "-ic / -iac = pertaining to (cardiac, gastric).",
+   "p": 7,
+   "t": "mcq"
+  },
+  {
+   "id": "term-md101-lec3-4-q8",
+   "n": 8,
+   "keep": false,
+   "q": "The suffix -lysis means:",
+   "c": [
+    "Dissolution, breaking down",
+    "Softening",
+    "Production",
+    "Discharge"
+   ],
+   "a": 0,
+   "w": "-lysis = dissolution/dissolve (hemolysis = breaking down of red blood cells).",
+   "p": 7,
+   "t": "mcq"
+  },
+  {
+   "id": "term-md101-lec3-4-q9",
+   "n": 9,
+   "keep": false,
+   "q": "Softening of the bone, osteomalacia, uses the suffix:",
+   "c": [
+    "-malacia",
+    "-megaly",
+    "-mania",
+    "-oma"
+   ],
+   "a": 0,
+   "w": "-malacia = softening (osteomalacia = softening of the bone).",
+   "p": 8,
+   "t": "mcq"
+  },
+  {
+   "id": "term-md101-lec3-4-q10",
+   "n": 10,
+   "keep": false,
+   "q": "The suffix -megaly means:",
+   "c": [
+    "Enlargement",
+    "Tumour",
+    "Disease",
+    "Lack"
+   ],
+   "a": 0,
+   "w": "-megaly = enlargement (splenomegaly, cardiomegaly).",
+   "p": 8,
+   "t": "mcq"
+  },
+  {
+   "id": "term-md101-lec3-4-q11",
+   "n": 11,
+   "keep": false,
+   "q": "The suffix -penia means:",
+   "c": [
+    "Lack of",
+    "Loving",
+    "Fear of",
+    "Body"
+   ],
+   "a": 0,
+   "w": "-penia = lack of (leukopenia = lack of white blood cells).",
+   "p": 9,
+   "t": "mcq"
+  },
+  {
+   "id": "term-md101-lec3-4-q12",
+   "n": 12,
+   "keep": false,
+   "q": "Which suffix means 'disease'?",
+   "c": [
+    "-pathy",
+    "-plasm",
+    "-poiesis",
+    "-pnea"
+   ],
+   "a": 0,
+   "w": "-pathy = disease (neuropathy = disease of the nervous system).",
+   "p": 9,
+   "t": "mcq"
+  },
+  {
+   "id": "term-md101-lec3-4-q13",
+   "n": 13,
+   "keep": false,
+   "q": "Paralysis of three limbs is triplegia; the suffix is:",
+   "c": [
+    "-plegia",
+    "-pnea",
+    "-spasm",
+    "-trophy"
+   ],
+   "a": 0,
+   "w": "-plegia = paralysis (triplegia, hemiplegia).",
+   "p": 10,
+   "t": "mcq"
+  },
+  {
+   "id": "term-md101-lec3-4-q14",
+   "n": 14,
+   "keep": false,
+   "q": "The suffix -rhea means:",
+   "c": [
+    "To flow",
+    "Discharge of blood",
+    "Surgical opening",
+    "Pressure"
+   ],
+   "a": 0,
+   "w": "-rhea = to flow (rhinorrhea = increased mucus flow from the nose)؛ -rhage = discharge.",
+   "p": 10,
+   "t": "mcq"
+  },
+  {
+   "id": "term-md101-lec3-4-q15",
+   "n": 15,
+   "keep": false,
+   "q": "A surgical opening into the stomach, gastrostomy, uses the suffix:",
+   "c": [
+    "-stomy",
+    "-tomy",
+    "-scopy",
+    "-ectomy"
+   ],
+   "a": 0,
+   "w": "-stomy = surgical opening (gastrostomy)؛ -tomy = cutting into.",
+   "p": 11,
+   "t": "mcq"
+  },
+  {
+   "id": "term-md101-lec3-4-q16",
+   "n": 16,
+   "keep": false,
+   "q": "Hypertrophy uses the suffix -trophy, which means:",
+   "c": [
+    "State related to growth",
+    "Cutting into",
+    "Pressure",
+    "Urine condition"
+   ],
+   "a": 0,
+   "w": "-trophy = state related to growth (hypertrophy = excessive growth of an organ).",
+   "p": 11,
+   "t": "mcq"
+  },
+  {
+   "id": "term-md101-lec3-4-q17",
+   "n": 17,
+   "keep": false,
+   "q": "Which suffix refers to a urine condition?",
+   "c": [
+    "-urea",
+    "-emia",
+    "-uria only",
+    "-pnea"
+   ],
+   "a": 0,
+   "w": "-urea refers to urine condition (proteinurea = protein in the urine).",
+   "p": 11,
+   "t": "mcq"
+  },
+  {
+   "id": "term-md101-lec3-4-q18",
+   "n": 18,
+   "keep": false,
+   "q": "A medical term's suffix:",
+   "c": [
+    "Always comes at the end of the term, though it often comes first in the definition",
+    "Always comes first in the definition",
+    "Is optional and may be absent",
+    "Is always a single letter"
+   ],
+   "a": 0,
+   "w": "Medical terms always end with a suffix, and although it appears at the end it often comes first in the definition, so unfamiliar terms are sometimes read right to left.",
+   "p": 2,
+   "t": "mcq"
+  },
+  {
+   "id": "term-md101-lec3-4-q19",
+   "n": 19,
+   "keep": false,
+   "q": "The root Cardi- means:",
+   "c": [
+    "Heart",
+    "Wrist",
+    "Head",
+    "Neck"
+   ],
+   "a": 0,
+   "w": "Card- = heart (cardiology = study of the heart and related blood vessels).",
+   "p": 19,
+   "t": "mcq"
+  },
+  {
+   "id": "term-md101-lec3-4-q20",
+   "n": 20,
+   "keep": false,
+   "q": "The root Nephr- means:",
+   "c": [
+    "Kidney",
+    "Nerve",
+    "Nose",
+    "Night"
+   ],
+   "a": 0,
+   "w": "Nephr- = nephron/kidney (nephritis = kidney inflammation).",
+   "p": 23,
+   "t": "mcq"
+  },
+  {
+   "id": "term-md101-lec3-4-q21",
+   "n": 21,
+   "keep": false,
+   "q": "The root Hepat- means:",
+   "c": [
+    "Liver",
+    "Lung",
+    "Blood",
+    "Bone"
+   ],
+   "a": 0,
+   "w": "Hepat- = liver (hepatitis = liver inflammation).",
+   "p": 23,
+   "t": "mcq"
+  },
+  {
+   "id": "term-md101-lec3-4-q22",
+   "n": 22,
+   "keep": false,
+   "q": "The root Oste(o)- means:",
+   "c": [
+    "Bone",
+    "Ear",
+    "Eye",
+    "Egg"
+   ],
+   "a": 0,
+   "w": "Oste(o)- = bone (osteoma = bone tumour).",
+   "p": 25,
+   "t": "mcq"
+  },
+  {
+   "id": "term-md101-lec3-4-q23",
+   "n": 23,
+   "keep": false,
+   "q": "The root Oto- means:",
+   "c": [
+    "Ear",
+    "Eye",
+    "Nose",
+    "Foot"
+   ],
+   "a": 0,
+   "w": "Oto- = ear (otosclerosis = hardening of the ear)؛ Ophthalm- وOcul- للعين.",
+   "p": 25,
+   "t": "mcq"
+  },
+  {
+   "id": "term-md101-lec3-4-q24",
+   "n": 24,
+   "keep": false,
+   "q": "The root Phleb- means:",
+   "c": [
+    "Vein",
+    "Artery",
+    "Vessel in general",
+    "Pus"
+   ],
+   "a": 0,
+   "w": "Phleb- = vein (phlebitis = vein inflammation)؛ Arteri- للشريان وAngi- للوعاء عمومًا.",
+   "p": 27,
+   "t": "mcq"
+  },
+  {
+   "id": "term-md101-lec3-4-q25",
+   "n": 25,
+   "keep": false,
+   "q": "The root Pyro- means:",
+   "c": [
+    "Heat, fever",
+    "Pus",
+    "Poison",
+    "Pressure"
+   ],
+   "a": 0,
+   "w": "Pyro- = heat/fever (pyrogen = fever production)؛ Pyo- = pus.",
+   "p": 27,
+   "t": "mcq"
+  },
+  {
+   "id": "term-md101-lec3-4-q26",
+   "n": 26,
+   "keep": false,
+   "q": "A root in medical terminology is:",
+   "c": [
+    "The fundamental unit of the word, describing an anatomical structure, tissue, fluid or element",
+    "Always the last part of the word",
+    "Optional in every term",
+    "A vowel linking word parts"
+   ],
+   "a": 0,
+   "w": "الـ root هو الوحدة الأساسية، وبيوصف تركيب تشريحي أو مكوّن نسيجي أو سائل أو عنصر، وتقريبًا كل المصطلحات فيها root.",
+   "p": 15,
+   "t": "mcq"
+  },
+  {
+   "id": "term-md101-lec3-4-q27",
+   "n": 27,
+   "keep": false,
+   "q": "Cardio-pulmo-nary means:",
+   "c": [
+    "Pertaining to the heart and lungs",
+    "Study of the heart",
+    "Inflammation of heart and lungs",
+    "Removal of the heart and lungs"
+   ],
+   "a": 0,
+   "w": "A medical word may include multiple roots: cardio-pulmo-nary = pertaining to the heart and lungs; gastro-entero-logy = study of the stomach and intestines.",
+   "p": 30,
+   "t": "mcq"
+  }
+ ]
+}

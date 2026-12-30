@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T14:22:31+02:00",
+ "generatedAt": "2026-12-30T14:23:42+02:00",
  "note": "Abdallah's own question banks, kept exactly as he wrote them: his numbering, his options and his answer key. They are not exam questions set by the doctor.",
  "subjects": [
   {
@@ -281,8 +281,8 @@
      "title": "Body fluids, substances, colours, numbers and abbreviations",
      "file": "MD 101 lec 5 body fluids +substances+numbers.pdf",
      "fileId": "1JwfKfj4BPS8Z4Rb2wdkKrF2v2DgK0gpV",
-     "questions": 0,
-     "cards": 16
+     "questions": 28,
+     "cards": 91
     },
     {
      "slug": "term-cardiovascular",
@@ -299,6 +299,14 @@
      "fileId": "1u_M4xc2sSlOjoO-3P0NQtJ5o822oHiax",
      "questions": 23,
      "cards": 70
+    },
+    {
+     "slug": "term-md101-lec3-4",
+     "title": "Types of suffixes and types of roots",
+     "file": "MD 101 lec 3  and 4.pdf",
+     "fileId": "1PVkMK_F0JXjObt4AdLnziRBSjy5jrZa4",
+     "questions": 27,
+     "cards": 143
     },
     {
      "slug": "term-musculoskeletal",
@@ -344,8 +352,8 @@
   }
  ],
  "totals": {
-  "lectures": 38,
-  "questions": 573,
-  "cards": 935
+  "lectures": 39,
+  "questions": 628,
+  "cards": 1153
  }
 }

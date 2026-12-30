@@ -1,0 +1,459 @@
+{
+ "slug": "term-body-fluids-numbers",
+ "title": "Body fluids, substances, colours, numbers and abbreviations",
+ "subject": "Terminology 1",
+ "subjectSlug": "terminology-1",
+ "file": "MD 101 lec 5 body fluids +substances+numbers.pdf",
+ "fileId": "1JwfKfj4BPS8Z4Rb2wdkKrF2v2DgK0gpV",
+ "note": "Abdallah's own question banks, kept exactly as he wrote them: his numbering, his options and his answer key. They are not exam questions set by the doctor.",
+ "questions": [
+  {
+   "id": "term-body-fluids-numbers-q1",
+   "n": 1,
+   "keep": false,
+   "q": "Body fluids in the adult human body are about:",
+   "c": [
+    "50-65% of body composition",
+    "10-20%",
+    "80-90%",
+    "5%"
+   ],
+   "a": 0,
+   "w": "The adult human body is ⁓50-65% composed of fluids, distributed intracellular and extracellular.",
+   "p": 2,
+   "t": "mcq"
+  },
+  {
+   "id": "term-body-fluids-numbers-q2",
+   "n": 2,
+   "keep": false,
+   "q": "Besides water, body fluids contain all of these EXCEPT:",
+   "c": [
+    "Bone matrix crystals",
+    "Electrolytes such as Na and K",
+    "Metabolites such as glucose and urea",
+    "Proteins such as hormones and albumin"
+   ],
+   "a": 0,
+   "w": "المكونات المذكورة: electrolytes، metabolites، proteins، وغيرها؛ البلورات العظمية مش من مكونات السوائل.",
+   "p": 2,
+   "t": "mcq"
+  },
+  {
+   "id": "term-body-fluids-numbers-q3",
+   "n": 3,
+   "keep": false,
+   "q": "Which term means tears?",
+   "c": [
+    "Dacryo- / Lacri-",
+    "Hidro-",
+    "Chyle-",
+    "Lact-"
+   ],
+   "a": 0,
+   "w": "Dacryo-/Lacri- = tears؛ Hidro- = sweat.",
+   "p": 3,
+   "t": "mcq"
+  },
+  {
+   "id": "term-body-fluids-numbers-q4",
+   "n": 4,
+   "keep": false,
+   "q": "Hidro- means:",
+   "c": [
+    "Sweat",
+    "Water",
+    "Milk",
+    "Bile"
+   ],
+   "a": 0,
+   "w": "Hidro- = sweat؛ Hydr-/hydro- = water/hydrogen.",
+   "p": 3,
+   "t": "mcq"
+  },
+  {
+   "id": "term-body-fluids-numbers-q5",
+   "n": 5,
+   "keep": false,
+   "q": "The suffix -emia means:",
+   "c": [
+    "Blood",
+    "Urine",
+    "Milk",
+    "Pus"
+   ],
+   "a": 0,
+   "w": "-emia = blood؛ Ur-/Uro- = urine.",
+   "p": 3,
+   "t": "mcq"
+  },
+  {
+   "id": "term-body-fluids-numbers-q6",
+   "n": 6,
+   "keep": false,
+   "q": "Pyo- or pus means:",
+   "c": [
+    "Liquid inflammatory product",
+    "Semen",
+    "Plasma",
+    "Mucus"
+   ],
+   "a": 0,
+   "w": "Pyo-/Pus = liquid inflammatory product.",
+   "p": 4,
+   "t": "mcq"
+  },
+  {
+   "id": "term-body-fluids-numbers-q7",
+   "n": 7,
+   "keep": false,
+   "q": "The main supportive protein of skin and connective tissue is:",
+   "c": [
+    "Collagen",
+    "Heme",
+    "Lipos",
+    "Oleo"
+   ],
+   "a": 0,
+   "w": "Collagen = the main supportive protein of skin and connective tissues.",
+   "p": 5,
+   "t": "mcq"
+  },
+  {
+   "id": "term-body-fluids-numbers-q8",
+   "n": 8,
+   "keep": false,
+   "q": "Ferrum refers to:",
+   "c": [
+    "Iron (ferrous Fe2+, ferric Fe3+)",
+    "Sodium",
+    "Potassium",
+    "Calcium"
+   ],
+   "a": 0,
+   "w": "Ferrum = iron, ferrous Fe2+ and ferric Fe3+؛ Natrium = sodium وKalium = potassium.",
+   "p": 5,
+   "t": "mcq"
+  },
+  {
+   "id": "term-body-fluids-numbers-q9",
+   "n": 9,
+   "keep": false,
+   "q": "Natrium and Kalium mean:",
+   "c": [
+    "Sodium and potassium",
+    "Potassium and sodium",
+    "Iron and calcium",
+    "Water and hydrogen"
+   ],
+   "a": 0,
+   "w": "Natrium = sodium Na؛ Kalium = potassium K.",
+   "p": 6,
+   "t": "mcq"
+  },
+  {
+   "id": "term-body-fluids-numbers-q10",
+   "n": 10,
+   "keep": false,
+   "q": "Which colour root set means white?",
+   "c": [
+    "Albus, Candidus, Leuco-",
+    "Niger, Melano-",
+    "Erythro-, Rubra",
+    "Cyano-, Xantho-"
+   ],
+   "a": 0,
+   "w": "White = albus (albinism), candidus (candidiasis), leuco-/leuko- (leukocytes).",
+   "p": 7,
+   "t": "mcq"
+  },
+  {
+   "id": "term-body-fluids-numbers-q11",
+   "n": 11,
+   "keep": false,
+   "q": "Melano- and Niger refer to which colour?",
+   "c": [
+    "Black",
+    "White",
+    "Red",
+    "Green"
+   ],
+   "a": 0,
+   "w": "Black = niger/nigra/nigrum (substantia nigra) and melano- (melanocytes).",
+   "p": 7,
+   "t": "mcq"
+  },
+  {
+   "id": "term-body-fluids-numbers-q12",
+   "n": 12,
+   "keep": false,
+   "q": "Erythrocytes are red blood cells; the colour root erythro- means:",
+   "c": [
+    "Red",
+    "Blue",
+    "Purple",
+    "Grey"
+   ],
+   "a": 0,
+   "w": "Erythro- = red (erythrocytes = RBCs)؛ Cyano- = blue.",
+   "p": 7,
+   "t": "mcq"
+  },
+  {
+   "id": "term-body-fluids-numbers-q13",
+   "n": 13,
+   "keep": false,
+   "q": "Cyano- means:",
+   "c": [
+    "Blue",
+    "Green",
+    "Yellow",
+    "Purple"
+   ],
+   "a": 0,
+   "w": "Cyano- = blue (cyanobacteria, cyanoderma).",
+   "p": 9,
+   "t": "mcq"
+  },
+  {
+   "id": "term-body-fluids-numbers-q14",
+   "n": 14,
+   "keep": false,
+   "q": "Xanthoma and corpus luteum both carry a root meaning:",
+   "c": [
+    "Yellow",
+    "White",
+    "Black",
+    "Red"
+   ],
+   "a": 0,
+   "w": "Yellow = xantho- (xanthoma), luteus (corpus luteum), cirrho- (cirrhosis), jaund- (jaundice).",
+   "p": 9,
+   "t": "mcq"
+  },
+  {
+   "id": "term-body-fluids-numbers-q15",
+   "n": 15,
+   "keep": false,
+   "q": "Purpura and porphyria carry a root meaning:",
+   "c": [
+    "Purple",
+    "Grey",
+    "Green",
+    "Blue"
+   ],
+   "a": 0,
+   "w": "Purple = porphyro- (porphyria) and purpur- (purpura).",
+   "p": 9,
+   "t": "mcq"
+  },
+  {
+   "id": "term-body-fluids-numbers-q16",
+   "n": 16,
+   "keep": false,
+   "q": "Poliomyelitis and glaucoma carry roots meaning:",
+   "c": [
+    "Grey, silver",
+    "Yellow",
+    "Red",
+    "Black"
+   ],
+   "a": 0,
+   "w": "Grey/silver = poli(o)- (poliomyelitis) and glauc(o)- (glaucoma).",
+   "p": 9,
+   "t": "mcq"
+  },
+  {
+   "id": "term-body-fluids-numbers-q17",
+   "n": 17,
+   "keep": false,
+   "q": "In Greek, the number four is expressed by:",
+   "c": [
+    "Tetra-",
+    "Quadri-",
+    "Quinque",
+    "Deca-"
+   ],
+   "a": 0,
+   "w": "Four: quadri-/quatre (Latin), tetra-/tetr- (Greek).",
+   "p": 11,
+   "t": "mcq"
+  },
+  {
+   "id": "term-body-fluids-numbers-q18",
+   "n": 18,
+   "keep": false,
+   "q": "Five is quinque in Latin and ____ in Greek:",
+   "c": [
+    "Penta-",
+    "Hexa-",
+    "Hepta-",
+    "Ennea-"
+   ],
+   "a": 0,
+   "w": "Five: quinque (Latin), pent-/penta- (Greek).",
+   "p": 11,
+   "t": "mcq"
+  },
+  {
+   "id": "term-body-fluids-numbers-q19",
+   "n": 19,
+   "keep": false,
+   "q": "AC (ante cibum) means:",
+   "c": [
+    "Before meals",
+    "After meals",
+    "Twice a day",
+    "At bedtime"
+   ],
+   "a": 0,
+   "w": "AC = before meals؛ PC (post cibum) = after meals.",
+   "p": 12,
+   "t": "mcq"
+  },
+  {
+   "id": "term-body-fluids-numbers-q20",
+   "n": 20,
+   "keep": false,
+   "q": "bid or bd means:",
+   "c": [
+    "Twice a day",
+    "Four times a day",
+    "Three times a day",
+    "Every other day"
+   ],
+   "a": 0,
+   "w": "bid/bd = twice a day؛ tid = three times a day؛ qid = four times a day.",
+   "p": 12,
+   "t": "mcq"
+  },
+  {
+   "id": "term-body-fluids-numbers-q21",
+   "n": 21,
+   "keep": false,
+   "q": "HS and qHS mean:",
+   "c": [
+    "At bedtime, every night at bedtime",
+    "Before meals",
+    "Every other day",
+    "As needed"
+   ],
+   "a": 0,
+   "w": "HS (hora somni) = at bedtime؛ qHS = every night at bedtime.",
+   "p": 13,
+   "t": "mcq"
+  },
+  {
+   "id": "term-body-fluids-numbers-q22",
+   "n": 22,
+   "keep": false,
+   "q": "IDDM and NIDDM mean:",
+   "c": [
+    "Insulin-dependent and non-insulin-dependent diabetes mellitus",
+    "Two types of insulin",
+    "Intravenous and intramuscular drugs",
+    "Two blood pressure readings"
+   ],
+   "a": 0,
+   "w": "IDDM = insulin-dependent diabetes mellitus (Type I)؛ NIDDM = non-insulin-dependent diabetes mellitus.",
+   "p": 13,
+   "t": "mcq"
+  },
+  {
+   "id": "term-body-fluids-numbers-q23",
+   "n": 23,
+   "keep": false,
+   "q": "OD, OS and OU refer to:",
+   "c": [
+    "Right eye, left eye, both eyes",
+    "Once, twice, three times a day",
+    "Before, with, after meals",
+    "Oral, subcutaneous, intravenous"
+   ],
+   "a": 0,
+   "w": "OD = oculus dexter (right eye)، OS = oculus sinister (left eye)، OU = oculus uterque (both eyes).",
+   "p": 14,
+   "t": "mcq"
+  },
+  {
+   "id": "term-body-fluids-numbers-q24",
+   "n": 24,
+   "keep": false,
+   "q": "Prn (pro re nata) means:",
+   "c": [
+    "As needed, as the circumstance arises",
+    "Every day",
+    "At bedtime",
+    "After meals"
+   ],
+   "a": 0,
+   "w": "Prn = as needed (as the circumstance arise)؛ o.d. = every day/once a day.",
+   "p": 14,
+   "t": "mcq"
+  },
+  {
+   "id": "term-body-fluids-numbers-q25",
+   "n": 25,
+   "keep": false,
+   "q": "PO (per os) means:",
+   "c": [
+    "By mouth, orally",
+    "After meals",
+    "In the vein",
+    "Under the skin"
+   ],
+   "a": 0,
+   "w": "PO = by mouth/orally؛ SC = subcutaneous؛ IV = intravenous.",
+   "p": 14,
+   "t": "mcq"
+  },
+  {
+   "id": "term-body-fluids-numbers-q26",
+   "n": 26,
+   "keep": false,
+   "q": "Rx means:",
+   "c": [
+    "Prescription / the treatment",
+    "Tablet",
+    "Syrup",
+    "Vital signs"
+   ],
+   "a": 0,
+   "w": "Rx = prescription/the treatment.",
+   "p": 15,
+   "t": "mcq"
+  },
+  {
+   "id": "term-body-fluids-numbers-q27",
+   "n": 27,
+   "keep": false,
+   "q": "SOB means:",
+   "c": [
+    "Shortness of breath",
+    "Small of back",
+    "Short of blood",
+    "Subcutaneous oxygen bag"
+   ],
+   "a": 0,
+   "w": "SOB = shortness of breath.",
+   "p": 15,
+   "t": "mcq"
+  },
+  {
+   "id": "term-body-fluids-numbers-q28",
+   "n": 28,
+   "keep": false,
+   "q": "Qad (quoque alternis die) means:",
+   "c": [
+    "Every other day",
+    "Four times a day",
+    "Once a day",
+    "Every hour"
+   ],
+   "a": 0,
+   "w": "Qad = every other day؛ qid = four times a day.",
+   "p": 15,
+   "t": "mcq"
+  }
+ ]
+}

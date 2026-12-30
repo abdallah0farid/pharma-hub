@@ -1,0 +1,725 @@
+{
+ "slug": "term-md101-lec3-4",
+ "title": "Types of suffixes and types of roots",
+ "subject": "Terminology 1",
+ "subjectSlug": "terminology-1",
+ "file": "MD 101 lec 3  and 4.pdf",
+ "fileId": "1PVkMK_F0JXjObt4AdLnziRBSjy5jrZa4",
+ "cards": [
+  {
+   "n": 1,
+   "f": "-able",
+   "b": "Capable of (viable = capable of living)"
+  },
+  {
+   "n": 2,
+   "f": "-algia",
+   "b": "Pain (neuralgia = nerve pain; arthralgia = joint pain)"
+  },
+  {
+   "n": 3,
+   "f": "-ase",
+   "b": "Signifies an enzyme (lipase = enzyme acting on lipid)"
+  },
+  {
+   "n": 4,
+   "f": "-asis",
+   "b": "Condition, state of (hemostasis = stopping of bleeding)"
+  },
+  {
+   "n": 5,
+   "f": "-blast",
+   "b": "Make, maker (osteoblast = bone maker)"
+  },
+  {
+   "n": 6,
+   "f": "-cide",
+   "b": "To kill (fungicide = fungus killer)"
+  },
+  {
+   "n": 7,
+   "f": "-clast",
+   "b": "Break, destroy (osteoclast = bone breaker)"
+  },
+  {
+   "n": 8,
+   "f": "-crine",
+   "b": "Release, secrete (endocrine = gland secreting internally into the circulation)"
+  },
+  {
+   "n": 9,
+   "f": "-ectomy",
+   "b": "A cutting out, removal (appendectomy = removal of the appendix)"
+  },
+  {
+   "n": 10,
+   "f": "-emesis",
+   "b": "Vomiting (hematemesis = bloody vomiting)"
+  },
+  {
+   "n": 11,
+   "f": "-emia",
+   "b": "Blood (anaemia = disease in red blood cell number or function)"
+  },
+  {
+   "n": 12,
+   "f": "-flux",
+   "b": "Flow (reflux = back flow)"
+  },
+  {
+   "n": 13,
+   "f": "-form",
+   "b": "Shape (fusiform = spindle shape)"
+  },
+  {
+   "n": 14,
+   "f": "-gen",
+   "b": "Agent that produces (lactogen = milk producer)"
+  },
+  {
+   "n": 15,
+   "f": "-genesis",
+   "b": "Creation, production (oogenesis = egg production)"
+  },
+  {
+   "n": 16,
+   "f": "-genic",
+   "b": "Origin (myogenic = originating from the muscle)"
+  },
+  {
+   "n": 17,
+   "f": "-gram",
+   "b": "Something written, a record (electrocardiogram = record of the heart's electrical activity)"
+  },
+  {
+   "n": 18,
+   "f": "-graph",
+   "b": "To draw; the apparatus that records (electrocardiograph)"
+  },
+  {
+   "n": 19,
+   "f": "-gogue",
+   "b": "Leading (cholagogue = drug that leads to increased bile flow)"
+  },
+  {
+   "n": 20,
+   "f": "-hydrate",
+   "b": "Containing water (dehydrate = removal or loss of water)"
+  },
+  {
+   "n": 21,
+   "f": "-ian, -ist",
+   "b": "Specialist (ophthalmologist)"
+  },
+  {
+   "n": 22,
+   "f": "-ic, -iac",
+   "b": "Pertaining to (cardiac = pertaining to the heart; gastric = pertaining to the stomach)"
+  },
+  {
+   "n": 23,
+   "f": "-ism",
+   "b": "Symptom, condition (gigantism, dwarfism)"
+  },
+  {
+   "n": 24,
+   "f": "-itis",
+   "b": "Inflammation of (gastritis = inflammation of the stomach)"
+  },
+  {
+   "n": 25,
+   "f": "-logy",
+   "b": "Study of (pharmacology = study of drugs)"
+  },
+  {
+   "n": 26,
+   "f": "-lysis",
+   "b": "Dissolution, breaking down (hemolysis = breaking down of red blood cells)"
+  },
+  {
+   "n": 27,
+   "f": "-malacia",
+   "b": "Softening (osteomalacia = softening of the bone)"
+  },
+  {
+   "n": 28,
+   "f": "-mania",
+   "b": "Madness (hypomania = a mild form of mania)"
+  },
+  {
+   "n": 29,
+   "f": "-megaly",
+   "b": "Enlargement (splenomegaly, cardiomegaly)"
+  },
+  {
+   "n": 30,
+   "f": "-oid",
+   "b": "Similar (lipoid = fat-like)"
+  },
+  {
+   "n": 31,
+   "f": "-oma",
+   "b": "Tumour (nephroma = tumour of the kidney; adenoma = gland tumour)"
+  },
+  {
+   "n": 32,
+   "f": "-osis",
+   "b": "Disease, condition (dermatosis = skin condition; nephrosis = kidney disease)"
+  },
+  {
+   "n": 33,
+   "f": "-pathy",
+   "b": "Disease (neuropathy = disease of the nervous system)"
+  },
+  {
+   "n": 34,
+   "f": "-philic",
+   "b": "Loving (hydrophilic = water loving)"
+  },
+  {
+   "n": 35,
+   "f": "-penia",
+   "b": "Lack of (leukopenia = lack of white blood cells)"
+  },
+  {
+   "n": 36,
+   "f": "-phobic",
+   "b": "Fearing of, repelling (hydrophobic = water-fearing)"
+  },
+  {
+   "n": 37,
+   "f": "-phobia",
+   "b": "Fear (hydrophobia = fear of drinking water in rabies)"
+  },
+  {
+   "n": 38,
+   "f": "-plasm",
+   "b": "Substance, matter (neoplasm = new matter)"
+  },
+  {
+   "n": 39,
+   "f": "-plegia",
+   "b": "Paralysis (triplegia = paralysis of three limbs; hemiplegia = paralysis of half the body)"
+  },
+  {
+   "n": 40,
+   "f": "-pnea",
+   "b": "Breathing (apnea = cessation of breathing)"
+  },
+  {
+   "n": 41,
+   "f": "-poiesis",
+   "b": "Production (hematopoiesis = formation of red blood cells)"
+  },
+  {
+   "n": 42,
+   "f": "-rhage",
+   "b": "Discharge (hemorrhage = blood discharge)"
+  },
+  {
+   "n": 43,
+   "f": "-rhea",
+   "b": "To flow (rhinorrhea = increased mucus flow from the nose)"
+  },
+  {
+   "n": 44,
+   "f": "-some",
+   "b": "Body (chromosome = stained body)"
+  },
+  {
+   "n": 45,
+   "f": "-scopy",
+   "b": "Visual examination (endoscopy = visual examination of internal body organs)"
+  },
+  {
+   "n": 46,
+   "f": "-spasm",
+   "b": "Abnormal contraction (cardiospasm = contraction of the cardiac sphincter of the stomach)"
+  },
+  {
+   "n": 47,
+   "f": "-stomy",
+   "b": "Surgical opening (gastrostomy = opening into the stomach)"
+  },
+  {
+   "n": 48,
+   "f": "-tension",
+   "b": "Pressure (hypertension = high blood pressure)"
+  },
+  {
+   "n": 49,
+   "f": "-tomy",
+   "b": "Cutting into (tracheotomy = incision into the trachea)"
+  },
+  {
+   "n": 50,
+   "f": "-trophy",
+   "b": "State related to growth (hypertrophy = excessive growth of an organ)"
+  },
+  {
+   "n": 51,
+   "f": "-urea",
+   "b": "Refers to urine condition (proteinurea = protein in the urine)"
+  },
+  {
+   "n": 52,
+   "f": "Acr-",
+   "b": "Extremity (acromegaly = enlargement of extremities)"
+  },
+  {
+   "n": 53,
+   "f": "Aden-",
+   "b": "Gland (adenoma = tumour of glandular tissue)"
+  },
+  {
+   "n": 54,
+   "f": "Adip-",
+   "b": "Fat, fatty tissue (adipocyte = fat cell)"
+  },
+  {
+   "n": 55,
+   "f": "Alveol-",
+   "b": "Small hollow, cavity (alveolus = small air sac in the lung)"
+  },
+  {
+   "n": 56,
+   "f": "Angi-",
+   "b": "Vessel (angioplasty = reshaping a vessel; angiogenesis = formation of new blood vessel)"
+  },
+  {
+   "n": 57,
+   "f": "Arthr-",
+   "b": "Joint (arthritis = joint inflammation)"
+  },
+  {
+   "n": 58,
+   "f": "Asthen-",
+   "b": "Weakness, loss of strength (myasthenia = muscle weakness)"
+  },
+  {
+   "n": 59,
+   "f": "Arteri-",
+   "b": "Artery (arterioles = small arteries)"
+  },
+  {
+   "n": 60,
+   "f": "Append-",
+   "b": "Appendix (appendectomy = removal of appendix)"
+  },
+  {
+   "n": 61,
+   "f": "Bar-",
+   "b": "Pressure (baroceptor = pressure receptor on carotid arteries; barometer)"
+  },
+  {
+   "n": 62,
+   "f": "Bili-",
+   "b": "Bile (bilirubin = orange-yellow bile pigment)"
+  },
+  {
+   "n": 63,
+   "f": "Bio-",
+   "b": "Life (biochemistry, biology)"
+  },
+  {
+   "n": 64,
+   "f": "Branchi-",
+   "b": "Arm (branchial vein = arm main vein)"
+  },
+  {
+   "n": 65,
+   "f": "Bronch(i)-",
+   "b": "Air passage (bronchitis = inflammation of bronchi)"
+  },
+  {
+   "n": 66,
+   "f": "Bucc(o)-",
+   "b": "Cheek (buccal mucosa = the lining of the cheeks)"
+  },
+  {
+   "n": 67,
+   "f": "Card-",
+   "b": "Heart (cardiology = study of the heart and related blood vessels)"
+  },
+  {
+   "n": 68,
+   "f": "Carp-",
+   "b": "Wrist (carpal tunnel)"
+  },
+  {
+   "n": 69,
+   "f": "Cephal-",
+   "b": "Head, brain (encephalitis = brain inflammation; hydrocephalus = accumulation of CSF within the brain)"
+  },
+  {
+   "n": 70,
+   "f": "Cervic-",
+   "b": "Neck (cervical vertebrae = neck vertebrae)"
+  },
+  {
+   "n": 71,
+   "f": "Chem-",
+   "b": "Chemical (chemotherapy = chemical treatment)"
+  },
+  {
+   "n": 72,
+   "f": "Chol-",
+   "b": "Bile (cholecyst = gallbladder; cholecystectomy = removal of gallbladder)"
+  },
+  {
+   "n": 73,
+   "f": "Chrom-",
+   "b": "Colour (chromosome = stained body)"
+  },
+  {
+   "n": 74,
+   "f": "Col-, Colo-",
+   "b": "Colon (colonoscopy = visual examination of the colon)"
+  },
+  {
+   "n": 75,
+   "f": "Crani-",
+   "b": "Skull (cranium = bones enclosing the brain)"
+  },
+  {
+   "n": 76,
+   "f": "Corp-",
+   "b": "Body (corpus luteum = yellow body of the ovaries)"
+  },
+  {
+   "n": 77,
+   "f": "Cost-",
+   "b": "Rib (intercostal muscles = muscles between ribs)"
+  },
+  {
+   "n": 78,
+   "f": "Cutan-",
+   "b": "Skin (transcutaneous = through the skin)"
+  },
+  {
+   "n": 79,
+   "f": "Cyst-",
+   "b": "Bladder (cystitis = urinary bladder inflammation; cholecystitis = inflammation of the gallbladder)"
+  },
+  {
+   "n": 80,
+   "f": "Cyt-",
+   "b": "Cell (cytotoxin = cell poison)"
+  },
+  {
+   "n": 81,
+   "f": "Dent-",
+   "b": "Tooth (dentalgia = toothache)"
+  },
+  {
+   "n": 82,
+   "f": "Derm-",
+   "b": "Skin (dermatitis = skin inflammation)"
+  },
+  {
+   "n": 83,
+   "f": "Diastole-",
+   "b": "Relax, stand apart (diastole = relaxation phase of the heart; diastolic BP)"
+  },
+  {
+   "n": 84,
+   "f": "Ejacul-",
+   "b": "To throw out (ejaculation = expulsion of semen)"
+  },
+  {
+   "n": 85,
+   "f": "Electr-",
+   "b": "Electrical (electrocardiogram = record of the electrical activity of the heart)"
+  },
+  {
+   "n": 86,
+   "f": "Enter-",
+   "b": "Intestine (enteritis = intestinal inflammation)"
+  },
+  {
+   "n": 87,
+   "f": "Esthe-",
+   "b": "Sensation (anesthesia = condition of loss of sensation)"
+  },
+  {
+   "n": 88,
+   "f": "Gastr-",
+   "b": "Stomach (gastritis = stomach inflammation)"
+  },
+  {
+   "n": 89,
+   "f": "Gest-",
+   "b": "To bear, carry (gestation = pregnancy)"
+  },
+  {
+   "n": 90,
+   "f": "Gingiv-",
+   "b": "Gums (gingivitis = gum inflammation)"
+  },
+  {
+   "n": 91,
+   "f": "Gloss-",
+   "b": "Tongue (hypoglossal = under the tongue)"
+  },
+  {
+   "n": 92,
+   "f": "Gluc-",
+   "b": "Glucose, sugar (glucosuria = glucose in urine)"
+  },
+  {
+   "n": 93,
+   "f": "Hemat/o-",
+   "b": "Blood (hematoma = localised collection of blood outside the blood vessels)"
+  },
+  {
+   "n": 94,
+   "f": "Hepat-",
+   "b": "Liver (hepatitis = liver inflammation)"
+  },
+  {
+   "n": 95,
+   "f": "Hist-",
+   "b": "Tissue (histology = study of tissue)"
+  },
+  {
+   "n": 96,
+   "f": "Kal-",
+   "b": "Potassium (hyperkalemia = elevated potassium blood level)"
+  },
+  {
+   "n": 97,
+   "f": "Lig-",
+   "b": "To tie, bind (ligament = tissue that binds bones together in joints)"
+  },
+  {
+   "n": 98,
+   "f": "Lingua-",
+   "b": "Tongue (sublingual = under the tongue)"
+  },
+  {
+   "n": 99,
+   "f": "Lys-",
+   "b": "Break apart (hemolysis = breaking of blood cells)"
+  },
+  {
+   "n": 100,
+   "f": "Men-, mens-",
+   "b": "Month (amenorrhea = absence of monthly blood flow)"
+  },
+  {
+   "n": 101,
+   "f": "Metr-",
+   "b": "Uterus (endometrium = uterine lining)"
+  },
+  {
+   "n": 102,
+   "f": "My-, myo-",
+   "b": "Muscle (myopathy = muscle disease; myositis = inflammation of muscles)"
+  },
+  {
+   "n": 103,
+   "f": "Nat-",
+   "b": "Birth (neonatal = newborn)"
+  },
+  {
+   "n": 104,
+   "f": "Natr-",
+   "b": "Sodium (natriuresis = elevated sodium in urine)"
+  },
+  {
+   "n": 105,
+   "f": "Nephr-",
+   "b": "Nephron, kidney (nephritis = kidney inflammation)"
+  },
+  {
+   "n": 106,
+   "f": "Neur-",
+   "b": "Nerve (neuralgia = nerve pain)"
+  },
+  {
+   "n": 107,
+   "f": "Noct-",
+   "b": "Night (nocturia = urination at night)"
+  },
+  {
+   "n": 108,
+   "f": "Ocul-",
+   "b": "Eye (binocular = two eyes)"
+  },
+  {
+   "n": 109,
+   "f": "Onco-",
+   "b": "Cancer (oncogene = cancer gene)"
+  },
+  {
+   "n": 110,
+   "f": "Ophthalm-",
+   "b": "Eye, eyeball (ophthalmotomy = surgical incision of the eyeball)"
+  },
+  {
+   "n": 111,
+   "f": "Oste(o)-",
+   "b": "Bone (osteoma = bone tumour)"
+  },
+  {
+   "n": 112,
+   "f": "Oto-",
+   "b": "Ear (otosclerosis = hardening of the ear)"
+  },
+  {
+   "n": 113,
+   "f": "Ov-, oo-",
+   "b": "Egg (oogenesis = egg production)"
+  },
+  {
+   "n": 114,
+   "f": "Oxy-",
+   "b": "Oxygen (oxyhaemoglobin = oxygenated haemoglobin)"
+  },
+  {
+   "n": 115,
+   "f": "Ped(i)-, Pedo-",
+   "b": "Children (pediatrics = medical care of infants, children, adolescents and young adults)"
+  },
+  {
+   "n": 116,
+   "f": "Phag-",
+   "b": "Eat (phagocytosis = cell eating)"
+  },
+  {
+   "n": 117,
+   "f": "Pharm-",
+   "b": "Drug (pharmacology = study of drugs)"
+  },
+  {
+   "n": 118,
+   "f": "Phleb-",
+   "b": "Vein (phlebitis = vein inflammation)"
+  },
+  {
+   "n": 119,
+   "f": "Photo-",
+   "b": "Light (photopigment = light-sensitive pigment)"
+  },
+  {
+   "n": 120,
+   "f": "Physio-",
+   "b": "Nature of, function of (physiology = study of biological function)"
+  },
+  {
+   "n": 121,
+   "f": "Pod-",
+   "b": "Foot (pseudopodia = false feet)"
+  },
+  {
+   "n": 122,
+   "f": "Psych-",
+   "b": "Mind (psychiatry = treatment of the mind)"
+  },
+  {
+   "n": 123,
+   "f": "Pulmo-, Pulmon-",
+   "b": "Lung (pulmonary oedema = excessive fluid accumulation in the tissue of the lungs)"
+  },
+  {
+   "n": 124,
+   "f": "Pyo-",
+   "b": "Pus (pyogenic = pus-producing)"
+  },
+  {
+   "n": 125,
+   "f": "Pyro-",
+   "b": "Heat, fever (pyrogen = fever production)"
+  },
+  {
+   "n": 126,
+   "f": "Rhin(o)-",
+   "b": "Nose (rhinorrhea = excessive passage of mucus through the nose)"
+  },
+  {
+   "n": 127,
+   "f": "Systol-",
+   "b": "Contract (systole = contraction phase of the heart; systolic BP)"
+  },
+  {
+   "n": 128,
+   "f": "Therm-",
+   "b": "Heat (thermoreceptor = heat receptor)"
+  },
+  {
+   "n": 129,
+   "f": "Thromb-",
+   "b": "Clot (thrombosis = abnormal blood clotting)"
+  },
+  {
+   "n": 130,
+   "f": "Tox-",
+   "b": "Poison (cytotoxin = cell poison)"
+  },
+  {
+   "n": 131,
+   "f": "Varic-",
+   "b": "Enlarged vessel (varicose vein = enlarged vein)"
+  },
+  {
+   "n": 132,
+   "f": "Vas-",
+   "b": "Vessel, duct (vasoconstriction = vessel narrowing)"
+  },
+  {
+   "n": 133,
+   "f": "Enceph-",
+   "b": "Brain (from the summary table of head roots)"
+  },
+  {
+   "n": 134,
+   "f": "Tympan-, myring-",
+   "b": "Eardrum (from the summary table of head roots)"
+  },
+  {
+   "n": 135,
+   "f": "Faci-",
+   "b": "Face (from the summary table of head roots)"
+  },
+  {
+   "n": 136,
+   "f": "Odont-",
+   "b": "Tooth (from the summary table of head roots)"
+  },
+  {
+   "n": 137,
+   "f": "Ren-",
+   "b": "Kidney (from the summary table of system roots)"
+  },
+  {
+   "n": 138,
+   "f": "Ven-",
+   "b": "Vein (from the summary table of system roots)"
+  },
+  {
+   "n": 139,
+   "f": "Brachi-",
+   "b": "Arm (from the summary table of system roots)"
+  },
+  {
+   "n": 140,
+   "f": "Dorsa-",
+   "b": "Back (from the summary table of system roots)"
+  },
+  {
+   "n": 141,
+   "f": "Scapul-",
+   "b": "Shoulder (from the summary table of system roots)"
+  },
+  {
+   "n": 142,
+   "f": "Carci-",
+   "b": "Cancer (from the summary table of other common roots)"
+  },
+  {
+   "n": 143,
+   "f": "Gnos-",
+   "b": "Knowledge (from the summary table of other common roots)"
+  }
+ ]
+}

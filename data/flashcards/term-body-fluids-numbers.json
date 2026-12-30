@@ -85,6 +85,381 @@
    "n": 16,
    "f": "Rx",
    "b": "Prescription / the treatment"
+  },
+  {
+   "n": 17,
+   "f": "Bili- / Chol- / chole- / cholo-",
+   "b": "Bile"
+  },
+  {
+   "n": 18,
+   "f": "Chyle-",
+   "b": "Juice"
+  },
+  {
+   "n": 19,
+   "f": "Lact- / Galact-",
+   "b": "Milk"
+  },
+  {
+   "n": 20,
+   "f": "Hem- / hema- / hemo- / hemato-",
+   "b": "Blood"
+  },
+  {
+   "n": 21,
+   "f": "Hydr- / hydro-",
+   "b": "Water / hydrogen"
+  },
+  {
+   "n": 22,
+   "f": "Mucus",
+   "b": "Secretion of mucus membranes"
+  },
+  {
+   "n": 23,
+   "f": "Pyo- / Pus",
+   "b": "Liquid inflammatory product"
+  },
+  {
+   "n": 24,
+   "f": "Semen",
+   "b": "The testicular secretion that contains sperms"
+  },
+  {
+   "n": 25,
+   "f": "Ur- / Uro- / Urono- / -urea",
+   "b": "Urine / urinary tract / urination"
+  },
+  {
+   "n": 26,
+   "f": "Collagen",
+   "b": "The main supportive protein of skin and connective tissues"
+  },
+  {
+   "n": 27,
+   "f": "Glyco- / Gluc-",
+   "b": "Sugar"
+  },
+  {
+   "n": 28,
+   "f": "Heme",
+   "b": "Iron-containing blood protein; haemoglobin"
+  },
+  {
+   "n": 29,
+   "f": "Kalium",
+   "b": "Potassium, K"
+  },
+  {
+   "n": 30,
+   "f": "Lipos / lipo",
+   "b": "Lipid"
+  },
+  {
+   "n": 31,
+   "f": "Natrium",
+   "b": "Sodium, Na"
+  },
+  {
+   "n": 32,
+   "f": "Oleo",
+   "b": "Oil"
+  },
+  {
+   "n": 33,
+   "f": "Sperm",
+   "b": "Male spermatozoa in testicular fluid"
+  },
+  {
+   "n": 34,
+   "f": "Body fluids",
+   "b": "Substances in liquid form within the human body; the adult body is about 50-65% fluid, inside cells (intracellular) and outside them (extracellular)"
+  },
+  {
+   "n": 35,
+   "f": "Albus / Candidus / Leuco- (white)",
+   "b": "White: albinism, candidiasis, leukocytes"
+  },
+  {
+   "n": 36,
+   "f": "Niger / Melano- (black)",
+   "b": "Black: substantia nigra, melanocytes"
+  },
+  {
+   "n": 37,
+   "f": "Erythro- / Rubra / Eiosino / Rube (red)",
+   "b": "Red: erythrocytes, miliaria rubra, eiosinophils, rubella"
+  },
+  {
+   "n": 38,
+   "f": "Chloro- / Virdis (green)",
+   "b": "Green: chlorophyll, Amaranthus viridis"
+  },
+  {
+   "n": 39,
+   "f": "Cyano- (blue)",
+   "b": "Blue: cyanobacteria, cyanoderma"
+  },
+  {
+   "n": 40,
+   "f": "Xantho- / luteus / Cirrho- / Jaund- (yellow)",
+   "b": "Yellow: xanthoma, corpus luteum, liver cirrhosis, jaundice"
+  },
+  {
+   "n": 41,
+   "f": "Porphyro- / Purpur- (purple)",
+   "b": "Purple: porphyria, purpura"
+  },
+  {
+   "n": 42,
+   "f": "Poli(o)- / Glauc(o)- (grey, silver)",
+   "b": "Grey/silver: poliomyelitis, glaucoma"
+  },
+  {
+   "n": 43,
+   "f": "Numbers: one",
+   "b": "Uni- (Latin), Mono-/mon- (Greek)"
+  },
+  {
+   "n": 44,
+   "f": "Numbers: two",
+   "b": "Duo- (Latin), Dyo-/dy- (Greek)"
+  },
+  {
+   "n": 45,
+   "f": "Numbers: three",
+   "b": "Tri- (Latin and Greek)"
+  },
+  {
+   "n": 46,
+   "f": "Numbers: four",
+   "b": "Quadri-/quatre (Latin), Tetra-/tetr- (Greek)"
+  },
+  {
+   "n": 47,
+   "f": "Numbers: five",
+   "b": "Quinque (Latin), Pent-/penta- (Greek)"
+  },
+  {
+   "n": 48,
+   "f": "Numbers: six",
+   "b": "Sex- (Latin), Hex-/hexa- (Greek)"
+  },
+  {
+   "n": 49,
+   "f": "Numbers: seven",
+   "b": "Sept-/septi- (Latin), Hept-/hepta- (Greek)"
+  },
+  {
+   "n": 50,
+   "f": "Numbers: eight",
+   "b": "Octo- (Latin and Greek)"
+  },
+  {
+   "n": 51,
+   "f": "Numbers: nine",
+   "b": "Novem-/nonus- (Latin), Ennea- (Greek)"
+  },
+  {
+   "n": 52,
+   "f": "Numbers: ten",
+   "b": "Decan-/deca- (Latin), Deka-/dek- (Greek)"
+  },
+  {
+   "n": 53,
+   "f": "ad lib (ad libitum)",
+   "b": "At will, as desired"
+  },
+  {
+   "n": 54,
+   "f": "AC (ante cibum)",
+   "b": "Before meals"
+  },
+  {
+   "n": 55,
+   "f": "Am (ante meridiem)",
+   "b": "Morning, before noon"
+  },
+  {
+   "n": 56,
+   "f": "ASAP",
+   "b": "As soon as possible"
+  },
+  {
+   "n": 57,
+   "f": "bid (bis in die) / bd",
+   "b": "Twice a day"
+  },
+  {
+   "n": 58,
+   "f": "BP",
+   "b": "Blood pressure"
+  },
+  {
+   "n": 59,
+   "f": "Cap / Caps",
+   "b": "Capsules"
+  },
+  {
+   "n": 60,
+   "f": "Cr / Crm",
+   "b": "Cream"
+  },
+  {
+   "n": 61,
+   "f": "ECG",
+   "b": "Electrocardiogram"
+  },
+  {
+   "n": 62,
+   "f": "EEG",
+   "b": "Electroencephalogram"
+  },
+  {
+   "n": 63,
+   "f": "ER",
+   "b": "Emergency room"
+  },
+  {
+   "n": 64,
+   "f": "HR",
+   "b": "Heart rate"
+  },
+  {
+   "n": 65,
+   "f": "Hr",
+   "b": "Hour"
+  },
+  {
+   "n": 66,
+   "f": "HS (hora somni) / qHS",
+   "b": "At bedtime, every night at bedtime"
+  },
+  {
+   "n": 67,
+   "f": "Inj.",
+   "b": "Injection"
+  },
+  {
+   "n": 68,
+   "f": "IDDM (Type I DM)",
+   "b": "Insulin-dependent diabetes mellitus"
+  },
+  {
+   "n": 69,
+   "f": "IV",
+   "b": "Intravenous"
+  },
+  {
+   "n": 70,
+   "f": "IM",
+   "b": "Intramuscular"
+  },
+  {
+   "n": 71,
+   "f": "mg",
+   "b": "Milligram"
+  },
+  {
+   "n": 72,
+   "f": "ml",
+   "b": "Millilitre"
+  },
+  {
+   "n": 73,
+   "f": "NIDDM",
+   "b": "Non-insulin-dependent diabetes mellitus"
+  },
+  {
+   "n": 74,
+   "f": "o.d. (omni die)",
+   "b": "Every day, once a day"
+  },
+  {
+   "n": 75,
+   "f": "OD (oculus dexter)",
+   "b": "Right eye"
+  },
+  {
+   "n": 76,
+   "f": "OS (oculus sinister)",
+   "b": "Left eye"
+  },
+  {
+   "n": 77,
+   "f": "OU (oculus uterque)",
+   "b": "Both eyes"
+  },
+  {
+   "n": 78,
+   "f": "Oint",
+   "b": "Ointment"
+  },
+  {
+   "n": 79,
+   "f": "Post-op",
+   "b": "Post-operative, after surgery"
+  },
+  {
+   "n": 80,
+   "f": "Pre-op",
+   "b": "Pre-operative, before surgery"
+  },
+  {
+   "n": 81,
+   "f": "PC (post cibum)",
+   "b": "After meals"
+  },
+  {
+   "n": 82,
+   "f": "Pt",
+   "b": "Patient"
+  },
+  {
+   "n": 83,
+   "f": "Qad (quoque alternis die)",
+   "b": "Every other day"
+  },
+  {
+   "n": 84,
+   "f": "Qid (quatre in die) / qds",
+   "b": "Four times a day"
+  },
+  {
+   "n": 85,
+   "f": "SC",
+   "b": "Subcutaneous"
+  },
+  {
+   "n": 86,
+   "f": "SOB",
+   "b": "Shortness of breath"
+  },
+  {
+   "n": 87,
+   "f": "Syr",
+   "b": "Syrup"
+  },
+  {
+   "n": 88,
+   "f": "tab",
+   "b": "Tablet"
+  },
+  {
+   "n": 89,
+   "f": "Tid (tri in die) / tds",
+   "b": "Three times a day"
+  },
+  {
+   "n": 90,
+   "f": "Vs",
+   "b": "Vital signs"
+  },
+  {
+   "n": 91,
+   "f": "> and < and ~",
+   "b": "Greater than, less than, approximately"
   }
  ]
 }
