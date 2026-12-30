@@ -7108,6 +7108,443 @@
 "p": 8
 },
 {
+"id": "term-introduction-q1",
+"slug": "term-introduction",
+"title": "Introduction to medical terminology",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "1u_M4xc2sSlOjoO-3P0NQtJ5o822oHiax",
+"q": "Medical terminology is best defined as:",
+"t": "mcq",
+"c": [
+"The words and terms used to describe anatomical structures, conditions, processes, procedures, treatments, diagnosis and specialities",
+"Only the names of diseases",
+"Only the names of drugs",
+"Only surgical operations"
+],
+"a": 0,
+"w": "التعريف في المحاضرة: the words and terms used to describe various anatomical structures, health conditions, processes, procedures, treatments, diagnosis, and various specialities in the medical field.",
+"p": 5
+},
+{
+"id": "term-introduction-q10",
+"slug": "term-introduction",
+"title": "Introduction to medical terminology",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "1u_M4xc2sSlOjoO-3P0NQtJ5o822oHiax",
+"q": "Combining vowels are:",
+"t": "mcq",
+"c": [
+"Vowels (a, e, i, o, u, y) used to link word parts, mainly root words to suffixes",
+"Consonants that join two roots",
+"Always the first letter of a term",
+"The last letter of every suffix"
+],
+"a": 0,
+"w": "Combining vowels are vowels (a,e,i,o,u,y) used to link word parts, often to make pronunciation easier, mainly connecting root words to suffixes.",
+"p": 10
+},
+{
+"id": "term-introduction-q11",
+"slug": "term-introduction",
+"title": "Introduction to medical terminology",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "1u_M4xc2sSlOjoO-3P0NQtJ5o822oHiax",
+"q": "To link the suffix -logy to the root Card-, the combining vowel used is:",
+"t": "mcq",
+"c": [
+"o (forming Cardiology)",
+"a",
+"e",
+"u"
+],
+"a": 0,
+"w": "المحاضرة: to link the suffix -logy to the root Card- we must use the combining vowel i,o to form Cardiology.",
+"p": 10
+},
+{
+"id": "term-introduction-q12",
+"slug": "term-introduction",
+"title": "Introduction to medical terminology",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "1u_M4xc2sSlOjoO-3P0NQtJ5o822oHiax",
+"q": "In hypothermia, the prefix hypo- means:",
+"t": "mcq",
+"c": [
+"Below normal",
+"Above normal",
+"Around",
+"Against"
+],
+"a": 0,
+"w": "Hypothermia = hypo- (below normal) + therm (heat or warmth) + -ia (condition).",
+"p": 11
+},
+{
+"id": "term-introduction-q13",
+"slug": "term-introduction",
+"title": "Introduction to medical terminology",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "1u_M4xc2sSlOjoO-3P0NQtJ5o822oHiax",
+"q": "Neurology contains:",
+"t": "mcq",
+"c": [
+"No prefix: root Neur-, combining vowel -o-, suffix -logy",
+"A prefix and a suffix only",
+"Two roots and no suffix",
+"Only a root"
+],
+"a": 0,
+"w": "Neurology has no prefix, the root Neur- (nerve), connecting vowel -o-, and the suffix -logy (study of).",
+"p": 11
+},
+{
+"id": "term-introduction-q14",
+"slug": "term-introduction",
+"title": "Introduction to medical terminology",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "1u_M4xc2sSlOjoO-3P0NQtJ5o822oHiax",
+"q": "Anuria, apnea and anaesthesia all begin with the prefix:",
+"t": "mcq",
+"c": [
+"A- / an-, meaning without or not",
+"Ab-, meaning away from",
+"Ad-, meaning towards",
+"Ante-, meaning before"
+],
+"a": 0,
+"w": "A- / an- = without / not: anuria = absence of urination, apnea = stopping of breathing, anaesthesia = loss of sensation.",
+"p": 15
+},
+{
+"id": "term-introduction-q15",
+"slug": "term-introduction",
+"title": "Introduction to medical terminology",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "1u_M4xc2sSlOjoO-3P0NQtJ5o822oHiax",
+"q": "Bradycardia and tachycardia differ because brady- means ____ and tachy- means ____:",
+"t": "mcq",
+"c": [
+"slow; fast",
+"fast; slow",
+"half; double",
+"below; above"
+],
+"a": 0,
+"w": "Brady- = slow (bradycardia = slow heart rate)؛ Tachy- = fast/rapid (tachycardia = rapid heart rate).",
+"p": 15
+},
+{
+"id": "term-introduction-q16",
+"slug": "term-introduction",
+"title": "Introduction to medical terminology",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "1u_M4xc2sSlOjoO-3P0NQtJ5o822oHiax",
+"q": "Endocarditis and pericarditis differ because endo- means ____ and peri- means ____:",
+"t": "mcq",
+"c": [
+"within/inside; around",
+"around; within",
+"over; under",
+"before; after"
+],
+"a": 0,
+"w": "End(o)- = within/inside؛ Peri- = around/surrounding (pericardium = covering the heart).",
+"p": 18
+},
+{
+"id": "term-introduction-q17",
+"slug": "term-introduction",
+"title": "Introduction to medical terminology",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "1u_M4xc2sSlOjoO-3P0NQtJ5o822oHiax",
+"q": "Hemiplegia and quadriplegia differ because hemi- means ____ and quad(ri)- means ____:",
+"t": "mcq",
+"c": [
+"half; four",
+"four; half",
+"one; many",
+"both; none"
+],
+"a": 0,
+"w": "Hemi- = half (paralysis in half the body)؛ Quad(ri)- = four (paralysis of all four limbs).",
+"p": 23
+},
+{
+"id": "term-introduction-q18",
+"slug": "term-introduction",
+"title": "Introduction to medical terminology",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "1u_M4xc2sSlOjoO-3P0NQtJ5o822oHiax",
+"q": "Subcutaneous and suprarenal differ because sub- means ____ and supra- means ____:",
+"t": "mcq",
+"c": [
+"under; above",
+"above; under",
+"through; around",
+"near; far"
+],
+"a": 0,
+"w": "Sub- = under (subcutaneous = under the skin)؛ Supra- = above/over (suprarenal gland = gland above the kidney).",
+"p": 23
+},
+{
+"id": "term-introduction-q19",
+"slug": "term-introduction",
+"title": "Introduction to medical terminology",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "1u_M4xc2sSlOjoO-3P0NQtJ5o822oHiax",
+"q": "Oliguria means scanty urination; the prefix oligo- means:",
+"t": "mcq",
+"c": [
+"Few, scanty",
+"Many",
+"Large",
+"New"
+],
+"a": 0,
+"w": "Oligo- = few/scanty (oliguria = scanty urination)؛ Poly- = many.",
+"p": 21
+},
+{
+"id": "term-introduction-q2",
+"slug": "term-introduction",
+"title": "Introduction to medical terminology",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "1u_M4xc2sSlOjoO-3P0NQtJ5o822oHiax",
+"q": "Why are Latin and Greek the languages of medical terminology?",
+"t": "mcq",
+"c": [
+"They were the native languages of the scientists who put the basic principles of modern life science",
+"They are the easiest languages",
+"They are the official languages of universities",
+"They have no grammar"
+],
+"a": 0,
+"w": "They were the native languages of those scientists who discovered and put basic principles of modern life science, so scientists everywhere used them to communicate.",
+"p": 5
+},
+{
+"id": "term-introduction-q20",
+"slug": "term-introduction",
+"title": "Introduction to medical terminology",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "1u_M4xc2sSlOjoO-3P0NQtJ5o822oHiax",
+"q": "Which prefix means 'bad or abnormal'?",
+"t": "mcq",
+"c": [
+"Mal-",
+"Mes-",
+"Neo-",
+"Non-"
+],
+"a": 0,
+"w": "Mal- = bad/abnormal (malformation = abnormally formed).",
+"p": 20
+},
+{
+"id": "term-introduction-q21",
+"slug": "term-introduction",
+"title": "Introduction to medical terminology",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "1u_M4xc2sSlOjoO-3P0NQtJ5o822oHiax",
+"q": "Which prefix means 'cause'?",
+"t": "mcq",
+"c": [
+"Eti-",
+"Eu-",
+"Ex(o)-",
+"Equi-"
+],
+"a": 0,
+"w": "Eti- = cause (etiological = to cause).",
+"p": 18
+},
+{
+"id": "term-introduction-q22",
+"slug": "term-introduction",
+"title": "Introduction to medical terminology",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "1u_M4xc2sSlOjoO-3P0NQtJ5o822oHiax",
+"q": "Eupnea means normal breathing; the prefix eu- means:",
+"t": "mcq",
+"c": [
+"Good, normal",
+"Bad",
+"Fast",
+"Slow"
+],
+"a": 0,
+"w": "Eu- = good/normal (eupnea = good normal breathing).",
+"p": 18
+},
+{
+"id": "term-introduction-q23",
+"slug": "term-introduction",
+"title": "Introduction to medical terminology",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "1u_M4xc2sSlOjoO-3P0NQtJ5o822oHiax",
+"q": "Prefixes in medical terminology are:",
+"t": "mcq",
+"c": [
+"Optional and do not appear in all medical terms",
+"Present in every medical term",
+"Always at the end of the term",
+"Always followed by a suffix"
+],
+"a": 0,
+"w": "Prefixes are optional and do not appear in all medical terms؛ الـ root هو اللي بيوجد في كل المصطلحات تقريبًا.",
+"p": 14
+},
+{
+"id": "term-introduction-q3",
+"slug": "term-introduction",
+"title": "Introduction to medical terminology",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "1u_M4xc2sSlOjoO-3P0NQtJ5o822oHiax",
+"q": "Which is NOT listed as an importance of medical terminology?",
+"t": "mcq",
+"c": [
+"Replacing the need for clinical training",
+"Precise communication among healthcare professionals",
+"Reducing possibilities of errors in patient care",
+"Being essential for medical documentation and research"
+],
+"a": 0,
+"w": "الأهمية المذكورة: precise communication، تقليل الأخطاء، والتوثيق والبحث. مفيش حاجة اسمها إنها تغني عن التدريب الإكليني.",
+"p": 6
+},
+{
+"id": "term-introduction-q4",
+"slug": "term-introduction",
+"title": "Introduction to medical terminology",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "1u_M4xc2sSlOjoO-3P0NQtJ5o822oHiax",
+"q": "Nephritis means:",
+"t": "mcq",
+"c": [
+"Inflammation of the kidney",
+"Pain in the nerve",
+"Inflammation of the liver",
+"Inflammation of the bladder"
+],
+"a": 0,
+"w": "Nephritis = kidney inflammation؛ Neuroalgia = nerve pain.",
+"p": 7
+},
+{
+"id": "term-introduction-q5",
+"slug": "term-introduction",
+"title": "Introduction to medical terminology",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "1u_M4xc2sSlOjoO-3P0NQtJ5o822oHiax",
+"q": "A prefix is:",
+"t": "mcq",
+"c": [
+"A word part added to the beginning of an existing word to change its meaning",
+"A word part added to the end of a word",
+"The core of the word",
+"A vowel that links word parts"
+],
+"a": 0,
+"w": "A prefix is a word part added to the beginning of an existing word to change its meaning, usually indicating location, direction, type, quality or quantity.",
+"p": 8
+},
+{
+"id": "term-introduction-q6",
+"slug": "term-introduction",
+"title": "Introduction to medical terminology",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "1u_M4xc2sSlOjoO-3P0NQtJ5o822oHiax",
+"q": "Antifungal and antibiotics both contain the prefix anti-, which means:",
+"t": "mcq",
+"c": [
+"Against",
+"Before",
+"Around",
+"Without"
+],
+"a": 0,
+"w": "Anti- = against: antifungal resists fungal growth, antibiotics resist growth of microorganisms.",
+"p": 8
+},
+{
+"id": "term-introduction-q7",
+"slug": "term-introduction",
+"title": "Introduction to medical terminology",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "1u_M4xc2sSlOjoO-3P0NQtJ5o822oHiax",
+"q": "A suffix is a word part that:",
+"t": "mcq",
+"c": [
+"Is added to the end of a word and may indicate a speciality, test, procedure, function, disorder or status",
+"Is always at the start of the word",
+"Carries the essential meaning of the word",
+"Is a combining vowel"
+],
+"a": 0,
+"w": "A suffix is added to the end of an existing word to alter its meaning and may indicate a speciality, test, procedure, function, disorder or status.",
+"p": 9
+},
+{
+"id": "term-introduction-q8",
+"slug": "term-introduction",
+"title": "Introduction to medical terminology",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "1u_M4xc2sSlOjoO-3P0NQtJ5o822oHiax",
+"q": "Gastritis and cystitis share the suffix -itis, which means:",
+"t": "mcq",
+"c": [
+"Inflammation",
+"Study of",
+"Removal",
+"Pain"
+],
+"a": 0,
+"w": "-itis = inflammation: gastritis is inflammation of the stomach, cystitis of the urinary bladder.",
+"p": 9
+},
+{
+"id": "term-introduction-q9",
+"slug": "term-introduction",
+"title": "Introduction to medical terminology",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "1u_M4xc2sSlOjoO-3P0NQtJ5o822oHiax",
+"q": "Pharmacology and pathology share the suffix -logy, which means:",
+"t": "mcq",
+"c": [
+"Study of",
+"Inflammation",
+"Condition",
+"Cutting"
+],
+"a": 0,
+"w": "-logy = study of: pharmacology is the study of drugs, pathology the study of diseases.",
+"p": 9
+},
+{
 "id": "term-musculoskeletal-q1",
 "slug": "term-musculoskeletal",
 "title": "Disorders of the musculoskeletal system",

@@ -1,0 +1,171 @@
+{
+ "slug": "term-md101-lec1-2",
+ "title": "Introduction to medical terminology and the types of prefixes",
+ "subject": "Terminology 1",
+ "subjectSlug": "terminology-1",
+ "original": {
+  "name": "MD 101 lec 1 and 2 SCU.pdf",
+  "id": "1u_M4xc2sSlOjoO-3P0NQtJ5o822oHiax"
+ },
+ "deckUrl": "/files/term-md101-lec1-2.pdf",
+ "deckLabel": "PDF",
+ "mindmapUrl": null,
+ "narration": {
+  "lang": "ar",
+  "note": "شرح عربي لكل صفحة، والمصطلح العلمي بالإنجليزي ومعناه بالعربي في نفس الجملة.",
+  "voiceStatus": "pending",
+  "scripts": "tools/narration/term-md101-lec1-2/"
+ },
+ "slides": [
+  {
+   "n": 1,
+   "image": "/derived/term-md101-lec1-2/page-01.jpg",
+   "audio": "",
+   "text": "أول صفحة غلاف للمحاضرة الأولى: Medical Terminology، MD101، Lecture 1، للدكتورة Naglaa F. El-Orabi من قسم الفارماكولوجي والتوكسيكولوجي. الملف ده فيه محاضرتين مع بعض: الأولى مقدمة في المصطلحات الطبية، والتانية أنواع الـ prefixes."
+  },
+  {
+   "n": 2,
+   "image": "/derived/term-md101-lec1-2/page-02.jpg",
+   "audio": "",
+   "text": "الصفحة دي خطة التدريس teaching plane timetable للمادة على 13 أسبوع: مقدمة، وأنواع prefix، وأنواع suffix، وأنواع root، وبعدها body fluids وsubstances وcolours وnumbers، والاختصارات الطبية والتخصصات، وبعدها امتحان الميدتيرم، وبعده أمراض الجلد والثدي، والعظام، والأعصاب، والقلب، والدم، والتنفسي، والهضمي. الصفحة دي بتنظم لك المادة، مش محتوى للحفظ."
+  },
+  {
+   "n": 3,
+   "image": "/derived/term-md101-lec1-2/page-03.jpg",
+   "audio": "",
+   "text": "الصفحة دي الـ ILOs يعني Intended Learning Outcomes، الأهداف التعليمية للمادة. أول أربع أهداف: إنك تقدر تسرد أنواع الـ prefixes والـ suffixes والـ roots، وتربط كل نوع prefix بالمعنى اللي بيدل عليه، وتقول معنى كل suffix، وتفتكر خطوات تكوين المصطلح الطبي عشان تفهمه بسهولة بدل الحفظ."
+  },
+  {
+   "n": 4,
+   "image": "/derived/term-md101-lec1-2/page-04.jpg",
+   "audio": "",
+   "text": "باقي الأهداف: إنك تبقى متمكن من المصطلحات المستخدمة في التخصصات الطبية المختلفة، وتقدر تعرّف أي مصطلح طبي في سنين الدراسة الجاية، وتقيّم دور المصطلحات في دراسة العلوم الطبية والإكلينيكية، وتستخدم المعرفة دي في الفارماكولوجي والفسيولوجي والمواد الإكلينيكية."
+  },
+  {
+   "n": 5,
+   "image": "/derived/term-md101-lec1-2/page-05.jpg",
+   "audio": "",
+   "text": "هنا التعريف الأساسي: medical terminology يعني الكلمات والمصطلحات اللي بنوصف بيها التراكيب التشريحية anatomical structures والحالات الصحية والعمليات والإجراءات والعلاج والتشخيص والتخصصات. واللغتين المستخدمتين هما Latin وGreek، لأنهم كانوا لغة العلماء اللي وضعوا أساس علوم الحياة الحديثة، فاستخدموها عشان يتواصلوا مع بعض من غير ما كل واحد يتعلم لغة التاني."
+  },
+  {
+   "n": 6,
+   "image": "/derived/term-md101-lec1-2/page-06.jpg",
+   "audio": "",
+   "text": "الصفحة دي بتقول أهمية المصطلحات: بتسهّل تواصل دقيق precise communication بين أفراد الفريق الطبي، وبتقلل احتمال الأخطاء في رعاية المريض، وهي أساسية في التوثيق الطبي documentation والبحث. وفي الآخر ملاحظة مهمة: المصطلح في الأول بيبان صعب، بس أول ما تفهم التركيب القياسي للكلمة، آلاف المصطلحات بتتفتح."
+  },
+  {
+   "n": 7,
+   "image": "/derived/term-md101-lec1-2/page-07.jpg",
+   "audio": "",
+   "text": "وعشان كده Latin وGreek بقوا اللغة العالمية للعلم. والأمثلة: Nephritis يعني التهاب الكلى kidney inflammation، وNeuroalgia يعني وجع العصب nerve pain. وكل المصطلحات تقريبًا مبنية من وحدات أصغر word elements، ولو قريت المصطلح على إنه سلسلة أجزاء مش كلمة واحدة، هتلاقيه أسهل بكتير."
+  },
+  {
+   "n": 8,
+   "image": "/derived/term-md101-lec1-2/page-08.jpg",
+   "audio": "",
+   "text": "الصفحة دي بتشرح الـ prefix: جزء بيتضاف على أول كلمة موجودة عشان يغيّر معناها، وبيحدد مكان أو اتجاه أو نوع أو صفة أو كمية. الأمثلة: anti- يعني against، فـ antifungal دواء بيقاوم نمو الفطريات، وantibiotics دواء بيقاوم نمو الميكروبات. وhyper- يعني over أو above، فـ hypertension يعني ضغط أعلى من الطبيعي، وhyperplasia يعني نمو زايد."
+  },
+  {
+   "n": 9,
+   "image": "/derived/term-md101-lec1-2/page-09.jpg",
+   "audio": "",
+   "text": "الصفحة دي الـ suffix: جزء بيتضاف في آخر الكلمة ويغيّر معناها، وبيحدد تخصص أو تحليل أو إجراء أو وظيفة أو اضطراب أو حالة. الأمثلة: -itis يعني inflammation يعني التهاب، فـ gastritis التهاب المعدة وcystitis التهاب المثانة. و-logy يعني study of يعني علم، فـ pharmacology علم الأدوية وpathology علم الأمراض."
+  },
+  {
+   "n": 10,
+   "image": "/derived/term-md101-lec1-2/page-10.jpg",
+   "audio": "",
+   "text": "هنا الـ root: الجزء الأساسي اللي بيحمل المعنى الأساسي، وكل المصطلحات تقريبًا فيها root واحد على الأقل. لو مفيش prefix، الكلمة بتبدأ بـ root. في الأمثلة اللي فاتت Gastr- هو الـ root بتاع المعدة، وCyst- بتاع المثانة. والـ combining vowels هي حروف العلة a, e, i, o, u, y اللي بتربط الأجزاء لتسهيل النطق، وبتتحط بعد الـ root غالبًا لما الـ suffix يبدأ بحرف ساكن."
+  },
+  {
+   "n": 11,
+   "image": "/derived/term-md101-lec1-2/page-11.jpg",
+   "audio": "",
+   "text": "الصفحة دي بتطبق التفكيك على مثالين. Hypothermia فيها prefix هو hypo- يعني below normal، وroot هو therm يعني الحرارة، وsuffix هو -ia يعني حالة. وNeurology مفيش فيها prefix: root هو Neur- يعني عصب، وcombining vowel هي -o-، وsuffix هو -logy يعني علم. الفكرة إنك تفكك أي كلمة جديدة بنفس الطريقة."
+  },
+  {
+   "n": 12,
+   "image": "/derived/term-md101-lec1-2/page-12.jpg",
+   "audio": "",
+   "text": "خلاصة المحاضرة الأولى: أهمية المصطلحات للتواصل الدقيق والتوثيق وتقليل الأخطاء، وإن المصطلح الطبي بيتكون أساسًا من root وprefix وsuffix."
+  },
+  {
+   "n": 13,
+   "image": "/derived/term-md101-lec1-2/page-13.jpg",
+   "audio": "",
+   "text": "الصفحة دي غلاف المحاضرة التانية: Medical Terminology، MD101، Lecture 2، بنفس الدكتورة. موضوعها أنواع الـ prefixes بالتفصيل."
+  },
+  {
+   "n": 14,
+   "image": "/derived/term-md101-lec1-2/page-14.jpg",
+   "audio": "",
+   "text": "الصفحة دي بتعرّف الـ prefix تاني بشكل مركز: جزء بيتضاف على أول كلمة موجودة عشان يغيّر معناها، وبيحدد مكان أو اتجاه أو نوع أو صفة أو فئة جسمية أو كمية. وأهم ملاحظة: الـ prefixes اختيارية optional ومش موجودة في كل المصطلحات."
+  },
+  {
+   "n": 15,
+   "image": "/derived/term-md101-lec1-2/page-15.jpg",
+   "audio": "",
+   "text": "أول مجموعة prefixes: ab- يعني away from بعيد عن، زي abnormal. Ad- وaf- يعني towards ناحية، زي adduction وafferent. A- وan- يعني without أو not من غير، زي anuria عدم التبول وapnea وقوف التنفس وanaesthesia فقدان الإحساس. Ante- يعني before قبل، زي antenatal قبل الولادة. Anti- يعني against ضد، زي antibody. Auto- يعني self نفس الشيء، زي autoimmune."
+  },
+  {
+   "n": 16,
+   "image": "/derived/term-md101-lec1-2/page-16.jpg",
+   "audio": "",
+   "text": "المجموعة التانية: bi- يعني two اتنين، زي bicuspid valve. Brady- يعني slow بطيء، زي bradycardia. Circum- يعني around حوالين، زي circumcision. Co- وcon- يعني with أو together مع، زي congenital وconnective tissue. Contra- يعني against أو prevent ضد أو منع، زي contraception. De- يعني without أو away from، زي dehydrate. Dia- يعني across أو through، زي diarrhea. Dipl- يعني double، زي diploid. Dys- يعني difficult أو painful أو bad، زي dysuria وdyspnea."
+  },
+  {
+   "n": 17,
+   "image": "/derived/term-md101-lec1-2/page-17.jpg",
+   "audio": "",
+   "text": "المجموعة التالتة: ect- يعني outside أو outer بره، زي ectopic pregnancy. Ef- يعني away from، زي efferent. Em- يعني in جوه، زي empyema. En- يعني in أو into، زي encyst وencephalon. End(o)- يعني within أو inside جوه، زي endocarditis. Epi- يعني upon أو over فوق، زي epidermis. Equi- يعني equal متساوي، زي equilibrium."
+  },
+  {
+   "n": 18,
+   "image": "/derived/term-md101-lec1-2/page-18.jpg",
+   "audio": "",
+   "text": "المجموعة الرابعة: ec(to)- يعني outside، زي ectoparasite. end/o- وent- وenter/o- يعني within أو inner جوه، زي endocrine gland. epi- يعني upon أو outside of، زي epidermis. eti- يعني cause سبب، زي etiological. ex(o)- يعني out of، زي exophthalmos وexpectorant. extra- يعني outside of بره، زي extraperitoneal. eu- يعني good أو normal، زي eupnea التنفس الطبيعي."
+  },
+  {
+   "n": 19,
+   "image": "/derived/term-md101-lec1-2/page-19.jpg",
+   "audio": "",
+   "text": "المجموعة الخامسة: hem- يعني blood دم، زي hemorrhage. hemi- يعني half نص، زي hemiplegia. hyper- يعني over أو above، زي hypertension وhyperplasia. hypo- يعني under أو below، زي hypotension وhypodermic. iso- يعني same أو equal، زي isometric."
+  },
+  {
+   "n": 20,
+   "image": "/derived/term-md101-lec1-2/page-20.jpg",
+   "audio": "",
+   "text": "المجموعة السادسة: macro- يعني large كبير، زي macrophage. mal- يعني bad أو abnormal، زي malformation. mega(lo)- يعني large، زي megaloblastic anaemia. mes- يعني middle في النص، زي mesentery. micro- يعني small صغير، زي microcytic. mono- يعني one واحد، زي monosomy. multi- يعني many كتير، زي multigravida."
+  },
+  {
+   "n": 21,
+   "image": "/derived/term-md101-lec1-2/page-21.jpg",
+   "audio": "",
+   "text": "المجموعة السابعة: neo- يعني new جديد، زي neoplasm. non- يعني not مش، زي nondisjunction. oligo- يعني few أو scanty قليل، زي oliguria. ortho- يعني straight أو correct، زي orthopnea. para- يعني by the side أو near جنب، زي parathyroid."
+  },
+  {
+   "n": 22,
+   "image": "/derived/term-md101-lec1-2/page-22.jpg",
+   "audio": "",
+   "text": "المجموعة التامنة: per- يعني through من خلال، زي permeable. peri- يعني around أو surrounding حوالين، زي pericardium. poly- يعني many كتير، زي polycythemia. post- يعني after بعد، زي postmortem. pre- يعني before قبل، زي premenstrual. pro- يعني before، زي prognosis. quad(ri)- يعني four أربعة، زي quadriplegia. re- يعني back again رجوع تاني، زي reflux. retro- يعني backward أو behind ورا، زي retrograde amnesia."
+  },
+  {
+   "n": 23,
+   "image": "/derived/term-md101-lec1-2/page-23.jpg",
+   "audio": "",
+   "text": "المجموعة التاسعة والأخيرة: semi- يعني half نص، زي semicircular canal. sub- يعني under تحت، زي subcutaneous. supra- يعني above أو over فوق، زي suprarenal gland. trans- يعني across أو through عبر، زي transcutaneous. tri- يعني three تلاتة، زي tricuspid valve. tachy- يعني fast أو rapid سريع، زي tachycardia. uni- يعني one واحد، زي unidirectional."
+  },
+  {
+   "n": 24,
+   "image": "/derived/term-md101-lec1-2/page-24.jpg",
+   "audio": "",
+   "text": "آخر صفحة فيها جدول تلخيصي للـ prefixes مجمّعة: الحجم (macro وmega(lo) للكبير، micro للصغير)، والمستوى (hyper فوق الطبيعي، hypo تحت، eu طبيعي)، والعدد (semi وhemi للنص، mono وuni لواحد، bi وتري وquad للأعداد، equi للمتساوي، poly للكتير)، والوقت والسرعة (pro وpre وante قبل، post بعد، retro للورا، re للتكرار، tachy سريع، brady بطيء، neo جديد)، والوظيفة (anti وcontra ضد، mal سيء، eti سبب، auto ذاتي، A وan وde من غير، dys غير طبيعي)، والمكان (ab وef بعيد، supra فوق، peri حوالين، trans عبر، inter بين، ex وect بره، dia من خلال، con مع، ad وaf ناحية، endo جوه)."
+  },
+  {
+   "n": 25,
+   "image": "/derived/term-md101-lec1-2/page-25.jpg",
+   "audio": "",
+   "text": "آخر صفحة في الملف فاضية، مفيش فيها محتوى. بكده خلصنا مقدمة المصطلحات وأنواع الـ prefixes كلها."
+  }
+ ]
+}

@@ -50,6 +50,311 @@
    "n": 9,
    "f": "Nephritis and neuroalgia",
    "b": "Kidney inflammation and nerve pain: examples of reading a term as a series of word elements."
+  },
+  {
+   "n": 10,
+   "f": "Ab-",
+   "b": "Away from (abnormal = away from normal)"
+  },
+  {
+   "n": 11,
+   "f": "Ad- / af-",
+   "b": "Towards (adduction = drawing towards the middle line; afferent = carrying toward)"
+  },
+  {
+   "n": 12,
+   "f": "A- / an-",
+   "b": "Without, not (anuria = absence of urination; apnea = stopping of breathing; anaesthesia = loss of sensation)"
+  },
+  {
+   "n": 13,
+   "f": "Ante-",
+   "b": "Before (antenatal = before birth)"
+  },
+  {
+   "n": 14,
+   "f": "Anti-",
+   "b": "Against (antibody = unit that resists foreign invaders)"
+  },
+  {
+   "n": 15,
+   "f": "Auto-",
+   "b": "Self, same (autoimmune = immunity against its own)"
+  },
+  {
+   "n": 16,
+   "f": "Bi-",
+   "b": "Two (bicuspid valve = valve with two cusps)"
+  },
+  {
+   "n": 17,
+   "f": "Brady-",
+   "b": "Slow (bradycardia = slow heart rate)"
+  },
+  {
+   "n": 18,
+   "f": "Circum-",
+   "b": "Around (circumcision = cutting around)"
+  },
+  {
+   "n": 19,
+   "f": "Co- / con-",
+   "b": "With, together (congenital = born with; connective tissue = tissue that binds organs together)"
+  },
+  {
+   "n": 20,
+   "f": "Contra-",
+   "b": "Against, contrary to, prevent (contraception = prevention of pregnancy)"
+  },
+  {
+   "n": 21,
+   "f": "De-",
+   "b": "Without, away from (dehydrate = without water)"
+  },
+  {
+   "n": 22,
+   "f": "Dia-",
+   "b": "Across, through (diarrhea = flow through the intestine)"
+  },
+  {
+   "n": 23,
+   "f": "Dipl-",
+   "b": "Double (diploid = set of two chromosomes)"
+  },
+  {
+   "n": 24,
+   "f": "Dys-",
+   "b": "Difficult, unpleasant, painful, bad (dysuria = painful difficult micturition; dyspnea = difficult breathing)"
+  },
+  {
+   "n": 25,
+   "f": "Ect- / ect(o)-",
+   "b": "Outside, outer (ectopic pregnancy = displaced pregnancy; ectoparasite = parasite on the outer surface of the body)"
+  },
+  {
+   "n": 26,
+   "f": "Ef-",
+   "b": "Away from (efferent = carrying away from)"
+  },
+  {
+   "n": 27,
+   "f": "Em-",
+   "b": "In (empyema = pus in a body cavity)"
+  },
+  {
+   "n": 28,
+   "f": "En-",
+   "b": "In, into (encyst = enclose in a cyst; encephalon = brain in the skull)"
+  },
+  {
+   "n": 29,
+   "f": "End(o)- / end/o-",
+   "b": "Within, inside, inner (endocarditis = inflammation of the heart lining; endocrine gland = a ductless gland)"
+  },
+  {
+   "n": 30,
+   "f": "Epi-",
+   "b": "Upon, over, outside of (epidermis = outer layer of the skin)"
+  },
+  {
+   "n": 31,
+   "f": "Equi-",
+   "b": "Equal (equilibrium = equal balance)"
+  },
+  {
+   "n": 32,
+   "f": "Eti-",
+   "b": "Cause (etiological = to cause)"
+  },
+  {
+   "n": 33,
+   "f": "Ex(o)-",
+   "b": "Out of, out from (exophthalmos = protruding eye; expectorant = drug that expels sputum out of the bronchial tree)"
+  },
+  {
+   "n": 34,
+   "f": "Extra-",
+   "b": "Outside of (extraperitoneal = outside the peritoneum)"
+  },
+  {
+   "n": 35,
+   "f": "Eu-",
+   "b": "Good, normal (eupnea = good, normal breathing)"
+  },
+  {
+   "n": 36,
+   "f": "Hem-",
+   "b": "Blood (hemorrhage = bleeding or loss of blood)"
+  },
+  {
+   "n": 37,
+   "f": "Hemi-",
+   "b": "Half (hemiplegia = paralysis in half the body)"
+  },
+  {
+   "n": 38,
+   "f": "Hyper-",
+   "b": "Over, above (hypertension = blood pressure above normal; hyperplasia = excessive growth)"
+  },
+  {
+   "n": 39,
+   "f": "Hypo-",
+   "b": "Under, below (hypotension = blood pressure below normal; hypodermic = below the skin)"
+  },
+  {
+   "n": 40,
+   "f": "Iso-",
+   "b": "Same, equal (isometric = same length)"
+  },
+  {
+   "n": 41,
+   "f": "Macro-",
+   "b": "Large (macrophage = large eater, phagocyte)"
+  },
+  {
+   "n": 42,
+   "f": "Mal-",
+   "b": "Bad, abnormal (malformation = abnormally formed)"
+  },
+  {
+   "n": 43,
+   "f": "Mega(lo)-",
+   "b": "Large (megaloblastic anaemia = anaemia with very large red blood cells)"
+  },
+  {
+   "n": 44,
+   "f": "Mes-",
+   "b": "Middle (mesentery = middle of the intestine)"
+  },
+  {
+   "n": 45,
+   "f": "Micro-",
+   "b": "Small (microcytic = small cell)"
+  },
+  {
+   "n": 46,
+   "f": "Mono-",
+   "b": "One, single (monosomy = single chromosome)"
+  },
+  {
+   "n": 47,
+   "f": "Multi-",
+   "b": "Many (multigravida = has many pregnancies)"
+  },
+  {
+   "n": 48,
+   "f": "Neo-",
+   "b": "New (neoplasm = new matter)"
+  },
+  {
+   "n": 49,
+   "f": "Non-",
+   "b": "Not (nondisjunction = not disjoined)"
+  },
+  {
+   "n": 50,
+   "f": "Oligo-",
+   "b": "Few, scanty (oliguria = scanty urination)"
+  },
+  {
+   "n": 51,
+   "f": "Ortho-",
+   "b": "Straight, correct (orthopnea = breathing only when sitting or standing)"
+  },
+  {
+   "n": 52,
+   "f": "Para-",
+   "b": "By the side, near (parathyroid = near the thyroid)"
+  },
+  {
+   "n": 53,
+   "f": "Per-",
+   "b": "Through (permeable = able to go through)"
+  },
+  {
+   "n": 54,
+   "f": "Peri-",
+   "b": "Around, surrounding (pericardium = covering the heart)"
+  },
+  {
+   "n": 55,
+   "f": "Poly-",
+   "b": "Many (polycythemia = condition of many blood cells)"
+  },
+  {
+   "n": 56,
+   "f": "Post-",
+   "b": "After (postmortem = after death)"
+  },
+  {
+   "n": 57,
+   "f": "Pre-",
+   "b": "Before (premenstrual = before menstruation)"
+  },
+  {
+   "n": 58,
+   "f": "Pro-",
+   "b": "Before (prognosis = prediction of the future of the disease)"
+  },
+  {
+   "n": 59,
+   "f": "Quad(ri)-",
+   "b": "Four (quadriplegia = paralysis of all four limbs)"
+  },
+  {
+   "n": 60,
+   "f": "Re-",
+   "b": "Back again (reflux = back flow)"
+  },
+  {
+   "n": 61,
+   "f": "Retro-",
+   "b": "Backward, behind (retrograde amnesia = loss of backward memory)"
+  },
+  {
+   "n": 62,
+   "f": "Semi-",
+   "b": "Half (semicircular canal = canal present in the ear)"
+  },
+  {
+   "n": 63,
+   "f": "Sub-",
+   "b": "Under (subcutaneous = under the skin)"
+  },
+  {
+   "n": 64,
+   "f": "Supra-",
+   "b": "Above, over (suprarenal gland = gland above the kidney)"
+  },
+  {
+   "n": 65,
+   "f": "Trans-",
+   "b": "Across, through (transcutaneous = through the skin)"
+  },
+  {
+   "n": 66,
+   "f": "Tri-",
+   "b": "Three (tricuspid valve = valve with three cusps)"
+  },
+  {
+   "n": 67,
+   "f": "Tachy-",
+   "b": "Fast, rapid (tachycardia = rapid heart rate)"
+  },
+  {
+   "n": 68,
+   "f": "Uni-",
+   "b": "One (unidirectional = one direction path)"
+  },
+  {
+   "n": 69,
+   "f": "Chron-",
+   "b": "Time, long time (listed in the prefix summary)"
+  },
+  {
+   "n": 70,
+   "f": "Inter-",
+   "b": "Between (listed in the prefix summary)"
   }
  ]
 }

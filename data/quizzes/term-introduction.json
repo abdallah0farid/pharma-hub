@@ -1,0 +1,379 @@
+{
+ "slug": "term-introduction",
+ "title": "Introduction to medical terminology",
+ "subject": "Terminology 1",
+ "subjectSlug": "terminology-1",
+ "file": "MD 101 lec 1 and 2 SCU.pdf",
+ "fileId": "1u_M4xc2sSlOjoO-3P0NQtJ5o822oHiax",
+ "note": "Abdallah's own question banks, kept exactly as he wrote them: his numbering, his options and his answer key. They are not exam questions set by the doctor.",
+ "questions": [
+  {
+   "id": "term-introduction-q1",
+   "n": 1,
+   "keep": false,
+   "q": "Medical terminology is best defined as:",
+   "c": [
+    "The words and terms used to describe anatomical structures, conditions, processes, procedures, treatments, diagnosis and specialities",
+    "Only the names of diseases",
+    "Only the names of drugs",
+    "Only surgical operations"
+   ],
+   "a": 0,
+   "w": "التعريف في المحاضرة: the words and terms used to describe various anatomical structures, health conditions, processes, procedures, treatments, diagnosis, and various specialities in the medical field.",
+   "p": 5,
+   "t": "mcq"
+  },
+  {
+   "id": "term-introduction-q2",
+   "n": 2,
+   "keep": false,
+   "q": "Why are Latin and Greek the languages of medical terminology?",
+   "c": [
+    "They were the native languages of the scientists who put the basic principles of modern life science",
+    "They are the easiest languages",
+    "They are the official languages of universities",
+    "They have no grammar"
+   ],
+   "a": 0,
+   "w": "They were the native languages of those scientists who discovered and put basic principles of modern life science, so scientists everywhere used them to communicate.",
+   "p": 5,
+   "t": "mcq"
+  },
+  {
+   "id": "term-introduction-q3",
+   "n": 3,
+   "keep": false,
+   "q": "Which is NOT listed as an importance of medical terminology?",
+   "c": [
+    "Replacing the need for clinical training",
+    "Precise communication among healthcare professionals",
+    "Reducing possibilities of errors in patient care",
+    "Being essential for medical documentation and research"
+   ],
+   "a": 0,
+   "w": "الأهمية المذكورة: precise communication، تقليل الأخطاء، والتوثيق والبحث. مفيش حاجة اسمها إنها تغني عن التدريب الإكليني.",
+   "p": 6,
+   "t": "mcq"
+  },
+  {
+   "id": "term-introduction-q4",
+   "n": 4,
+   "keep": false,
+   "q": "Nephritis means:",
+   "c": [
+    "Inflammation of the kidney",
+    "Pain in the nerve",
+    "Inflammation of the liver",
+    "Inflammation of the bladder"
+   ],
+   "a": 0,
+   "w": "Nephritis = kidney inflammation؛ Neuroalgia = nerve pain.",
+   "p": 7,
+   "t": "mcq"
+  },
+  {
+   "id": "term-introduction-q5",
+   "n": 5,
+   "keep": false,
+   "q": "A prefix is:",
+   "c": [
+    "A word part added to the beginning of an existing word to change its meaning",
+    "A word part added to the end of a word",
+    "The core of the word",
+    "A vowel that links word parts"
+   ],
+   "a": 0,
+   "w": "A prefix is a word part added to the beginning of an existing word to change its meaning, usually indicating location, direction, type, quality or quantity.",
+   "p": 8,
+   "t": "mcq"
+  },
+  {
+   "id": "term-introduction-q6",
+   "n": 6,
+   "keep": false,
+   "q": "Antifungal and antibiotics both contain the prefix anti-, which means:",
+   "c": [
+    "Against",
+    "Before",
+    "Around",
+    "Without"
+   ],
+   "a": 0,
+   "w": "Anti- = against: antifungal resists fungal growth, antibiotics resist growth of microorganisms.",
+   "p": 8,
+   "t": "mcq"
+  },
+  {
+   "id": "term-introduction-q7",
+   "n": 7,
+   "keep": false,
+   "q": "A suffix is a word part that:",
+   "c": [
+    "Is added to the end of a word and may indicate a speciality, test, procedure, function, disorder or status",
+    "Is always at the start of the word",
+    "Carries the essential meaning of the word",
+    "Is a combining vowel"
+   ],
+   "a": 0,
+   "w": "A suffix is added to the end of an existing word to alter its meaning and may indicate a speciality, test, procedure, function, disorder or status.",
+   "p": 9,
+   "t": "mcq"
+  },
+  {
+   "id": "term-introduction-q8",
+   "n": 8,
+   "keep": false,
+   "q": "Gastritis and cystitis share the suffix -itis, which means:",
+   "c": [
+    "Inflammation",
+    "Study of",
+    "Removal",
+    "Pain"
+   ],
+   "a": 0,
+   "w": "-itis = inflammation: gastritis is inflammation of the stomach, cystitis of the urinary bladder.",
+   "p": 9,
+   "t": "mcq"
+  },
+  {
+   "id": "term-introduction-q9",
+   "n": 9,
+   "keep": false,
+   "q": "Pharmacology and pathology share the suffix -logy, which means:",
+   "c": [
+    "Study of",
+    "Inflammation",
+    "Condition",
+    "Cutting"
+   ],
+   "a": 0,
+   "w": "-logy = study of: pharmacology is the study of drugs, pathology the study of diseases.",
+   "p": 9,
+   "t": "mcq"
+  },
+  {
+   "id": "term-introduction-q10",
+   "n": 10,
+   "keep": false,
+   "q": "Combining vowels are:",
+   "c": [
+    "Vowels (a, e, i, o, u, y) used to link word parts, mainly root words to suffixes",
+    "Consonants that join two roots",
+    "Always the first letter of a term",
+    "The last letter of every suffix"
+   ],
+   "a": 0,
+   "w": "Combining vowels are vowels (a,e,i,o,u,y) used to link word parts, often to make pronunciation easier, mainly connecting root words to suffixes.",
+   "p": 10,
+   "t": "mcq"
+  },
+  {
+   "id": "term-introduction-q11",
+   "n": 11,
+   "keep": false,
+   "q": "To link the suffix -logy to the root Card-, the combining vowel used is:",
+   "c": [
+    "o (forming Cardiology)",
+    "a",
+    "e",
+    "u"
+   ],
+   "a": 0,
+   "w": "المحاضرة: to link the suffix -logy to the root Card- we must use the combining vowel i,o to form Cardiology.",
+   "p": 10,
+   "t": "mcq"
+  },
+  {
+   "id": "term-introduction-q12",
+   "n": 12,
+   "keep": false,
+   "q": "In hypothermia, the prefix hypo- means:",
+   "c": [
+    "Below normal",
+    "Above normal",
+    "Around",
+    "Against"
+   ],
+   "a": 0,
+   "w": "Hypothermia = hypo- (below normal) + therm (heat or warmth) + -ia (condition).",
+   "p": 11,
+   "t": "mcq"
+  },
+  {
+   "id": "term-introduction-q13",
+   "n": 13,
+   "keep": false,
+   "q": "Neurology contains:",
+   "c": [
+    "No prefix: root Neur-, combining vowel -o-, suffix -logy",
+    "A prefix and a suffix only",
+    "Two roots and no suffix",
+    "Only a root"
+   ],
+   "a": 0,
+   "w": "Neurology has no prefix, the root Neur- (nerve), connecting vowel -o-, and the suffix -logy (study of).",
+   "p": 11,
+   "t": "mcq"
+  },
+  {
+   "id": "term-introduction-q14",
+   "n": 14,
+   "keep": false,
+   "q": "Anuria, apnea and anaesthesia all begin with the prefix:",
+   "c": [
+    "A- / an-, meaning without or not",
+    "Ab-, meaning away from",
+    "Ad-, meaning towards",
+    "Ante-, meaning before"
+   ],
+   "a": 0,
+   "w": "A- / an- = without / not: anuria = absence of urination, apnea = stopping of breathing, anaesthesia = loss of sensation.",
+   "p": 15,
+   "t": "mcq"
+  },
+  {
+   "id": "term-introduction-q15",
+   "n": 15,
+   "keep": false,
+   "q": "Bradycardia and tachycardia differ because brady- means ____ and tachy- means ____:",
+   "c": [
+    "slow; fast",
+    "fast; slow",
+    "half; double",
+    "below; above"
+   ],
+   "a": 0,
+   "w": "Brady- = slow (bradycardia = slow heart rate)؛ Tachy- = fast/rapid (tachycardia = rapid heart rate).",
+   "p": 15,
+   "t": "mcq"
+  },
+  {
+   "id": "term-introduction-q16",
+   "n": 16,
+   "keep": false,
+   "q": "Endocarditis and pericarditis differ because endo- means ____ and peri- means ____:",
+   "c": [
+    "within/inside; around",
+    "around; within",
+    "over; under",
+    "before; after"
+   ],
+   "a": 0,
+   "w": "End(o)- = within/inside؛ Peri- = around/surrounding (pericardium = covering the heart).",
+   "p": 18,
+   "t": "mcq"
+  },
+  {
+   "id": "term-introduction-q17",
+   "n": 17,
+   "keep": false,
+   "q": "Hemiplegia and quadriplegia differ because hemi- means ____ and quad(ri)- means ____:",
+   "c": [
+    "half; four",
+    "four; half",
+    "one; many",
+    "both; none"
+   ],
+   "a": 0,
+   "w": "Hemi- = half (paralysis in half the body)؛ Quad(ri)- = four (paralysis of all four limbs).",
+   "p": 23,
+   "t": "mcq"
+  },
+  {
+   "id": "term-introduction-q18",
+   "n": 18,
+   "keep": false,
+   "q": "Subcutaneous and suprarenal differ because sub- means ____ and supra- means ____:",
+   "c": [
+    "under; above",
+    "above; under",
+    "through; around",
+    "near; far"
+   ],
+   "a": 0,
+   "w": "Sub- = under (subcutaneous = under the skin)؛ Supra- = above/over (suprarenal gland = gland above the kidney).",
+   "p": 23,
+   "t": "mcq"
+  },
+  {
+   "id": "term-introduction-q19",
+   "n": 19,
+   "keep": false,
+   "q": "Oliguria means scanty urination; the prefix oligo- means:",
+   "c": [
+    "Few, scanty",
+    "Many",
+    "Large",
+    "New"
+   ],
+   "a": 0,
+   "w": "Oligo- = few/scanty (oliguria = scanty urination)؛ Poly- = many.",
+   "p": 21,
+   "t": "mcq"
+  },
+  {
+   "id": "term-introduction-q20",
+   "n": 20,
+   "keep": false,
+   "q": "Which prefix means 'bad or abnormal'?",
+   "c": [
+    "Mal-",
+    "Mes-",
+    "Neo-",
+    "Non-"
+   ],
+   "a": 0,
+   "w": "Mal- = bad/abnormal (malformation = abnormally formed).",
+   "p": 20,
+   "t": "mcq"
+  },
+  {
+   "id": "term-introduction-q21",
+   "n": 21,
+   "keep": false,
+   "q": "Which prefix means 'cause'?",
+   "c": [
+    "Eti-",
+    "Eu-",
+    "Ex(o)-",
+    "Equi-"
+   ],
+   "a": 0,
+   "w": "Eti- = cause (etiological = to cause).",
+   "p": 18,
+   "t": "mcq"
+  },
+  {
+   "id": "term-introduction-q22",
+   "n": 22,
+   "keep": false,
+   "q": "Eupnea means normal breathing; the prefix eu- means:",
+   "c": [
+    "Good, normal",
+    "Bad",
+    "Fast",
+    "Slow"
+   ],
+   "a": 0,
+   "w": "Eu- = good/normal (eupnea = good normal breathing).",
+   "p": 18,
+   "t": "mcq"
+  },
+  {
+   "id": "term-introduction-q23",
+   "n": 23,
+   "keep": false,
+   "q": "Prefixes in medical terminology are:",
+   "c": [
+    "Optional and do not appear in all medical terms",
+    "Present in every medical term",
+    "Always at the end of the term",
+    "Always followed by a suffix"
+   ],
+   "a": 0,
+   "w": "Prefixes are optional and do not appear in all medical terms؛ الـ root هو اللي بيوجد في كل المصطلحات تقريبًا.",
+   "p": 14,
+   "t": "mcq"
+  }
+ ]
+}
