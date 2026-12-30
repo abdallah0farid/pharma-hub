@@ -70,6 +70,126 @@
    "n": 13,
    "f": "Cardiac catheterization",
    "b": "A diagnostic or treatment procedure carried out by catheter"
+  },
+  {
+   "n": 14,
+   "f": "Cardiac arrest",
+   "b": "Cessation of effective heart function"
+  },
+  {
+   "n": 15,
+   "f": "Cardiopulmonary arrest",
+   "b": "Heart-lung arrest due to sudden or unexpected cessation of respiration and functional circulation"
+  },
+  {
+   "n": 16,
+   "f": "Myocardial infarction",
+   "b": "Disease characterised by coronary thrombosis and occlusion, resulting in sudden curtailment of blood supply to the heart muscle and myocardial ischaemia"
+  },
+  {
+   "n": 17,
+   "f": "Pericarditis",
+   "b": "Inflammation of the covering membrane of the heart"
+  },
+  {
+   "n": 18,
+   "f": "Cardiac biopsy",
+   "b": "Excision of tissue from the heart for diagnostic analysis"
+  },
+  {
+   "n": 19,
+   "f": "Heart transplantation",
+   "b": "Removal of a human cadaver heart for implantation into a recipient in irreversible cardiac failure"
+  },
+  {
+   "n": 20,
+   "f": "Pericardiectomy",
+   "b": "Partial dissection of the pericardium to relieve the heart from constricting adhesions"
+  },
+  {
+   "n": 21,
+   "f": "Cardiopulmonary resuscitation (CPR)",
+   "b": "Heart-lung revival achieved by establishing respiration and circulatory function"
+  },
+  {
+   "n": 22,
+   "f": "Stethoscope",
+   "b": "Instrument for listening to sounds within the body"
+  },
+  {
+   "n": 23,
+   "f": "Sphygmomanometer",
+   "b": "Instrument measuring blood pressure"
+  },
+  {
+   "n": 24,
+   "f": "Asystole",
+   "b": "No contractions of the heart"
+  },
+  {
+   "n": 25,
+   "f": "Bradycardia",
+   "b": "Slow heart action"
+  },
+  {
+   "n": 26,
+   "f": "Tachycardia",
+   "b": "Rapid heart action"
+  },
+  {
+   "n": 27,
+   "f": "Anginal syndrome / angina pectoris",
+   "b": "Short attack of pain which radiates to the shoulder and arms and may be relieved by rest"
+  },
+  {
+   "n": 28,
+   "f": "Embolism",
+   "b": "Blocking of a blood vessel by a clot or other substances"
+  },
+  {
+   "n": 29,
+   "f": "Phlebitis",
+   "b": "Inflammation of the veins"
+  },
+  {
+   "n": 30,
+   "f": "Thrombosis",
+   "b": "Formation of blood clots in a blood vessel leading to circulatory obstruction"
+  },
+  {
+   "n": 31,
+   "f": "Thrombophlebitis",
+   "b": "Inflammatory reaction of the walls of veins due to infection associated with intravascular clotting"
+  },
+  {
+   "n": 32,
+   "f": "Varicose vein / varicosity",
+   "b": "Distended veins, most commonly present in the lower extremities"
+  },
+  {
+   "n": 33,
+   "f": "Thrombectomy",
+   "b": "Removal of a thrombus"
+  },
+  {
+   "n": 34,
+   "f": "Extravasation",
+   "b": "Escape of fluid and blood into the adjacent tissues"
+  },
+  {
+   "n": 35,
+   "f": "Pulse",
+   "b": "Contractions of an artery which can be felt by a finger"
+  },
+  {
+   "n": 36,
+   "f": "Vasoconstriction",
+   "b": "Narrowing of the vascular lumen, resulting in decreased blood supply"
+  },
+  {
+   "n": 37,
+   "f": "Vasomotor nerve",
+   "b": "Nerves which control the muscular contraction of blood vessels"
   }
  ]
 }

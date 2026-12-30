@@ -1,0 +1,315 @@
+{
+ "slug": "term-blood",
+ "title": "Disorders of the blood and blood forming organs",
+ "subject": "Terminology 1",
+ "subjectSlug": "terminology-1",
+ "file": "04. Disorders of Blood and Blood Forming Organs.pdf",
+ "fileId": "11Rq6wjc2BxmsjB9ggTiy5PzVjGstM48U",
+ "note": "Abdallah's own question banks, kept exactly as he wrote them: his numbering, his options and his answer key. They are not exam questions set by the doctor.",
+ "questions": [
+  {
+   "id": "term-blood-q1",
+   "n": 1,
+   "keep": false,
+   "q": "The development of the cellular elements of blood is:",
+   "c": [
+    "Hematopoiesis",
+    "Hemolysis",
+    "Erythropenia",
+    "Purpura"
+   ],
+   "a": 0,
+   "w": "Hematopoiesis / hemapoiesis = development of various cellular elements of the blood: erythrocytes, leukocytes, platelets.",
+   "p": 3,
+   "t": "mcq"
+  },
+  {
+   "id": "term-blood-q2",
+   "n": 2,
+   "keep": false,
+   "q": "The chemical component of erythrocytes responsible for oxygen transport is:",
+   "c": [
+    "Plasma",
+    "Hemoglobin",
+    "Thrombocyte",
+    "Lymphocyte"
+   ],
+   "a": 1,
+   "w": "Hemoglobin = a chemical component of erythrocytes responsible for the transport of oxygen.",
+   "p": 4,
+   "t": "mcq"
+  },
+  {
+   "id": "term-blood-q3",
+   "n": 3,
+   "keep": false,
+   "q": "The liquid portion of blood without cellular elements is:",
+   "c": [
+    "Plasma",
+    "Hemoglobin",
+    "Platelets",
+    "Pancytopenia"
+   ],
+   "a": 0,
+   "w": "Plasma = liquid portion of blood without cellular elements.",
+   "p": 4,
+   "t": "mcq"
+  },
+  {
+   "id": "term-blood-q4",
+   "n": 4,
+   "keep": false,
+   "q": "Round or oval disks controlling clot formation and clot retraction are:",
+   "c": [
+    "Erythrocytes",
+    "Platelets / thrombocytes",
+    "Lymphocytes",
+    "Leukocytes"
+   ],
+   "a": 1,
+   "w": "Platelets / thrombocytes = round or oval disks which control clot formation and clot retraction.",
+   "p": 4,
+   "t": "mcq"
+  },
+  {
+   "id": "term-blood-q5",
+   "n": 5,
+   "keep": false,
+   "q": "A disorder characterised by pinpoint extravasations or petechiae is:",
+   "c": [
+    "Purpura",
+    "Leukemia",
+    "Anemia of blood loss",
+    "Hemolysis"
+   ],
+   "a": 0,
+   "w": "Purpura = disorder characterised by pinpoint extravasations or petechiae.",
+   "p": 5,
+   "t": "mcq"
+  },
+  {
+   "id": "term-blood-q6",
+   "n": 6,
+   "keep": false,
+   "q": "A neoplastic disease of bone marrow and lymphatic systems with overproduction of leukocytes is:",
+   "c": [
+    "Leukemia",
+    "Lymphoma",
+    "Leucopenia",
+    "Pancytopenia"
+   ],
+   "a": 0,
+   "w": "Leukemia = neoplastic disease primarily involving the bone marrow & lymphatic systems, characterised by overproduction of leukocytes.",
+   "p": 5,
+   "t": "mcq"
+  },
+  {
+   "id": "term-blood-q7",
+   "n": 7,
+   "keep": false,
+   "q": "An abnormal reduction of all blood cells is:",
+   "c": [
+    "Erythrocytosis",
+    "Pancytopenia",
+    "Leukocytosis",
+    "Lymphocytosis"
+   ],
+   "a": 1,
+   "w": "Pancytopenia = abnormal reduction of all blood cells: erythrocytes, leukocytes and platelets.",
+   "p": 6,
+   "t": "mcq"
+  },
+  {
+   "id": "term-blood-q8",
+   "n": 8,
+   "keep": false,
+   "q": "Destruction of red cells with escape of haemoglobin into plasma is:",
+   "c": [
+    "Hemolysis",
+    "Erythropoiesis",
+    "Erythrocytosis",
+    "Purpura"
+   ],
+   "a": 0,
+   "w": "Hemolysis = destruction of red cells & subsequent escape of hemoglobin into blood plasma.",
+   "p": 6,
+   "t": "mcq"
+  },
+  {
+   "id": "term-blood-q9",
+   "n": 9,
+   "keep": false,
+   "q": "Inflammation of the lymph glands is:",
+   "c": [
+    "Lymphangitis",
+    "Lymphadenitis",
+    "Lymphoma",
+    "Splenitis"
+   ],
+   "a": 1,
+   "w": "Lymphadenitis = inflammation of the lymph glands؛ Lymphangitis = inflammation of the lymphatics.",
+   "p": 8,
+   "t": "mcq"
+  },
+  {
+   "id": "term-blood-q10",
+   "n": 10,
+   "keep": false,
+   "q": "A tumour composed of lymphatics is:",
+   "c": [
+    "Lymphoma",
+    "Lymphangioma",
+    "Lymphosarcoma",
+    "Lymphadenitis"
+   ],
+   "a": 1,
+   "w": "Lymphangioma = tumour composed of lymphatics؛ Lymphoma = tumour composed of lymph tissue.",
+   "p": 8,
+   "t": "mcq"
+  },
+  {
+   "id": "term-blood-q11",
+   "n": 11,
+   "keep": false,
+   "q": "A deficient number of lymphocytes in the blood is:",
+   "c": [
+    "Lymphocytosis",
+    "Lymphocytopenia",
+    "Leucopenia",
+    "Pancytopenia"
+   ],
+   "a": 1,
+   "w": "Lymphocytopenia = deficient number of lymphocytes in blood؛ Lymphocytosis = abnormal increase.",
+   "p": 8,
+   "t": "mcq"
+  },
+  {
+   "id": "term-blood-q12",
+   "n": 12,
+   "keep": false,
+   "q": "Incision and drainage of a lymph gland is:",
+   "c": [
+    "Lymphadenectomy",
+    "Lymphadenotomy",
+    "Biopsy of lymph node",
+    "Splenotomy"
+   ],
+   "a": 1,
+   "w": "Lymphadenotomy = incision and drainage of lymph gland؛ Lymphadenectomy = excision of lymph nodes.",
+   "p": 9,
+   "t": "mcq"
+  },
+  {
+   "id": "term-blood-q13",
+   "n": 13,
+   "keep": false,
+   "q": "The spleen normally:",
+   "c": [
+    "Produces red blood cells in adults",
+    "Filters blood and removes damaged blood cells",
+    "Stores bile",
+    "Produces insulin"
+   ],
+   "a": 1,
+   "w": "من صفحة الطحال: the spleen filters blood and removes damaged blood cells.",
+   "p": 10,
+   "t": "mcq"
+  },
+  {
+   "id": "term-blood-q14",
+   "n": 14,
+   "keep": false,
+   "q": "Excessive splenic activity with increased blood cell destruction leading to pancytopenia is:",
+   "c": [
+    "Asplenia",
+    "Hypersplenism",
+    "Splenitis",
+    "Splenopexy"
+   ],
+   "a": 1,
+   "w": "Hypersplenism / hypersplenic syndrome = excessive splenic activity associated with highly increased blood cell destruction leading to pancytopenia.",
+   "p": 11,
+   "t": "mcq"
+  },
+  {
+   "id": "term-blood-q15",
+   "n": 15,
+   "keep": false,
+   "q": "Fixation of a movable spleen is:",
+   "c": [
+    "Splenopexy",
+    "Splenorrhaphy",
+    "Splenectomy",
+    "Splenotomy"
+   ],
+   "a": 0,
+   "w": "Splenopexy = fixation of a movable spleen.",
+   "p": 11,
+   "t": "mcq"
+  },
+  {
+   "id": "term-blood-q16",
+   "n": 16,
+   "keep": false,
+   "q": "Suture of a ruptured spleen is:",
+   "c": [
+    "Splenopexy",
+    "Splenorrhaphy",
+    "Splenotomy",
+    "Splenectomy"
+   ],
+   "a": 1,
+   "w": "Splenorrhaphy = suture of a rupture spleen.",
+   "p": 11,
+   "t": "mcq"
+  },
+  {
+   "id": "term-blood-q17",
+   "n": 17,
+   "keep": false,
+   "q": "Absence of the spleen is:",
+   "c": [
+    "Asplenia",
+    "Hypersplenism",
+    "Splenitis",
+    "Splenoptosis"
+   ],
+   "a": 0,
+   "w": "Asplenia = absence of spleen.",
+   "p": 11,
+   "t": "mcq"
+  },
+  {
+   "id": "term-blood-q18",
+   "n": 18,
+   "keep": false,
+   "q": "Lymphocytes are:",
+   "c": [
+    "Leukocytes derived from lymphoid tissue",
+    "The liquid part of blood",
+    "Fragments controlling clotting",
+    "Red blood cells"
+   ],
+   "a": 0,
+   "w": "Lymphocytes = leukocytes derived from lymphoid tissue.",
+   "p": 4,
+   "t": "mcq"
+  },
+  {
+   "id": "term-blood-q19",
+   "n": 19,
+   "keep": false,
+   "q": "Anemia of blood loss develops:",
+   "c": [
+    "Subsequent to an acute or chronic haemorrhage",
+    "Only after infection",
+    "Only in children",
+    "Only with spleen removal"
+   ],
+   "a": 0,
+   "w": "Anemia of blood loss = disorder develops subsequent to an acute or chronic hemorrhage.",
+   "p": 5,
+   "t": "mcq"
+  }
+ ]
+}

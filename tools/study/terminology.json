@@ -975,6 +975,344 @@
     {
      "f": "Cardiac catheterization",
      "b": "A diagnostic or treatment procedure carried out by catheter"
+    },
+    {
+     "f": "Cardiac arrest",
+     "b": "Cessation of effective heart function"
+    },
+    {
+     "f": "Cardiopulmonary arrest",
+     "b": "Heart-lung arrest due to sudden or unexpected cessation of respiration and functional circulation"
+    },
+    {
+     "f": "Myocardial infarction",
+     "b": "Disease characterised by coronary thrombosis and occlusion, resulting in sudden curtailment of blood supply to the heart muscle and myocardial ischaemia"
+    },
+    {
+     "f": "Pericarditis",
+     "b": "Inflammation of the covering membrane of the heart"
+    },
+    {
+     "f": "Cardiac biopsy",
+     "b": "Excision of tissue from the heart for diagnostic analysis"
+    },
+    {
+     "f": "Heart transplantation",
+     "b": "Removal of a human cadaver heart for implantation into a recipient in irreversible cardiac failure"
+    },
+    {
+     "f": "Pericardiectomy",
+     "b": "Partial dissection of the pericardium to relieve the heart from constricting adhesions"
+    },
+    {
+     "f": "Cardiopulmonary resuscitation (CPR)",
+     "b": "Heart-lung revival achieved by establishing respiration and circulatory function"
+    },
+    {
+     "f": "Stethoscope",
+     "b": "Instrument for listening to sounds within the body"
+    },
+    {
+     "f": "Sphygmomanometer",
+     "b": "Instrument measuring blood pressure"
+    },
+    {
+     "f": "Asystole",
+     "b": "No contractions of the heart"
+    },
+    {
+     "f": "Bradycardia",
+     "b": "Slow heart action"
+    },
+    {
+     "f": "Tachycardia",
+     "b": "Rapid heart action"
+    },
+    {
+     "f": "Anginal syndrome / angina pectoris",
+     "b": "Short attack of pain which radiates to the shoulder and arms and may be relieved by rest"
+    },
+    {
+     "f": "Embolism",
+     "b": "Blocking of a blood vessel by a clot or other substances"
+    },
+    {
+     "f": "Phlebitis",
+     "b": "Inflammation of the veins"
+    },
+    {
+     "f": "Thrombosis",
+     "b": "Formation of blood clots in a blood vessel leading to circulatory obstruction"
+    },
+    {
+     "f": "Thrombophlebitis",
+     "b": "Inflammatory reaction of the walls of veins due to infection associated with intravascular clotting"
+    },
+    {
+     "f": "Varicose vein / varicosity",
+     "b": "Distended veins, most commonly present in the lower extremities"
+    },
+    {
+     "f": "Thrombectomy",
+     "b": "Removal of a thrombus"
+    },
+    {
+     "f": "Extravasation",
+     "b": "Escape of fluid and blood into the adjacent tissues"
+    },
+    {
+     "f": "Pulse",
+     "b": "Contractions of an artery which can be felt by a finger"
+    },
+    {
+     "f": "Vasoconstriction",
+     "b": "Narrowing of the vascular lumen, resulting in decreased blood supply"
+    },
+    {
+     "f": "Vasomotor nerve",
+     "b": "Nerves which control the muscular contraction of blood vessels"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Irregularities in heart beats including disturbances of rhythm are called:",
+     "c": [
+      "Cardiac arrest",
+      "Cardiac arrhythmias",
+      "Palpitation",
+      "Asystole"
+     ],
+     "a": 1,
+     "w": "Cardiac arrhythmias = irregularities in heart beats including disturbances of rhythm.",
+     "p": 3
+    },
+    {
+     "q": "Cessation of effective heart function is:",
+     "c": [
+      "Cardiac arrest",
+      "Asystole",
+      "Cardiac arrhythmia",
+      "Syncope"
+     ],
+     "a": 0,
+     "w": "Cardiac arrest = cessation of effective heart function؛ Asystole = no contractions of the heart at all.",
+     "p": 3
+    },
+    {
+     "q": "Heart-lung arrest due to sudden cessation of respiration and functional circulation is:",
+     "c": [
+      "Cardiac arrest",
+      "Cardiopulmonary arrest",
+      "Myocardial infarction",
+      "Angina pectoris"
+     ],
+     "a": 1,
+     "w": "Cardiopulmonary arrest = heart-lung arrest due to sudden or unexpected cessation of respiration and functional circulation.",
+     "p": 3
+    },
+    {
+     "q": "Lipid deposits on the inner media of the coronary arteries describe:",
+     "c": [
+      "Coronary atherosclerosis",
+      "Pericarditis",
+      "Endocarditis",
+      "Phlebitis"
+     ],
+     "a": 0,
+     "w": "Coronary atherosclerosis = chronic disorder characterised by lipid deposits on the inner media of the coronary arteries.",
+     "p": 5
+    },
+    {
+     "q": "A disease with coronary thrombosis and occlusion causing sudden curtailment of blood supply to the heart muscle is:",
+     "c": [
+      "Ischemic heart disease",
+      "Myocardial infarction",
+      "Angina pectoris",
+      "Pericarditis"
+     ],
+     "a": 1,
+     "w": "Myocardial infarction = coronary thrombosis and occlusion with sudden curtailment of blood supply to heart muscle and myocardial ischemia.",
+     "p": 5
+    },
+    {
+     "q": "Inflammation of the covering membrane of the heart is:",
+     "c": [
+      "Endocarditis",
+      "Pericarditis",
+      "Myocarditis",
+      "Valvotomy"
+     ],
+     "a": 1,
+     "w": "Pericarditis = inflammation of the covering membrane of the heart.",
+     "p": 6
+    },
+    {
+     "q": "Acute or subacute disease of the lining of the heart caused by an infective organism is:",
+     "c": [
+      "Endocarditis",
+      "Pericarditis",
+      "Cardiac biopsy",
+      "Thrombophlebitis"
+     ],
+     "a": 0,
+     "w": "Endocarditis = acute or subacute disease of the lining of the heart caused by infective organism.",
+     "p": 7
+    },
+    {
+     "q": "Partial dissection of the pericardium to relieve the heart from constricting adhesions is:",
+     "c": [
+      "Pericardiectomy",
+      "Valvotomy",
+      "Cardiac biopsy",
+      "Cardiac massage"
+     ],
+     "a": 0,
+     "w": "Pericardiectomy = partial dissection of the pericardium to relieve the heart from constricting adhesion.",
+     "p": 8
+    },
+    {
+     "q": "Incision into a valve is:",
+     "c": [
+      "Valvotomy",
+      "Pericardiectomy",
+      "Embolectomy",
+      "Cardiac catheterization"
+     ],
+     "a": 0,
+     "w": "Valvotomy = incision into a valve.",
+     "p": 8
+    },
+    {
+     "q": "Heart-lung revival by establishing respiration and circulatory function is:",
+     "c": [
+      "Cardiac resuscitation",
+      "CPR",
+      "Cardiac massage",
+      "Cardiac catheterization"
+     ],
+     "a": 1,
+     "w": "Cardiopulmonary resuscitation CPR = heart-lung revival achieved by establishing respiration & circulatory function.",
+     "p": 9
+    },
+    {
+     "q": "Emergency thoracotomy with manual compression of the heart is:",
+     "c": [
+      "Cardiac massage",
+      "Cardiac resuscitation",
+      "CPR",
+      "Cardiac biopsy"
+     ],
+     "a": 0,
+     "w": "Cardiac massage = emergency thoracotomy and manual compression of the heart.",
+     "p": 9
+    },
+    {
+     "q": "The instrument measuring blood pressure is:",
+     "c": [
+      "Stethoscope",
+      "Sphygmomanometer",
+      "Catheter",
+      "Valvotome"
+     ],
+     "a": 1,
+     "w": "Sphygmomanometer = instrument measuring blood pressure؛ Stethoscope = instrument for listening to sounds within the body.",
+     "p": 10
+    },
+    {
+     "q": "Slow heart action is:",
+     "c": [
+      "Tachycardia",
+      "Bradycardia",
+      "Asystole",
+      "Palpitation"
+     ],
+     "a": 1,
+     "w": "Bradycardia = slow heart action؛ Tachycardia = rapid heart action.",
+     "p": 11
+    },
+    {
+     "q": "A short attack of pain radiating to the shoulder and arms, relieved by rest, is:",
+     "c": [
+      "Anginal syndrome",
+      "Myocardial infarction",
+      "Pericarditis",
+      "Palpitation"
+     ],
+     "a": 0,
+     "w": "Anginal syndrome / angina pectoris = short attack of pain which radiates to the shoulder and arms and may be relieved by rest.",
+     "p": 11
+    },
+    {
+     "q": "A pathological elevation of blood pressure is:",
+     "c": [
+      "Hypertension",
+      "Thrombosis",
+      "Embolism",
+      "Vasodilatation"
+     ],
+     "a": 0,
+     "w": "Hypertension = a pathological elevation of the blood pressure.",
+     "p": 12
+    },
+    {
+     "q": "Inflammatory reaction of the walls of veins due to infection with intravascular clotting is:",
+     "c": [
+      "Phlebitis",
+      "Thrombophlebitis",
+      "Thrombosis",
+      "Varicosity"
+     ],
+     "a": 1,
+     "w": "Thrombophlebitis = inflammatory reaction of the walls of veins due to infection associated with intravascular clotting.",
+     "p": 12
+    },
+    {
+     "q": "Distended veins most commonly present in the lower extremities are:",
+     "c": [
+      "Varicose veins",
+      "Phlebitis",
+      "Extravasation",
+      "Embolism"
+     ],
+     "a": 0,
+     "w": "Varicose vein / varicosity = distended veins most commonly present in lower extremities.",
+     "p": 12
+    },
+    {
+     "q": "Removal of a thrombus is:",
+     "c": [
+      "Embolectomy",
+      "Thrombectomy",
+      "Thrombosis",
+      "Vasoconstriction"
+     ],
+     "a": 1,
+     "w": "Thrombectomy = removal of a thrombus؛ Embolectomy = excision of an embolus.",
+     "p": 13
+    },
+    {
+     "q": "Narrowing of the vascular lumen with decreased blood supply is:",
+     "c": [
+      "Vasodilatation",
+      "Vasoconstriction",
+      "Extravasation",
+      "Embolism"
+     ],
+     "a": 1,
+     "w": "Vasoconstriction = narrowing of the vascular lumen resulting in decreased blood supply.",
+     "p": 13
+    },
+    {
+     "q": "A diagnostic or treatment procedure performed by catheter is:",
+     "c": [
+      "Cardiac catheterization",
+      "Cardiac massage",
+      "Cardiac biopsy",
+      "Cardiac resuscitation"
+     ],
+     "a": 0,
+     "w": "Cardiac catheterization = a procedure of diagnostic or treatment value by catheter.",
+     "p": 13
     }
    ]
   },
@@ -1027,6 +1365,340 @@
     {
      "f": "Splenectomy",
      "b": "Removal of the spleen"
+    },
+    {
+     "f": "Hematopoiesis / hemapoiesis",
+     "b": "Development of the various cellular elements of the blood: erythrocytes, leukocytes and platelets"
+    },
+    {
+     "f": "Erythrocytes",
+     "b": "Red blood cells"
+    },
+    {
+     "f": "Lymphocytes",
+     "b": "Leukocytes derived from lymphoid tissue"
+    },
+    {
+     "f": "Platelets / thrombocytes",
+     "b": "Round or oval disks which control clot formation and clot retraction"
+    },
+    {
+     "f": "Anemia of blood loss",
+     "b": "Disorder developing subsequent to an acute or chronic haemorrhage"
+    },
+    {
+     "f": "Purpura",
+     "b": "Disorder characterised by pinpoint extravasations or petechiae"
+    },
+    {
+     "f": "Leukemia",
+     "b": "Neoplastic disease primarily involving the bone marrow and lymphatic systems, with overproduction of leukocytes"
+    },
+    {
+     "f": "Erythrocytosis",
+     "b": "Abnormal increase in red blood cells"
+    },
+    {
+     "f": "Erythropenia",
+     "b": "Abnormal decrease in red blood cells"
+    },
+    {
+     "f": "Leukocytosis",
+     "b": "Abnormally high white cell count"
+    },
+    {
+     "f": "Leucopenia",
+     "b": "Abnormally low white cell count"
+    },
+    {
+     "f": "Pancytopenia",
+     "b": "Abnormal reduction of all blood cells: erythrocytes, leukocytes and platelets"
+    },
+    {
+     "f": "Hemolysis",
+     "b": "Destruction of red cells and subsequent escape of haemoglobin into the blood plasma"
+    },
+    {
+     "f": "Lymphangitis",
+     "b": "Inflammation of the lymphatics"
+    },
+    {
+     "f": "Lymphangioma",
+     "b": "Tumour composed of lymphatics"
+    },
+    {
+     "f": "Lymphosarcoma",
+     "b": "Malignant lymph tissue"
+    },
+    {
+     "f": "Lymphocytosis",
+     "b": "Abnormal increase of lymphocytes in the blood"
+    },
+    {
+     "f": "Lymphocytopenia",
+     "b": "Deficient number of lymphocytes in the blood"
+    },
+    {
+     "f": "Biopsy of lymph node",
+     "b": "Removal of a small piece of lymphoid tissue for microscopic study"
+    },
+    {
+     "f": "Lymphadenotomy",
+     "b": "Incision and drainage of a lymph gland"
+    },
+    {
+     "f": "Hypersplenism",
+     "b": "Excessive splenic activity with greatly increased blood cell destruction, leading to pancytopenia"
+    },
+    {
+     "f": "Splenic infarcts",
+     "b": "Relatively common lesions usually caused by embolism or infections"
+    },
+    {
+     "f": "Splenitis / lienitis",
+     "b": "Inflammation of the spleen"
+    },
+    {
+     "f": "Splenopexy",
+     "b": "Fixation of a movable spleen"
+    },
+    {
+     "f": "Splenorrhaphy",
+     "b": "Suture of a ruptured spleen"
+    },
+    {
+     "f": "Splenotomy",
+     "b": "Incision into the spleen"
+    }
+   ],
+   "questions": [
+    {
+     "q": "The development of the cellular elements of blood is:",
+     "c": [
+      "Hematopoiesis",
+      "Hemolysis",
+      "Erythropenia",
+      "Purpura"
+     ],
+     "a": 0,
+     "w": "Hematopoiesis / hemapoiesis = development of various cellular elements of the blood: erythrocytes, leukocytes, platelets.",
+     "p": 3
+    },
+    {
+     "q": "The chemical component of erythrocytes responsible for oxygen transport is:",
+     "c": [
+      "Plasma",
+      "Hemoglobin",
+      "Thrombocyte",
+      "Lymphocyte"
+     ],
+     "a": 1,
+     "w": "Hemoglobin = a chemical component of erythrocytes responsible for the transport of oxygen.",
+     "p": 4
+    },
+    {
+     "q": "The liquid portion of blood without cellular elements is:",
+     "c": [
+      "Plasma",
+      "Hemoglobin",
+      "Platelets",
+      "Pancytopenia"
+     ],
+     "a": 0,
+     "w": "Plasma = liquid portion of blood without cellular elements.",
+     "p": 4
+    },
+    {
+     "q": "Round or oval disks controlling clot formation and clot retraction are:",
+     "c": [
+      "Erythrocytes",
+      "Platelets / thrombocytes",
+      "Lymphocytes",
+      "Leukocytes"
+     ],
+     "a": 1,
+     "w": "Platelets / thrombocytes = round or oval disks which control clot formation and clot retraction.",
+     "p": 4
+    },
+    {
+     "q": "A disorder characterised by pinpoint extravasations or petechiae is:",
+     "c": [
+      "Purpura",
+      "Leukemia",
+      "Anemia of blood loss",
+      "Hemolysis"
+     ],
+     "a": 0,
+     "w": "Purpura = disorder characterised by pinpoint extravasations or petechiae.",
+     "p": 5
+    },
+    {
+     "q": "A neoplastic disease of bone marrow and lymphatic systems with overproduction of leukocytes is:",
+     "c": [
+      "Leukemia",
+      "Lymphoma",
+      "Leucopenia",
+      "Pancytopenia"
+     ],
+     "a": 0,
+     "w": "Leukemia = neoplastic disease primarily involving the bone marrow & lymphatic systems, characterised by overproduction of leukocytes.",
+     "p": 5
+    },
+    {
+     "q": "An abnormal reduction of all blood cells is:",
+     "c": [
+      "Erythrocytosis",
+      "Pancytopenia",
+      "Leukocytosis",
+      "Lymphocytosis"
+     ],
+     "a": 1,
+     "w": "Pancytopenia = abnormal reduction of all blood cells: erythrocytes, leukocytes and platelets.",
+     "p": 6
+    },
+    {
+     "q": "Destruction of red cells with escape of haemoglobin into plasma is:",
+     "c": [
+      "Hemolysis",
+      "Erythropoiesis",
+      "Erythrocytosis",
+      "Purpura"
+     ],
+     "a": 0,
+     "w": "Hemolysis = destruction of red cells & subsequent escape of hemoglobin into blood plasma.",
+     "p": 6
+    },
+    {
+     "q": "Inflammation of the lymph glands is:",
+     "c": [
+      "Lymphangitis",
+      "Lymphadenitis",
+      "Lymphoma",
+      "Splenitis"
+     ],
+     "a": 1,
+     "w": "Lymphadenitis = inflammation of the lymph glands؛ Lymphangitis = inflammation of the lymphatics.",
+     "p": 8
+    },
+    {
+     "q": "A tumour composed of lymphatics is:",
+     "c": [
+      "Lymphoma",
+      "Lymphangioma",
+      "Lymphosarcoma",
+      "Lymphadenitis"
+     ],
+     "a": 1,
+     "w": "Lymphangioma = tumour composed of lymphatics؛ Lymphoma = tumour composed of lymph tissue.",
+     "p": 8
+    },
+    {
+     "q": "A deficient number of lymphocytes in the blood is:",
+     "c": [
+      "Lymphocytosis",
+      "Lymphocytopenia",
+      "Leucopenia",
+      "Pancytopenia"
+     ],
+     "a": 1,
+     "w": "Lymphocytopenia = deficient number of lymphocytes in blood؛ Lymphocytosis = abnormal increase.",
+     "p": 8
+    },
+    {
+     "q": "Incision and drainage of a lymph gland is:",
+     "c": [
+      "Lymphadenectomy",
+      "Lymphadenotomy",
+      "Biopsy of lymph node",
+      "Splenotomy"
+     ],
+     "a": 1,
+     "w": "Lymphadenotomy = incision and drainage of lymph gland؛ Lymphadenectomy = excision of lymph nodes.",
+     "p": 9
+    },
+    {
+     "q": "The spleen normally:",
+     "c": [
+      "Produces red blood cells in adults",
+      "Filters blood and removes damaged blood cells",
+      "Stores bile",
+      "Produces insulin"
+     ],
+     "a": 1,
+     "w": "من صفحة الطحال: the spleen filters blood and removes damaged blood cells.",
+     "p": 10
+    },
+    {
+     "q": "Excessive splenic activity with increased blood cell destruction leading to pancytopenia is:",
+     "c": [
+      "Asplenia",
+      "Hypersplenism",
+      "Splenitis",
+      "Splenopexy"
+     ],
+     "a": 1,
+     "w": "Hypersplenism / hypersplenic syndrome = excessive splenic activity associated with highly increased blood cell destruction leading to pancytopenia.",
+     "p": 11
+    },
+    {
+     "q": "Fixation of a movable spleen is:",
+     "c": [
+      "Splenopexy",
+      "Splenorrhaphy",
+      "Splenectomy",
+      "Splenotomy"
+     ],
+     "a": 0,
+     "w": "Splenopexy = fixation of a movable spleen.",
+     "p": 11
+    },
+    {
+     "q": "Suture of a ruptured spleen is:",
+     "c": [
+      "Splenopexy",
+      "Splenorrhaphy",
+      "Splenotomy",
+      "Splenectomy"
+     ],
+     "a": 1,
+     "w": "Splenorrhaphy = suture of a rupture spleen.",
+     "p": 11
+    },
+    {
+     "q": "Absence of the spleen is:",
+     "c": [
+      "Asplenia",
+      "Hypersplenism",
+      "Splenitis",
+      "Splenoptosis"
+     ],
+     "a": 0,
+     "w": "Asplenia = absence of spleen.",
+     "p": 11
+    },
+    {
+     "q": "Lymphocytes are:",
+     "c": [
+      "Leukocytes derived from lymphoid tissue",
+      "The liquid part of blood",
+      "Fragments controlling clotting",
+      "Red blood cells"
+     ],
+     "a": 0,
+     "w": "Lymphocytes = leukocytes derived from lymphoid tissue.",
+     "p": 4
+    },
+    {
+     "q": "Anemia of blood loss develops:",
+     "c": [
+      "Subsequent to an acute or chronic haemorrhage",
+      "Only after infection",
+      "Only in children",
+      "Only with spleen removal"
+     ],
+     "a": 0,
+     "w": "Anemia of blood loss = disorder develops subsequent to an acute or chronic hemorrhage.",
+     "p": 5
     }
    ]
   },
@@ -1083,6 +1755,368 @@
     {
      "f": "Hypoxia / anoxia",
      "b": "Decreased oxygen in organs and tissues / absence or severe deficiency of oxygen reaching tissues"
+    },
+    {
+     "f": "Anosmia",
+     "b": "Absence of the sense of smell"
+    },
+    {
+     "f": "Epistaxis",
+     "b": "Nose bleeding"
+    },
+    {
+     "f": "Pansinusitis",
+     "b": "Inflammation of all the sinuses"
+    },
+    {
+     "f": "Sinusitis",
+     "b": "Inflammation of a sinus or sinuses"
+    },
+    {
+     "f": "Aphonia",
+     "b": "Loss of voice due to local disease or injury to the laryngeal nerve"
+    },
+    {
+     "f": "Dysphonia",
+     "b": "Difficulty in speaking"
+    },
+    {
+     "f": "Anoxia",
+     "b": "Absence or deficiency of oxygen reaching the tissues; severe hypoxia"
+    },
+    {
+     "f": "Apnea",
+     "b": "Temporary absence of respiration"
+    },
+    {
+     "f": "Cyanosis",
+     "b": "Bluish colour of the skin due to deficient oxygenation"
+    },
+    {
+     "f": "Hemoptysis",
+     "b": "Expectoration of blood"
+    },
+    {
+     "f": "Hyperpnea",
+     "b": "Respirations increased in rate and depth"
+    },
+    {
+     "f": "Hypoxia",
+     "b": "Decreased amount of oxygen in organs and tissues"
+    },
+    {
+     "f": "Orthopnea",
+     "b": "Breathing only possible when the person sits or stands"
+    },
+    {
+     "f": "Dental caries",
+     "b": "Localised progressive decay of tooth structure"
+    },
+    {
+     "f": "Gingivitis",
+     "b": "Inflammation of the gums"
+    },
+    {
+     "f": "Tonsillectomy",
+     "b": "Removal of tonsils"
+    },
+    {
+     "f": "Adenoidectomy",
+     "b": "Removal of adenoids"
+    },
+    {
+     "f": "Aphagia",
+     "b": "Inability to swallow"
+    },
+    {
+     "f": "Dysphagia",
+     "b": "Difficulty in swallowing"
+    },
+    {
+     "f": "Gastric ulcers",
+     "b": "Localised erosions of the gastric mucosa"
+    },
+    {
+     "f": "Gastrocolitis",
+     "b": "Inflammation of stomach and colon"
+    },
+    {
+     "f": "Gastroduodenitis",
+     "b": "Inflammation of stomach and duodenum"
+    },
+    {
+     "f": "Gastroenteritis",
+     "b": "Inflammation of stomach and intestine"
+    },
+    {
+     "f": "Colostomy",
+     "b": "Formation of an abdominal anus by bringing a loop of the colon to the surface of the abdomen"
+    },
+    {
+     "f": "Colic",
+     "b": "Spasm of any tubular hollow organ associated with pain"
+    },
+    {
+     "f": "Diarrhea",
+     "b": "Frequency of bowel action with soft or liquid stools"
+    },
+    {
+     "f": "Melena",
+     "b": "Black stool, also black vomit, due to blood"
+    },
+    {
+     "f": "Pancreatectomy",
+     "b": "Partial or total removal of the pancreas"
+    },
+    {
+     "f": "Icterus / jaundice",
+     "b": "Yellow discolouration of skin, eyes, membranes and secretions due to excess bilirubin in the blood"
+    },
+    {
+     "f": "Pneumonoultramicroscopicsilicovolcanoconiosis",
+     "b": "A lung disease caused by inhaling very fine ash and sand dust"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Plastic reconstruction of the nose is:",
+     "c": [
+      "Rhinoplasty",
+      "Septectomy",
+      "Rhinorrhea",
+      "Anosmia"
+     ],
+     "a": 0,
+     "w": "Rhinoplasty = plastic reconstruction of the nose.",
+     "p": 3
+    },
+    {
+     "q": "Excision of the nasal septum or part of it is:",
+     "c": [
+      "Septectomy",
+      "Rhinoplasty",
+      "Tonsillectomy",
+      "Adenoidectomy"
+     ],
+     "a": 0,
+     "w": "Septectomy = excision of the nasal septum or part of it.",
+     "p": 3
+    },
+    {
+     "q": "Nose bleeding is called:",
+     "c": [
+      "Epistaxis",
+      "Rhinorrhea",
+      "Hemoptysis",
+      "Melena"
+     ],
+     "a": 0,
+     "w": "Epistaxis = nose bleeding؛ Hemoptysis = expectoration of blood from the lung.",
+     "p": 3
+    },
+    {
+     "q": "Watery discharge from the nose is:",
+     "c": [
+      "Rhinorrhea",
+      "Epistaxis",
+      "Anosmia",
+      "Rhinoplasty"
+     ],
+     "a": 0,
+     "w": "Rhinorrhea = watery discharge from nose.",
+     "p": 3
+    },
+    {
+     "q": "Inflammation of all the sinuses is:",
+     "c": [
+      "Sinusitis",
+      "Pansinusitis",
+      "Rhinitis",
+      "Pharyngitis"
+     ],
+     "a": 1,
+     "w": "Pansinusitis = inflammation of all the sinuses.",
+     "p": 4
+    },
+    {
+     "q": "Loss of voice due to local disease or injury to the laryngeal nerve is:",
+     "c": [
+      "Dysphonia",
+      "Aphonia",
+      "Aphagia",
+      "Dysphagia"
+     ],
+     "a": 1,
+     "w": "Aphonia = loss of voice due to local disease or injury to laryngeal nerve؛ Dysphonia = difficulty in speaking.",
+     "p": 4
+    },
+    {
+     "q": "Absence or deficiency of oxygen reaching the tissues, severe hypoxia, is:",
+     "c": [
+      "Anoxia",
+      "Hypoxia",
+      "Apnea",
+      "Hyperpnea"
+     ],
+     "a": 0,
+     "w": "Anoxia = an absence or deficiency of oxygen reaching the tissues; severe hypoxia.",
+     "p": 5
+    },
+    {
+     "q": "Bluish colour of the skin due to deficient oxygenation is:",
+     "c": [
+      "Cyanosis",
+      "Anoxia",
+      "Melena",
+      "Icterus"
+     ],
+     "a": 0,
+     "w": "Cyanosis = bluish color of skin due to deficient oxygenation.",
+     "p": 5
+    },
+    {
+     "q": "Expectoration of blood is:",
+     "c": [
+      "Hemoptysis",
+      "Epistaxis",
+      "Melena",
+      "Hematemesis"
+     ],
+     "a": 0,
+     "w": "Hemoptysis = expectoration of blood.",
+     "p": 5
+    },
+    {
+     "q": "Breathing possible only when the person sits or stands is:",
+     "c": [
+      "Orthopnea",
+      "Apnea",
+      "Hyperpnea",
+      "Dyspnea"
+     ],
+     "a": 0,
+     "w": "Orthopnea = breathing only possible when person sits or stands.",
+     "p": 5
+    },
+    {
+     "q": "Localised progressive decay of tooth structure is:",
+     "c": [
+      "Dental caries",
+      "Gingivitis",
+      "Glossitis",
+      "Halitosis"
+     ],
+     "a": 0,
+     "w": "Dental caries = localized progressive decay of tooth structure.",
+     "p": 8
+    },
+    {
+     "q": "Inflammation of the tongue is:",
+     "c": [
+      "Glossitis",
+      "Gingivitis",
+      "Gastritis",
+      "Halitosis"
+     ],
+     "a": 0,
+     "w": "Glossitis = inflammation of the tongue؛ Gingivitis = inflammation of the gums.",
+     "p": 8
+    },
+    {
+     "q": "Inability to swallow is:",
+     "c": [
+      "Dysphagia",
+      "Aphagia",
+      "Aphonia",
+      "Dysphonia"
+     ],
+     "a": 1,
+     "w": "Aphagia = inability to swallow؛ Dysphagia = difficulty in swallowing.",
+     "p": 8
+    },
+    {
+     "q": "Localised erosions of the gastric mucosa are:",
+     "c": [
+      "Gastric ulcers",
+      "Gastritis",
+      "Gastrocolitis",
+      "Colic"
+     ],
+     "a": 0,
+     "w": "Gastric ulcers = localized erosions of gastric mucosa.",
+     "p": 9
+    },
+    {
+     "q": "Inflammation of stomach and duodenum is:",
+     "c": [
+      "Gastroduodenitis",
+      "Gastrocolitis",
+      "Gastroenteritis",
+      "Gastritis"
+     ],
+     "a": 0,
+     "w": "Gastroduodenitis = inflammation of stomach and duodenum.",
+     "p": 9
+    },
+    {
+     "q": "Formation of an abdominal anus by bringing a loop of the colon to the surface of the abdomen is:",
+     "c": [
+      "Colostomy",
+      "Proctoplasty",
+      "Gastrectomy",
+      "Cholecystectomy"
+     ],
+     "a": 0,
+     "w": "Colostomy = formation of an abdominal anus by bringing a loop of the colon to the surface of abdomen.",
+     "p": 10
+    },
+    {
+     "q": "Black stool, also black vomit, due to blood is:",
+     "c": [
+      "Melena",
+      "Diarrhea",
+      "Colic",
+      "Icterus"
+     ],
+     "a": 0,
+     "w": "Melena = black stool, also black vomit due to blood.",
+     "p": 10
+    },
+    {
+     "q": "Spasm of any tubular hollow organ associated with pain is:",
+     "c": [
+      "Colic",
+      "Colostomy",
+      "Diarrhea",
+      "Melena"
+     ],
+     "a": 0,
+     "w": "Colic = spasm of any tubular hollow organ associated with pain.",
+     "p": 10
+    },
+    {
+     "q": "Yellow discolouration of skin, eyes and membranes due to excess bilirubin is:",
+     "c": [
+      "Icterus / jaundice",
+      "Cyanosis",
+      "Melena",
+      "Purpura"
+     ],
+     "a": 0,
+     "w": "Icterus / jaundice = yellow discoloration of skin, eyes, membranes and secretions due to excess bilirubin in the blood.",
+     "p": 11
+    },
+    {
+     "q": "Pneumonoultramicroscopicsilicovolcanoconiosis is:",
+     "c": [
+      "A lung disease caused by inhaling very fine ash and sand dust",
+      "Inflammation of all sinuses",
+      "A tumour of the lymph tissue",
+      "Loss of the sense of smell"
+     ],
+     "a": 0,
+     "w": "التعريف في آخر الملف: a lung disease caused by inhaling very fine ash and sand dust؛ وpneumono يعني الرئة.",
+     "p": 15
     }
    ]
   },

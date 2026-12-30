@@ -1,0 +1,111 @@
+{
+ "slug": "term-05-respiratory-digestive",
+ "title": "Disorders of the respiratory and digestive systems",
+ "subject": "Terminology 1",
+ "subjectSlug": "terminology-1",
+ "original": {
+  "name": "05. Disorders Respiratory & Digestive Systems.pdf",
+  "id": "1mfHEi9zSZINzqecGT_msNwHv4FSFhEMl"
+ },
+ "deckUrl": "/files/term-05-respiratory-digestive.pdf",
+ "deckLabel": "PDF",
+ "mindmapUrl": null,
+ "narration": {
+  "lang": "ar",
+  "note": "شرح عربي لكل صفحة، والمصطلح العلمي بالإنجليزي ومعناه بالعربي في نفس الجملة.",
+  "voiceStatus": "pending",
+  "scripts": "tools/narration/term-05-respiratory-digestive/"
+ },
+ "slides": [
+  {
+   "n": 1,
+   "image": "/derived/term-05-respiratory-digestive/page-01.jpg",
+   "audio": "",
+   "text": "أول صفحة هي الغلاف: Disorders of the Respiratory System يعني أمراض الجهاز التنفسي، من إعداد Dr Asmaa Radwan. الملف ده فيه جزء تاني بعد التنفسي عن الجهاز الهضمي، فهتلاقي غلافين جواه."
+  },
+  {
+   "n": 2,
+   "image": "/derived/term-05-respiratory-digestive/page-02.jpg",
+   "audio": "",
+   "text": "فاصلة مكتوب عليها Respiratory System، بداية الجزء التنفسي."
+  },
+  {
+   "n": 3,
+   "image": "/derived/term-05-respiratory-digestive/page-03.jpg",
+   "audio": "",
+   "text": "أول قسم: I. Nose يعني الأنف. Rhinoplasty يعني إعادة تشكيل الأنف جراحيًا، وrhino- يعني الأنف. Septectomy يعني استئصال الحاجز الأنفي nasal septum أو جزء منه. والأعراض: anosmia يعني فقدان حاسة الشم، epistaxis يعني نزيف الأنف، rhinorrhea يعني سيلان مائي من الأنف."
+  },
+  {
+   "n": 4,
+   "image": "/derived/term-05-respiratory-digestive/page-04.jpg",
+   "audio": "",
+   "text": "II. Paranasal sinuses يعني الجيوب الأنفية: pansinusitis يعني التهاب كل الجيوب، وsinusitis يعني التهاب جيب أو أكتر. وبعدها III. Larynx يعني الحنجرة: aphonia يعني فقدان الصوت بسبب مرض موضعي أو إصابة في العصب الحنجري laryngeal nerve، وdysphonia يعني صعوبة في الكلام مش فقدان تام."
+  },
+  {
+   "n": 5,
+   "image": "/derived/term-05-respiratory-digestive/page-05.jpg",
+   "audio": "",
+   "text": "IV. Lung يعني الرئة، وصفحة الأعراض دي مهمة جدًا. Anoxia يعني غياب أو نقص شديد في وصول الأكسجين للأنسجة. Apnea يعني توقف مؤقت في التنفس. Cyanosis يعني لون أزرق في الجلد بسبب نقص الأكسجين. Dyspnea يعني صعوبة في التنفس. Hemoptysis يعني كحة بالدم. Hyperpnea يعني زيادة في معدل وعمق التنفس. Hypoxia يعني نقص الأكسجين في الأنسجة. Orthopnea يعني التنفس ممكن بس وهو قاعد أو واقف."
+  },
+  {
+   "n": 6,
+   "image": "/derived/term-05-respiratory-digestive/page-06.jpg",
+   "audio": "",
+   "text": "الصفحة دي غلاف للجزء التاني: Disorders of the Skin وDigestive System يعني أمراض الجلد والجهاز الهضمي. الجزء اللي الملف بيشرحه فعليًا هو الهضمي."
+  },
+  {
+   "n": 7,
+   "image": "/derived/term-05-respiratory-digestive/page-07.jpg",
+   "audio": "",
+   "text": "فاصلة مكتوب عليها Digestive System، بداية الجزء الهضمي."
+  },
+  {
+   "n": 8,
+   "image": "/derived/term-05-respiratory-digestive/page-08.jpg",
+   "audio": "",
+   "text": "I. Mouth يعني الفم: dental caries يعني تسوس الأسنان، وهو تلف موضعي متزايد في بنية السن. Gingivitis يعني التهاب اللثة. Glossitis يعني التهاب اللسان. Halitosis يعني رائحة فم كريهة. وبعدها II. Pharynx يعني البلعوم: tonsillectomy يعني استئصال اللوزتين، adenoidectomy يعني استئصال اللحمية adenoids، aphagia يعني عدم القدرة على البلع، وdysphagia يعني صعوبة في البلع."
+  },
+  {
+   "n": 9,
+   "image": "/derived/term-05-respiratory-digestive/page-09.jpg",
+   "audio": "",
+   "text": "III. Stomach يعني المعدة. Gastric ulcers يعني تقرحات موضعية في الغشاء المخاطي للمعدة gastric mucosa. Gastritis يعني التهاب الغشاء المخاطي. Gastrocolitis يعني التهاب المعدة والقولون. Gastroduodenitis يعني التهاب المعدة والاثنا عشر duodenum. Gastroenteritis يعني التهاب المعدة والأمعاء. والعمليات: gastrectomy يعني استئصال جزء من المعدة أو كلها."
+  },
+  {
+   "n": 10,
+   "image": "/derived/term-05-respiratory-digestive/page-10.jpg",
+   "audio": "",
+   "text": "IV. Small and Large Intestine يعني الأمعاء الدقيقة والغليظة. Colostomy يعني عمل فتحة في البطن كمخرج صناعي، عن طريق رفع حلقة من القولون على سطح البطن. Proctoplasty يعني ترميم جراحي للمستقيم rectum أو الشرج anus. والأعراض: colic يعني مغص، وهو تشنج في أي عضو أنبوبي مجوّف مع وجع. Diarrhea يعني تكرار التبرز مع براز لين أو سائل. Melena يعني براز أسود، وأحيانًا ترجيع أسود، بسبب الدم."
+  },
+  {
+   "n": 11,
+   "image": "/derived/term-05-respiratory-digestive/page-11.jpg",
+   "audio": "",
+   "text": "V. Liver & Pancreas يعني الكبد والبنكرياس. Cholecystectomy يعني استئصال المرارة gallbladder. Pancreatectomy يعني استئصال جزء من البنكرياس أو كله. وأهم عرض: icterus أو jaundice يعني الاصفرار، وهو تغيّر لون الجلد والعينين والأغشية والإفرازات للأصفر بسبب زيادة البيليروبين bilirubin في الدم."
+  },
+  {
+   "n": 12,
+   "image": "/derived/term-05-respiratory-digestive/page-12.jpg",
+   "audio": "",
+   "text": "الصفحة دي سؤال: Define يعني عرّف كلمة Pneumonoultramicroscopicsilicovolcanoconiosis. دي من أطول كلمات الطب، والمحاضرة بتفككها جزء جزء في الصفحات اللي جاية عشان تثبت فكرة الـ prefix والـ root والـ suffix."
+  },
+  {
+   "n": 13,
+   "image": "/derived/term-05-respiratory-digestive/page-13.jpg",
+   "audio": "",
+   "text": "نفس الكلمة تاني من غير إجابة. الدكتور سايبها كده عشان تجاوب بنفسك قبل ما تشوف الحل."
+  },
+  {
+   "n": 14,
+   "image": "/derived/term-05-respiratory-digestive/page-14.jpg",
+   "audio": "",
+   "text": "هنا بيبدأ التفكيك: pneumono يعني الرئة lungs، وultra يعني beyond أي أبعد من، وmicro وscopic يعني صغير جدًا في النظر، وsilico يعني السيليكون silicon، وvolcano يعني البركان، وconi يعني تراب dust، واللاحقة osis بتدل على حالة مرضية."
+  },
+  {
+   "n": 15,
+   "image": "/derived/term-05-respiratory-digestive/page-15.jpg",
+   "audio": "",
+   "text": "والتعريف النهائي: مرض رئوي بيحصل من استنشاق رماد ورمل ناعم جدًا very fine ash and sand dust. وكده الملف بيقفل بإنك لو عرفت تفكك الكلمة لأجزائها، تقدر تعرّف أي مصطلح طويل."
+  }
+ ]
+}

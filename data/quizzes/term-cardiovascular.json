@@ -1,0 +1,331 @@
+{
+ "slug": "term-cardiovascular",
+ "title": "Disorders of the cardiovascular system",
+ "subject": "Terminology 1",
+ "subjectSlug": "terminology-1",
+ "file": "03. Disorders of Cardiovascular System.pdf",
+ "fileId": "1-5KoNV9AWgzaUq-mCXAy19Umz4mH7CqH",
+ "note": "Abdallah's own question banks, kept exactly as he wrote them: his numbering, his options and his answer key. They are not exam questions set by the doctor.",
+ "questions": [
+  {
+   "id": "term-cardiovascular-q1",
+   "n": 1,
+   "keep": false,
+   "q": "Irregularities in heart beats including disturbances of rhythm are called:",
+   "c": [
+    "Cardiac arrest",
+    "Cardiac arrhythmias",
+    "Palpitation",
+    "Asystole"
+   ],
+   "a": 1,
+   "w": "Cardiac arrhythmias = irregularities in heart beats including disturbances of rhythm.",
+   "p": 3,
+   "t": "mcq"
+  },
+  {
+   "id": "term-cardiovascular-q2",
+   "n": 2,
+   "keep": false,
+   "q": "Cessation of effective heart function is:",
+   "c": [
+    "Cardiac arrest",
+    "Asystole",
+    "Cardiac arrhythmia",
+    "Syncope"
+   ],
+   "a": 0,
+   "w": "Cardiac arrest = cessation of effective heart function؛ Asystole = no contractions of the heart at all.",
+   "p": 3,
+   "t": "mcq"
+  },
+  {
+   "id": "term-cardiovascular-q3",
+   "n": 3,
+   "keep": false,
+   "q": "Heart-lung arrest due to sudden cessation of respiration and functional circulation is:",
+   "c": [
+    "Cardiac arrest",
+    "Cardiopulmonary arrest",
+    "Myocardial infarction",
+    "Angina pectoris"
+   ],
+   "a": 1,
+   "w": "Cardiopulmonary arrest = heart-lung arrest due to sudden or unexpected cessation of respiration and functional circulation.",
+   "p": 3,
+   "t": "mcq"
+  },
+  {
+   "id": "term-cardiovascular-q4",
+   "n": 4,
+   "keep": false,
+   "q": "Lipid deposits on the inner media of the coronary arteries describe:",
+   "c": [
+    "Coronary atherosclerosis",
+    "Pericarditis",
+    "Endocarditis",
+    "Phlebitis"
+   ],
+   "a": 0,
+   "w": "Coronary atherosclerosis = chronic disorder characterised by lipid deposits on the inner media of the coronary arteries.",
+   "p": 5,
+   "t": "mcq"
+  },
+  {
+   "id": "term-cardiovascular-q5",
+   "n": 5,
+   "keep": false,
+   "q": "A disease with coronary thrombosis and occlusion causing sudden curtailment of blood supply to the heart muscle is:",
+   "c": [
+    "Ischemic heart disease",
+    "Myocardial infarction",
+    "Angina pectoris",
+    "Pericarditis"
+   ],
+   "a": 1,
+   "w": "Myocardial infarction = coronary thrombosis and occlusion with sudden curtailment of blood supply to heart muscle and myocardial ischemia.",
+   "p": 5,
+   "t": "mcq"
+  },
+  {
+   "id": "term-cardiovascular-q6",
+   "n": 6,
+   "keep": false,
+   "q": "Inflammation of the covering membrane of the heart is:",
+   "c": [
+    "Endocarditis",
+    "Pericarditis",
+    "Myocarditis",
+    "Valvotomy"
+   ],
+   "a": 1,
+   "w": "Pericarditis = inflammation of the covering membrane of the heart.",
+   "p": 6,
+   "t": "mcq"
+  },
+  {
+   "id": "term-cardiovascular-q7",
+   "n": 7,
+   "keep": false,
+   "q": "Acute or subacute disease of the lining of the heart caused by an infective organism is:",
+   "c": [
+    "Endocarditis",
+    "Pericarditis",
+    "Cardiac biopsy",
+    "Thrombophlebitis"
+   ],
+   "a": 0,
+   "w": "Endocarditis = acute or subacute disease of the lining of the heart caused by infective organism.",
+   "p": 7,
+   "t": "mcq"
+  },
+  {
+   "id": "term-cardiovascular-q8",
+   "n": 8,
+   "keep": false,
+   "q": "Partial dissection of the pericardium to relieve the heart from constricting adhesions is:",
+   "c": [
+    "Pericardiectomy",
+    "Valvotomy",
+    "Cardiac biopsy",
+    "Cardiac massage"
+   ],
+   "a": 0,
+   "w": "Pericardiectomy = partial dissection of the pericardium to relieve the heart from constricting adhesion.",
+   "p": 8,
+   "t": "mcq"
+  },
+  {
+   "id": "term-cardiovascular-q9",
+   "n": 9,
+   "keep": false,
+   "q": "Incision into a valve is:",
+   "c": [
+    "Valvotomy",
+    "Pericardiectomy",
+    "Embolectomy",
+    "Cardiac catheterization"
+   ],
+   "a": 0,
+   "w": "Valvotomy = incision into a valve.",
+   "p": 8,
+   "t": "mcq"
+  },
+  {
+   "id": "term-cardiovascular-q10",
+   "n": 10,
+   "keep": false,
+   "q": "Heart-lung revival by establishing respiration and circulatory function is:",
+   "c": [
+    "Cardiac resuscitation",
+    "CPR",
+    "Cardiac massage",
+    "Cardiac catheterization"
+   ],
+   "a": 1,
+   "w": "Cardiopulmonary resuscitation CPR = heart-lung revival achieved by establishing respiration & circulatory function.",
+   "p": 9,
+   "t": "mcq"
+  },
+  {
+   "id": "term-cardiovascular-q11",
+   "n": 11,
+   "keep": false,
+   "q": "Emergency thoracotomy with manual compression of the heart is:",
+   "c": [
+    "Cardiac massage",
+    "Cardiac resuscitation",
+    "CPR",
+    "Cardiac biopsy"
+   ],
+   "a": 0,
+   "w": "Cardiac massage = emergency thoracotomy and manual compression of the heart.",
+   "p": 9,
+   "t": "mcq"
+  },
+  {
+   "id": "term-cardiovascular-q12",
+   "n": 12,
+   "keep": false,
+   "q": "The instrument measuring blood pressure is:",
+   "c": [
+    "Stethoscope",
+    "Sphygmomanometer",
+    "Catheter",
+    "Valvotome"
+   ],
+   "a": 1,
+   "w": "Sphygmomanometer = instrument measuring blood pressure؛ Stethoscope = instrument for listening to sounds within the body.",
+   "p": 10,
+   "t": "mcq"
+  },
+  {
+   "id": "term-cardiovascular-q13",
+   "n": 13,
+   "keep": false,
+   "q": "Slow heart action is:",
+   "c": [
+    "Tachycardia",
+    "Bradycardia",
+    "Asystole",
+    "Palpitation"
+   ],
+   "a": 1,
+   "w": "Bradycardia = slow heart action؛ Tachycardia = rapid heart action.",
+   "p": 11,
+   "t": "mcq"
+  },
+  {
+   "id": "term-cardiovascular-q14",
+   "n": 14,
+   "keep": false,
+   "q": "A short attack of pain radiating to the shoulder and arms, relieved by rest, is:",
+   "c": [
+    "Anginal syndrome",
+    "Myocardial infarction",
+    "Pericarditis",
+    "Palpitation"
+   ],
+   "a": 0,
+   "w": "Anginal syndrome / angina pectoris = short attack of pain which radiates to the shoulder and arms and may be relieved by rest.",
+   "p": 11,
+   "t": "mcq"
+  },
+  {
+   "id": "term-cardiovascular-q15",
+   "n": 15,
+   "keep": false,
+   "q": "A pathological elevation of blood pressure is:",
+   "c": [
+    "Hypertension",
+    "Thrombosis",
+    "Embolism",
+    "Vasodilatation"
+   ],
+   "a": 0,
+   "w": "Hypertension = a pathological elevation of the blood pressure.",
+   "p": 12,
+   "t": "mcq"
+  },
+  {
+   "id": "term-cardiovascular-q16",
+   "n": 16,
+   "keep": false,
+   "q": "Inflammatory reaction of the walls of veins due to infection with intravascular clotting is:",
+   "c": [
+    "Phlebitis",
+    "Thrombophlebitis",
+    "Thrombosis",
+    "Varicosity"
+   ],
+   "a": 1,
+   "w": "Thrombophlebitis = inflammatory reaction of the walls of veins due to infection associated with intravascular clotting.",
+   "p": 12,
+   "t": "mcq"
+  },
+  {
+   "id": "term-cardiovascular-q17",
+   "n": 17,
+   "keep": false,
+   "q": "Distended veins most commonly present in the lower extremities are:",
+   "c": [
+    "Varicose veins",
+    "Phlebitis",
+    "Extravasation",
+    "Embolism"
+   ],
+   "a": 0,
+   "w": "Varicose vein / varicosity = distended veins most commonly present in lower extremities.",
+   "p": 12,
+   "t": "mcq"
+  },
+  {
+   "id": "term-cardiovascular-q18",
+   "n": 18,
+   "keep": false,
+   "q": "Removal of a thrombus is:",
+   "c": [
+    "Embolectomy",
+    "Thrombectomy",
+    "Thrombosis",
+    "Vasoconstriction"
+   ],
+   "a": 1,
+   "w": "Thrombectomy = removal of a thrombus؛ Embolectomy = excision of an embolus.",
+   "p": 13,
+   "t": "mcq"
+  },
+  {
+   "id": "term-cardiovascular-q19",
+   "n": 19,
+   "keep": false,
+   "q": "Narrowing of the vascular lumen with decreased blood supply is:",
+   "c": [
+    "Vasodilatation",
+    "Vasoconstriction",
+    "Extravasation",
+    "Embolism"
+   ],
+   "a": 1,
+   "w": "Vasoconstriction = narrowing of the vascular lumen resulting in decreased blood supply.",
+   "p": 13,
+   "t": "mcq"
+  },
+  {
+   "id": "term-cardiovascular-q20",
+   "n": 20,
+   "keep": false,
+   "q": "A diagnostic or treatment procedure performed by catheter is:",
+   "c": [
+    "Cardiac catheterization",
+    "Cardiac massage",
+    "Cardiac biopsy",
+    "Cardiac resuscitation"
+   ],
+   "a": 0,
+   "w": "Cardiac catheterization = a procedure of diagnostic or treatment value by catheter.",
+   "p": 13,
+   "t": "mcq"
+  }
+ ]
+}

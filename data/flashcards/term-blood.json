@@ -60,6 +60,136 @@
    "n": 11,
    "f": "Splenectomy",
    "b": "Removal of the spleen"
+  },
+  {
+   "n": 12,
+   "f": "Hematopoiesis / hemapoiesis",
+   "b": "Development of the various cellular elements of the blood: erythrocytes, leukocytes and platelets"
+  },
+  {
+   "n": 13,
+   "f": "Erythrocytes",
+   "b": "Red blood cells"
+  },
+  {
+   "n": 14,
+   "f": "Lymphocytes",
+   "b": "Leukocytes derived from lymphoid tissue"
+  },
+  {
+   "n": 15,
+   "f": "Platelets / thrombocytes",
+   "b": "Round or oval disks which control clot formation and clot retraction"
+  },
+  {
+   "n": 16,
+   "f": "Anemia of blood loss",
+   "b": "Disorder developing subsequent to an acute or chronic haemorrhage"
+  },
+  {
+   "n": 17,
+   "f": "Purpura",
+   "b": "Disorder characterised by pinpoint extravasations or petechiae"
+  },
+  {
+   "n": 18,
+   "f": "Leukemia",
+   "b": "Neoplastic disease primarily involving the bone marrow and lymphatic systems, with overproduction of leukocytes"
+  },
+  {
+   "n": 19,
+   "f": "Erythrocytosis",
+   "b": "Abnormal increase in red blood cells"
+  },
+  {
+   "n": 20,
+   "f": "Erythropenia",
+   "b": "Abnormal decrease in red blood cells"
+  },
+  {
+   "n": 21,
+   "f": "Leukocytosis",
+   "b": "Abnormally high white cell count"
+  },
+  {
+   "n": 22,
+   "f": "Leucopenia",
+   "b": "Abnormally low white cell count"
+  },
+  {
+   "n": 23,
+   "f": "Pancytopenia",
+   "b": "Abnormal reduction of all blood cells: erythrocytes, leukocytes and platelets"
+  },
+  {
+   "n": 24,
+   "f": "Hemolysis",
+   "b": "Destruction of red cells and subsequent escape of haemoglobin into the blood plasma"
+  },
+  {
+   "n": 25,
+   "f": "Lymphangitis",
+   "b": "Inflammation of the lymphatics"
+  },
+  {
+   "n": 26,
+   "f": "Lymphangioma",
+   "b": "Tumour composed of lymphatics"
+  },
+  {
+   "n": 27,
+   "f": "Lymphosarcoma",
+   "b": "Malignant lymph tissue"
+  },
+  {
+   "n": 28,
+   "f": "Lymphocytosis",
+   "b": "Abnormal increase of lymphocytes in the blood"
+  },
+  {
+   "n": 29,
+   "f": "Lymphocytopenia",
+   "b": "Deficient number of lymphocytes in the blood"
+  },
+  {
+   "n": 30,
+   "f": "Biopsy of lymph node",
+   "b": "Removal of a small piece of lymphoid tissue for microscopic study"
+  },
+  {
+   "n": 31,
+   "f": "Lymphadenotomy",
+   "b": "Incision and drainage of a lymph gland"
+  },
+  {
+   "n": 32,
+   "f": "Hypersplenism",
+   "b": "Excessive splenic activity with greatly increased blood cell destruction, leading to pancytopenia"
+  },
+  {
+   "n": 33,
+   "f": "Splenic infarcts",
+   "b": "Relatively common lesions usually caused by embolism or infections"
+  },
+  {
+   "n": 34,
+   "f": "Splenitis / lienitis",
+   "b": "Inflammation of the spleen"
+  },
+  {
+   "n": 35,
+   "f": "Splenopexy",
+   "b": "Fixation of a movable spleen"
+  },
+  {
+   "n": 36,
+   "f": "Splenorrhaphy",
+   "b": "Suture of a ruptured spleen"
+  },
+  {
+   "n": 37,
+   "f": "Splenotomy",
+   "b": "Incision into the spleen"
   }
  ]
 }

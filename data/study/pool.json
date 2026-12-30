@@ -6367,6 +6367,747 @@
 "p": null
 },
 {
+"id": "term-blood-q1",
+"slug": "term-blood",
+"title": "Disorders of the blood and blood forming organs",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "11Rq6wjc2BxmsjB9ggTiy5PzVjGstM48U",
+"q": "The development of the cellular elements of blood is:",
+"t": "mcq",
+"c": [
+"Hematopoiesis",
+"Hemolysis",
+"Erythropenia",
+"Purpura"
+],
+"a": 0,
+"w": "Hematopoiesis / hemapoiesis = development of various cellular elements of the blood: erythrocytes, leukocytes, platelets.",
+"p": 3
+},
+{
+"id": "term-blood-q10",
+"slug": "term-blood",
+"title": "Disorders of the blood and blood forming organs",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "11Rq6wjc2BxmsjB9ggTiy5PzVjGstM48U",
+"q": "A tumour composed of lymphatics is:",
+"t": "mcq",
+"c": [
+"Lymphoma",
+"Lymphangioma",
+"Lymphosarcoma",
+"Lymphadenitis"
+],
+"a": 1,
+"w": "Lymphangioma = tumour composed of lymphatics؛ Lymphoma = tumour composed of lymph tissue.",
+"p": 8
+},
+{
+"id": "term-blood-q11",
+"slug": "term-blood",
+"title": "Disorders of the blood and blood forming organs",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "11Rq6wjc2BxmsjB9ggTiy5PzVjGstM48U",
+"q": "A deficient number of lymphocytes in the blood is:",
+"t": "mcq",
+"c": [
+"Lymphocytosis",
+"Lymphocytopenia",
+"Leucopenia",
+"Pancytopenia"
+],
+"a": 1,
+"w": "Lymphocytopenia = deficient number of lymphocytes in blood؛ Lymphocytosis = abnormal increase.",
+"p": 8
+},
+{
+"id": "term-blood-q12",
+"slug": "term-blood",
+"title": "Disorders of the blood and blood forming organs",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "11Rq6wjc2BxmsjB9ggTiy5PzVjGstM48U",
+"q": "Incision and drainage of a lymph gland is:",
+"t": "mcq",
+"c": [
+"Lymphadenectomy",
+"Lymphadenotomy",
+"Biopsy of lymph node",
+"Splenotomy"
+],
+"a": 1,
+"w": "Lymphadenotomy = incision and drainage of lymph gland؛ Lymphadenectomy = excision of lymph nodes.",
+"p": 9
+},
+{
+"id": "term-blood-q13",
+"slug": "term-blood",
+"title": "Disorders of the blood and blood forming organs",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "11Rq6wjc2BxmsjB9ggTiy5PzVjGstM48U",
+"q": "The spleen normally:",
+"t": "mcq",
+"c": [
+"Produces red blood cells in adults",
+"Filters blood and removes damaged blood cells",
+"Stores bile",
+"Produces insulin"
+],
+"a": 1,
+"w": "من صفحة الطحال: the spleen filters blood and removes damaged blood cells.",
+"p": 10
+},
+{
+"id": "term-blood-q14",
+"slug": "term-blood",
+"title": "Disorders of the blood and blood forming organs",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "11Rq6wjc2BxmsjB9ggTiy5PzVjGstM48U",
+"q": "Excessive splenic activity with increased blood cell destruction leading to pancytopenia is:",
+"t": "mcq",
+"c": [
+"Asplenia",
+"Hypersplenism",
+"Splenitis",
+"Splenopexy"
+],
+"a": 1,
+"w": "Hypersplenism / hypersplenic syndrome = excessive splenic activity associated with highly increased blood cell destruction leading to pancytopenia.",
+"p": 11
+},
+{
+"id": "term-blood-q15",
+"slug": "term-blood",
+"title": "Disorders of the blood and blood forming organs",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "11Rq6wjc2BxmsjB9ggTiy5PzVjGstM48U",
+"q": "Fixation of a movable spleen is:",
+"t": "mcq",
+"c": [
+"Splenopexy",
+"Splenorrhaphy",
+"Splenectomy",
+"Splenotomy"
+],
+"a": 0,
+"w": "Splenopexy = fixation of a movable spleen.",
+"p": 11
+},
+{
+"id": "term-blood-q16",
+"slug": "term-blood",
+"title": "Disorders of the blood and blood forming organs",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "11Rq6wjc2BxmsjB9ggTiy5PzVjGstM48U",
+"q": "Suture of a ruptured spleen is:",
+"t": "mcq",
+"c": [
+"Splenopexy",
+"Splenorrhaphy",
+"Splenotomy",
+"Splenectomy"
+],
+"a": 1,
+"w": "Splenorrhaphy = suture of a rupture spleen.",
+"p": 11
+},
+{
+"id": "term-blood-q17",
+"slug": "term-blood",
+"title": "Disorders of the blood and blood forming organs",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "11Rq6wjc2BxmsjB9ggTiy5PzVjGstM48U",
+"q": "Absence of the spleen is:",
+"t": "mcq",
+"c": [
+"Asplenia",
+"Hypersplenism",
+"Splenitis",
+"Splenoptosis"
+],
+"a": 0,
+"w": "Asplenia = absence of spleen.",
+"p": 11
+},
+{
+"id": "term-blood-q18",
+"slug": "term-blood",
+"title": "Disorders of the blood and blood forming organs",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "11Rq6wjc2BxmsjB9ggTiy5PzVjGstM48U",
+"q": "Lymphocytes are:",
+"t": "mcq",
+"c": [
+"Leukocytes derived from lymphoid tissue",
+"The liquid part of blood",
+"Fragments controlling clotting",
+"Red blood cells"
+],
+"a": 0,
+"w": "Lymphocytes = leukocytes derived from lymphoid tissue.",
+"p": 4
+},
+{
+"id": "term-blood-q19",
+"slug": "term-blood",
+"title": "Disorders of the blood and blood forming organs",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "11Rq6wjc2BxmsjB9ggTiy5PzVjGstM48U",
+"q": "Anemia of blood loss develops:",
+"t": "mcq",
+"c": [
+"Subsequent to an acute or chronic haemorrhage",
+"Only after infection",
+"Only in children",
+"Only with spleen removal"
+],
+"a": 0,
+"w": "Anemia of blood loss = disorder develops subsequent to an acute or chronic hemorrhage.",
+"p": 5
+},
+{
+"id": "term-blood-q2",
+"slug": "term-blood",
+"title": "Disorders of the blood and blood forming organs",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "11Rq6wjc2BxmsjB9ggTiy5PzVjGstM48U",
+"q": "The chemical component of erythrocytes responsible for oxygen transport is:",
+"t": "mcq",
+"c": [
+"Plasma",
+"Hemoglobin",
+"Thrombocyte",
+"Lymphocyte"
+],
+"a": 1,
+"w": "Hemoglobin = a chemical component of erythrocytes responsible for the transport of oxygen.",
+"p": 4
+},
+{
+"id": "term-blood-q3",
+"slug": "term-blood",
+"title": "Disorders of the blood and blood forming organs",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "11Rq6wjc2BxmsjB9ggTiy5PzVjGstM48U",
+"q": "The liquid portion of blood without cellular elements is:",
+"t": "mcq",
+"c": [
+"Plasma",
+"Hemoglobin",
+"Platelets",
+"Pancytopenia"
+],
+"a": 0,
+"w": "Plasma = liquid portion of blood without cellular elements.",
+"p": 4
+},
+{
+"id": "term-blood-q4",
+"slug": "term-blood",
+"title": "Disorders of the blood and blood forming organs",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "11Rq6wjc2BxmsjB9ggTiy5PzVjGstM48U",
+"q": "Round or oval disks controlling clot formation and clot retraction are:",
+"t": "mcq",
+"c": [
+"Erythrocytes",
+"Platelets / thrombocytes",
+"Lymphocytes",
+"Leukocytes"
+],
+"a": 1,
+"w": "Platelets / thrombocytes = round or oval disks which control clot formation and clot retraction.",
+"p": 4
+},
+{
+"id": "term-blood-q5",
+"slug": "term-blood",
+"title": "Disorders of the blood and blood forming organs",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "11Rq6wjc2BxmsjB9ggTiy5PzVjGstM48U",
+"q": "A disorder characterised by pinpoint extravasations or petechiae is:",
+"t": "mcq",
+"c": [
+"Purpura",
+"Leukemia",
+"Anemia of blood loss",
+"Hemolysis"
+],
+"a": 0,
+"w": "Purpura = disorder characterised by pinpoint extravasations or petechiae.",
+"p": 5
+},
+{
+"id": "term-blood-q6",
+"slug": "term-blood",
+"title": "Disorders of the blood and blood forming organs",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "11Rq6wjc2BxmsjB9ggTiy5PzVjGstM48U",
+"q": "A neoplastic disease of bone marrow and lymphatic systems with overproduction of leukocytes is:",
+"t": "mcq",
+"c": [
+"Leukemia",
+"Lymphoma",
+"Leucopenia",
+"Pancytopenia"
+],
+"a": 0,
+"w": "Leukemia = neoplastic disease primarily involving the bone marrow & lymphatic systems, characterised by overproduction of leukocytes.",
+"p": 5
+},
+{
+"id": "term-blood-q7",
+"slug": "term-blood",
+"title": "Disorders of the blood and blood forming organs",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "11Rq6wjc2BxmsjB9ggTiy5PzVjGstM48U",
+"q": "An abnormal reduction of all blood cells is:",
+"t": "mcq",
+"c": [
+"Erythrocytosis",
+"Pancytopenia",
+"Leukocytosis",
+"Lymphocytosis"
+],
+"a": 1,
+"w": "Pancytopenia = abnormal reduction of all blood cells: erythrocytes, leukocytes and platelets.",
+"p": 6
+},
+{
+"id": "term-blood-q8",
+"slug": "term-blood",
+"title": "Disorders of the blood and blood forming organs",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "11Rq6wjc2BxmsjB9ggTiy5PzVjGstM48U",
+"q": "Destruction of red cells with escape of haemoglobin into plasma is:",
+"t": "mcq",
+"c": [
+"Hemolysis",
+"Erythropoiesis",
+"Erythrocytosis",
+"Purpura"
+],
+"a": 0,
+"w": "Hemolysis = destruction of red cells & subsequent escape of hemoglobin into blood plasma.",
+"p": 6
+},
+{
+"id": "term-blood-q9",
+"slug": "term-blood",
+"title": "Disorders of the blood and blood forming organs",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "11Rq6wjc2BxmsjB9ggTiy5PzVjGstM48U",
+"q": "Inflammation of the lymph glands is:",
+"t": "mcq",
+"c": [
+"Lymphangitis",
+"Lymphadenitis",
+"Lymphoma",
+"Splenitis"
+],
+"a": 1,
+"w": "Lymphadenitis = inflammation of the lymph glands؛ Lymphangitis = inflammation of the lymphatics.",
+"p": 8
+},
+{
+"id": "term-cardiovascular-q1",
+"slug": "term-cardiovascular",
+"title": "Disorders of the cardiovascular system",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "1-5KoNV9AWgzaUq-mCXAy19Umz4mH7CqH",
+"q": "Irregularities in heart beats including disturbances of rhythm are called:",
+"t": "mcq",
+"c": [
+"Cardiac arrest",
+"Cardiac arrhythmias",
+"Palpitation",
+"Asystole"
+],
+"a": 1,
+"w": "Cardiac arrhythmias = irregularities in heart beats including disturbances of rhythm.",
+"p": 3
+},
+{
+"id": "term-cardiovascular-q10",
+"slug": "term-cardiovascular",
+"title": "Disorders of the cardiovascular system",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "1-5KoNV9AWgzaUq-mCXAy19Umz4mH7CqH",
+"q": "Heart-lung revival by establishing respiration and circulatory function is:",
+"t": "mcq",
+"c": [
+"Cardiac resuscitation",
+"CPR",
+"Cardiac massage",
+"Cardiac catheterization"
+],
+"a": 1,
+"w": "Cardiopulmonary resuscitation CPR = heart-lung revival achieved by establishing respiration & circulatory function.",
+"p": 9
+},
+{
+"id": "term-cardiovascular-q11",
+"slug": "term-cardiovascular",
+"title": "Disorders of the cardiovascular system",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "1-5KoNV9AWgzaUq-mCXAy19Umz4mH7CqH",
+"q": "Emergency thoracotomy with manual compression of the heart is:",
+"t": "mcq",
+"c": [
+"Cardiac massage",
+"Cardiac resuscitation",
+"CPR",
+"Cardiac biopsy"
+],
+"a": 0,
+"w": "Cardiac massage = emergency thoracotomy and manual compression of the heart.",
+"p": 9
+},
+{
+"id": "term-cardiovascular-q12",
+"slug": "term-cardiovascular",
+"title": "Disorders of the cardiovascular system",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "1-5KoNV9AWgzaUq-mCXAy19Umz4mH7CqH",
+"q": "The instrument measuring blood pressure is:",
+"t": "mcq",
+"c": [
+"Stethoscope",
+"Sphygmomanometer",
+"Catheter",
+"Valvotome"
+],
+"a": 1,
+"w": "Sphygmomanometer = instrument measuring blood pressure؛ Stethoscope = instrument for listening to sounds within the body.",
+"p": 10
+},
+{
+"id": "term-cardiovascular-q13",
+"slug": "term-cardiovascular",
+"title": "Disorders of the cardiovascular system",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "1-5KoNV9AWgzaUq-mCXAy19Umz4mH7CqH",
+"q": "Slow heart action is:",
+"t": "mcq",
+"c": [
+"Tachycardia",
+"Bradycardia",
+"Asystole",
+"Palpitation"
+],
+"a": 1,
+"w": "Bradycardia = slow heart action؛ Tachycardia = rapid heart action.",
+"p": 11
+},
+{
+"id": "term-cardiovascular-q14",
+"slug": "term-cardiovascular",
+"title": "Disorders of the cardiovascular system",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "1-5KoNV9AWgzaUq-mCXAy19Umz4mH7CqH",
+"q": "A short attack of pain radiating to the shoulder and arms, relieved by rest, is:",
+"t": "mcq",
+"c": [
+"Anginal syndrome",
+"Myocardial infarction",
+"Pericarditis",
+"Palpitation"
+],
+"a": 0,
+"w": "Anginal syndrome / angina pectoris = short attack of pain which radiates to the shoulder and arms and may be relieved by rest.",
+"p": 11
+},
+{
+"id": "term-cardiovascular-q15",
+"slug": "term-cardiovascular",
+"title": "Disorders of the cardiovascular system",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "1-5KoNV9AWgzaUq-mCXAy19Umz4mH7CqH",
+"q": "A pathological elevation of blood pressure is:",
+"t": "mcq",
+"c": [
+"Hypertension",
+"Thrombosis",
+"Embolism",
+"Vasodilatation"
+],
+"a": 0,
+"w": "Hypertension = a pathological elevation of the blood pressure.",
+"p": 12
+},
+{
+"id": "term-cardiovascular-q16",
+"slug": "term-cardiovascular",
+"title": "Disorders of the cardiovascular system",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "1-5KoNV9AWgzaUq-mCXAy19Umz4mH7CqH",
+"q": "Inflammatory reaction of the walls of veins due to infection with intravascular clotting is:",
+"t": "mcq",
+"c": [
+"Phlebitis",
+"Thrombophlebitis",
+"Thrombosis",
+"Varicosity"
+],
+"a": 1,
+"w": "Thrombophlebitis = inflammatory reaction of the walls of veins due to infection associated with intravascular clotting.",
+"p": 12
+},
+{
+"id": "term-cardiovascular-q17",
+"slug": "term-cardiovascular",
+"title": "Disorders of the cardiovascular system",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "1-5KoNV9AWgzaUq-mCXAy19Umz4mH7CqH",
+"q": "Distended veins most commonly present in the lower extremities are:",
+"t": "mcq",
+"c": [
+"Varicose veins",
+"Phlebitis",
+"Extravasation",
+"Embolism"
+],
+"a": 0,
+"w": "Varicose vein / varicosity = distended veins most commonly present in lower extremities.",
+"p": 12
+},
+{
+"id": "term-cardiovascular-q18",
+"slug": "term-cardiovascular",
+"title": "Disorders of the cardiovascular system",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "1-5KoNV9AWgzaUq-mCXAy19Umz4mH7CqH",
+"q": "Removal of a thrombus is:",
+"t": "mcq",
+"c": [
+"Embolectomy",
+"Thrombectomy",
+"Thrombosis",
+"Vasoconstriction"
+],
+"a": 1,
+"w": "Thrombectomy = removal of a thrombus؛ Embolectomy = excision of an embolus.",
+"p": 13
+},
+{
+"id": "term-cardiovascular-q19",
+"slug": "term-cardiovascular",
+"title": "Disorders of the cardiovascular system",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "1-5KoNV9AWgzaUq-mCXAy19Umz4mH7CqH",
+"q": "Narrowing of the vascular lumen with decreased blood supply is:",
+"t": "mcq",
+"c": [
+"Vasodilatation",
+"Vasoconstriction",
+"Extravasation",
+"Embolism"
+],
+"a": 1,
+"w": "Vasoconstriction = narrowing of the vascular lumen resulting in decreased blood supply.",
+"p": 13
+},
+{
+"id": "term-cardiovascular-q2",
+"slug": "term-cardiovascular",
+"title": "Disorders of the cardiovascular system",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "1-5KoNV9AWgzaUq-mCXAy19Umz4mH7CqH",
+"q": "Cessation of effective heart function is:",
+"t": "mcq",
+"c": [
+"Cardiac arrest",
+"Asystole",
+"Cardiac arrhythmia",
+"Syncope"
+],
+"a": 0,
+"w": "Cardiac arrest = cessation of effective heart function؛ Asystole = no contractions of the heart at all.",
+"p": 3
+},
+{
+"id": "term-cardiovascular-q20",
+"slug": "term-cardiovascular",
+"title": "Disorders of the cardiovascular system",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "1-5KoNV9AWgzaUq-mCXAy19Umz4mH7CqH",
+"q": "A diagnostic or treatment procedure performed by catheter is:",
+"t": "mcq",
+"c": [
+"Cardiac catheterization",
+"Cardiac massage",
+"Cardiac biopsy",
+"Cardiac resuscitation"
+],
+"a": 0,
+"w": "Cardiac catheterization = a procedure of diagnostic or treatment value by catheter.",
+"p": 13
+},
+{
+"id": "term-cardiovascular-q3",
+"slug": "term-cardiovascular",
+"title": "Disorders of the cardiovascular system",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "1-5KoNV9AWgzaUq-mCXAy19Umz4mH7CqH",
+"q": "Heart-lung arrest due to sudden cessation of respiration and functional circulation is:",
+"t": "mcq",
+"c": [
+"Cardiac arrest",
+"Cardiopulmonary arrest",
+"Myocardial infarction",
+"Angina pectoris"
+],
+"a": 1,
+"w": "Cardiopulmonary arrest = heart-lung arrest due to sudden or unexpected cessation of respiration and functional circulation.",
+"p": 3
+},
+{
+"id": "term-cardiovascular-q4",
+"slug": "term-cardiovascular",
+"title": "Disorders of the cardiovascular system",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "1-5KoNV9AWgzaUq-mCXAy19Umz4mH7CqH",
+"q": "Lipid deposits on the inner media of the coronary arteries describe:",
+"t": "mcq",
+"c": [
+"Coronary atherosclerosis",
+"Pericarditis",
+"Endocarditis",
+"Phlebitis"
+],
+"a": 0,
+"w": "Coronary atherosclerosis = chronic disorder characterised by lipid deposits on the inner media of the coronary arteries.",
+"p": 5
+},
+{
+"id": "term-cardiovascular-q5",
+"slug": "term-cardiovascular",
+"title": "Disorders of the cardiovascular system",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "1-5KoNV9AWgzaUq-mCXAy19Umz4mH7CqH",
+"q": "A disease with coronary thrombosis and occlusion causing sudden curtailment of blood supply to the heart muscle is:",
+"t": "mcq",
+"c": [
+"Ischemic heart disease",
+"Myocardial infarction",
+"Angina pectoris",
+"Pericarditis"
+],
+"a": 1,
+"w": "Myocardial infarction = coronary thrombosis and occlusion with sudden curtailment of blood supply to heart muscle and myocardial ischemia.",
+"p": 5
+},
+{
+"id": "term-cardiovascular-q6",
+"slug": "term-cardiovascular",
+"title": "Disorders of the cardiovascular system",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "1-5KoNV9AWgzaUq-mCXAy19Umz4mH7CqH",
+"q": "Inflammation of the covering membrane of the heart is:",
+"t": "mcq",
+"c": [
+"Endocarditis",
+"Pericarditis",
+"Myocarditis",
+"Valvotomy"
+],
+"a": 1,
+"w": "Pericarditis = inflammation of the covering membrane of the heart.",
+"p": 6
+},
+{
+"id": "term-cardiovascular-q7",
+"slug": "term-cardiovascular",
+"title": "Disorders of the cardiovascular system",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "1-5KoNV9AWgzaUq-mCXAy19Umz4mH7CqH",
+"q": "Acute or subacute disease of the lining of the heart caused by an infective organism is:",
+"t": "mcq",
+"c": [
+"Endocarditis",
+"Pericarditis",
+"Cardiac biopsy",
+"Thrombophlebitis"
+],
+"a": 0,
+"w": "Endocarditis = acute or subacute disease of the lining of the heart caused by infective organism.",
+"p": 7
+},
+{
+"id": "term-cardiovascular-q8",
+"slug": "term-cardiovascular",
+"title": "Disorders of the cardiovascular system",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "1-5KoNV9AWgzaUq-mCXAy19Umz4mH7CqH",
+"q": "Partial dissection of the pericardium to relieve the heart from constricting adhesions is:",
+"t": "mcq",
+"c": [
+"Pericardiectomy",
+"Valvotomy",
+"Cardiac biopsy",
+"Cardiac massage"
+],
+"a": 0,
+"w": "Pericardiectomy = partial dissection of the pericardium to relieve the heart from constricting adhesion.",
+"p": 8
+},
+{
+"id": "term-cardiovascular-q9",
+"slug": "term-cardiovascular",
+"title": "Disorders of the cardiovascular system",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "1-5KoNV9AWgzaUq-mCXAy19Umz4mH7CqH",
+"q": "Incision into a valve is:",
+"t": "mcq",
+"c": [
+"Valvotomy",
+"Pericardiectomy",
+"Embolectomy",
+"Cardiac catheterization"
+],
+"a": 0,
+"w": "Valvotomy = incision into a valve.",
+"p": 8
+},
+{
 "id": "term-musculoskeletal-q1",
 "slug": "term-musculoskeletal",
 "title": "Disorders of the musculoskeletal system",
@@ -7143,6 +7884,386 @@
 ],
 "a": 0,
 "w": "Cerebral concussion = transient state of unconsciousness following head injury immediately, as a result of damage to the brain stem.",
+"p": 5
+},
+{
+"id": "term-respiratory-digestive-q1",
+"slug": "term-respiratory-digestive",
+"title": "Disorders of the respiratory and digestive systems",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "1mfHEi9zSZINzqecGT_msNwHv4FSFhEMl",
+"q": "Plastic reconstruction of the nose is:",
+"t": "mcq",
+"c": [
+"Rhinoplasty",
+"Septectomy",
+"Rhinorrhea",
+"Anosmia"
+],
+"a": 0,
+"w": "Rhinoplasty = plastic reconstruction of the nose.",
+"p": 3
+},
+{
+"id": "term-respiratory-digestive-q10",
+"slug": "term-respiratory-digestive",
+"title": "Disorders of the respiratory and digestive systems",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "1mfHEi9zSZINzqecGT_msNwHv4FSFhEMl",
+"q": "Breathing possible only when the person sits or stands is:",
+"t": "mcq",
+"c": [
+"Orthopnea",
+"Apnea",
+"Hyperpnea",
+"Dyspnea"
+],
+"a": 0,
+"w": "Orthopnea = breathing only possible when person sits or stands.",
+"p": 5
+},
+{
+"id": "term-respiratory-digestive-q11",
+"slug": "term-respiratory-digestive",
+"title": "Disorders of the respiratory and digestive systems",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "1mfHEi9zSZINzqecGT_msNwHv4FSFhEMl",
+"q": "Localised progressive decay of tooth structure is:",
+"t": "mcq",
+"c": [
+"Dental caries",
+"Gingivitis",
+"Glossitis",
+"Halitosis"
+],
+"a": 0,
+"w": "Dental caries = localized progressive decay of tooth structure.",
+"p": 8
+},
+{
+"id": "term-respiratory-digestive-q12",
+"slug": "term-respiratory-digestive",
+"title": "Disorders of the respiratory and digestive systems",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "1mfHEi9zSZINzqecGT_msNwHv4FSFhEMl",
+"q": "Inflammation of the tongue is:",
+"t": "mcq",
+"c": [
+"Glossitis",
+"Gingivitis",
+"Gastritis",
+"Halitosis"
+],
+"a": 0,
+"w": "Glossitis = inflammation of the tongue؛ Gingivitis = inflammation of the gums.",
+"p": 8
+},
+{
+"id": "term-respiratory-digestive-q13",
+"slug": "term-respiratory-digestive",
+"title": "Disorders of the respiratory and digestive systems",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "1mfHEi9zSZINzqecGT_msNwHv4FSFhEMl",
+"q": "Inability to swallow is:",
+"t": "mcq",
+"c": [
+"Dysphagia",
+"Aphagia",
+"Aphonia",
+"Dysphonia"
+],
+"a": 1,
+"w": "Aphagia = inability to swallow؛ Dysphagia = difficulty in swallowing.",
+"p": 8
+},
+{
+"id": "term-respiratory-digestive-q14",
+"slug": "term-respiratory-digestive",
+"title": "Disorders of the respiratory and digestive systems",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "1mfHEi9zSZINzqecGT_msNwHv4FSFhEMl",
+"q": "Localised erosions of the gastric mucosa are:",
+"t": "mcq",
+"c": [
+"Gastric ulcers",
+"Gastritis",
+"Gastrocolitis",
+"Colic"
+],
+"a": 0,
+"w": "Gastric ulcers = localized erosions of gastric mucosa.",
+"p": 9
+},
+{
+"id": "term-respiratory-digestive-q15",
+"slug": "term-respiratory-digestive",
+"title": "Disorders of the respiratory and digestive systems",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "1mfHEi9zSZINzqecGT_msNwHv4FSFhEMl",
+"q": "Inflammation of stomach and duodenum is:",
+"t": "mcq",
+"c": [
+"Gastroduodenitis",
+"Gastrocolitis",
+"Gastroenteritis",
+"Gastritis"
+],
+"a": 0,
+"w": "Gastroduodenitis = inflammation of stomach and duodenum.",
+"p": 9
+},
+{
+"id": "term-respiratory-digestive-q16",
+"slug": "term-respiratory-digestive",
+"title": "Disorders of the respiratory and digestive systems",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "1mfHEi9zSZINzqecGT_msNwHv4FSFhEMl",
+"q": "Formation of an abdominal anus by bringing a loop of the colon to the surface of the abdomen is:",
+"t": "mcq",
+"c": [
+"Colostomy",
+"Proctoplasty",
+"Gastrectomy",
+"Cholecystectomy"
+],
+"a": 0,
+"w": "Colostomy = formation of an abdominal anus by bringing a loop of the colon to the surface of abdomen.",
+"p": 10
+},
+{
+"id": "term-respiratory-digestive-q17",
+"slug": "term-respiratory-digestive",
+"title": "Disorders of the respiratory and digestive systems",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "1mfHEi9zSZINzqecGT_msNwHv4FSFhEMl",
+"q": "Black stool, also black vomit, due to blood is:",
+"t": "mcq",
+"c": [
+"Melena",
+"Diarrhea",
+"Colic",
+"Icterus"
+],
+"a": 0,
+"w": "Melena = black stool, also black vomit due to blood.",
+"p": 10
+},
+{
+"id": "term-respiratory-digestive-q18",
+"slug": "term-respiratory-digestive",
+"title": "Disorders of the respiratory and digestive systems",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "1mfHEi9zSZINzqecGT_msNwHv4FSFhEMl",
+"q": "Spasm of any tubular hollow organ associated with pain is:",
+"t": "mcq",
+"c": [
+"Colic",
+"Colostomy",
+"Diarrhea",
+"Melena"
+],
+"a": 0,
+"w": "Colic = spasm of any tubular hollow organ associated with pain.",
+"p": 10
+},
+{
+"id": "term-respiratory-digestive-q19",
+"slug": "term-respiratory-digestive",
+"title": "Disorders of the respiratory and digestive systems",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "1mfHEi9zSZINzqecGT_msNwHv4FSFhEMl",
+"q": "Yellow discolouration of skin, eyes and membranes due to excess bilirubin is:",
+"t": "mcq",
+"c": [
+"Icterus / jaundice",
+"Cyanosis",
+"Melena",
+"Purpura"
+],
+"a": 0,
+"w": "Icterus / jaundice = yellow discoloration of skin, eyes, membranes and secretions due to excess bilirubin in the blood.",
+"p": 11
+},
+{
+"id": "term-respiratory-digestive-q2",
+"slug": "term-respiratory-digestive",
+"title": "Disorders of the respiratory and digestive systems",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "1mfHEi9zSZINzqecGT_msNwHv4FSFhEMl",
+"q": "Excision of the nasal septum or part of it is:",
+"t": "mcq",
+"c": [
+"Septectomy",
+"Rhinoplasty",
+"Tonsillectomy",
+"Adenoidectomy"
+],
+"a": 0,
+"w": "Septectomy = excision of the nasal septum or part of it.",
+"p": 3
+},
+{
+"id": "term-respiratory-digestive-q20",
+"slug": "term-respiratory-digestive",
+"title": "Disorders of the respiratory and digestive systems",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "1mfHEi9zSZINzqecGT_msNwHv4FSFhEMl",
+"q": "Pneumonoultramicroscopicsilicovolcanoconiosis is:",
+"t": "mcq",
+"c": [
+"A lung disease caused by inhaling very fine ash and sand dust",
+"Inflammation of all sinuses",
+"A tumour of the lymph tissue",
+"Loss of the sense of smell"
+],
+"a": 0,
+"w": "التعريف في آخر الملف: a lung disease caused by inhaling very fine ash and sand dust؛ وpneumono يعني الرئة.",
+"p": 15
+},
+{
+"id": "term-respiratory-digestive-q3",
+"slug": "term-respiratory-digestive",
+"title": "Disorders of the respiratory and digestive systems",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "1mfHEi9zSZINzqecGT_msNwHv4FSFhEMl",
+"q": "Nose bleeding is called:",
+"t": "mcq",
+"c": [
+"Epistaxis",
+"Rhinorrhea",
+"Hemoptysis",
+"Melena"
+],
+"a": 0,
+"w": "Epistaxis = nose bleeding؛ Hemoptysis = expectoration of blood from the lung.",
+"p": 3
+},
+{
+"id": "term-respiratory-digestive-q4",
+"slug": "term-respiratory-digestive",
+"title": "Disorders of the respiratory and digestive systems",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "1mfHEi9zSZINzqecGT_msNwHv4FSFhEMl",
+"q": "Watery discharge from the nose is:",
+"t": "mcq",
+"c": [
+"Rhinorrhea",
+"Epistaxis",
+"Anosmia",
+"Rhinoplasty"
+],
+"a": 0,
+"w": "Rhinorrhea = watery discharge from nose.",
+"p": 3
+},
+{
+"id": "term-respiratory-digestive-q5",
+"slug": "term-respiratory-digestive",
+"title": "Disorders of the respiratory and digestive systems",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "1mfHEi9zSZINzqecGT_msNwHv4FSFhEMl",
+"q": "Inflammation of all the sinuses is:",
+"t": "mcq",
+"c": [
+"Sinusitis",
+"Pansinusitis",
+"Rhinitis",
+"Pharyngitis"
+],
+"a": 1,
+"w": "Pansinusitis = inflammation of all the sinuses.",
+"p": 4
+},
+{
+"id": "term-respiratory-digestive-q6",
+"slug": "term-respiratory-digestive",
+"title": "Disorders of the respiratory and digestive systems",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "1mfHEi9zSZINzqecGT_msNwHv4FSFhEMl",
+"q": "Loss of voice due to local disease or injury to the laryngeal nerve is:",
+"t": "mcq",
+"c": [
+"Dysphonia",
+"Aphonia",
+"Aphagia",
+"Dysphagia"
+],
+"a": 1,
+"w": "Aphonia = loss of voice due to local disease or injury to laryngeal nerve؛ Dysphonia = difficulty in speaking.",
+"p": 4
+},
+{
+"id": "term-respiratory-digestive-q7",
+"slug": "term-respiratory-digestive",
+"title": "Disorders of the respiratory and digestive systems",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "1mfHEi9zSZINzqecGT_msNwHv4FSFhEMl",
+"q": "Absence or deficiency of oxygen reaching the tissues, severe hypoxia, is:",
+"t": "mcq",
+"c": [
+"Anoxia",
+"Hypoxia",
+"Apnea",
+"Hyperpnea"
+],
+"a": 0,
+"w": "Anoxia = an absence or deficiency of oxygen reaching the tissues; severe hypoxia.",
+"p": 5
+},
+{
+"id": "term-respiratory-digestive-q8",
+"slug": "term-respiratory-digestive",
+"title": "Disorders of the respiratory and digestive systems",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "1mfHEi9zSZINzqecGT_msNwHv4FSFhEMl",
+"q": "Bluish colour of the skin due to deficient oxygenation is:",
+"t": "mcq",
+"c": [
+"Cyanosis",
+"Anoxia",
+"Melena",
+"Icterus"
+],
+"a": 0,
+"w": "Cyanosis = bluish color of skin due to deficient oxygenation.",
+"p": 5
+},
+{
+"id": "term-respiratory-digestive-q9",
+"slug": "term-respiratory-digestive",
+"title": "Disorders of the respiratory and digestive systems",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "1mfHEi9zSZINzqecGT_msNwHv4FSFhEMl",
+"q": "Expectoration of blood is:",
+"t": "mcq",
+"c": [
+"Hemoptysis",
+"Epistaxis",
+"Melena",
+"Hematemesis"
+],
+"a": 0,
+"w": "Hemoptysis = expectoration of blood.",
 "p": 5
 }
 ]

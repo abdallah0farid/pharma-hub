@@ -1,0 +1,331 @@
+{
+ "slug": "term-respiratory-digestive",
+ "title": "Disorders of the respiratory and digestive systems",
+ "subject": "Terminology 1",
+ "subjectSlug": "terminology-1",
+ "file": "05. Disorders Respiratory & Digestive Systems.pdf",
+ "fileId": "1mfHEi9zSZINzqecGT_msNwHv4FSFhEMl",
+ "note": "Abdallah's own question banks, kept exactly as he wrote them: his numbering, his options and his answer key. They are not exam questions set by the doctor.",
+ "questions": [
+  {
+   "id": "term-respiratory-digestive-q1",
+   "n": 1,
+   "keep": false,
+   "q": "Plastic reconstruction of the nose is:",
+   "c": [
+    "Rhinoplasty",
+    "Septectomy",
+    "Rhinorrhea",
+    "Anosmia"
+   ],
+   "a": 0,
+   "w": "Rhinoplasty = plastic reconstruction of the nose.",
+   "p": 3,
+   "t": "mcq"
+  },
+  {
+   "id": "term-respiratory-digestive-q2",
+   "n": 2,
+   "keep": false,
+   "q": "Excision of the nasal septum or part of it is:",
+   "c": [
+    "Septectomy",
+    "Rhinoplasty",
+    "Tonsillectomy",
+    "Adenoidectomy"
+   ],
+   "a": 0,
+   "w": "Septectomy = excision of the nasal septum or part of it.",
+   "p": 3,
+   "t": "mcq"
+  },
+  {
+   "id": "term-respiratory-digestive-q3",
+   "n": 3,
+   "keep": false,
+   "q": "Nose bleeding is called:",
+   "c": [
+    "Epistaxis",
+    "Rhinorrhea",
+    "Hemoptysis",
+    "Melena"
+   ],
+   "a": 0,
+   "w": "Epistaxis = nose bleeding؛ Hemoptysis = expectoration of blood from the lung.",
+   "p": 3,
+   "t": "mcq"
+  },
+  {
+   "id": "term-respiratory-digestive-q4",
+   "n": 4,
+   "keep": false,
+   "q": "Watery discharge from the nose is:",
+   "c": [
+    "Rhinorrhea",
+    "Epistaxis",
+    "Anosmia",
+    "Rhinoplasty"
+   ],
+   "a": 0,
+   "w": "Rhinorrhea = watery discharge from nose.",
+   "p": 3,
+   "t": "mcq"
+  },
+  {
+   "id": "term-respiratory-digestive-q5",
+   "n": 5,
+   "keep": false,
+   "q": "Inflammation of all the sinuses is:",
+   "c": [
+    "Sinusitis",
+    "Pansinusitis",
+    "Rhinitis",
+    "Pharyngitis"
+   ],
+   "a": 1,
+   "w": "Pansinusitis = inflammation of all the sinuses.",
+   "p": 4,
+   "t": "mcq"
+  },
+  {
+   "id": "term-respiratory-digestive-q6",
+   "n": 6,
+   "keep": false,
+   "q": "Loss of voice due to local disease or injury to the laryngeal nerve is:",
+   "c": [
+    "Dysphonia",
+    "Aphonia",
+    "Aphagia",
+    "Dysphagia"
+   ],
+   "a": 1,
+   "w": "Aphonia = loss of voice due to local disease or injury to laryngeal nerve؛ Dysphonia = difficulty in speaking.",
+   "p": 4,
+   "t": "mcq"
+  },
+  {
+   "id": "term-respiratory-digestive-q7",
+   "n": 7,
+   "keep": false,
+   "q": "Absence or deficiency of oxygen reaching the tissues, severe hypoxia, is:",
+   "c": [
+    "Anoxia",
+    "Hypoxia",
+    "Apnea",
+    "Hyperpnea"
+   ],
+   "a": 0,
+   "w": "Anoxia = an absence or deficiency of oxygen reaching the tissues; severe hypoxia.",
+   "p": 5,
+   "t": "mcq"
+  },
+  {
+   "id": "term-respiratory-digestive-q8",
+   "n": 8,
+   "keep": false,
+   "q": "Bluish colour of the skin due to deficient oxygenation is:",
+   "c": [
+    "Cyanosis",
+    "Anoxia",
+    "Melena",
+    "Icterus"
+   ],
+   "a": 0,
+   "w": "Cyanosis = bluish color of skin due to deficient oxygenation.",
+   "p": 5,
+   "t": "mcq"
+  },
+  {
+   "id": "term-respiratory-digestive-q9",
+   "n": 9,
+   "keep": false,
+   "q": "Expectoration of blood is:",
+   "c": [
+    "Hemoptysis",
+    "Epistaxis",
+    "Melena",
+    "Hematemesis"
+   ],
+   "a": 0,
+   "w": "Hemoptysis = expectoration of blood.",
+   "p": 5,
+   "t": "mcq"
+  },
+  {
+   "id": "term-respiratory-digestive-q10",
+   "n": 10,
+   "keep": false,
+   "q": "Breathing possible only when the person sits or stands is:",
+   "c": [
+    "Orthopnea",
+    "Apnea",
+    "Hyperpnea",
+    "Dyspnea"
+   ],
+   "a": 0,
+   "w": "Orthopnea = breathing only possible when person sits or stands.",
+   "p": 5,
+   "t": "mcq"
+  },
+  {
+   "id": "term-respiratory-digestive-q11",
+   "n": 11,
+   "keep": false,
+   "q": "Localised progressive decay of tooth structure is:",
+   "c": [
+    "Dental caries",
+    "Gingivitis",
+    "Glossitis",
+    "Halitosis"
+   ],
+   "a": 0,
+   "w": "Dental caries = localized progressive decay of tooth structure.",
+   "p": 8,
+   "t": "mcq"
+  },
+  {
+   "id": "term-respiratory-digestive-q12",
+   "n": 12,
+   "keep": false,
+   "q": "Inflammation of the tongue is:",
+   "c": [
+    "Glossitis",
+    "Gingivitis",
+    "Gastritis",
+    "Halitosis"
+   ],
+   "a": 0,
+   "w": "Glossitis = inflammation of the tongue؛ Gingivitis = inflammation of the gums.",
+   "p": 8,
+   "t": "mcq"
+  },
+  {
+   "id": "term-respiratory-digestive-q13",
+   "n": 13,
+   "keep": false,
+   "q": "Inability to swallow is:",
+   "c": [
+    "Dysphagia",
+    "Aphagia",
+    "Aphonia",
+    "Dysphonia"
+   ],
+   "a": 1,
+   "w": "Aphagia = inability to swallow؛ Dysphagia = difficulty in swallowing.",
+   "p": 8,
+   "t": "mcq"
+  },
+  {
+   "id": "term-respiratory-digestive-q14",
+   "n": 14,
+   "keep": false,
+   "q": "Localised erosions of the gastric mucosa are:",
+   "c": [
+    "Gastric ulcers",
+    "Gastritis",
+    "Gastrocolitis",
+    "Colic"
+   ],
+   "a": 0,
+   "w": "Gastric ulcers = localized erosions of gastric mucosa.",
+   "p": 9,
+   "t": "mcq"
+  },
+  {
+   "id": "term-respiratory-digestive-q15",
+   "n": 15,
+   "keep": false,
+   "q": "Inflammation of stomach and duodenum is:",
+   "c": [
+    "Gastroduodenitis",
+    "Gastrocolitis",
+    "Gastroenteritis",
+    "Gastritis"
+   ],
+   "a": 0,
+   "w": "Gastroduodenitis = inflammation of stomach and duodenum.",
+   "p": 9,
+   "t": "mcq"
+  },
+  {
+   "id": "term-respiratory-digestive-q16",
+   "n": 16,
+   "keep": false,
+   "q": "Formation of an abdominal anus by bringing a loop of the colon to the surface of the abdomen is:",
+   "c": [
+    "Colostomy",
+    "Proctoplasty",
+    "Gastrectomy",
+    "Cholecystectomy"
+   ],
+   "a": 0,
+   "w": "Colostomy = formation of an abdominal anus by bringing a loop of the colon to the surface of abdomen.",
+   "p": 10,
+   "t": "mcq"
+  },
+  {
+   "id": "term-respiratory-digestive-q17",
+   "n": 17,
+   "keep": false,
+   "q": "Black stool, also black vomit, due to blood is:",
+   "c": [
+    "Melena",
+    "Diarrhea",
+    "Colic",
+    "Icterus"
+   ],
+   "a": 0,
+   "w": "Melena = black stool, also black vomit due to blood.",
+   "p": 10,
+   "t": "mcq"
+  },
+  {
+   "id": "term-respiratory-digestive-q18",
+   "n": 18,
+   "keep": false,
+   "q": "Spasm of any tubular hollow organ associated with pain is:",
+   "c": [
+    "Colic",
+    "Colostomy",
+    "Diarrhea",
+    "Melena"
+   ],
+   "a": 0,
+   "w": "Colic = spasm of any tubular hollow organ associated with pain.",
+   "p": 10,
+   "t": "mcq"
+  },
+  {
+   "id": "term-respiratory-digestive-q19",
+   "n": 19,
+   "keep": false,
+   "q": "Yellow discolouration of skin, eyes and membranes due to excess bilirubin is:",
+   "c": [
+    "Icterus / jaundice",
+    "Cyanosis",
+    "Melena",
+    "Purpura"
+   ],
+   "a": 0,
+   "w": "Icterus / jaundice = yellow discoloration of skin, eyes, membranes and secretions due to excess bilirubin in the blood.",
+   "p": 11,
+   "t": "mcq"
+  },
+  {
+   "id": "term-respiratory-digestive-q20",
+   "n": 20,
+   "keep": false,
+   "q": "Pneumonoultramicroscopicsilicovolcanoconiosis is:",
+   "c": [
+    "A lung disease caused by inhaling very fine ash and sand dust",
+    "Inflammation of all sinuses",
+    "A tumour of the lymph tissue",
+    "Loss of the sense of smell"
+   ],
+   "a": 0,
+   "w": "التعريف في آخر الملف: a lung disease caused by inhaling very fine ash and sand dust؛ وpneumono يعني الرئة.",
+   "p": 15,
+   "t": "mcq"
+  }
+ ]
+}

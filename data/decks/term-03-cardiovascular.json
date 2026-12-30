@@ -1,0 +1,99 @@
+{
+ "slug": "term-03-cardiovascular",
+ "title": "Disorders of the cardiovascular system",
+ "subject": "Terminology 1",
+ "subjectSlug": "terminology-1",
+ "original": {
+  "name": "03. Disorders of Cardiovascular System.pdf",
+  "id": "1-5KoNV9AWgzaUq-mCXAy19Umz4mH7CqH"
+ },
+ "deckUrl": "/files/term-03-cardiovascular.pdf",
+ "deckLabel": "PDF",
+ "mindmapUrl": null,
+ "narration": {
+  "lang": "ar",
+  "note": "شرح عربي لكل صفحة، والمصطلح العلمي بالإنجليزي ومعناه بالعربي في نفس الجملة.",
+  "voiceStatus": "pending",
+  "scripts": "tools/narration/term-03-cardiovascular/"
+ },
+ "slides": [
+  {
+   "n": 1,
+   "image": "/derived/term-03-cardiovascular/page-01.jpg",
+   "audio": "",
+   "text": "أول صفحة هي الغلاف: Disorders of the Cardiovascular System، يعني أمراض جهاز القلب والأوعية الدموية، من إعداد Dr Asmaa Radwan من كلية الصيدلة جامعة قناة السويس. مفيش فيها مصطلحات، بس بتحدد إن المحاضرة هتقسم لقلب وشرايين تاجية، وبعدها شرايين وشعيرات وأوردة."
+  },
+  {
+   "n": 2,
+   "image": "/derived/term-03-cardiovascular/page-02.jpg",
+   "audio": "",
+   "text": "الصفحة دي فاصلة مكتوب عليها Cardiovascular System، بتقولك إننا بدأنا الجزء الجديد ده. المحاضرة بعدها مقسمة قسمين: القلب والشرايين التاجية، وبعده الأوعية الدموية بشكل عام."
+  },
+  {
+   "n": 3,
+   "image": "/derived/term-03-cardiovascular/page-03.jpg",
+   "audio": "",
+   "text": "أول قسم: I. Heart and Coronary arteries يعني القلب والشرايين التاجية. Cardiac arrhythmias يعني عدم انتظام ضربات القلب، وبيشمل أي اضطراب في الإيقاع rhythm. Cardiac arrest يعني وقوف القلب عن أداء وظيفته الفعالة. Cardiopulmonary arrest يعني وقوف القلب والرئة مع بعض، وسببه توقف مفاجئ في التنفس والدورة الدموية."
+  },
+  {
+   "n": 4,
+   "image": "/derived/term-03-cardiovascular/page-04.jpg",
+   "audio": "",
+   "text": "الصفحة دي صورة بتوضح coronary artery disease يعني مرض الشرايين التاجية. فوق شريان سليم healthy artery والدم ماشي فيه طبيعي، وتحته شريان متضيّق narrowed artery فيه plaque يعني ترسبات سادت جزء من التجويف، فالدم بقى ماشي بصعوبة obstructed blood flow. وده اللي بيقود لـ atherosclerosis والجلطة."
+  },
+  {
+   "n": 5,
+   "image": "/derived/term-03-cardiovascular/page-05.jpg",
+   "audio": "",
+   "text": "تلات مصطلحات مترابطة. Coronary atherosclerosis يعني تصلب الشرايين التاجية، وهو مرض مزمن فيه ترسبات دهنية lipid deposits على الجدار الداخلي للشرايين. Ischemic heart disease يعني مرض نقص تروية القلب، وفيه نقص واضح في الدم اللي بيوصل لعضلة القلب. Myocardial infarction يعني جلطة القلب، وبيحصل بسبب thrombosis وocclusion في الشريان فبيقطع الدم عن عضلة القلب فجأة."
+  },
+  {
+   "n": 6,
+   "image": "/derived/term-03-cardiovascular/page-06.jpg",
+   "audio": "",
+   "text": "Pericarditis يعني التهاب الغشاء التاموري، وهو الغشاء اللي بيغطي القلب pericardium. لاحظ إن pericardio- يعني الغشاء المحيط بالقلب، واللاحقة -itis يعني التهاب."
+  },
+  {
+   "n": 7,
+   "image": "/derived/term-03-cardiovascular/page-07.jpg",
+   "audio": "",
+   "text": "Endocarditis يعني التهاب البطانة الداخلية للقلب endocardium، وبيوصفها الملف كمرض حاد أو تحت حاد acute or subacute بيسببه organism يعني كائن دقيق معدٍ. الفرق بينها وبين pericarditis إن دي في البطانة الداخلية والتانية في الغشاء الخارجي."
+  },
+  {
+   "n": 8,
+   "image": "/derived/term-03-cardiovascular/page-08.jpg",
+   "audio": "",
+   "text": "صفحة العمليات. Cardiac biopsy يعني أخذ جزء من نسيج القلب للتحليل التشخيصي. Cardiac transplantation أو heart transplantation يعني نقل قلب من متبرع متوفى لمريض عنده فشل قلبي نهائي irreversible cardiac failure. Pericardiectomy يعني استئصال جزء من التامور عشان يتحرر القلب من الالتصاقات اللي بتحاصره. Valvotomy يعني شق في الصمام valve عشان يفتح."
+  },
+  {
+   "n": 9,
+   "image": "/derived/term-03-cardiovascular/page-09.jpg",
+   "audio": "",
+   "text": "صفحة الإجراءات. Cardiac resuscitation يعني إنعاش القلب عن طريق أدوية أو تحفيز كهربائي. Cardiopulmonary resuscitation يعني CPR، إنعاش القلب والرئة مع بعض عن طريق إعادة التنفس والدورة الدموية. Cardiac massage يعني ضغط يدوي على القلب بعد فتح الصدر جراحيًا thoracotomy، وده إجراء طارئ."
+  },
+  {
+   "n": 10,
+   "image": "/derived/term-03-cardiovascular/page-10.jpg",
+   "audio": "",
+   "text": "الصفحة دي أدوات مش مصطلحات مرضية. Stethoscope يعني السماعة الطبية، وهي الأداة اللي بتسمع بيها الأصوات جوه الجسم. Sphygmomanometer يعني جهاز قياس ضغط الدم. لازم تعرف اسمهم بالإنجليزي لأنهم بييجوا في الأسئلة."
+  },
+  {
+   "n": 11,
+   "image": "/derived/term-03-cardiovascular/page-11.jpg",
+   "audio": "",
+   "text": "صفحة الأعراض. Asystole يعني انعدام انقباضات القلب تمامًا. Bradycardia يعني بطء في ضربات القلب. Tachycardia يعني سرعة في الضربات. Palpitation يعني إحساس المريض بخفقان قلبه بنفسه. Anginal syndrome أو angina pectoris يعني نوبة وجع قصيرة بتمتد للكتف والذراعين، وبترتاح بالراحة."
+  },
+  {
+   "n": 12,
+   "image": "/derived/term-03-cardiovascular/page-12.jpg",
+   "audio": "",
+   "text": "دخلنا على II. Arteries, capillaries and Veins يعني الشرايين والشعيرات والأوردة. Embolism يعني انسداد وعاء دموي بجلطة أو أي جسم تاني. Hypertension يعني ارتفاع مرضي في ضغط الدم. Phlebitis يعني التهاب الأوردة. Thrombosis يعني تكوّن جلطات جوه الوعاء بتعطّل الدورة. Thrombophlebitis يعني التهاب في جدار الوريد بسبب عدوى مع تجلط جواه. Varicose vein يعني أوردة متسعة، وأكترها في الأطراف السفلية."
+  },
+  {
+   "n": 13,
+   "image": "/derived/term-03-cardiovascular/page-13.jpg",
+   "audio": "",
+   "text": "آخر صفحة. Operative: embolectomy يعني استئصال الجسم الساد embolus، ممكن مباشرة أو بالقسطرة balloon catheter، وthrombectomy يعني استئصال الجلطة thrombus. Symptomatic: extravasation يعني خروج الدم والسوائل للأنسجة المجاورة، pulse يعني النبض اللي بيتحس بالإصبع، vasoconstriction يعني تضييق الوعاء فبيقل الدم، vasodilatation يعني توسيعه، vasomotor nerve يعني الأعصاب اللي بتتحكم في انقباض الأوعية، وcardiac catheterization يعني إدخال قسطرة للقلب للتشخيص أو العلاج."
+  }
+ ]
+}

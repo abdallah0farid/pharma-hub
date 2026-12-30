@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T14:17:11+02:00",
+ "generatedAt": "2026-12-30T14:18:25+02:00",
  "note": "Abdallah's own question banks, kept exactly as he wrote them: his numbering, his options and his answer key. They are not exam questions set by the doctor.",
  "subjects": [
   {
@@ -273,8 +273,8 @@
      "title": "Disorders of the blood and blood forming organs",
      "file": "04. Disorders of Blood and Blood Forming Organs.pdf",
      "fileId": "11Rq6wjc2BxmsjB9ggTiy5PzVjGstM48U",
-     "questions": 0,
-     "cards": 11
+     "questions": 19,
+     "cards": 37
     },
     {
      "slug": "term-body-fluids-numbers",
@@ -289,8 +289,8 @@
      "title": "Disorders of the cardiovascular system",
      "file": "03. Disorders of Cardiovascular System.pdf",
      "fileId": "1-5KoNV9AWgzaUq-mCXAy19Umz4mH7CqH",
-     "questions": 0,
-     "cards": 13
+     "questions": 20,
+     "cards": 37
     },
     {
      "slug": "term-introduction",
@@ -321,8 +321,8 @@
      "title": "Disorders of the respiratory and digestive systems",
      "file": "05. Disorders Respiratory & Digestive Systems.pdf",
      "fileId": "1mfHEi9zSZINzqecGT_msNwHv4FSFhEMl",
-     "questions": 0,
-     "cards": 12
+     "questions": 20,
+     "cards": 42
     },
     {
      "slug": "term-specialists",
@@ -337,7 +337,7 @@
  ],
  "totals": {
   "lectures": 37,
-  "questions": 452,
-  "cards": 739
+  "questions": 511,
+  "cards": 819
  }
 }

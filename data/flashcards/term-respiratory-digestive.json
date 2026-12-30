@@ -65,6 +65,156 @@
    "n": 12,
    "f": "Hypoxia / anoxia",
    "b": "Decreased oxygen in organs and tissues / absence or severe deficiency of oxygen reaching tissues"
+  },
+  {
+   "n": 13,
+   "f": "Anosmia",
+   "b": "Absence of the sense of smell"
+  },
+  {
+   "n": 14,
+   "f": "Epistaxis",
+   "b": "Nose bleeding"
+  },
+  {
+   "n": 15,
+   "f": "Pansinusitis",
+   "b": "Inflammation of all the sinuses"
+  },
+  {
+   "n": 16,
+   "f": "Sinusitis",
+   "b": "Inflammation of a sinus or sinuses"
+  },
+  {
+   "n": 17,
+   "f": "Aphonia",
+   "b": "Loss of voice due to local disease or injury to the laryngeal nerve"
+  },
+  {
+   "n": 18,
+   "f": "Dysphonia",
+   "b": "Difficulty in speaking"
+  },
+  {
+   "n": 19,
+   "f": "Anoxia",
+   "b": "Absence or deficiency of oxygen reaching the tissues; severe hypoxia"
+  },
+  {
+   "n": 20,
+   "f": "Apnea",
+   "b": "Temporary absence of respiration"
+  },
+  {
+   "n": 21,
+   "f": "Cyanosis",
+   "b": "Bluish colour of the skin due to deficient oxygenation"
+  },
+  {
+   "n": 22,
+   "f": "Hemoptysis",
+   "b": "Expectoration of blood"
+  },
+  {
+   "n": 23,
+   "f": "Hyperpnea",
+   "b": "Respirations increased in rate and depth"
+  },
+  {
+   "n": 24,
+   "f": "Hypoxia",
+   "b": "Decreased amount of oxygen in organs and tissues"
+  },
+  {
+   "n": 25,
+   "f": "Orthopnea",
+   "b": "Breathing only possible when the person sits or stands"
+  },
+  {
+   "n": 26,
+   "f": "Dental caries",
+   "b": "Localised progressive decay of tooth structure"
+  },
+  {
+   "n": 27,
+   "f": "Gingivitis",
+   "b": "Inflammation of the gums"
+  },
+  {
+   "n": 28,
+   "f": "Tonsillectomy",
+   "b": "Removal of tonsils"
+  },
+  {
+   "n": 29,
+   "f": "Adenoidectomy",
+   "b": "Removal of adenoids"
+  },
+  {
+   "n": 30,
+   "f": "Aphagia",
+   "b": "Inability to swallow"
+  },
+  {
+   "n": 31,
+   "f": "Dysphagia",
+   "b": "Difficulty in swallowing"
+  },
+  {
+   "n": 32,
+   "f": "Gastric ulcers",
+   "b": "Localised erosions of the gastric mucosa"
+  },
+  {
+   "n": 33,
+   "f": "Gastrocolitis",
+   "b": "Inflammation of stomach and colon"
+  },
+  {
+   "n": 34,
+   "f": "Gastroduodenitis",
+   "b": "Inflammation of stomach and duodenum"
+  },
+  {
+   "n": 35,
+   "f": "Gastroenteritis",
+   "b": "Inflammation of stomach and intestine"
+  },
+  {
+   "n": 36,
+   "f": "Colostomy",
+   "b": "Formation of an abdominal anus by bringing a loop of the colon to the surface of the abdomen"
+  },
+  {
+   "n": 37,
+   "f": "Colic",
+   "b": "Spasm of any tubular hollow organ associated with pain"
+  },
+  {
+   "n": 38,
+   "f": "Diarrhea",
+   "b": "Frequency of bowel action with soft or liquid stools"
+  },
+  {
+   "n": 39,
+   "f": "Melena",
+   "b": "Black stool, also black vomit, due to blood"
+  },
+  {
+   "n": 40,
+   "f": "Pancreatectomy",
+   "b": "Partial or total removal of the pancreas"
+  },
+  {
+   "n": 41,
+   "f": "Icterus / jaundice",
+   "b": "Yellow discolouration of skin, eyes, membranes and secretions due to excess bilirubin in the blood"
+  },
+  {
+   "n": 42,
+   "f": "Pneumonoultramicroscopicsilicovolcanoconiosis",
+   "b": "A lung disease caused by inhaling very fine ash and sand dust"
   }
  ]
 }
