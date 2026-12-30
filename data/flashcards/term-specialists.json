@@ -80,6 +80,156 @@
    "n": 15,
    "f": "Otorhinolaryngologist",
    "b": "Ear, nose and throat (ENT) specialist."
+  },
+  {
+   "n": 16,
+   "f": "Cardiovascular surgeon",
+   "b": "Surgeon specialising in surgery of the cardiovascular system"
+  },
+  {
+   "n": 17,
+   "f": "Dentist / oral (maxillofacial) surgeon",
+   "b": "Dentist who specialises in surgery of the mouth and jaw"
+  },
+  {
+   "n": 18,
+   "f": "Dermatologist",
+   "b": "Diagnoses and treats diseases and conditions of the skin, hair or nails"
+  },
+  {
+   "n": 19,
+   "f": "Emergency medicine specialist (ER doctor)",
+   "b": "Specialises in emergency care and can refer people to other professionals"
+  },
+  {
+   "n": 20,
+   "f": "Endocrinologist",
+   "b": "Diagnoses and treats diseases of the endocrine glands that regulate hormones"
+  },
+  {
+   "n": 21,
+   "f": "Gastroenterologist (GI doctor)",
+   "b": "Diagnoses and treats diseases of the digestive system and related organs"
+  },
+  {
+   "n": 22,
+   "f": "Hematologist",
+   "b": "Diagnoses and treats blood-related diseases such as anaemia, clotting disorders and leukaemia"
+  },
+  {
+   "n": 23,
+   "f": "Infectious disease specialist",
+   "b": "Specialises in complex or chronic infections"
+  },
+  {
+   "n": 24,
+   "f": "Internal medicine physician (internist)",
+   "b": "Diagnoses and treats a wide range of conditions of internal body structures in adults"
+  },
+  {
+   "n": 25,
+   "f": "Medical geneticist",
+   "b": "Diagnoses and treats genetic disorders such as cystic fibrosis, sickle cell disease and haemophilia"
+  },
+  {
+   "n": 26,
+   "f": "Neurosurgeon",
+   "b": "Specialises in surgery of the nervous system"
+  },
+  {
+   "n": 27,
+   "f": "Oncologist",
+   "b": "Diagnoses and treats cancer and other tumours, including chemotherapy"
+  },
+  {
+   "n": 28,
+   "f": "Ophthalmologist",
+   "b": "Medical doctor specialising in the diagnosis and treatment of eye problems, diseases and injuries"
+  },
+  {
+   "n": 29,
+   "f": "Orthopedic specialist / orthopedic surgeon",
+   "b": "Diagnoses and treats musculoskeletal disease including bone, muscle and joint surgery"
+  },
+  {
+   "n": 30,
+   "f": "Clinical pathologist",
+   "b": "Specialises in examination of blood samples to diagnose disease"
+  },
+  {
+   "n": 31,
+   "f": "Pediatrician",
+   "b": "Specialises in the care and treatment of toddlers, children, adolescents and young adults"
+  },
+  {
+   "n": 32,
+   "f": "Neonatologist",
+   "b": "Paediatric doctor specialising in disorders of newborns"
+  },
+  {
+   "n": 33,
+   "f": "Physical therapist",
+   "b": "Evaluates physical problems and injuries, educates and provides rehabilitation to regain function after surgery, stroke or injury"
+  },
+  {
+   "n": 34,
+   "f": "Occupational therapist",
+   "b": "Health and rehabilitation professional helping people regain and build skills for independent functioning"
+  },
+  {
+   "n": 35,
+   "f": "Plastic / cosmetic surgeon",
+   "b": "Surgery that improves or reshapes normal body structures to improve appearance and self-esteem"
+  },
+  {
+   "n": 36,
+   "f": "Psychiatrist",
+   "b": "Diagnoses and treats mental health problems such as depression and schizophrenia"
+  },
+  {
+   "n": 37,
+   "f": "Psychologist",
+   "b": "Health professional with training and expertise in human behaviour and psychological health"
+  },
+  {
+   "n": 38,
+   "f": "Pulmonologist",
+   "b": "Specialises in diagnosis and treatment of lung diseases such as asthma, emphysema or pneumonia"
+  },
+  {
+   "n": 39,
+   "f": "Radiation oncologist",
+   "b": "Uses radiation therapies such as radioisotopes to treat people with cancer"
+  },
+  {
+   "n": 40,
+   "f": "Diagnostic radiologist",
+   "b": "Performs imaging tests such as X-rays, ultrasounds and MRIs, and may supervise CT scans"
+  },
+  {
+   "n": 41,
+   "f": "Rheumatologist",
+   "b": "Diagnoses and treats diseases of the joints, especially of immune origin"
+  },
+  {
+   "n": 42,
+   "f": "Thoracic surgeon",
+   "b": "Surgeon specialising further in chest, heart and lung surgery"
+  },
+  {
+   "n": 43,
+   "f": "Urologist",
+   "b": "Diagnoses and treats diseases of the urinary system in men and women and disorders of the male reproductive system"
+  },
+  {
+   "n": 44,
+   "f": "Venerologist",
+   "b": "Physician specialising in venereal diseases"
+  },
+  {
+   "n": 45,
+   "f": "Vascular surgeon",
+   "b": "Diagnoses, medically manages and surgically treats diseases of the blood vessels"
   }
  ]
 }

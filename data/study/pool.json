@@ -8265,5 +8265,746 @@
 "a": 0,
 "w": "Hemoptysis = expectoration of blood.",
 "p": 5
+},
+{
+"id": "term-skin-breast-q1",
+"slug": "term-skin-breast",
+"title": "Disorders of the skin and breast",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "15Eox2nB7M4F7ao2nUPxyDcOv1SSzpH88",
+"q": "Acne is an inflammatory condition of the:",
+"t": "mcq",
+"c": [
+"Sebaceous glands",
+"Nail bed",
+"Hair follicles only",
+"Sweat ducts"
+],
+"a": 0,
+"w": "Acne = inflammatory condition of sebaceous glands.",
+"p": 9
+},
+{
+"id": "term-skin-breast-q10",
+"slug": "term-skin-breast",
+"title": "Disorders of the skin and breast",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "15Eox2nB7M4F7ao2nUPxyDcOv1SSzpH88",
+"q": "Diffuse redness of the skin is:",
+"t": "mcq",
+"c": [
+"Erythema",
+"Ecchymosis",
+"Macule",
+"Albinism"
+],
+"a": 0,
+"w": "Erythema = diffuse redness of skin.",
+"p": 11
+},
+{
+"id": "term-skin-breast-q11",
+"slug": "term-skin-breast",
+"title": "Disorders of the skin and breast",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "15Eox2nB7M4F7ao2nUPxyDcOv1SSzpH88",
+"q": "Absence of a breast is:",
+"t": "mcq",
+"c": [
+"Amastia",
+"Athelia",
+"Hypermastia",
+"Hypomastia"
+],
+"a": 0,
+"w": "Amastia = absence of a breast؛ Athelia = absence of a breast nipple.",
+"p": 13
+},
+{
+"id": "term-skin-breast-q12",
+"slug": "term-skin-breast",
+"title": "Disorders of the skin and breast",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "15Eox2nB7M4F7ao2nUPxyDcOv1SSzpH88",
+"q": "Absence of the breast nipple is:",
+"t": "mcq",
+"c": [
+"Athelia",
+"Amastia",
+"Thelitis",
+"Areola"
+],
+"a": 0,
+"w": "Athelia = absence of a breast nipple.",
+"p": 13
+},
+{
+"id": "term-skin-breast-q13",
+"slug": "term-skin-breast",
+"title": "Disorders of the skin and breast",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "15Eox2nB7M4F7ao2nUPxyDcOv1SSzpH88",
+"q": "Inflammation of the nipple is:",
+"t": "mcq",
+"c": [
+"Thelitis",
+"Mastitis",
+"Athelia",
+"Onychia"
+],
+"a": 0,
+"w": "Thelitis = inflammation of the nipple.",
+"p": 13
+},
+{
+"id": "term-skin-breast-q14",
+"slug": "term-skin-breast",
+"title": "Disorders of the skin and breast",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "15Eox2nB7M4F7ao2nUPxyDcOv1SSzpH88",
+"q": "Abnormally large breast is:",
+"t": "mcq",
+"c": [
+"Hypermastia",
+"Hypomastia",
+"Amastia",
+"Mastalgia"
+],
+"a": 0,
+"w": "Hypermastia = abnormally large breast؛ Hypomastia = abnormally small breast.",
+"p": 13
+},
+{
+"id": "term-skin-breast-q15",
+"slug": "term-skin-breast",
+"title": "Disorders of the skin and breast",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "15Eox2nB7M4F7ao2nUPxyDcOv1SSzpH88",
+"q": "Breast pain occurring in the premenstrual period is:",
+"t": "mcq",
+"c": [
+"Mastalgia / mastodynia",
+"Thelitis",
+"Mastoplasty",
+"Hypermastia"
+],
+"a": 0,
+"w": "Mastalgia / mastodynia = breast pain occurring in premenstrual period and other disorders.",
+"p": 13
+},
+{
+"id": "term-skin-breast-q16",
+"slug": "term-skin-breast",
+"title": "Disorders of the skin and breast",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "15Eox2nB7M4F7ao2nUPxyDcOv1SSzpH88",
+"q": "Surgical reconstruction of the breast is:",
+"t": "mcq",
+"c": [
+"Mastoplasty",
+"Mastectomy",
+"Mastalgia",
+"Thelitis"
+],
+"a": 0,
+"w": "Mastoplasty / mammaplasty = surgical reconstruction of the breast؛ Mastectomy = removal of the breast.",
+"p": 13
+},
+{
+"id": "term-skin-breast-q2",
+"slug": "term-skin-breast",
+"title": "Disorders of the skin and breast",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "15Eox2nB7M4F7ao2nUPxyDcOv1SSzpH88",
+"q": "A congenital lack of normal skin pigment is:",
+"t": "mcq",
+"c": [
+"Albinism",
+"Leukoderma",
+"Vitiligo",
+"Erythema"
+],
+"a": 0,
+"w": "Albinism = a congenital lack of normal skin pigment؛ Leukoderma = white patches due to local absence of pigment.",
+"p": 9
+},
+{
+"id": "term-skin-breast-q3",
+"slug": "term-skin-breast",
+"title": "Disorders of the skin and breast",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "15Eox2nB7M4F7ao2nUPxyDcOv1SSzpH88",
+"q": "Loss of hair is:",
+"t": "mcq",
+"c": [
+"Alopecia",
+"Onychia",
+"Eczema",
+"Thelitis"
+],
+"a": 0,
+"w": "Alopecia = loss of hair.",
+"p": 9
+},
+{
+"id": "term-skin-breast-q4",
+"slug": "term-skin-breast",
+"title": "Disorders of the skin and breast",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "15Eox2nB7M4F7ao2nUPxyDcOv1SSzpH88",
+"q": "Inflammation of skin and subcutaneous tissue with or without pus formation is:",
+"t": "mcq",
+"c": [
+"Cellulites",
+"Dermatitis",
+"Eczema",
+"Gangrene"
+],
+"a": 0,
+"w": "Cellulites = inflammation of skin and subcutaneous tissue with or without formation of pus.",
+"p": 9
+},
+{
+"id": "term-skin-breast-q5",
+"slug": "term-skin-breast",
+"title": "Disorders of the skin and breast",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "15Eox2nB7M4F7ao2nUPxyDcOv1SSzpH88",
+"q": "A form of necrosis of tissue is:",
+"t": "mcq",
+"c": [
+"Gangrene",
+"Eczema",
+"Epidermophytosis",
+"Eruption"
+],
+"a": 0,
+"w": "Gangrene = a form of necrosis.",
+"p": 9
+},
+{
+"id": "term-skin-breast-q6",
+"slug": "term-skin-breast",
+"title": "Disorders of the skin and breast",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "15Eox2nB7M4F7ao2nUPxyDcOv1SSzpH88",
+"q": "Inflammation of the nail bed is:",
+"t": "mcq",
+"c": [
+"Onychia",
+"Thelitis",
+"Alopecia",
+"Dermatitis"
+],
+"a": 0,
+"w": "Onychia = inflammation of the nail bed.",
+"p": 9
+},
+{
+"id": "term-skin-breast-q7",
+"slug": "term-skin-breast",
+"title": "Disorders of the skin and breast",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "15Eox2nB7M4F7ao2nUPxyDcOv1SSzpH88",
+"q": "A purple spot in the skin due to bleeding is:",
+"t": "mcq",
+"c": [
+"Ecchymosis",
+"Erythema",
+"Macule",
+"Petechiae"
+],
+"a": 0,
+"w": "Ecchymosis = purple spot in the skin due to bleeding.",
+"p": 11
+},
+{
+"id": "term-skin-breast-q8",
+"slug": "term-skin-breast",
+"title": "Disorders of the skin and breast",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "15Eox2nB7M4F7ao2nUPxyDcOv1SSzpH88",
+"q": "Pin-size haemorrhagic spots in the skin are:",
+"t": "mcq",
+"c": [
+"Petechiae",
+"Macules",
+"Vesicles",
+"Ecchymoses"
+],
+"a": 0,
+"w": "Petechiae = pin size hemorrhagic spots in the skin.",
+"p": 11
+},
+{
+"id": "term-skin-breast-q9",
+"slug": "term-skin-breast",
+"title": "Disorders of the skin and breast",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "15Eox2nB7M4F7ao2nUPxyDcOv1SSzpH88",
+"q": "Formation of blisters is:",
+"t": "mcq",
+"c": [
+"Vesiculation",
+"Eruption",
+"Erythema",
+"Macule"
+],
+"a": 0,
+"w": "Vesiculation = formation of blisters.",
+"p": 11
+},
+{
+"id": "term-specialists-q1",
+"slug": "term-specialists",
+"title": "Medical specialists and their specialities",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "15Eox2nB7M4F7ao2nUPxyDcOv1SSzpH88",
+"q": "A physician who treats people addicted to alcohol, medicines or illegal drugs is:",
+"t": "mcq",
+"c": [
+"Addiction psychiatrist",
+"Psychiatrist",
+"Neurologist",
+"Internist"
+],
+"a": 0,
+"w": "Addiction psychiatrist = physician specializes in the treatment of people who have addictions to substances like alcohol, medicines, or illegal drugs.",
+"p": 2
+},
+{
+"id": "term-specialists-q10",
+"slug": "term-specialists",
+"title": "Medical specialists and their specialities",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "15Eox2nB7M4F7ao2nUPxyDcOv1SSzpH88",
+"q": "Care of a pregnant woman from conception through delivery and postpartum is the role of the:",
+"t": "mcq",
+"c": [
+"Obstetrician",
+"Gynecologist",
+"Neonatologist",
+"Paediatrician"
+],
+"a": 0,
+"w": "Obstetrician = doctor who specializes in the care of pregnant women, from conception through delivery and postpartum.",
+"p": 4
+},
+{
+"id": "term-specialists-q11",
+"slug": "term-specialists",
+"title": "Medical specialists and their specialities",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "15Eox2nB7M4F7ao2nUPxyDcOv1SSzpH88",
+"q": "Anaemia, blood-clotting disorders and leukaemia are treated by the:",
+"t": "mcq",
+"c": [
+"Hematologist",
+"Oncologist",
+"Immunologist",
+"Vascular surgeon"
+],
+"a": 0,
+"w": "Hematologist = doctor who specializes in the diagnosis and treatment of blood-related diseases.",
+"p": 4
+},
+{
+"id": "term-specialists-q12",
+"slug": "term-specialists",
+"title": "Medical specialists and their specialities",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "15Eox2nB7M4F7ao2nUPxyDcOv1SSzpH88",
+"q": "Cystic fibrosis, sickle cell disease and haemophilia are treated by the:",
+"t": "mcq",
+"c": [
+"Medical geneticist",
+"Paediatrician",
+"Hematologist",
+"Internist"
+],
+"a": 0,
+"w": "Medical geneticist = doctors specializing in the diagnosis and treatment of genetic disorders, such as cystic fibrosis, sickle cell disease, and haemophilia.",
+"p": 5
+},
+{
+"id": "term-specialists-q13",
+"slug": "term-specialists",
+"title": "Medical specialists and their specialities",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "15Eox2nB7M4F7ao2nUPxyDcOv1SSzpH88",
+"q": "Chronic kidney disease and inflammation of the kidneys are treated by the:",
+"t": "mcq",
+"c": [
+"Nephrologist",
+"Urologist",
+"Hepatologist",
+"Endocrinologist"
+],
+"a": 0,
+"w": "Nephrologist = specializes in the diagnosis and treatment of diseases of the kidney and urinary system.",
+"p": 5
+},
+{
+"id": "term-specialists-q14",
+"slug": "term-specialists",
+"title": "Medical specialists and their specialities",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "15Eox2nB7M4F7ao2nUPxyDcOv1SSzpH88",
+"q": "Surgery of the nervous system is performed by the:",
+"t": "mcq",
+"c": [
+"Neurosurgeon",
+"Neurologist",
+"Orthopedic surgeon",
+"Thoracic surgeon"
+],
+"a": 0,
+"w": "Neurosurgeon specializes in surgeries of the nervous system؛ Neurologist بيشخص ويعالج من غير جراحة.",
+"p": 5
+},
+{
+"id": "term-specialists-q15",
+"slug": "term-specialists",
+"title": "Medical specialists and their specialities",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "15Eox2nB7M4F7ao2nUPxyDcOv1SSzpH88",
+"q": "Examination of blood samples to diagnose disease is the role of the:",
+"t": "mcq",
+"c": [
+"Clinical pathologist",
+"Forensic pathologist",
+"Hematologist",
+"Radiologist"
+],
+"a": 0,
+"w": "Clinical pathologist specializes in examination of blood samples to diagnose diseases.",
+"p": 7
+},
+{
+"id": "term-specialists-q16",
+"slug": "term-specialists",
+"title": "Medical specialists and their specialities",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "15Eox2nB7M4F7ao2nUPxyDcOv1SSzpH88",
+"q": "Disorders of newborns are treated by the:",
+"t": "mcq",
+"c": [
+"Neonatologist",
+"Paediatrician",
+"Obstetrician",
+"Internist"
+],
+"a": 0,
+"w": "Neonatologist = the pediatric medical doctor who specializes in the diagnosis and treatment of disorders in newborns.",
+"p": 7
+},
+{
+"id": "term-specialists-q17",
+"slug": "term-specialists",
+"title": "Medical specialists and their specialities",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "15Eox2nB7M4F7ao2nUPxyDcOv1SSzpH88",
+"q": "A professional who evaluates injuries and provides rehabilitation to regain function after surgery or stroke is a:",
+"t": "mcq",
+"c": [
+"Physical therapist",
+"Occupational therapist",
+"Radiologist",
+"Surgeon"
+],
+"a": 0,
+"w": "Physical therapist = evaluates physical problems and injuries, then provides education and rehabilitation to promote health and physical function.",
+"p": 7
+},
+{
+"id": "term-specialists-q18",
+"slug": "term-specialists",
+"title": "Medical specialists and their specialities",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "15Eox2nB7M4F7ao2nUPxyDcOv1SSzpH88",
+"q": "Surgery that reshapes normal body structures to improve appearance and self-esteem is done by the:",
+"t": "mcq",
+"c": [
+"Plastic (cosmetic) surgeon",
+"Thoracic surgeon",
+"Vascular surgeon",
+"Orthopedic surgeon"
+],
+"a": 0,
+"w": "Plastic surgeon / cosmetic surgeon = doctor specializing in surgery that improves or reshapes normal structures of the body to improve appearance and self-esteem.",
+"p": 8
+},
+{
+"id": "term-specialists-q19",
+"slug": "term-specialists",
+"title": "Medical specialists and their specialities",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "15Eox2nB7M4F7ao2nUPxyDcOv1SSzpH88",
+"q": "Lung diseases such as asthma, emphysema and pneumonia are treated by the:",
+"t": "mcq",
+"c": [
+"Pulmonologist",
+"Cardiologist",
+"Thoracic surgeon",
+"Allergist"
+],
+"a": 0,
+"w": "Pulmonologists = doctors who further specialize in the diagnosis and treatment of lung diseases, such as asthma, emphysema, or pneumonia.",
+"p": 8
+},
+{
+"id": "term-specialists-q2",
+"slug": "term-specialists",
+"title": "Medical specialists and their specialities",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "15Eox2nB7M4F7ao2nUPxyDcOv1SSzpH88",
+"q": "Which specialist diagnoses and treats diseases of the immune system and allergic disorders?",
+"t": "mcq",
+"c": [
+"Allergist / immunologist",
+"Hematologist",
+"Endocrinologist",
+"Rheumatologist"
+],
+"a": 0,
+"w": "Allergist / immunologist = physician specializes in the diagnosis and treatment of allergic disorders or diseases of immune system.",
+"p": 2
+},
+{
+"id": "term-specialists-q20",
+"slug": "term-specialists",
+"title": "Medical specialists and their specialities",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "15Eox2nB7M4F7ao2nUPxyDcOv1SSzpH88",
+"q": "Using radioisotopes to treat cancer is the role of the:",
+"t": "mcq",
+"c": [
+"Radiation oncologist",
+"Diagnostic radiologist",
+"Oncologist",
+"Surgeon"
+],
+"a": 0,
+"w": "Radiation oncologist = doctors specializing in using different radiation therapies (like radioisotopes) to treat people who have cancer.",
+"p": 8
+},
+{
+"id": "term-specialists-q21",
+"slug": "term-specialists",
+"title": "Medical specialists and their specialities",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "15Eox2nB7M4F7ao2nUPxyDcOv1SSzpH88",
+"q": "X-rays, ultrasounds and MRIs are performed or supervised by the:",
+"t": "mcq",
+"c": [
+"Diagnostic radiologist",
+"Radiation oncologist",
+"Pathologist",
+"Cardiologist"
+],
+"a": 0,
+"w": "Diagnostic radiologist = doctor who does imaging tests, like X-rays, ultrasounds, and MRIs.",
+"p": 8
+},
+{
+"id": "term-specialists-q22",
+"slug": "term-specialists",
+"title": "Medical specialists and their specialities",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "15Eox2nB7M4F7ao2nUPxyDcOv1SSzpH88",
+"q": "Diseases of the joints, especially of immune origin, are treated by the:",
+"t": "mcq",
+"c": [
+"Rheumatologist",
+"Orthopedic surgeon",
+"Vascular surgeon",
+"Neurologist"
+],
+"a": 0,
+"w": "Rheumatologists = medical doctors who specialize in the diagnosis and treatment of diseases of the joints especially of immune origin.",
+"p": 9
+},
+{
+"id": "term-specialists-q23",
+"slug": "term-specialists",
+"title": "Medical specialists and their specialities",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "15Eox2nB7M4F7ao2nUPxyDcOv1SSzpH88",
+"q": "Venereal diseases are the speciality of the:",
+"t": "mcq",
+"c": [
+"Venerologist",
+"Urologist",
+"Gynecologist",
+"Dermatologist"
+],
+"a": 0,
+"w": "Venerologist = physician specializing in venereal diseases؛ Urologist بيشمل الجهاز البولي وأمراض الجهاز التناسلي الذكري.",
+"p": 9
+},
+{
+"id": "term-specialists-q3",
+"slug": "term-specialists",
+"title": "Medical specialists and their specialities",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "15Eox2nB7M4F7ao2nUPxyDcOv1SSzpH88",
+"q": "Managing breathing, heartbeat, circulation, temperature and consciousness during surgery is the role of the:",
+"t": "mcq",
+"c": [
+"Anesthesiologist",
+"Cardiologist",
+"Surgeon",
+"Internist"
+],
+"a": 0,
+"w": "Anesthesiologist = specialises in anaesthesia administration and managing the body's vital functions during surgical procedures.",
+"p": 2
+},
+{
+"id": "term-specialists-q4",
+"slug": "term-specialists",
+"title": "Medical specialists and their specialities",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "15Eox2nB7M4F7ao2nUPxyDcOv1SSzpH88",
+"q": "A specialist who identifies, diagnoses and treats hearing disorders and balance problems is an:",
+"t": "mcq",
+"c": [
+"Audiologist",
+"Ophthalmologist",
+"ENT specialist",
+"Neurologist"
+],
+"a": 0,
+"w": "Audiologists = physician trained to identify, diagnose, measure, and treat hearing disorders or balance problems.",
+"p": 2
+},
+{
+"id": "term-specialists-q5",
+"slug": "term-specialists",
+"title": "Medical specialists and their specialities",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "15Eox2nB7M4F7ao2nUPxyDcOv1SSzpH88",
+"q": "Surgery of the mouth and jaw is done by the:",
+"t": "mcq",
+"c": [
+"Oral (maxillofacial) surgeon",
+"Plastic surgeon",
+"Thoracic surgeon",
+"Vascular surgeon"
+],
+"a": 0,
+"w": "Oral surgeon (maxillofacial surgeon) is a dentist specialising in surgery of the mouth and jaw.",
+"p": 3
+},
+{
+"id": "term-specialists-q6",
+"slug": "term-specialists",
+"title": "Medical specialists and their specialities",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "15Eox2nB7M4F7ao2nUPxyDcOv1SSzpH88",
+"q": "Diseases of the endocrine glands that regulate hormones are treated by the:",
+"t": "mcq",
+"c": [
+"Endocrinologist",
+"Nephrologist",
+"Hematologist",
+"Gastroenterologist"
+],
+"a": 0,
+"w": "Endocrinologist = specializes in the diagnosis and treatment of diseases of the endocrine glands that regulate hormones.",
+"p": 3
+},
+{
+"id": "term-specialists-q7",
+"slug": "term-specialists",
+"title": "Medical specialists and their specialities",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "15Eox2nB7M4F7ao2nUPxyDcOv1SSzpH88",
+"q": "A doctor trained to examine tissue samples and perform autopsies when crimes are suspected is a:",
+"t": "mcq",
+"c": [
+"Forensic pathologist",
+"Clinical pathologist",
+"Radiologist",
+"Oncologist"
+],
+"a": 0,
+"w": "Forensic pathologist = doctors trained to examine tissue samples and perform autopsies to find clues about the cause of death when crimes are suspected.",
+"p": 3
+},
+{
+"id": "term-specialists-q8",
+"slug": "term-specialists",
+"title": "Medical specialists and their specialities",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "15Eox2nB7M4F7ao2nUPxyDcOv1SSzpH88",
+"q": "A GI doctor who further specialises in liver diseases such as hepatitis or cirrhosis is a:",
+"t": "mcq",
+"c": [
+"Hepatologist",
+"Nephrologist",
+"Hematologist",
+"Pulmonologist"
+],
+"a": 0,
+"w": "Hepatologist is a GI doctor who further specializes in the diagnosis and treatment of diseases of the liver.",
+"p": 4
+},
+{
+"id": "term-specialists-q9",
+"slug": "term-specialists",
+"title": "Medical specialists and their specialities",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "15Eox2nB7M4F7ao2nUPxyDcOv1SSzpH88",
+"q": "A doctor who treats most conditions, does not specialise, and mostly refers to specialists is a:",
+"t": "mcq",
+"c": [
+"General practitioner",
+"Internist",
+"Emergency physician",
+"Family surgeon"
+],
+"a": 0,
+"w": "General practitioner (GP) = diagnoses and treats most types of health conditions and does not specialize in any particular area.",
+"p": 4
 }
 ]

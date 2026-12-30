@@ -1,0 +1,379 @@
+{
+ "slug": "term-specialists",
+ "title": "Medical specialists and their specialities",
+ "subject": "Terminology 1",
+ "subjectSlug": "terminology-1",
+ "file": "Lecture 6 Misc.pdf",
+ "fileId": "15Eox2nB7M4F7ao2nUPxyDcOv1SSzpH88",
+ "note": "Abdallah's own question banks, kept exactly as he wrote them: his numbering, his options and his answer key. They are not exam questions set by the doctor.",
+ "questions": [
+  {
+   "id": "term-specialists-q1",
+   "n": 1,
+   "keep": false,
+   "q": "A physician who treats people addicted to alcohol, medicines or illegal drugs is:",
+   "c": [
+    "Addiction psychiatrist",
+    "Psychiatrist",
+    "Neurologist",
+    "Internist"
+   ],
+   "a": 0,
+   "w": "Addiction psychiatrist = physician specializes in the treatment of people who have addictions to substances like alcohol, medicines, or illegal drugs.",
+   "p": 2,
+   "t": "mcq"
+  },
+  {
+   "id": "term-specialists-q2",
+   "n": 2,
+   "keep": false,
+   "q": "Which specialist diagnoses and treats diseases of the immune system and allergic disorders?",
+   "c": [
+    "Allergist / immunologist",
+    "Hematologist",
+    "Endocrinologist",
+    "Rheumatologist"
+   ],
+   "a": 0,
+   "w": "Allergist / immunologist = physician specializes in the diagnosis and treatment of allergic disorders or diseases of immune system.",
+   "p": 2,
+   "t": "mcq"
+  },
+  {
+   "id": "term-specialists-q3",
+   "n": 3,
+   "keep": false,
+   "q": "Managing breathing, heartbeat, circulation, temperature and consciousness during surgery is the role of the:",
+   "c": [
+    "Anesthesiologist",
+    "Cardiologist",
+    "Surgeon",
+    "Internist"
+   ],
+   "a": 0,
+   "w": "Anesthesiologist = specialises in anaesthesia administration and managing the body's vital functions during surgical procedures.",
+   "p": 2,
+   "t": "mcq"
+  },
+  {
+   "id": "term-specialists-q4",
+   "n": 4,
+   "keep": false,
+   "q": "A specialist who identifies, diagnoses and treats hearing disorders and balance problems is an:",
+   "c": [
+    "Audiologist",
+    "Ophthalmologist",
+    "ENT specialist",
+    "Neurologist"
+   ],
+   "a": 0,
+   "w": "Audiologists = physician trained to identify, diagnose, measure, and treat hearing disorders or balance problems.",
+   "p": 2,
+   "t": "mcq"
+  },
+  {
+   "id": "term-specialists-q5",
+   "n": 5,
+   "keep": false,
+   "q": "Surgery of the mouth and jaw is done by the:",
+   "c": [
+    "Oral (maxillofacial) surgeon",
+    "Plastic surgeon",
+    "Thoracic surgeon",
+    "Vascular surgeon"
+   ],
+   "a": 0,
+   "w": "Oral surgeon (maxillofacial surgeon) is a dentist specialising in surgery of the mouth and jaw.",
+   "p": 3,
+   "t": "mcq"
+  },
+  {
+   "id": "term-specialists-q6",
+   "n": 6,
+   "keep": false,
+   "q": "Diseases of the endocrine glands that regulate hormones are treated by the:",
+   "c": [
+    "Endocrinologist",
+    "Nephrologist",
+    "Hematologist",
+    "Gastroenterologist"
+   ],
+   "a": 0,
+   "w": "Endocrinologist = specializes in the diagnosis and treatment of diseases of the endocrine glands that regulate hormones.",
+   "p": 3,
+   "t": "mcq"
+  },
+  {
+   "id": "term-specialists-q7",
+   "n": 7,
+   "keep": false,
+   "q": "A doctor trained to examine tissue samples and perform autopsies when crimes are suspected is a:",
+   "c": [
+    "Forensic pathologist",
+    "Clinical pathologist",
+    "Radiologist",
+    "Oncologist"
+   ],
+   "a": 0,
+   "w": "Forensic pathologist = doctors trained to examine tissue samples and perform autopsies to find clues about the cause of death when crimes are suspected.",
+   "p": 3,
+   "t": "mcq"
+  },
+  {
+   "id": "term-specialists-q8",
+   "n": 8,
+   "keep": false,
+   "q": "A GI doctor who further specialises in liver diseases such as hepatitis or cirrhosis is a:",
+   "c": [
+    "Hepatologist",
+    "Nephrologist",
+    "Hematologist",
+    "Pulmonologist"
+   ],
+   "a": 0,
+   "w": "Hepatologist is a GI doctor who further specializes in the diagnosis and treatment of diseases of the liver.",
+   "p": 4,
+   "t": "mcq"
+  },
+  {
+   "id": "term-specialists-q9",
+   "n": 9,
+   "keep": false,
+   "q": "A doctor who treats most conditions, does not specialise, and mostly refers to specialists is a:",
+   "c": [
+    "General practitioner",
+    "Internist",
+    "Emergency physician",
+    "Family surgeon"
+   ],
+   "a": 0,
+   "w": "General practitioner (GP) = diagnoses and treats most types of health conditions and does not specialize in any particular area.",
+   "p": 4,
+   "t": "mcq"
+  },
+  {
+   "id": "term-specialists-q10",
+   "n": 10,
+   "keep": false,
+   "q": "Care of a pregnant woman from conception through delivery and postpartum is the role of the:",
+   "c": [
+    "Obstetrician",
+    "Gynecologist",
+    "Neonatologist",
+    "Paediatrician"
+   ],
+   "a": 0,
+   "w": "Obstetrician = doctor who specializes in the care of pregnant women, from conception through delivery and postpartum.",
+   "p": 4,
+   "t": "mcq"
+  },
+  {
+   "id": "term-specialists-q11",
+   "n": 11,
+   "keep": false,
+   "q": "Anaemia, blood-clotting disorders and leukaemia are treated by the:",
+   "c": [
+    "Hematologist",
+    "Oncologist",
+    "Immunologist",
+    "Vascular surgeon"
+   ],
+   "a": 0,
+   "w": "Hematologist = doctor who specializes in the diagnosis and treatment of blood-related diseases.",
+   "p": 4,
+   "t": "mcq"
+  },
+  {
+   "id": "term-specialists-q12",
+   "n": 12,
+   "keep": false,
+   "q": "Cystic fibrosis, sickle cell disease and haemophilia are treated by the:",
+   "c": [
+    "Medical geneticist",
+    "Paediatrician",
+    "Hematologist",
+    "Internist"
+   ],
+   "a": 0,
+   "w": "Medical geneticist = doctors specializing in the diagnosis and treatment of genetic disorders, such as cystic fibrosis, sickle cell disease, and haemophilia.",
+   "p": 5,
+   "t": "mcq"
+  },
+  {
+   "id": "term-specialists-q13",
+   "n": 13,
+   "keep": false,
+   "q": "Chronic kidney disease and inflammation of the kidneys are treated by the:",
+   "c": [
+    "Nephrologist",
+    "Urologist",
+    "Hepatologist",
+    "Endocrinologist"
+   ],
+   "a": 0,
+   "w": "Nephrologist = specializes in the diagnosis and treatment of diseases of the kidney and urinary system.",
+   "p": 5,
+   "t": "mcq"
+  },
+  {
+   "id": "term-specialists-q14",
+   "n": 14,
+   "keep": false,
+   "q": "Surgery of the nervous system is performed by the:",
+   "c": [
+    "Neurosurgeon",
+    "Neurologist",
+    "Orthopedic surgeon",
+    "Thoracic surgeon"
+   ],
+   "a": 0,
+   "w": "Neurosurgeon specializes in surgeries of the nervous system؛ Neurologist بيشخص ويعالج من غير جراحة.",
+   "p": 5,
+   "t": "mcq"
+  },
+  {
+   "id": "term-specialists-q15",
+   "n": 15,
+   "keep": false,
+   "q": "Examination of blood samples to diagnose disease is the role of the:",
+   "c": [
+    "Clinical pathologist",
+    "Forensic pathologist",
+    "Hematologist",
+    "Radiologist"
+   ],
+   "a": 0,
+   "w": "Clinical pathologist specializes in examination of blood samples to diagnose diseases.",
+   "p": 7,
+   "t": "mcq"
+  },
+  {
+   "id": "term-specialists-q16",
+   "n": 16,
+   "keep": false,
+   "q": "Disorders of newborns are treated by the:",
+   "c": [
+    "Neonatologist",
+    "Paediatrician",
+    "Obstetrician",
+    "Internist"
+   ],
+   "a": 0,
+   "w": "Neonatologist = the pediatric medical doctor who specializes in the diagnosis and treatment of disorders in newborns.",
+   "p": 7,
+   "t": "mcq"
+  },
+  {
+   "id": "term-specialists-q17",
+   "n": 17,
+   "keep": false,
+   "q": "A professional who evaluates injuries and provides rehabilitation to regain function after surgery or stroke is a:",
+   "c": [
+    "Physical therapist",
+    "Occupational therapist",
+    "Radiologist",
+    "Surgeon"
+   ],
+   "a": 0,
+   "w": "Physical therapist = evaluates physical problems and injuries, then provides education and rehabilitation to promote health and physical function.",
+   "p": 7,
+   "t": "mcq"
+  },
+  {
+   "id": "term-specialists-q18",
+   "n": 18,
+   "keep": false,
+   "q": "Surgery that reshapes normal body structures to improve appearance and self-esteem is done by the:",
+   "c": [
+    "Plastic (cosmetic) surgeon",
+    "Thoracic surgeon",
+    "Vascular surgeon",
+    "Orthopedic surgeon"
+   ],
+   "a": 0,
+   "w": "Plastic surgeon / cosmetic surgeon = doctor specializing in surgery that improves or reshapes normal structures of the body to improve appearance and self-esteem.",
+   "p": 8,
+   "t": "mcq"
+  },
+  {
+   "id": "term-specialists-q19",
+   "n": 19,
+   "keep": false,
+   "q": "Lung diseases such as asthma, emphysema and pneumonia are treated by the:",
+   "c": [
+    "Pulmonologist",
+    "Cardiologist",
+    "Thoracic surgeon",
+    "Allergist"
+   ],
+   "a": 0,
+   "w": "Pulmonologists = doctors who further specialize in the diagnosis and treatment of lung diseases, such as asthma, emphysema, or pneumonia.",
+   "p": 8,
+   "t": "mcq"
+  },
+  {
+   "id": "term-specialists-q20",
+   "n": 20,
+   "keep": false,
+   "q": "Using radioisotopes to treat cancer is the role of the:",
+   "c": [
+    "Radiation oncologist",
+    "Diagnostic radiologist",
+    "Oncologist",
+    "Surgeon"
+   ],
+   "a": 0,
+   "w": "Radiation oncologist = doctors specializing in using different radiation therapies (like radioisotopes) to treat people who have cancer.",
+   "p": 8,
+   "t": "mcq"
+  },
+  {
+   "id": "term-specialists-q21",
+   "n": 21,
+   "keep": false,
+   "q": "X-rays, ultrasounds and MRIs are performed or supervised by the:",
+   "c": [
+    "Diagnostic radiologist",
+    "Radiation oncologist",
+    "Pathologist",
+    "Cardiologist"
+   ],
+   "a": 0,
+   "w": "Diagnostic radiologist = doctor who does imaging tests, like X-rays, ultrasounds, and MRIs.",
+   "p": 8,
+   "t": "mcq"
+  },
+  {
+   "id": "term-specialists-q22",
+   "n": 22,
+   "keep": false,
+   "q": "Diseases of the joints, especially of immune origin, are treated by the:",
+   "c": [
+    "Rheumatologist",
+    "Orthopedic surgeon",
+    "Vascular surgeon",
+    "Neurologist"
+   ],
+   "a": 0,
+   "w": "Rheumatologists = medical doctors who specialize in the diagnosis and treatment of diseases of the joints especially of immune origin.",
+   "p": 9,
+   "t": "mcq"
+  },
+  {
+   "id": "term-specialists-q23",
+   "n": 23,
+   "keep": false,
+   "q": "Venereal diseases are the speciality of the:",
+   "c": [
+    "Venerologist",
+    "Urologist",
+    "Gynecologist",
+    "Dermatologist"
+   ],
+   "a": 0,
+   "w": "Venerologist = physician specializing in venereal diseases؛ Urologist بيشمل الجهاز البولي وأمراض الجهاز التناسلي الذكري.",
+   "p": 9,
+   "t": "mcq"
+  }
+ ]
+}

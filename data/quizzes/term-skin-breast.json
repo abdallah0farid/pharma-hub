@@ -1,0 +1,267 @@
+{
+ "slug": "term-skin-breast",
+ "title": "Disorders of the skin and breast",
+ "subject": "Terminology 1",
+ "subjectSlug": "terminology-1",
+ "file": "Lecture 6 Misc.pdf",
+ "fileId": "15Eox2nB7M4F7ao2nUPxyDcOv1SSzpH88",
+ "note": "Abdallah's own question banks, kept exactly as he wrote them: his numbering, his options and his answer key. They are not exam questions set by the doctor.",
+ "questions": [
+  {
+   "id": "term-skin-breast-q1",
+   "n": 1,
+   "keep": false,
+   "q": "Acne is an inflammatory condition of the:",
+   "c": [
+    "Sebaceous glands",
+    "Nail bed",
+    "Hair follicles only",
+    "Sweat ducts"
+   ],
+   "a": 0,
+   "w": "Acne = inflammatory condition of sebaceous glands.",
+   "p": 9,
+   "t": "mcq"
+  },
+  {
+   "id": "term-skin-breast-q2",
+   "n": 2,
+   "keep": false,
+   "q": "A congenital lack of normal skin pigment is:",
+   "c": [
+    "Albinism",
+    "Leukoderma",
+    "Vitiligo",
+    "Erythema"
+   ],
+   "a": 0,
+   "w": "Albinism = a congenital lack of normal skin pigment؛ Leukoderma = white patches due to local absence of pigment.",
+   "p": 9,
+   "t": "mcq"
+  },
+  {
+   "id": "term-skin-breast-q3",
+   "n": 3,
+   "keep": false,
+   "q": "Loss of hair is:",
+   "c": [
+    "Alopecia",
+    "Onychia",
+    "Eczema",
+    "Thelitis"
+   ],
+   "a": 0,
+   "w": "Alopecia = loss of hair.",
+   "p": 9,
+   "t": "mcq"
+  },
+  {
+   "id": "term-skin-breast-q4",
+   "n": 4,
+   "keep": false,
+   "q": "Inflammation of skin and subcutaneous tissue with or without pus formation is:",
+   "c": [
+    "Cellulites",
+    "Dermatitis",
+    "Eczema",
+    "Gangrene"
+   ],
+   "a": 0,
+   "w": "Cellulites = inflammation of skin and subcutaneous tissue with or without formation of pus.",
+   "p": 9,
+   "t": "mcq"
+  },
+  {
+   "id": "term-skin-breast-q5",
+   "n": 5,
+   "keep": false,
+   "q": "A form of necrosis of tissue is:",
+   "c": [
+    "Gangrene",
+    "Eczema",
+    "Epidermophytosis",
+    "Eruption"
+   ],
+   "a": 0,
+   "w": "Gangrene = a form of necrosis.",
+   "p": 9,
+   "t": "mcq"
+  },
+  {
+   "id": "term-skin-breast-q6",
+   "n": 6,
+   "keep": false,
+   "q": "Inflammation of the nail bed is:",
+   "c": [
+    "Onychia",
+    "Thelitis",
+    "Alopecia",
+    "Dermatitis"
+   ],
+   "a": 0,
+   "w": "Onychia = inflammation of the nail bed.",
+   "p": 9,
+   "t": "mcq"
+  },
+  {
+   "id": "term-skin-breast-q7",
+   "n": 7,
+   "keep": false,
+   "q": "A purple spot in the skin due to bleeding is:",
+   "c": [
+    "Ecchymosis",
+    "Erythema",
+    "Macule",
+    "Petechiae"
+   ],
+   "a": 0,
+   "w": "Ecchymosis = purple spot in the skin due to bleeding.",
+   "p": 11,
+   "t": "mcq"
+  },
+  {
+   "id": "term-skin-breast-q8",
+   "n": 8,
+   "keep": false,
+   "q": "Pin-size haemorrhagic spots in the skin are:",
+   "c": [
+    "Petechiae",
+    "Macules",
+    "Vesicles",
+    "Ecchymoses"
+   ],
+   "a": 0,
+   "w": "Petechiae = pin size hemorrhagic spots in the skin.",
+   "p": 11,
+   "t": "mcq"
+  },
+  {
+   "id": "term-skin-breast-q9",
+   "n": 9,
+   "keep": false,
+   "q": "Formation of blisters is:",
+   "c": [
+    "Vesiculation",
+    "Eruption",
+    "Erythema",
+    "Macule"
+   ],
+   "a": 0,
+   "w": "Vesiculation = formation of blisters.",
+   "p": 11,
+   "t": "mcq"
+  },
+  {
+   "id": "term-skin-breast-q10",
+   "n": 10,
+   "keep": false,
+   "q": "Diffuse redness of the skin is:",
+   "c": [
+    "Erythema",
+    "Ecchymosis",
+    "Macule",
+    "Albinism"
+   ],
+   "a": 0,
+   "w": "Erythema = diffuse redness of skin.",
+   "p": 11,
+   "t": "mcq"
+  },
+  {
+   "id": "term-skin-breast-q11",
+   "n": 11,
+   "keep": false,
+   "q": "Absence of a breast is:",
+   "c": [
+    "Amastia",
+    "Athelia",
+    "Hypermastia",
+    "Hypomastia"
+   ],
+   "a": 0,
+   "w": "Amastia = absence of a breast؛ Athelia = absence of a breast nipple.",
+   "p": 13,
+   "t": "mcq"
+  },
+  {
+   "id": "term-skin-breast-q12",
+   "n": 12,
+   "keep": false,
+   "q": "Absence of the breast nipple is:",
+   "c": [
+    "Athelia",
+    "Amastia",
+    "Thelitis",
+    "Areola"
+   ],
+   "a": 0,
+   "w": "Athelia = absence of a breast nipple.",
+   "p": 13,
+   "t": "mcq"
+  },
+  {
+   "id": "term-skin-breast-q13",
+   "n": 13,
+   "keep": false,
+   "q": "Inflammation of the nipple is:",
+   "c": [
+    "Thelitis",
+    "Mastitis",
+    "Athelia",
+    "Onychia"
+   ],
+   "a": 0,
+   "w": "Thelitis = inflammation of the nipple.",
+   "p": 13,
+   "t": "mcq"
+  },
+  {
+   "id": "term-skin-breast-q14",
+   "n": 14,
+   "keep": false,
+   "q": "Abnormally large breast is:",
+   "c": [
+    "Hypermastia",
+    "Hypomastia",
+    "Amastia",
+    "Mastalgia"
+   ],
+   "a": 0,
+   "w": "Hypermastia = abnormally large breast؛ Hypomastia = abnormally small breast.",
+   "p": 13,
+   "t": "mcq"
+  },
+  {
+   "id": "term-skin-breast-q15",
+   "n": 15,
+   "keep": false,
+   "q": "Breast pain occurring in the premenstrual period is:",
+   "c": [
+    "Mastalgia / mastodynia",
+    "Thelitis",
+    "Mastoplasty",
+    "Hypermastia"
+   ],
+   "a": 0,
+   "w": "Mastalgia / mastodynia = breast pain occurring in premenstrual period and other disorders.",
+   "p": 13,
+   "t": "mcq"
+  },
+  {
+   "id": "term-skin-breast-q16",
+   "n": 16,
+   "keep": false,
+   "q": "Surgical reconstruction of the breast is:",
+   "c": [
+    "Mastoplasty",
+    "Mastectomy",
+    "Mastalgia",
+    "Thelitis"
+   ],
+   "a": 0,
+   "w": "Mastoplasty / mammaplasty = surgical reconstruction of the breast؛ Mastectomy = removal of the breast.",
+   "p": 13,
+   "t": "mcq"
+  }
+ ]
+}
