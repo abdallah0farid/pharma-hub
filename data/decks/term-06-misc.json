@@ -13,93 +13,107 @@
  "narration": {
   "lang": "ar",
   "note": "شرح عربي لكل صفحة، والمصطلح العلمي بالإنجليزي ومعناه بالعربي في نفس الجملة.",
-  "voiceStatus": "pending",
+  "voiceStatus": "ready",
   "scripts": "tools/narration/term-06-misc/"
  },
  "slides": [
   {
    "n": 1,
    "image": "/derived/term-06-misc/page-01.jpg",
-   "audio": "",
-   "text": "أول صفحة هي الغلاف: Medical Terminology، MD101، Lecture 6، للدكتورة Naglaa F. El-Orabi من قسم الفارماكولوجي والتوكسيكولوجي. الملف ده مختلف عن باقي الملفات، لأنه مش عن جهاز واحد: هو عن تخصصات الأطباء، وبعدها مصطلحات الجلد والثدي."
+   "audio": "/derived/term-06-misc/page-01.mp3",
+   "text": "أول صفحة هي الغلاف: Medical Terminology، MD101، Lecture 6، للدكتورة Naglaa F. El-Orabi من قسم الفارماكولوجي والتوكسيكولوجي. الملف ده مختلف عن باقي الملفات، لأنه مش عن جهاز واحد: هو عن تخصصات الأطباء، وبعدها مصطلحات الجلد والثدي.",
+   "audioSeconds": 19.9
   },
   {
    "n": 2,
    "image": "/derived/term-06-misc/page-02.jpg",
-   "audio": "",
-   "text": "الصفحة دي بتعرّف Medical Specialists يعني الأطباء المتخصصين: أطباء وأخصائيين صحيين خلصوا تعليم متقدم وتدريب إكليني في مجال معين، وده اللي بنسميه area of specialty. وبيبدأ الجدول: Addiction psychiatrist يعني طبيب متخصص في علاج المدمنين على الكحول أو الأدوية أو المخدرات. Allergist أو immunologist يعني متخصص في الحساسية وأمراض المناعة. Anesthesiologist يعني طبيب التخدير، ومسؤول عن الوظايف الحيوية أثناء الجراحة زي التنفس ونبضات القلب والدورة الدموية والحرارة والوعي، وكمان تسكين الألم. Audiologist يعني متخصص في السمع والتوازن."
+   "audio": "/derived/term-06-misc/page-02.mp3",
+   "text": "الصفحة دي بتعرّف Medical Specialists يعني الأطباء المتخصصين: أطباء وأخصائيين صحيين خلصوا تعليم متقدم وتدريب إكليني في مجال معين، وده اللي بنسميه area of specialty. وبيبدأ الجدول: Addiction psychiatrist يعني طبيب متخصص في علاج المدمنين على الكحول أو الأدوية أو المخدرات. Allergist أو immunologist يعني متخصص في الحساسية وأمراض المناعة. Anesthesiologist يعني طبيب التخدير، ومسؤول عن الوظايف الحيوية أثناء الجراحة زي التنفس ونبضات القلب والدورة الدموية والحرارة والوعي، وكمان تسكين الألم. Audiologist يعني متخصص في السمع والتوازن.",
+   "audioSeconds": 41.2
   },
   {
    "n": 3,
    "image": "/derived/term-06-misc/page-03.jpg",
-   "audio": "",
-   "text": "صفحة تانية من التخصصات. Cardiologist يعني طبيب القلب والأوعية، وCVS اختصار cardiovascular system. Cardiovascular surgeon يعني جراح القلب والأوعية. Dentists يعني أطباء الأسنان، والـ oral surgeon أو maxillofacial surgeon متخصص في جراحة الفم والفك. Dermatologists يعني أمراض الجلد والشعر والأظافر. Emergency medicine specialists يعني أطباء الطوارئ ER doctors. Endocrinologist يعني الغدد الصماء endocrine glands اللي بتنظم الهرمونات. Forensic pathologist يعني الطبيب الشرعي اللي بيفحص الأنسجة ويعمل تشريح autopsies لمعرفة سبب الوفاة."
+   "audio": "/derived/term-06-misc/page-03.mp3",
+   "text": "صفحة تانية من التخصصات. Cardiologist يعني طبيب القلب والأوعية، وCVS اختصار cardiovascular system. Cardiovascular surgeon يعني جراح القلب والأوعية. Dentists يعني أطباء الأسنان، والـ oral surgeon أو maxillofacial surgeon متخصص في جراحة الفم والفك. Dermatologists يعني أمراض الجلد والشعر والأظافر. Emergency medicine specialists يعني أطباء الطوارئ ER doctors. Endocrinologist يعني الغدد الصماء endocrine glands اللي بتنظم الهرمونات. Forensic pathologist يعني الطبيب الشرعي اللي بيفحص الأنسجة ويعمل تشريح autopsies لمعرفة سبب الوفاة.",
+   "audioSeconds": 42.9
   },
   {
    "n": 4,
    "image": "/derived/term-06-misc/page-04.jpg",
-   "audio": "",
-   "text": "Gastroenterologist أو GI doctor يعني متخصص الجهاز الهضمي، والـ hepatologist متخصص أعمق في الكبد زي hepatitis وcirrhosis. General practitioner أو GP يعني طبيب عام، بيشخص ويعالج معظم الحالات ومش متخصص في مجال معين، وغالبًا بيحوّل للمتخصصين. Gynecologist يعني أمراض الجهاز التناسلي الأنثوي، والـ obstetrician متخصص في رعاية الحامل من الحمل للولادة وبعدها postpartum. Hematologist يعني أمراض الدم زي anemia وleukaemia. Infectious disease specialist يعني العدوى المزمنة والمعقدة. Internal medicine physician أو internist يعني متخصص في الأمراض الداخلية للبالغين."
+   "audio": "/derived/term-06-misc/page-04.mp3",
+   "text": "Gastroenterologist أو GI doctor يعني متخصص الجهاز الهضمي، والـ hepatologist متخصص أعمق في الكبد زي hepatitis وcirrhosis. General practitioner أو GP يعني طبيب عام، بيشخص ويعالج معظم الحالات ومش متخصص في مجال معين، وغالبًا بيحوّل للمتخصصين. Gynecologist يعني أمراض الجهاز التناسلي الأنثوي، والـ obstetrician متخصص في رعاية الحامل من الحمل للولادة وبعدها postpartum. Hematologist يعني أمراض الدم زي anemia وleukaemia. Infectious disease specialist يعني العدوى المزمنة والمعقدة. Internal medicine physician أو internist يعني متخصص في الأمراض الداخلية للبالغين.",
+   "audioSeconds": 41.2
   },
   {
    "n": 5,
    "image": "/derived/term-06-misc/page-05.jpg",
-   "audio": "",
-   "text": "Medical geneticist يعني الأمراض الوراثية زي cystic fibrosis وsickle cell وhaemophilia. Nephrologist يعني الكلى والجهاز البولي. Neurologist يعني الجهاز العصبي بما فيه المخ والحبل الشوكي، والـ neurosurgeon بيعمل جراحات الجهاز العصبي. Oncologist يعني الأورام والسرطان والعلاج الكيميائي chemotherapy. Ophthalmologists يعني العيون. Otorhinolaryngologist أو ENT يعني الأنف والأذن والحنجرة."
+   "audio": "/derived/term-06-misc/page-05.mp3",
+   "text": "Medical geneticist يعني الأمراض الوراثية زي cystic fibrosis وsickle cell وhaemophilia. Nephrologist يعني الكلى والجهاز البولي. Neurologist يعني الجهاز العصبي بما فيه المخ والحبل الشوكي، والـ neurosurgeon بيعمل جراحات الجهاز العصبي. Oncologist يعني الأورام والسرطان والعلاج الكيميائي chemotherapy. Ophthalmologists يعني العيون. Otorhinolaryngologist أو ENT يعني الأنف والأذن والحنجرة.",
+   "audioSeconds": 30.9
   },
   {
    "n": 6,
    "image": "/derived/term-06-misc/page-06.jpg",
-   "audio": "",
-   "text": "Orthopedic specialist يعني أمراض الجهاز الحركي وجراحة العظام والعضلات والمفاصل. Pathologist يعني فحص الأنسجة والتشريح، والـ clinical pathologist بيفحص عينات الدم. Pediatrician يعني الأطفال والمراهقين، والـ neonatologist متخصص في حديثي الولادة newborns. Physical therapist يعني علاج طبيعي بيرجّع الوظايف بعد الجراحة أو الجلطة أو الإصابة. Occupational therapist بيساعد المريض يبني مهارات مهمة للحياة اليومية المستقلة."
+   "audio": "/derived/term-06-misc/page-06.mp3",
+   "text": "Orthopedic specialist يعني أمراض الجهاز الحركي وجراحة العظام والعضلات والمفاصل. Pathologist يعني فحص الأنسجة والتشريح، والـ clinical pathologist بيفحص عينات الدم. Pediatrician يعني الأطفال والمراهقين، والـ neonatologist متخصص في حديثي الولادة newborns. Physical therapist يعني علاج طبيعي بيرجّع الوظايف بعد الجراحة أو الجلطة أو الإصابة. Occupational therapist بيساعد المريض يبني مهارات مهمة للحياة اليومية المستقلة.",
+   "audioSeconds": 28.9
   },
   {
    "n": 7,
    "image": "/derived/term-06-misc/page-07.jpg",
-   "audio": "",
-   "text": "Plastic surgeon أو cosmetic surgeon يعني تجميل، بيحسّن شكل الجسم ويرفع ثقة المريض. Psychiatrist يعني الطبيب النفسي اللي بيعالج زي depression وschizophrenia. Psychologists يعني أخصائي نفسي، متدرب على السلوك البشري والصحة النفسية. Pulmonologists يعني الرئة زي asthma وemphysema وpneumonia. Radiation oncologist يعني علاج الأورام بالإشعاع radioisotopes. Diagnostic radiologist يعني الأشعة التشخيصية زي X-rays وultrasounds وMRIs."
+   "audio": "/derived/term-06-misc/page-07.mp3",
+   "text": "Plastic surgeon أو cosmetic surgeon يعني تجميل، بيحسّن شكل الجسم ويرفع ثقة المريض. Psychiatrist يعني الطبيب النفسي اللي بيعالج زي depression وschizophrenia. Psychologists يعني أخصائي نفسي، متدرب على السلوك البشري والصحة النفسية. Pulmonologists يعني الرئة زي asthma وemphysema وpneumonia. Radiation oncologist يعني علاج الأورام بالإشعاع radioisotopes. Diagnostic radiologist يعني الأشعة التشخيصية زي X-rays وultrasounds وMRIs.",
+   "audioSeconds": 35.8
   },
   {
    "n": 8,
    "image": "/derived/term-06-misc/page-08.jpg",
-   "audio": "",
-   "text": "آخر صفحة تخصصات. Rheumatologists يعني أمراض المفاصل وخصوصًا اللي أصلها مناعي. Surgeon يعني الجراح العام اللي بيقيّم الحالات الجراحية ويعمل العمليات. Thoracic surgeons يعني جراحة الصدر والقلب والرئة. Urologists يعني الجهاز البولي في الرجال والنساء وأمراض الجهاز التناسلي الذكري، والـ venerologist متخصص في الأمراض المنقولة جنسيًا venereal diseases. Vascular surgeons يعني جراحة الأوعية الدموية."
+   "audio": "/derived/term-06-misc/page-08.mp3",
+   "text": "آخر صفحة تخصصات. Rheumatologists يعني أمراض المفاصل وخصوصًا اللي أصلها مناعي. Surgeon يعني الجراح العام اللي بيقيّم الحالات الجراحية ويعمل العمليات. Thoracic surgeons يعني جراحة الصدر والقلب والرئة. Urologists يعني الجهاز البولي في الرجال والنساء وأمراض الجهاز التناسلي الذكري، والـ venerologist متخصص في الأمراض المنقولة جنسيًا venereal diseases. Vascular surgeons يعني جراحة الأوعية الدموية.",
+   "audioSeconds": 30.6
   },
   {
    "n": 9,
    "image": "/derived/term-06-misc/page-09.jpg",
-   "audio": "",
-   "text": "دخلنا على الجزء التاني: Disorders of skin and breast يعني أمراض الجلد والثدي. Acne يعني حب الشباب، وهو التهاب في الغدد الدهنية sebaceous glands. Albinism يعني نقص خلقي congenital في صبغة الجلد pigment. Alopecia يعني تساقط الشعر. Cellulites يعني التهاب في الجلد والأنسجة تحت الجلد subcutaneous tissue، مع أو من غير صديد pus. Dermatitis يعني التهاب الجلد. Eczema يعني حالة التهابية بتعمل احمرار وحويصلات وقشور. Epidermophytosis يعني عدوى فطرية أو طفيلية. Gangrene يعني necrosis يعني موت الأنسجة. Leukoderma أو vitiligo يعني بقع بيضا بسبب غياب الصبغة موضعيًا. Onychia يعني التهاب في فراش الظفر nail bed."
+   "audio": "/derived/term-06-misc/page-09.mp3",
+   "text": "دخلنا على الجزء التاني: Disorders of skin and breast يعني أمراض الجلد والثدي. Acne يعني حب الشباب، وهو التهاب في الغدد الدهنية sebaceous glands. Albinism يعني نقص خلقي congenital في صبغة الجلد pigment. Alopecia يعني تساقط الشعر. Cellulites يعني التهاب في الجلد والأنسجة تحت الجلد subcutaneous tissue، مع أو من غير صديد pus. Dermatitis يعني التهاب الجلد. Eczema يعني حالة التهابية بتعمل احمرار وحويصلات وقشور. Epidermophytosis يعني عدوى فطرية أو طفيلية. Gangrene يعني necrosis يعني موت الأنسجة. Leukoderma أو vitiligo يعني بقع بيضا بسبب غياب الصبغة موضعيًا. Onychia يعني التهاب في فراش الظفر nail bed.",
+   "audioSeconds": 55.3
   },
   {
    "n": 10,
    "image": "/derived/term-06-misc/page-10.jpg",
-   "audio": "",
-   "text": "الصفحة دي صور بتوضح شكل كل حالة من اللي فاتوا: acne وalbinism وalopecia وcellulitis وeczema وepidermophytosis وleukoderma وonychia. الفايدة إنك تربط الاسم بالشكل، وده بيثبت المصطلح في دماغك أكتر من الحفظ."
+   "audio": "/derived/term-06-misc/page-10.mp3",
+   "text": "الصفحة دي صور بتوضح شكل كل حالة من اللي فاتوا: acne وalbinism وalopecia وcellulitis وeczema وepidermophytosis وleukoderma وonychia. الفايدة إنك تربط الاسم بالشكل، وده بيثبت المصطلح في دماغك أكتر من الحفظ.",
+   "audioSeconds": 19.2
   },
   {
    "n": 11,
    "image": "/derived/term-06-misc/page-11.jpg",
-   "audio": "",
-   "text": "مصطلحات وصفية تانية. Ecchymosis يعني بقعة بنفسجية في الجلد بسبب نزيف تحته. Eruption يعني طفح أو rash أو أي إصابة جلدية. Erythema يعني احمرار منتشر في الجلد. Macule يعني بقعة على الجلد. Petechiae يعني نقط نزيف بحجم رأس الدبوس pin size. Vesiculation يعني تكوّن فقاعات blisters."
+   "audio": "/derived/term-06-misc/page-11.mp3",
+   "text": "مصطلحات وصفية تانية. Ecchymosis يعني بقعة بنفسجية في الجلد بسبب نزيف تحته. Eruption يعني طفح أو rash أو أي إصابة جلدية. Erythema يعني احمرار منتشر في الجلد. Macule يعني بقعة على الجلد. Petechiae يعني نقط نزيف بحجم رأس الدبوس pin size. Vesiculation يعني تكوّن فقاعات blisters.",
+   "audioSeconds": 25.5
   },
   {
    "n": 12,
    "image": "/derived/term-06-misc/page-12.jpg",
-   "audio": "",
-   "text": "الصفحة دي صور للمصطلحات الوصفية: ecchymosis وskin eruption وerythema وpetechiae وvesiculation وmacule. ركّز في الفرق بين macule وpetechiae: الاتنين بقع، بس petechiae نزيف نقطي، والـ macule تغيّر لوني في الجلد."
+   "audio": "/derived/term-06-misc/page-12.mp3",
+   "text": "الصفحة دي صور للمصطلحات الوصفية: ecchymosis وskin eruption وerythema وpetechiae وvesiculation وmacule. ركّز في الفرق بين macule وpetechiae: الاتنين بقع، بس petechiae نزيف نقطي، والـ macule تغيّر لوني في الجلد.",
+   "audioSeconds": 22.6
   },
   {
    "n": 13,
    "image": "/derived/term-06-misc/page-13.jpg",
-   "audio": "",
-   "text": "آخر جزء في الملف عن الثدي. Amastia يعني غياب الثدي. Athelia يعني غياب الحلمة nipple. Areola يعني الحلمة والمنطقة الدائرية الغامقة حواليها. Hypermastia يعني ثدي كبير بشكل غير طبيعي. Hypomastia يعني ثدي صغير بشكل غير طبيعي. Thelitis يعني التهاب الحلمة. Mastalgia أو mastodynia يعني وجع الثدي، وبتحصل قبل الدورة الشهرية. Mastoplasty أو mammaplasty يعني إعادة تشكيل جراحي للثدي. Mastectomy أو mammectomy يعني استئصال الثدي."
+   "audio": "/derived/term-06-misc/page-13.mp3",
+   "text": "آخر جزء في الملف عن الثدي. Amastia يعني غياب الثدي. Athelia يعني غياب الحلمة nipple. Areola يعني الحلمة والمنطقة الدائرية الغامقة حواليها. Hypermastia يعني ثدي كبير بشكل غير طبيعي. Hypomastia يعني ثدي صغير بشكل غير طبيعي. Thelitis يعني التهاب الحلمة. Mastalgia أو mastodynia يعني وجع الثدي، وبتحصل قبل الدورة الشهرية. Mastoplasty أو mammaplasty يعني إعادة تشكيل جراحي للثدي. Mastectomy أو mammectomy يعني استئصال الثدي.",
+   "audioSeconds": 39.7
   },
   {
    "n": 14,
    "image": "/derived/term-06-misc/page-14.jpg",
-   "audio": "",
-   "text": "آخر صفحة صور توضيحية لـ areola وamastia وathelia وhypermastia وhypomastia. وبكده الملف خلص: تخصصات الأطباء، ومصطلحات الجلد، ومصطلحات الثدي."
+   "audio": "/derived/term-06-misc/page-14.mp3",
+   "text": "آخر صفحة صور توضيحية لـ areola وamastia وathelia وhypermastia وhypomastia. وبكده الملف خلص: تخصصات الأطباء، ومصطلحات الجلد، ومصطلحات الثدي.",
+   "audioSeconds": 15.6
   }
  ]
 }

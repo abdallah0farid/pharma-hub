@@ -13,75 +13,86 @@
  "narration": {
   "lang": "ar",
   "note": "شرح عربي لكل صفحة، والمصطلح العلمي بالإنجليزي ومعناه بالعربي في نفس الجملة.",
-  "voiceStatus": "pending",
+  "voiceStatus": "ready",
   "scripts": "tools/narration/term-04-blood/"
  },
  "slides": [
   {
    "n": 1,
    "image": "/derived/term-04-blood/page-01.jpg",
-   "audio": "",
-   "text": "أول صفحة هي الغلاف: Disorders of the Blood and Blood Forming Organs، يعني أمراض الدم والأعضاء اللي بتصنّعه، من إعداد Dr Asmaa Radwan من كلية الصيدلة جامعة قناة السويس. المحاضرة هتتكلم عن الدم نفسه، وبعدها القنوات والعقد اللمفية، وبعدها الطحال."
+   "audio": "/derived/term-04-blood/page-01.mp3",
+   "text": "أول صفحة هي الغلاف: Disorders of the Blood and Blood Forming Organs، يعني أمراض الدم والأعضاء اللي بتصنّعه، من إعداد Dr Asmaa Radwan من كلية الصيدلة جامعة قناة السويس. المحاضرة هتتكلم عن الدم نفسه، وبعدها القنوات والعقد اللمفية، وبعدها الطحال.",
+   "audioSeconds": 18.3
   },
   {
    "n": 2,
    "image": "/derived/term-04-blood/page-02.jpg",
-   "audio": "",
-   "text": "فاصلة مكتوب عليها I. Blood يعني الدم، بداية القسم الأول."
+   "audio": "/derived/term-04-blood/page-02.mp3",
+   "text": "فاصلة مكتوب عليها I. Blood يعني الدم، بداية القسم الأول.",
+   "audioSeconds": 7.0
   },
   {
    "n": 3,
    "image": "/derived/term-04-blood/page-03.jpg",
-   "audio": "",
-   "text": "الصفحة دي بتوضح hematopoiesis يعني تكوّن الدم، وهو تطور العناصر الخلوية للدم: erythrocytes يعني كريات الدم الحمراء، leukocytes يعني البيضاء، وplatelets يعني الصفائح. والصورة بتوضح الشجرة: erythropoiesis بتطلع erythrocyte وthrombocyte، والـ lymphocytes بتشمل NK cell وT lymphocyte وB lymphocyte، ومعاهم neutrophil وbasophil وeosinophil وmonocyte."
+   "audio": "/derived/term-04-blood/page-03.mp3",
+   "text": "الصفحة دي بتوضح hematopoiesis يعني تكوّن الدم، وهو تطور العناصر الخلوية للدم: erythrocytes يعني كريات الدم الحمراء، leukocytes يعني البيضاء، وplatelets يعني الصفائح. والصورة بتوضح الشجرة: erythropoiesis بتطلع erythrocyte وthrombocyte، والـ lymphocytes بتشمل NK cell وT lymphocyte وB lymphocyte، ومعاهم neutrophil وbasophil وeosinophil وmonocyte.",
+   "audioSeconds": 28.2
   },
   {
    "n": 4,
    "image": "/derived/term-04-blood/page-04.jpg",
-   "audio": "",
-   "text": "صفحة المصطلحات الأساسية. Erythrocytes يعني كرات الدم الحمراء. Erythropoiesis يعني تصنيع كرات الدم الحمراء. Hemoglobin يعني الهيموجلوبين، وهو المكوّن الكيميائي في الكرية المسؤول عن نقل الأكسجين. Leukocytes يعني كرات الدم البيضاء. Lymphocytes يعني خلايا لمفاوية أصلها من النسيج اللمفي lymphoid tissue. Plasma يعني الجزء السائل من الدم من غير الخلايا. Platelets أو thrombocytes يعني أقراص صغيرة بتتحكم في تكوّن الجلطة وانكماشها clot retraction."
+   "audio": "/derived/term-04-blood/page-04.mp3",
+   "text": "صفحة المصطلحات الأساسية. Erythrocytes يعني كرات الدم الحمراء. Erythropoiesis يعني تصنيع كرات الدم الحمراء. Hemoglobin يعني الهيموجلوبين، وهو المكوّن الكيميائي في الكرية المسؤول عن نقل الأكسجين. Leukocytes يعني كرات الدم البيضاء. Lymphocytes يعني خلايا لمفاوية أصلها من النسيج اللمفي lymphoid tissue. Plasma يعني الجزء السائل من الدم من غير الخلايا. Platelets أو thrombocytes يعني أقراص صغيرة بتتحكم في تكوّن الجلطة وانكماشها clot retraction.",
+   "audioSeconds": 37.0
   },
   {
    "n": 5,
    "image": "/derived/term-04-blood/page-05.jpg",
-   "audio": "",
-   "text": "المصطلحات التشخيصية. Anemia of blood loss يعني أنيميا بعد نزيف حاد أو مزمن. Purpura يعني نزيف نقطي تحت الجلد، وبيوصفوها pinpoint extravasations أو petechiae. Leukemia يعني سرطان الدم، وهو مرض نسيجي neoplastic بيصيب نخاع العظم والجهاز اللمفي، وبيتميز بزيادة مفرطة في إنتاج كرات الدم البيضاء."
+   "audio": "/derived/term-04-blood/page-05.mp3",
+   "text": "المصطلحات التشخيصية. Anemia of blood loss يعني أنيميا بعد نزيف حاد أو مزمن. Purpura يعني نزيف نقطي تحت الجلد، وبيوصفوها pinpoint extravasations أو petechiae. Leukemia يعني سرطان الدم، وهو مرض نسيجي neoplastic بيصيب نخاع العظم والجهاز اللمفي، وبيتميز بزيادة مفرطة في إنتاج كرات الدم البيضاء.",
+   "audioSeconds": 27.6
   },
   {
    "n": 6,
    "image": "/derived/term-04-blood/page-06.jpg",
-   "audio": "",
-   "text": "صفحة الأعراض، ولازم تفرّق بينهم كويس. Erythrocytosis يعني زيادة غير طبيعية في الحمر. Erythropenia يعني نقص غير طبيعي فيها. Leukocytosis يعني زيادة عالية في البيضاء. Leucopenia يعني نقص فيها. Pancytopenia يعني نقص في التلات أنواع مع بعض: الحمر والبيضاء والصفائح. Hemolysis يعني تكسير كرات الدم الحمراء وخروج الهيموجلوبين للبلازما."
+   "audio": "/derived/term-04-blood/page-06.mp3",
+   "text": "صفحة الأعراض، ولازم تفرّق بينهم كويس. Erythrocytosis يعني زيادة غير طبيعية في الحمر. Erythropenia يعني نقص غير طبيعي فيها. Leukocytosis يعني زيادة عالية في البيضاء. Leucopenia يعني نقص فيها. Pancytopenia يعني نقص في التلات أنواع مع بعض: الحمر والبيضاء والصفائح. Hemolysis يعني تكسير كرات الدم الحمراء وخروج الهيموجلوبين للبلازما.",
+   "audioSeconds": 25.3
   },
   {
    "n": 7,
    "image": "/derived/term-04-blood/page-07.jpg",
-   "audio": "",
-   "text": "دخلنا على II. Lymphatic channels and lymph nodes يعني القنوات اللمفية والعقد اللمفية. الصفحة دي تعريف عام: الجهاز اللمفي بيلعب دور مهم في توازن السوائل في الجسم fluid balance، وهو أساسي لوظيفة المناعة immune function."
+   "audio": "/derived/term-04-blood/page-07.mp3",
+   "text": "دخلنا على II. Lymphatic channels and lymph nodes يعني القنوات اللمفية والعقد اللمفية. الصفحة دي تعريف عام: الجهاز اللمفي بيلعب دور مهم في توازن السوائل في الجسم fluid balance، وهو أساسي لوظيفة المناعة immune function.",
+   "audioSeconds": 16.9
   },
   {
    "n": 8,
    "image": "/derived/term-04-blood/page-08.jpg",
-   "audio": "",
-   "text": "مصطلحات التشخيص هنا: Lymphadenitis يعني التهاب الغدد اللمفية. Lymphangitis يعني التهاب الأوعية اللمفية. Lymphangioma يعني ورم من الأوعية اللمفية. Lymphoma يعني ورم من النسيج اللمفي. Lymphosarcoma يعني نسيج لمفي خبيث. والأعراض: lymphocytosis يعني زيادة في الخلايا اللمفاوية في الدم، وlymphocytopenia يعني نقص فيها."
+   "audio": "/derived/term-04-blood/page-08.mp3",
+   "text": "مصطلحات التشخيص هنا: Lymphadenitis يعني التهاب الغدد اللمفية. Lymphangitis يعني التهاب الأوعية اللمفية. Lymphangioma يعني ورم من الأوعية اللمفية. Lymphoma يعني ورم من النسيج اللمفي. Lymphosarcoma يعني نسيج لمفي خبيث. والأعراض: lymphocytosis يعني زيادة في الخلايا اللمفاوية في الدم، وlymphocytopenia يعني نقص فيها.",
+   "audioSeconds": 28.6
   },
   {
    "n": 9,
    "image": "/derived/term-04-blood/page-09.jpg",
-   "audio": "",
-   "text": "صفحة العمليات على العقد اللمفية. Biopsy of lymph node يعني أخذ قطعة صغيرة من النسيج اللمفي للفحص بالمجهر. Lymphadenectomy يعني استئصال العقد اللمفية. Lymphadenotomy يعني شق العقدة وصرف ما فيها."
+   "audio": "/derived/term-04-blood/page-09.mp3",
+   "text": "صفحة العمليات على العقد اللمفية. Biopsy of lymph node يعني أخذ قطعة صغيرة من النسيج اللمفي للفحص بالمجهر. Lymphadenectomy يعني استئصال العقد اللمفية. Lymphadenotomy يعني شق العقدة وصرف ما فيها.",
+   "audioSeconds": 16.5
   },
   {
    "n": 10,
    "image": "/derived/term-04-blood/page-10.jpg",
-   "audio": "",
-   "text": "دخلنا على III. Spleen يعني الطحال. الصفحة دي بتقول وظيفته ببساطة: بيفلتر الدم filters blood وبيشيل كرات الدم التالفة removes damaged blood cells."
+   "audio": "/derived/term-04-blood/page-10.mp3",
+   "text": "دخلنا على III. Spleen يعني الطحال. الصفحة دي بتقول وظيفته ببساطة: بيفلتر الدم filters blood وبيشيل كرات الدم التالفة removes damaged blood cells.",
+   "audioSeconds": 13.4
   },
   {
    "n": 11,
    "image": "/derived/term-04-blood/page-11.jpg",
-   "audio": "",
-   "text": "آخر صفحة. Asplenia يعني غياب الطحال. Hypersplenism يعني فرط نشاط الطحال، وبيسبب تكسير زيادة في خلايا الدم فبيوصل لـ pancytopenia. Splenic infarcts يعني احتشاءات في الطحال، وسببها غالبًا embolism أو عدوى. Splenitis أو lienitis يعني التهاب الطحال. والعمليات: splenectomy يعني استئصال الطحال، splenopexy يعني تثبيت طحال متحرك، splenorrhaphy يعني خياطة طحال متمزق، وsplenotomy يعني شق الطحال."
+   "audio": "/derived/term-04-blood/page-11.mp3",
+   "text": "آخر صفحة. Asplenia يعني غياب الطحال. Hypersplenism يعني فرط نشاط الطحال، وبيسبب تكسير زيادة في خلايا الدم فبيوصل لـ pancytopenia. Splenic infarcts يعني احتشاءات في الطحال، وسببها غالبًا embolism أو عدوى. Splenitis أو lienitis يعني التهاب الطحال. والعمليات: splenectomy يعني استئصال الطحال، splenopexy يعني تثبيت طحال متحرك، splenorrhaphy يعني خياطة طحال متمزق، وsplenotomy يعني شق الطحال.",
+   "audioSeconds": 39.6
   }
  ]
 }

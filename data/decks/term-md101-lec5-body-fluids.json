@@ -13,99 +13,114 @@
  "narration": {
   "lang": "ar",
   "note": "شرح عربي لكل صفحة، والمصطلح العلمي بالإنجليزي ومعناه بالعربي في نفس الجملة.",
-  "voiceStatus": "pending",
+  "voiceStatus": "ready",
   "scripts": "tools/narration/term-md101-lec5-body-fluids/"
  },
  "slides": [
   {
    "n": 1,
    "image": "/derived/term-md101-lec5-body-fluids/page-01.jpg",
-   "audio": "",
-   "text": "أول صفحة غلاف للمحاضرة الخامسة: Medical Terminology، MD101، Lecture 5، للدكتورة Naglaa F. El-Orabi. موضوعها سوائل الجسم والمواد والألوان والأرقام والاختصارات الطبية."
+   "audio": "/derived/term-md101-lec5-body-fluids/page-01.mp3",
+   "text": "أول صفحة غلاف للمحاضرة الخامسة: Medical Terminology، MD101، Lecture 5، للدكتورة Naglaa F. El-Orabi. موضوعها سوائل الجسم والمواد والألوان والأرقام والاختصارات الطبية.",
+   "audioSeconds": 16.3
   },
   {
    "n": 2,
    "image": "/derived/term-md101-lec5-body-fluids/page-02.jpg",
-   "audio": "",
-   "text": "الصفحة دي بتعرّف body fluids يعني سوائل الجسم: مواد في حالة سائلة جوه جسم الإنسان. جسم البالغ بيتكون من حوالي 50 إلى 65% سوائل، وأغلبها ماء، وموزعة جوه الخلايا intracellular وبرّاها extracellular. ومع الماء فيه electrolytes زي الصوديوم والبوتاسيوم والكالسيوم، وmetabolites زي الجلوكوز واليوريا، وبروتينات زي الهرمونات والألبومين والأجسام المضادة. وتكوين السوائل وكمياتها بتختلف حسب المكان، وهي أساسية لوظايف الجسم وتوازنه homeostasis."
+   "audio": "/derived/term-md101-lec5-body-fluids/page-02.mp3",
+   "text": "الصفحة دي بتعرّف body fluids يعني سوائل الجسم: مواد في حالة سائلة جوه جسم الإنسان. جسم البالغ بيتكون من حوالي 50 إلى 65% سوائل، وأغلبها ماء، وموزعة جوه الخلايا intracellular وبرّاها extracellular. ومع الماء فيه electrolytes زي الصوديوم والبوتاسيوم والكالسيوم، وmetabolites زي الجلوكوز واليوريا، وبروتينات زي الهرمونات والألبومين والأجسام المضادة. وتكوين السوائل وكمياتها بتختلف حسب المكان، وهي أساسية لوظايف الجسم وتوازنه homeostasis.",
+   "audioSeconds": 39.0
   },
   {
    "n": 3,
    "image": "/derived/term-md101-lec5-body-fluids/page-03.jpg",
-   "audio": "",
-   "text": "أول جدول مصطلحات سوائل: Aqua يعني ماء. Bili أو Chol أو chole أو cholo يعني صفراء bile. Chyle يعني عصارة juice. Dacryo أو Lacri يعني دموع tears. -emia يعني دم. Lact أو Galact يعني لبن milk. Hem أو hema أو hemo أو hemato يعني دم blood. Hidro يعني عرق sweat. Hydr أو hydro يعني ماء أو هيدروجين."
+   "audio": "/derived/term-md101-lec5-body-fluids/page-03.mp3",
+   "text": "أول جدول مصطلحات سوائل: Aqua يعني ماء. Bili أو Chol أو chole أو cholo يعني صفراء bile. Chyle يعني عصارة juice. Dacryo أو Lacri يعني دموع tears. -emia يعني دم. Lact أو Galact يعني لبن milk. Hem أو hema أو hemo أو hemato يعني دم blood. Hidro يعني عرق sweat. Hydr أو hydro يعني ماء أو هيدروجين.",
+   "audioSeconds": 32.7
   },
   {
    "n": 4,
    "image": "/derived/term-md101-lec5-body-fluids/page-04.jpg",
-   "audio": "",
-   "text": "باقي مصطلحات السوائل: Lympho يعني لمف. Mucus يعني إفراز الأغشية المخاطية. Plasma يعني الجزء السائل من الدم اللي بتعوم فيه الخلايا. Pyo أو Pus يعني الصديد، وهو ناتج التهابي سائل. Semen يعني السائل المنوي اللي فيه الحيوانات المنوية. Ur أو Uro أو Urono أو -urea يعني بول أو جهاز بولي أو تبول."
+   "audio": "/derived/term-md101-lec5-body-fluids/page-04.mp3",
+   "text": "باقي مصطلحات السوائل: Lympho يعني لمف. Mucus يعني إفراز الأغشية المخاطية. Plasma يعني الجزء السائل من الدم اللي بتعوم فيه الخلايا. Pyo أو Pus يعني الصديد، وهو ناتج التهابي سائل. Semen يعني السائل المنوي اللي فيه الحيوانات المنوية. Ur أو Uro أو Urono أو -urea يعني بول أو جهاز بولي أو تبول.",
+   "audioSeconds": 29.8
   },
   {
    "n": 5,
    "image": "/derived/term-md101-lec5-body-fluids/page-05.jpg",
-   "audio": "",
-   "text": "دخلنا على body substances يعني مواد الجسم، وهي العناصر اللي بتتكون منها تركيبة الجسم. Adipo يعني دهن fat. Amylo يعني نشا starch. Collagen هو البروتين الداعم الأساسي للجلد والأنسجة الضامة. Ferrum يعني حديد، وبيتكتب ferrous للحديد ثنائي التكافؤ Fe2+ وferric للتلاتي Fe3+. Glyco أو Gluc يعني سكر."
+   "audio": "/derived/term-md101-lec5-body-fluids/page-05.mp3",
+   "text": "دخلنا على body substances يعني مواد الجسم، وهي العناصر اللي بتتكون منها تركيبة الجسم. Adipo يعني دهن fat. Amylo يعني نشا starch. Collagen هو البروتين الداعم الأساسي للجلد والأنسجة الضامة. Ferrum يعني حديد، وبيتكتب ferrous للحديد ثنائي التكافؤ Fe2+ وferric للتلاتي Fe3+. Glyco أو Gluc يعني سكر.",
+   "audioSeconds": 31.8
   },
   {
    "n": 6,
    "image": "/derived/term-md101-lec5-body-fluids/page-06.jpg",
-   "audio": "",
-   "text": "باقي المواد: Heme يعني البروتين الحامل للحديد في الدم، يعني الهيموجلوبين. Kalium يعني البوتاسيوم K. Lipos أو lipo يعني دهون. Natrium يعني الصوديوم Na. Oleo يعني زيت oil. Sperm يعني الحيوانات المنوية في السائل المنوي."
+   "audio": "/derived/term-md101-lec5-body-fluids/page-06.mp3",
+   "text": "باقي المواد: Heme يعني البروتين الحامل للحديد في الدم، يعني الهيموجلوبين. Kalium يعني البوتاسيوم K. Lipos أو lipo يعني دهون. Natrium يعني الصوديوم Na. Oleo يعني زيت oil. Sperm يعني الحيوانات المنوية في السائل المنوي.",
+   "audioSeconds": 21.0
   },
   {
    "n": 7,
    "image": "/derived/term-md101-lec5-body-fluids/page-07.jpg",
-   "audio": "",
-   "text": "صفحة الألوان الأولى: الأبيض ليه أربع كلمات: Albus زي albinism، وCandidus زي candidiasis، وLeuco أو Leuko زي leukocytes، وده لأن كرات الدم البيضاء لونها فاتح. والأسود Niger أو nigra أو nigrum زي substantia nigra، وMelano زي melanocytes. والأحمر Erythro زي erythrocytes، وRubra أو ruber زي miliaria rubra، وEiosino زي eiosinophils، وRube زي rubella."
+   "audio": "/derived/term-md101-lec5-body-fluids/page-07.mp3",
+   "text": "صفحة الألوان الأولى: الأبيض ليه أربع كلمات: Albus زي albinism، وCandidus زي candidiasis، وLeuco أو Leuko زي leukocytes، وده لأن كرات الدم البيضاء لونها فاتح. والأسود Niger أو nigra أو nigrum زي substantia nigra، وMelano زي melanocytes. والأحمر Erythro زي erythrocytes، وRubra أو ruber زي miliaria rubra، وEiosino زي eiosinophils، وRube زي rubella.",
+   "audioSeconds": 38.3
   },
   {
    "n": 8,
    "image": "/derived/term-md101-lec5-body-fluids/page-08.jpg",
-   "audio": "",
-   "text": "الصفحة دي صور بتوضح الحالات اللي اتكلمنا عنها: albinism وcandidiasis وsubstantia nigra وRBCs وmiliaria rubra وmelanocytes وrubella وeiosinophils. الربط بالشكل بيثبت الاسم."
+   "audio": "/derived/term-md101-lec5-body-fluids/page-08.mp3",
+   "text": "الصفحة دي صور بتوضح الحالات اللي اتكلمنا عنها: albinism وcandidiasis وsubstantia nigra وRBCs وmiliaria rubra وmelanocytes وrubella وeiosinophils. الربط بالشكل بيثبت الاسم.",
+   "audioSeconds": 16.0
   },
   {
    "n": 9,
    "image": "/derived/term-md101-lec5-body-fluids/page-09.jpg",
-   "audio": "",
-   "text": "صفحة الألوان التانية: الأخضر Chloro زي chlorophyll، وVirdis زي Amaranthus viridis. والأزرق Cyano زي cyanobacteria وcyanoderma. والأصفر Xantho زي xanthoma، وluteus زي corpus luteum، وCirrho زي liver cirrhosis، وJaund زي jaundice. والبنفسجي Porphyro زي porphyria، وPurpur زي purpura. والرمادي أو الفضي Poli(o) زي poliomyelitis، وGlauc(o) زي glaucoma."
+   "audio": "/derived/term-md101-lec5-body-fluids/page-09.mp3",
+   "text": "صفحة الألوان التانية: الأخضر Chloro زي chlorophyll، وVirdis زي Amaranthus viridis. والأزرق Cyano زي cyanobacteria وcyanoderma. والأصفر Xantho زي xanthoma، وluteus زي corpus luteum، وCirrho زي liver cirrhosis، وJaund زي jaundice. والبنفسجي Porphyro زي porphyria، وPurpur زي purpura. والرمادي أو الفضي Poli(o) زي poliomyelitis، وGlauc(o) زي glaucoma.",
+   "audioSeconds": 34.2
   },
   {
    "n": 10,
    "image": "/derived/term-md101-lec5-body-fluids/page-10.jpg",
-   "audio": "",
-   "text": "الصفحة دي صور للألوان: cyanobacteria وcorpus luteum وcutaneous porphyria وAmaranthus viridis وjaundice وxanthoma وliver cirrhosis وcyanoderma وpurpura."
+   "audio": "/derived/term-md101-lec5-body-fluids/page-10.mp3",
+   "text": "الصفحة دي صور للألوان: cyanobacteria وcorpus luteum وcutaneous porphyria وAmaranthus viridis وjaundice وxanthoma وliver cirrhosis وcyanoderma وpurpura.",
+   "audioSeconds": 16.1
   },
   {
    "n": 11,
    "image": "/derived/term-md101-lec5-body-fluids/page-11.jpg",
-   "audio": "",
-   "text": "صفحة الأرقام، وفيها الفرق بين اللاتيني واليوناني. واحد: Uni لاتيني وMono يوناني. اتنين: Duo وDyo. تلاتة: Tri في الاتنين. أربعة: Quadri وTetra. خمسة: Quinque وPenta. ستة: Sex وHexa. سبعة: Septi وHepta. تمانية: Octo في الاتنين. تسعة: Novem وEnnea. عشرة: Deca وDeka. المهم تعرف إن نفس الرقم ممكن ييجي بشكلين حسب أصل الكلمة."
+   "audio": "/derived/term-md101-lec5-body-fluids/page-11.mp3",
+   "text": "صفحة الأرقام، وفيها الفرق بين اللاتيني واليوناني. واحد: Uni لاتيني وMono يوناني. اتنين: Duo وDyo. تلاتة: Tri في الاتنين. أربعة: Quadri وTetra. خمسة: Quinque وPenta. ستة: Sex وHexa. سبعة: Septi وHepta. تمانية: Octo في الاتنين. تسعة: Novem وEnnea. عشرة: Deca وDeka. المهم تعرف إن نفس الرقم ممكن ييجي بشكلين حسب أصل الكلمة.",
+   "audioSeconds": 37.6
   },
   {
    "n": 12,
    "image": "/derived/term-md101-lec5-body-fluids/page-12.jpg",
-   "audio": "",
-   "text": "أول صفحة اختصارات: ad lib يعني at will أو حسب الرغبة. AC يعني قبل الأكل ante cibum. Am يعني الصبح قبل الضهر. ASAP يعني في أسرع وقت. bid أو bd يعني مرتين في اليوم. BP يعني ضغط الدم. Cap أو Caps يعني كبسولات. Cr أو Crm يعني كريم. ECG يعني رسم القلب الكهربائي. EEG يعني رسم المخ الكهربائي. ER يعني غرفة الطوارئ."
+   "audio": "/derived/term-md101-lec5-body-fluids/page-12.mp3",
+   "text": "أول صفحة اختصارات: ad lib يعني at will أو حسب الرغبة. AC يعني قبل الأكل ante cibum. Am يعني الصبح قبل الضهر. ASAP يعني في أسرع وقت. bid أو bd يعني مرتين في اليوم. BP يعني ضغط الدم. Cap أو Caps يعني كبسولات. Cr أو Crm يعني كريم. ECG يعني رسم القلب الكهربائي. EEG يعني رسم المخ الكهربائي. ER يعني غرفة الطوارئ.",
+   "audioSeconds": 34.0
   },
   {
    "n": 13,
    "image": "/derived/term-md101-lec5-body-fluids/page-13.jpg",
-   "audio": "",
-   "text": "باقي الاختصارات: HR يعني معدل ضربات القلب. Hr يعني ساعة. HS يعني وقت النوم، وqHS يعني كل ليلة وقت النوم. Inj يعني حقن. IDDM يعني سكري معتمد على الإنسولين. IV يعني في الوريد. IM يعني في العضل. mg يعني مليجرام. ml يعني مليلتر. NIDDM يعني سكري غير معتمد على الإنسولين."
+   "audio": "/derived/term-md101-lec5-body-fluids/page-13.mp3",
+   "text": "باقي الاختصارات: HR يعني معدل ضربات القلب. Hr يعني ساعة. HS يعني وقت النوم، وqHS يعني كل ليلة وقت النوم. Inj يعني حقن. IDDM يعني سكري معتمد على الإنسولين. IV يعني في الوريد. IM يعني في العضل. mg يعني مليجرام. ml يعني مليلتر. NIDDM يعني سكري غير معتمد على الإنسولين.",
+   "audioSeconds": 31.3
   },
   {
    "n": 14,
    "image": "/derived/term-md101-lec5-body-fluids/page-14.jpg",
-   "audio": "",
-   "text": "المجموعة التالتة: o.d. يعني مرة واحدة في اليوم. OD يعني العين اليمين. OS يعني العين الشمال. OU يعني العينين. Oint يعني مرهم. Post-op يعني بعد العملية. Pre-op يعني قبل العملية. Prn يعني عند الحاجة. PC يعني بعد الأكل. PO يعني عن طريق الفم. Pt يعني المريض."
+   "audio": "/derived/term-md101-lec5-body-fluids/page-14.mp3",
+   "text": "المجموعة التالتة: o.d. يعني مرة واحدة في اليوم. OD يعني العين اليمين. OS يعني العين الشمال. OU يعني العينين. Oint يعني مرهم. Post-op يعني بعد العملية. Pre-op يعني قبل العملية. Prn يعني عند الحاجة. PC يعني بعد الأكل. PO يعني عن طريق الفم. Pt يعني المريض.",
+   "audioSeconds": 29.4
   },
   {
    "n": 15,
    "image": "/derived/term-md101-lec5-body-fluids/page-15.jpg",
-   "audio": "",
-   "text": "آخر مجموعة: Qad يعني يوم بعد يوم. Qid أو qds يعني أربع مرات في اليوم. Rx يعني روشتة أو العلاج. SC يعني تحت الجلد. SOB يعني ضيق في النفس. Syr يعني شراب. tab يعني أقراص. Tid أو tds يعني تلات مرات في اليوم. Vs يعني العلامات الحيوية. و> يعني أكبر من، و< يعني أصغر من، و~ يعني تقريبًا. الصفحة اللي بعدها فاضية."
+   "audio": "/derived/term-md101-lec5-body-fluids/page-15.mp3",
+   "text": "آخر مجموعة: Qad يعني يوم بعد يوم. Qid أو qds يعني أربع مرات في اليوم. Rx يعني روشتة أو العلاج. SC يعني تحت الجلد. SOB يعني ضيق في النفس. Syr يعني شراب. tab يعني أقراص. Tid أو tds يعني تلات مرات في اليوم. Vs يعني العلامات الحيوية. و> يعني أكبر من، و< يعني أصغر من، و~ يعني تقريبًا. الصفحة اللي بعدها فاضية.",
+   "audioSeconds": 38.0
   }
  ]
 }

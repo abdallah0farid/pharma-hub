@@ -13,201 +13,233 @@
  "narration": {
   "lang": "ar",
   "note": "شرح عربي لكل صفحة، والمصطلح العلمي بالإنجليزي ومعناه بالعربي في نفس الجملة.",
-  "voiceStatus": "pending",
+  "voiceStatus": "ready",
   "scripts": "tools/narration/term-md101-lec3-4/"
  },
  "slides": [
   {
    "n": 1,
    "image": "/derived/term-md101-lec3-4/page-01.jpg",
-   "audio": "",
-   "text": "أول صفحة غلاف للمحاضرة التالتة: Medical Terminology، MD101، Lecture 3، للدكتورة Naglaa F. El-Orabi. الملف ده فيه محاضرتين: التالتة عن أنواع الـ suffixes، والرابعة عن أنواع الـ roots."
+   "audio": "/derived/term-md101-lec3-4/page-01.mp3",
+   "text": "أول صفحة غلاف للمحاضرة التالتة: Medical Terminology، MD101، Lecture 3، للدكتورة Naglaa F. El-Orabi. الملف ده فيه محاضرتين: التالتة عن أنواع الـ suffixes، والرابعة عن أنواع الـ roots.",
+   "audioSeconds": 15.3
   },
   {
    "n": 2,
    "image": "/derived/term-md101-lec3-4/page-02.jpg",
-   "audio": "",
-   "text": "الصفحة دي بتعرّف الـ suffix: جزء أو سلسلة أجزاء بتتضاف في آخر المصطلح عشان تعدّل معناه. وكل المصطلح الطبي بينتهي بـ suffix، والـ suffix غالبًا بيقول تخصص أو تحليل أو إجراء أو وظيفة أو حالة أو مرض. مثال: -itis يعني التهاب، و-ectomy يعني استئصال. ولاحظ إن الـ suffix بييجي في آخر الكلمة بس بييجي أول في التعريف، فـ appendicitis معناها التهاب (-itis) الزائدة، وعشان كده ساعات الأسهل تقرا المصطلح من اليمين للشمال. وفي مصطلحات بتتكون من prefix وsuffix بس زي apnea."
+   "audio": "/derived/term-md101-lec3-4/page-02.mp3",
+   "text": "الصفحة دي بتعرّف الـ suffix: جزء أو سلسلة أجزاء بتتضاف في آخر المصطلح عشان تعدّل معناه. وكل المصطلح الطبي بينتهي بـ suffix، والـ suffix غالبًا بيقول تخصص أو تحليل أو إجراء أو وظيفة أو حالة أو مرض. مثال: -itis يعني التهاب، و-ectomy يعني استئصال. ولاحظ إن الـ suffix بييجي في آخر الكلمة بس بييجي أول في التعريف، فـ appendicitis معناها التهاب (-itis) الزائدة، وعشان كده ساعات الأسهل تقرا المصطلح من اليمين للشمال. وفي مصطلحات بتتكون من prefix وsuffix بس زي apnea.",
+   "audioSeconds": 39.2
   },
   {
    "n": 3,
    "image": "/derived/term-md101-lec3-4/page-03.jpg",
-   "audio": "",
-   "text": "أول مجموعة suffixes: -able يعني capable of قادر على، زي viable. -algia يعني pain وجع، زي neuralgia وarthralgia. -ase بتدل على إنزيم enzyme، زي lipase. -asis يعني condition أو state حالة، زي hemostasis يعني وقف النزيف. -blast يعني make أو maker صانع، زي osteoblast. -cide يعني to kill قاتل، زي fungicide. -clast يعني break أو destroy مكسّر، زي osteoclast."
+   "audio": "/derived/term-md101-lec3-4/page-03.mp3",
+   "text": "أول مجموعة suffixes: -able يعني capable of قادر على، زي viable. -algia يعني pain وجع، زي neuralgia وarthralgia. -ase بتدل على إنزيم enzyme، زي lipase. -asis يعني condition أو state حالة، زي hemostasis يعني وقف النزيف. -blast يعني make أو maker صانع، زي osteoblast. -cide يعني to kill قاتل، زي fungicide. -clast يعني break أو destroy مكسّر، زي osteoclast.",
+   "audioSeconds": 37.9
   },
   {
    "n": 4,
    "image": "/derived/term-md101-lec3-4/page-04.jpg",
-   "audio": "",
-   "text": "المجموعة التانية: -crine يعني release أو secrete يفرز، زي endocrine. -ectomy يعني a cutting out استئصال، زي appendectomy. -emesis يعني vomiting ترجيع، زي hematemesis. -emia يعني blood دم، زي anaemia. -flux يعني flow سريان، زي reflux. -form يعني shape شكل، زي fusiform يعني بشكل المغزل."
+   "audio": "/derived/term-md101-lec3-4/page-04.mp3",
+   "text": "المجموعة التانية: -crine يعني release أو secrete يفرز، زي endocrine. -ectomy يعني a cutting out استئصال، زي appendectomy. -emesis يعني vomiting ترجيع، زي hematemesis. -emia يعني blood دم، زي anaemia. -flux يعني flow سريان، زي reflux. -form يعني shape شكل، زي fusiform يعني بشكل المغزل.",
+   "audioSeconds": 29.0
   },
   {
    "n": 5,
    "image": "/derived/term-md101-lec3-4/page-05.jpg",
-   "audio": "",
-   "text": "المجموعة التالتة: -gen يعني agent that produces عامل منتج، زي lactogen. -genesis يعني creation أو production تكوين، زي oogenesis. -genic يعني origin أصل، زي myogenic. -gram يعني something written شيء مكتوب أو مسجّل، زي electroencephalogram وelectrocardiogram. -graph يعني to draw أو الجهاز اللي بيرسم، زي electrocardiograph. -gogue يعني leading بيقود، زي cholagogue دواء بيزود تدفق المرارة."
+   "audio": "/derived/term-md101-lec3-4/page-05.mp3",
+   "text": "المجموعة التالتة: -gen يعني agent that produces عامل منتج، زي lactogen. -genesis يعني creation أو production تكوين، زي oogenesis. -genic يعني origin أصل، زي myogenic. -gram يعني something written شيء مكتوب أو مسجّل، زي electroencephalogram وelectrocardiogram. -graph يعني to draw أو الجهاز اللي بيرسم، زي electrocardiograph. -gogue يعني leading بيقود، زي cholagogue دواء بيزود تدفق المرارة.",
+   "audioSeconds": 41.4
   },
   {
    "n": 6,
    "image": "/derived/term-md101-lec3-4/page-06.jpg",
-   "audio": "",
-   "text": "الصفحة دي صورة بتفرّق بين electrocardiograph وelectrocardiogram. الـ graph هو الجهاز اللي بيرسم ويسجل، والـ gram هو الورقة أو التسجيل نفسه. نفس الفرق ينطبق على أي زوج زي ده، وده سؤال بيتكرر."
+   "audio": "/derived/term-md101-lec3-4/page-06.mp3",
+   "text": "الصفحة دي صورة بتفرّق بين electrocardiograph وelectrocardiogram. الـ graph هو الجهاز اللي بيرسم ويسجل، والـ gram هو الورقة أو التسجيل نفسه. نفس الفرق ينطبق على أي زوج زي ده، وده سؤال بيتكرر.",
+   "audioSeconds": 15.2
   },
   {
    "n": 7,
    "image": "/derived/term-md101-lec3-4/page-07.jpg",
-   "audio": "",
-   "text": "المجموعة الرابعة: -hydrate يعني containing water محتوي ماء، زي dehydrate. -ian و-ist يعني specialist متخصص، زي ophthalmologist. -ic أو -iac يعني pertaining to خاص بـ، زي cardiac وgastric. -ism يعني symptom أو حالة، زي gigantism وdwarfism. -itis يعني inflammation of التهاب، زي gastritis. -logy يعني study of علم، زي pharmacology. -lysis يعني dissolution أو breaking down تحلل، زي hemolysis."
+   "audio": "/derived/term-md101-lec3-4/page-07.mp3",
+   "text": "المجموعة الرابعة: -hydrate يعني containing water محتوي ماء، زي dehydrate. -ian و-ist يعني specialist متخصص، زي ophthalmologist. -ic أو -iac يعني pertaining to خاص بـ، زي cardiac وgastric. -ism يعني symptom أو حالة، زي gigantism وdwarfism. -itis يعني inflammation of التهاب، زي gastritis. -logy يعني study of علم، زي pharmacology. -lysis يعني dissolution أو breaking down تحلل، زي hemolysis.",
+   "audioSeconds": 38.2
   },
   {
    "n": 8,
    "image": "/derived/term-md101-lec3-4/page-08.jpg",
-   "audio": "",
-   "text": "المجموعة الخامسة: -malacia يعني softening تلين، زي osteomalacia. -mania يعني madness جنون، زي hypomania. -megaly يعني enlargement تضخم، زي splenomegaly وcardiomegaly. -oid يعني similar شبيه، زي lipoid. -oma يعني tumour ورم، زي nephroma وadenoma. -osis يعني disease أو condition حالة أو مرض، زي dermatosis وnephrosis."
+   "audio": "/derived/term-md101-lec3-4/page-08.mp3",
+   "text": "المجموعة الخامسة: -malacia يعني softening تلين، زي osteomalacia. -mania يعني madness جنون، زي hypomania. -megaly يعني enlargement تضخم، زي splenomegaly وcardiomegaly. -oid يعني similar شبيه، زي lipoid. -oma يعني tumour ورم، زي nephroma وadenoma. -osis يعني disease أو condition حالة أو مرض، زي dermatosis وnephrosis.",
+   "audioSeconds": 33.4
   },
   {
    "n": 9,
    "image": "/derived/term-md101-lec3-4/page-09.jpg",
-   "audio": "",
-   "text": "المجموعة السادسة: -pathy يعني disease مرض، زي neuropathy. -philic يعني loving محب، زي hydrophilic. -penia يعني lack of نقص، زي leukopenia. -phobic يعني fearing of كاره، زي hydrophobic. -phobia يعني fear خوف، زي hydrophobia. -plasm يعني substance أو matter مادة، زي neoplasm."
+   "audio": "/derived/term-md101-lec3-4/page-09.mp3",
+   "text": "المجموعة السادسة: -pathy يعني disease مرض، زي neuropathy. -philic يعني loving محب، زي hydrophilic. -penia يعني lack of نقص، زي leukopenia. -phobic يعني fearing of كاره، زي hydrophobic. -phobia يعني fear خوف، زي hydrophobia. -plasm يعني substance أو matter مادة، زي neoplasm.",
+   "audioSeconds": 35.1
   },
   {
    "n": 10,
    "image": "/derived/term-md101-lec3-4/page-10.jpg",
-   "audio": "",
-   "text": "المجموعة السابعة: -plegia يعني paralysis شلل، زي triplegia وhemiplegia. -pnea يعني breathing تنفس، زي apnea. -poiesis يعني production إنتاج، زي hematopoiesis. -rhage يعني discharge نزف أو إفراز، زي hemorrhage. -rhea يعني to flow سيلان، زي rhinorrhea. -some يعني body جسم، زي chromosome. -scopy يعني visual examination فحص بالعين، زي endoscopy."
+   "audio": "/derived/term-md101-lec3-4/page-10.mp3",
+   "text": "المجموعة السابعة: -plegia يعني paralysis شلل، زي triplegia وhemiplegia. -pnea يعني breathing تنفس، زي apnea. -poiesis يعني production إنتاج، زي hematopoiesis. -rhage يعني discharge نزف أو إفراز، زي hemorrhage. -rhea يعني to flow سيلان، زي rhinorrhea. -some يعني body جسم، زي chromosome. -scopy يعني visual examination فحص بالعين، زي endoscopy.",
+   "audioSeconds": 36.8
   },
   {
    "n": 11,
    "image": "/derived/term-md101-lec3-4/page-11.jpg",
-   "audio": "",
-   "text": "المجموعة التامنة والأخيرة: -spasm يعني abnormal contraction انقباض غير طبيعي، زي cardiospasm. -stomy يعني surgical opening فتحة جراحية، زي gastrostomy. -tension يعني pressure ضغط، زي hypertension. -tomy يعني cutting into شق، زي tracheotomy. -trophy يعني state related to growth حالة متعلقة بالنمو، زي hypertrophy. -urea يعني urine condition حالة البول، زي proteinurea."
+   "audio": "/derived/term-md101-lec3-4/page-11.mp3",
+   "text": "المجموعة التامنة والأخيرة: -spasm يعني abnormal contraction انقباض غير طبيعي، زي cardiospasm. -stomy يعني surgical opening فتحة جراحية، زي gastrostomy. -tension يعني pressure ضغط، زي hypertension. -tomy يعني cutting into شق، زي tracheotomy. -trophy يعني state related to growth حالة متعلقة بالنمو، زي hypertrophy. -urea يعني urine condition حالة البول، زي proteinurea.",
+   "audioSeconds": 33.1
   },
   {
    "n": 12,
    "image": "/derived/term-md101-lec3-4/page-12.jpg",
-   "audio": "",
-   "text": "صفحة الخلاصة الأولى: الـ suffix دايمًا في آخر المصطلح، وممكن يقول تخصص أو تحليل أو إجراء أو وظيفة أو حالة. وممكن كمان يخلي الكلمة اسم أو صفة: -a و-e و-um و-is للاسم، -genic للسبب، -ia و-ism و-sis و-y للحالة، -iatry و-iatrics و-ics للتخصص، -ian و-ist للمتخصص، -ula و-ulum و-ulus للتصغير، -logy للعلم، و-ac و-ar و-al و-ic و-ous و-tic للصفة."
+   "audio": "/derived/term-md101-lec3-4/page-12.mp3",
+   "text": "صفحة الخلاصة الأولى: الـ suffix دايمًا في آخر المصطلح، وممكن يقول تخصص أو تحليل أو إجراء أو وظيفة أو حالة. وممكن كمان يخلي الكلمة اسم أو صفة: -a و-e و-um و-is للاسم، -genic للسبب، -ia و-ism و-sis و-y للحالة، -iatry و-iatrics و-ics للتخصص، -ian و-ist للمتخصص، -ula و-ulum و-ulus للتصغير، -logy للعلم، و-ac و-ar و-al و-ic و-ous و-tic للصفة.",
+   "audioSeconds": 37.8
   },
   {
    "n": 13,
    "image": "/derived/term-md101-lec3-4/page-13.jpg",
-   "audio": "",
-   "text": "صفحة الخلاصة التانية بتقسم suffixes على وظيفتين: التحاليل والإجراءات، والحالات المرضية. للاستئصال -ectomy، للتسجيل -gram، للجهاز الناسخ -graphy، للشق -otomy، للفحص البصري -scopy، للفتحة -stomy. وفي الأمراض: -emia للدم، -pnea للتنفس، -itis للالتهاب، -osis للحالة، -penia للنقص، -pathy للمرض، -rrhag للتدفق الزايد، و-oma للورم."
+   "audio": "/derived/term-md101-lec3-4/page-13.mp3",
+   "text": "صفحة الخلاصة التانية بتقسم suffixes على وظيفتين: التحاليل والإجراءات، والحالات المرضية. للاستئصال -ectomy، للتسجيل -gram، للجهاز الناسخ -graphy، للشق -otomy، للفحص البصري -scopy، للفتحة -stomy. وفي الأمراض: -emia للدم، -pnea للتنفس، -itis للالتهاب، -osis للحالة، -penia للنقص، -pathy للمرض، -rrhag للتدفق الزايد، و-oma للورم.",
+   "audioSeconds": 33.7
   },
   {
    "n": 14,
    "image": "/derived/term-md101-lec3-4/page-14.jpg",
-   "audio": "",
-   "text": "الصفحة دي غلاف المحاضرة الرابعة: Medical Terminology، MD101، Lecture 4، وموضوعها أنواع الـ roots."
+   "audio": "/derived/term-md101-lec3-4/page-14.mp3",
+   "text": "الصفحة دي غلاف المحاضرة الرابعة: Medical Terminology، MD101، Lecture 4، وموضوعها أنواع الـ roots.",
+   "audioSeconds": 9.4
   },
   {
    "n": 15,
    "image": "/derived/term-md101-lec3-4/page-15.jpg",
-   "audio": "",
-   "text": "الصفحة دي بتعرّف الـ root: الوحدة الأساسية لكل كلمة طبية، وممكن توصف تركيب تشريحي زي الأعضاء والتجاويف، أو مكوّن نسيجي زي الأنسجة، أو سوائل fluids، أو عنصر element."
+   "audio": "/derived/term-md101-lec3-4/page-15.mp3",
+   "text": "الصفحة دي بتعرّف الـ root: الوحدة الأساسية لكل كلمة طبية، وممكن توصف تركيب تشريحي زي الأعضاء والتجاويف، أو مكوّن نسيجي زي الأنسجة، أو سوائل fluids، أو عنصر element.",
+   "audioSeconds": 14.7
   },
   {
    "n": 16,
    "image": "/derived/term-md101-lec3-4/page-16.jpg",
-   "audio": "",
-   "text": "أول مجموعة roots: Acr- يعني extremity طرف، زي acromegaly. Aden- يعني gland غدة، زي adenoma. Adip- يعني fat دهن، زي adipocyte. Alveol- يعني small hollow أو cavity تجويف صغير، زي alveolus. Angi- يعني vessel وعاء، زي angioplasty وangiogenesis. Arthr- يعني joint مفصل، زي arthritis. Asthen- يعني weakness ضعف، زي myasthenia. Arteri- يعني artery شريان، زي arterioles."
+   "audio": "/derived/term-md101-lec3-4/page-16.mp3",
+   "text": "أول مجموعة roots: Acr- يعني extremity طرف، زي acromegaly. Aden- يعني gland غدة، زي adenoma. Adip- يعني fat دهن، زي adipocyte. Alveol- يعني small hollow أو cavity تجويف صغير، زي alveolus. Angi- يعني vessel وعاء، زي angioplasty وangiogenesis. Arthr- يعني joint مفصل، زي arthritis. Asthen- يعني weakness ضعف، زي myasthenia. Arteri- يعني artery شريان، زي arterioles.",
+   "audioSeconds": 42.0
   },
   {
    "n": 17,
    "image": "/derived/term-md101-lec3-4/page-17.jpg",
-   "audio": "",
-   "text": "المجموعة التانية: Append- يعني appendix الزائدة، زي appendectomy. Bar- يعني pressure ضغط، زي baroceptor وbarometer. Bili- يعني bile صفراء، زي bilirubin. Bio- يعني life حياة، زي biochemistry وbiology. Branchi- يعني arm ذراع، زي branchial vein. Bronch(i)- يعني air passage ممر هوائي، زي bronchitis. Bucc(o)- يعني cheek خد، زي buccal mucosa."
+   "audio": "/derived/term-md101-lec3-4/page-17.mp3",
+   "text": "المجموعة التانية: Append- يعني appendix الزائدة، زي appendectomy. Bar- يعني pressure ضغط، زي baroceptor وbarometer. Bili- يعني bile صفراء، زي bilirubin. Bio- يعني life حياة، زي biochemistry وbiology. Branchi- يعني arm ذراع، زي branchial vein. Bronch(i)- يعني air passage ممر هوائي، زي bronchitis. Bucc(o)- يعني cheek خد، زي buccal mucosa.",
+   "audioSeconds": 30.7
   },
   {
    "n": 18,
    "image": "/derived/term-md101-lec3-4/page-18.jpg",
-   "audio": "",
-   "text": "الصفحة دي صور بتوضح buccal mucosa وbranchial vein وbronchi، يعني ربط اسم الجذر بالشكل التشريحي بتاعه."
+   "audio": "/derived/term-md101-lec3-4/page-18.mp3",
+   "text": "الصفحة دي صور بتوضح buccal mucosa وbranchial vein وbronchi، يعني ربط اسم الجذر بالشكل التشريحي بتاعه.",
+   "audioSeconds": 8.8
   },
   {
    "n": 19,
    "image": "/derived/term-md101-lec3-4/page-19.jpg",
-   "audio": "",
-   "text": "المجموعة التالتة: Card- يعني heart قلب، زي cardiology. Carp- يعني wrist رسغ، زي carpal tunnel. Cephal- يعني head أو brain رأس أو مخ، زي encephalitis وhydrocephalus. Cervic- يعني neck رقبة، زي cervical vertebrae. Chem- يعني chemical كيميائي، زي chemotherapy. Chol- يعني bile صفراء، زي cholecyst وcholecystectomy. Chrom- يعني colour لون، زي chromosome. Col- وColo- يعني colon قولون، زي colonoscopy. Crani- يعني skull جمجمة، زي cranium. Corp- يعني body جسم، زي corpus luteum."
+   "audio": "/derived/term-md101-lec3-4/page-19.mp3",
+   "text": "المجموعة التالتة: Card- يعني heart قلب، زي cardiology. Carp- يعني wrist رسغ، زي carpal tunnel. Cephal- يعني head أو brain رأس أو مخ، زي encephalitis وhydrocephalus. Cervic- يعني neck رقبة، زي cervical vertebrae. Chem- يعني chemical كيميائي، زي chemotherapy. Chol- يعني bile صفراء، زي cholecyst وcholecystectomy. Chrom- يعني colour لون، زي chromosome. Col- وColo- يعني colon قولون، زي colonoscopy. Crani- يعني skull جمجمة، زي cranium. Corp- يعني body جسم، زي corpus luteum.",
+   "audioSeconds": 46.4
   },
   {
    "n": 20,
    "image": "/derived/term-md101-lec3-4/page-20.jpg",
-   "audio": "",
-   "text": "الصفحة دي صور لـ gall bladder وcorpus luteum وcarpal tunnel، وكلها أمثلة على الجذور اللي فاتت."
+   "audio": "/derived/term-md101-lec3-4/page-20.mp3",
+   "text": "الصفحة دي صور لـ gall bladder وcorpus luteum وcarpal tunnel، وكلها أمثلة على الجذور اللي فاتت.",
+   "audioSeconds": 8.6
   },
   {
    "n": 21,
    "image": "/derived/term-md101-lec3-4/page-21.jpg",
-   "audio": "",
-   "text": "المجموعة الرابعة: Cost- يعني rib ضلع، زي intercostal muscles. Cutan- يعني skin جلد، زي transcutaneous. Cyst- يعني bladder مثانة، زي cystitis وcholecystitis. Cyt- يعني cell خلية، زي cytotoxin. Dent- يعني tooth سن، زي dentalgia. Derm- يعني skin جلد، زي dermatitis. Diastole- يعني relax أو stand apart ارتخاء، زي diastole وdiastolic BP. Ejacul- يعني to throw out قذف، زي ejaculation. Electr- يعني electrical كهربائي، زي electrocardiogram."
+   "audio": "/derived/term-md101-lec3-4/page-21.mp3",
+   "text": "المجموعة الرابعة: Cost- يعني rib ضلع، زي intercostal muscles. Cutan- يعني skin جلد، زي transcutaneous. Cyst- يعني bladder مثانة، زي cystitis وcholecystitis. Cyt- يعني cell خلية، زي cytotoxin. Dent- يعني tooth سن، زي dentalgia. Derm- يعني skin جلد، زي dermatitis. Diastole- يعني relax أو stand apart ارتخاء، زي diastole وdiastolic BP. Ejacul- يعني to throw out قذف، زي ejaculation. Electr- يعني electrical كهربائي، زي electrocardiogram.",
+   "audioSeconds": 48.8
   },
   {
    "n": 22,
    "image": "/derived/term-md101-lec3-4/page-22.jpg",
-   "audio": "",
-   "text": "المجموعة الخامسة: Enter- يعني intestine أمعاء، زي enteritis. Esthe- يعني sensation إحساس، زي anesthesia. Gastr- يعني stomach معدة، زي gastritis. Gest- يعني to bear أو carry حمل، زي gestation. Gingiv- يعني gums لثة، زي gingivitis. Gloss- يعني tongue لسان، زي hypoglossal. Gluc- يعني glucose أو sugar سكر، زي glucosuria. Hemat/o يعني blood دم، زي hematoma."
+   "audio": "/derived/term-md101-lec3-4/page-22.mp3",
+   "text": "المجموعة الخامسة: Enter- يعني intestine أمعاء، زي enteritis. Esthe- يعني sensation إحساس، زي anesthesia. Gastr- يعني stomach معدة، زي gastritis. Gest- يعني to bear أو carry حمل، زي gestation. Gingiv- يعني gums لثة، زي gingivitis. Gloss- يعني tongue لسان، زي hypoglossal. Gluc- يعني glucose أو sugar سكر، زي glucosuria. Hemat/o يعني blood دم، زي hematoma.",
+   "audioSeconds": 40.4
   },
   {
    "n": 23,
    "image": "/derived/term-md101-lec3-4/page-23.jpg",
-   "audio": "",
-   "text": "المجموعة السادسة: Hepat- يعني liver كبد، زي hepatitis. Hist- يعني tissue نسيج، زي histology. Kal- يعني potassium بوتاسيوم، زي hyperkalemia. Lig- يعني to tie أو bind يربط، زي ligament. Lingua- يعني tongue لسان، زي sublingual. Lys- يعني break apart يفكك، زي hemolysis. Men- وmens- يعني month شهر، زي amenorrhea."
+   "audio": "/derived/term-md101-lec3-4/page-23.mp3",
+   "text": "المجموعة السادسة: Hepat- يعني liver كبد، زي hepatitis. Hist- يعني tissue نسيج، زي histology. Kal- يعني potassium بوتاسيوم، زي hyperkalemia. Lig- يعني to tie أو bind يربط، زي ligament. Lingua- يعني tongue لسان، زي sublingual. Lys- يعني break apart يفكك، زي hemolysis. Men- وmens- يعني month شهر، زي amenorrhea.",
+   "audioSeconds": 38.4
   },
   {
    "n": 24,
    "image": "/derived/term-md101-lec3-4/page-24.jpg",
-   "audio": "",
-   "text": "المجموعة السابعة: Metr- يعني uterus رحم، زي endometrium. My- وmyo- يعني muscle عضلة، زي myopathy. Nat- يعني birth ولادة، زي neonatal. Natr- يعني sodium صوديوم، زي natriuresis. Nephr- يعني nephron أو kidney كلية، زي nephritis. Neur- يعني nerve عصب، زي neuralgia. Noct- يعني night ليل، زي nocturia."
+   "audio": "/derived/term-md101-lec3-4/page-24.mp3",
+   "text": "المجموعة السابعة: Metr- يعني uterus رحم، زي endometrium. My- وmyo- يعني muscle عضلة، زي myopathy. Nat- يعني birth ولادة، زي neonatal. Natr- يعني sodium صوديوم، زي natriuresis. Nephr- يعني nephron أو kidney كلية، زي nephritis. Neur- يعني nerve عصب، زي neuralgia. Noct- يعني night ليل، زي nocturia.",
+   "audioSeconds": 33.5
   },
   {
    "n": 25,
    "image": "/derived/term-md101-lec3-4/page-25.jpg",
-   "audio": "",
-   "text": "المجموعة التامنة: Ocul- يعني eye عين، زي binocular. Onco- يعني cancer سرطان، زي oncogene. Ophthalm- يعني eye أو eyeball عين، زي ophthalmotomy. Oste(o)- يعني bone عظم، زي osteoma. Oto- يعني ear أذن، زي otosclerosis. Ov- أو oo يعني egg بويضة، زي oogenesis. Oxy- يعني oxygen أكسجين، زي oxyhaemoglobin. Ped(i)- أو Pedo- يعني children أطفال، زي pediatrics."
+   "audio": "/derived/term-md101-lec3-4/page-25.mp3",
+   "text": "المجموعة التامنة: Ocul- يعني eye عين، زي binocular. Onco- يعني cancer سرطان، زي oncogene. Ophthalm- يعني eye أو eyeball عين، زي ophthalmotomy. Oste(o)- يعني bone عظم، زي osteoma. Oto- يعني ear أذن، زي otosclerosis. Ov- أو oo يعني egg بويضة، زي oogenesis. Oxy- يعني oxygen أكسجين، زي oxyhaemoglobin. Ped(i)- أو Pedo- يعني children أطفال، زي pediatrics.",
+   "audioSeconds": 42.8
   },
   {
    "n": 26,
    "image": "/derived/term-md101-lec3-4/page-26.jpg",
-   "audio": "",
-   "text": "المجموعة التاسعة: Phag- يعني eat يأكل، زي phagocytosis. Pharm- يعني drug دواء، زي pharmacology. Phleb- يعني vein وريد، زي phlebitis. Photo- يعني light ضوء، زي photopigment. Physio- يعني nature of أو function of وظيفة، زي physiology. Pod- يعني foot قدم، زي pseudopodia."
+   "audio": "/derived/term-md101-lec3-4/page-26.mp3",
+   "text": "المجموعة التاسعة: Phag- يعني eat يأكل، زي phagocytosis. Pharm- يعني drug دواء، زي pharmacology. Phleb- يعني vein وريد، زي phlebitis. Photo- يعني light ضوء، زي photopigment. Physio- يعني nature of أو function of وظيفة، زي physiology. Pod- يعني foot قدم، زي pseudopodia.",
+   "audioSeconds": 28.9
   },
   {
    "n": 27,
    "image": "/derived/term-md101-lec3-4/page-27.jpg",
-   "audio": "",
-   "text": "المجموعة العاشرة: Psych- يعني mind عقل أو نفس، زي psychiatry. Pulmo- وPulmon- يعني lung رئة، زي pulmonary oedema. Pyo- يعني pus صديد، زي pyogenic. Pyro- يعني heat أو fever حرارة، زي pyrogen. Rhin(o)- يعني nose أنف، زي rhinorrhea. Systol- يعني contract انقباض، زي systole وsystolic BP. Therm- يعني heat حرارة، زي thermoreceptor."
+   "audio": "/derived/term-md101-lec3-4/page-27.mp3",
+   "text": "المجموعة العاشرة: Psych- يعني mind عقل أو نفس، زي psychiatry. Pulmo- وPulmon- يعني lung رئة، زي pulmonary oedema. Pyo- يعني pus صديد، زي pyogenic. Pyro- يعني heat أو fever حرارة، زي pyrogen. Rhin(o)- يعني nose أنف، زي rhinorrhea. Systol- يعني contract انقباض، زي systole وsystolic BP. Therm- يعني heat حرارة، زي thermoreceptor.",
+   "audioSeconds": 41.6
   },
   {
    "n": 28,
    "image": "/derived/term-md101-lec3-4/page-28.jpg",
-   "audio": "",
-   "text": "الصفحة دي صورة بتوضح الفرق بين digital BP monitor وجهاز الضغط الزئبقي sphygmomanometer، وهما مثالين على أدوات بتستخدم جذور زي bar- وtension."
+   "audio": "/derived/term-md101-lec3-4/page-28.mp3",
+   "text": "الصفحة دي صورة بتوضح الفرق بين digital BP monitor وجهاز الضغط الزئبقي sphygmomanometer، وهما مثالين على أدوات بتستخدم جذور زي bar- وtension.",
+   "audioSeconds": 13.3
   },
   {
    "n": 29,
    "image": "/derived/term-md101-lec3-4/page-29.jpg",
-   "audio": "",
-   "text": "المجموعة الأخيرة: Thromb- يعني clot جلطة، زي thrombosis. Tox- يعني poison سم، زي cytotoxin. Varic- يعني enlarged vessel وعاء متسع، زي varicose vein. Vas- يعني vessel أو duct وعاء أو قناة، زي vasoconstriction. والصورة بتوضح شكل الـ varicose veins."
+   "audio": "/derived/term-md101-lec3-4/page-29.mp3",
+   "text": "المجموعة الأخيرة: Thromb- يعني clot جلطة، زي thrombosis. Tox- يعني poison سم، زي cytotoxin. Varic- يعني enlarged vessel وعاء متسع، زي varicose vein. Vas- يعني vessel أو duct وعاء أو قناة، زي vasoconstriction. والصورة بتوضح شكل الـ varicose veins.",
+   "audioSeconds": 23.8
   },
   {
    "n": 30,
    "image": "/derived/term-md101-lec3-4/page-30.jpg",
-   "audio": "",
-   "text": "الصفحة دي بتشرح الـ compound words: الكلمة الطبية ممكن يكون فيها أكتر من root، وده بيحصل لما نتكلم عن أكتر من عضو أو جهاز. أمثلة: cardio-pulmo-nary يعني خاص بالقلب والرئة، وgastro-entero-logy يعني علم المعدة والأمعاء."
+   "audio": "/derived/term-md101-lec3-4/page-30.mp3",
+   "text": "الصفحة دي بتشرح الـ compound words: الكلمة الطبية ممكن يكون فيها أكتر من root، وده بيحصل لما نتكلم عن أكتر من عضو أو جهاز. أمثلة: cardio-pulmo-nary يعني خاص بالقلب والرئة، وgastro-entero-logy يعني علم المعدة والأمعاء.",
+   "audioSeconds": 17.2
   },
   {
    "n": 31,
    "image": "/derived/term-md101-lec3-4/page-31.jpg",
-   "audio": "",
-   "text": "صفحة الخلاصة الأولى: الـ root هو أساس أي مصطلح طبي، وبيقول عضو أو جهاز، وتقريبًا كل المصطلحات فيها root واحد على الأقل، ولو مفيش prefix الكلمة بتبدأ بـ root. وجدول لجذور منطقة الرأس: brain = enceph، ear = oto وaur، eardrum = tympan وmyring، eye = ophthalm وocul، face = faci، nose = rhin، skull = crani، tongue = lingu وgloss، tooth = odont وdent."
+   "audio": "/derived/term-md101-lec3-4/page-31.mp3",
+   "text": "صفحة الخلاصة الأولى: الـ root هو أساس أي مصطلح طبي، وبيقول عضو أو جهاز، وتقريبًا كل المصطلحات فيها root واحد على الأقل، ولو مفيش prefix الكلمة بتبدأ بـ root. وجدول لجذور منطقة الرأس: brain = enceph، ear = oto وaur، eardrum = tympan وmyring، eye = ophthalm وocul، face = faci، nose = rhin، skull = crani، tongue = lingu وgloss، tooth = odont وdent.",
+   "audioSeconds": 35.6
   },
   {
    "n": 32,
    "image": "/derived/term-md101-lec3-4/page-32.jpg",
-   "audio": "",
-   "text": "آخر صفحة في الملف فيها جدولين: جذور الأجهزة (appendix = append، colon = col، esophagus = esophag، intestine = enter، kidney = ren وneph، liver = hepat، stomach = gastr، arteries = arteri، blood = hemat، blood vessels = angi، heart = cardi، veins = ven وphleb، arm = brachi، back = dorsa، bone = osteo، foot = pod وped، muscle = myo، rib = cost، shoulder = scapul، wrist = carp)، وجذور شائعة تانية (cancer = carci، drug = chem وpharm، electric = electr، heat = therm وpyo، knowledge = gnos، life = bio، pressure = bar)."
+   "audio": "/derived/term-md101-lec3-4/page-32.mp3",
+   "text": "آخر صفحة في الملف فيها جدولين: جذور الأجهزة (appendix = append، colon = col، esophagus = esophag، intestine = enter، kidney = ren وneph، liver = hepat، stomach = gastr، arteries = arteri، blood = hemat، blood vessels = angi، heart = cardi، veins = ven وphleb، arm = brachi، back = dorsa، bone = osteo، foot = pod وped، muscle = myo، rib = cost، shoulder = scapul، wrist = carp)، وجذور شائعة تانية (cancer = carci، drug = chem وpharm، electric = electr، heat = therm وpyo، knowledge = gnos، life = bio، pressure = bar).",
+   "audioSeconds": 58.3
   }
  ]
 }

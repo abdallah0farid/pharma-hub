@@ -13,105 +13,121 @@
  "narration": {
   "lang": "ar",
   "note": "شرح عربي لكل صفحة، والمصطلح العلمي بالإنجليزي ومعناه بالعربي في نفس الجملة.",
-  "voiceStatus": "pending",
+  "voiceStatus": "ready",
   "scripts": "tools/narration/term-02-nervous/"
  },
  "slides": [
   {
    "n": 1,
    "image": "/derived/term-02-nervous/page-01.jpg",
-   "audio": "",
-   "text": "أول صفحة هي الغلاف: Disorders of the Nervous system، يعني أمراض الجهاز العصبي، ومعاها Neurological & Psychiatric يعني الحالات العصبية والنفسية. المحاضرة من إعداد Dr Asmaa Radwan من كلية الصيدلة جامعة قناة السويس. الغلاف مفيش فيه مصطلحات، بس بيحدد إن المحاضرة هتغطي الأعصاب والمخ والحبل الشوكي، وبعدها الاضطرابات النفسية."
+   "audio": "/derived/term-02-nervous/page-01.mp3",
+   "text": "أول صفحة هي الغلاف: Disorders of the Nervous system، يعني أمراض الجهاز العصبي، ومعاها Neurological & Psychiatric يعني الحالات العصبية والنفسية. المحاضرة من إعداد Dr Asmaa Radwan من كلية الصيدلة جامعة قناة السويس. الغلاف مفيش فيه مصطلحات، بس بيحدد إن المحاضرة هتغطي الأعصاب والمخ والحبل الشوكي، وبعدها الاضطرابات النفسية.",
+   "audioSeconds": 25.6
   },
   {
    "n": 2,
    "image": "/derived/term-02-nervous/page-02.jpg",
-   "audio": "",
-   "text": "الصفحة دي بتعرّف أجزاء الجهاز العصبي. Brain يعني المخ، وSpinal cord يعني الحبل الشوكي، وNerves يعني الأعصاب. وبعدين تعريفين مهمين: Nerve يعني العصب، وهو مجموعة كبيرة من الألياف العصبية nerve fibers. وNerve cell أو neuron يعني الخلية العصبية، وهي الوحدة التشريحية anatomical unit للجهاز العصبي المركزي. ركّز في الفرق: العصب مجموعة ألياف، والخلية العصبية هي الوحدة."
+   "audio": "/derived/term-02-nervous/page-02.mp3",
+   "text": "الصفحة دي بتعرّف أجزاء الجهاز العصبي. Brain يعني المخ، وSpinal cord يعني الحبل الشوكي، وNerves يعني الأعصاب. وبعدين تعريفين مهمين: Nerve يعني العصب، وهو مجموعة كبيرة من الألياف العصبية nerve fibers. وNerve cell أو neuron يعني الخلية العصبية، وهي الوحدة التشريحية anatomical unit للجهاز العصبي المركزي. ركّز في الفرق: العصب مجموعة ألياف، والخلية العصبية هي الوحدة.",
+   "audioSeconds": 27.9
   },
   {
    "n": 3,
    "image": "/derived/term-02-nervous/page-03.jpg",
-   "audio": "",
-   "text": "أول قسم: I. Nerves يعني الأعصاب، والمصطلحات التشخيصية. Polyneuritis أو polyneuropathy يعني إصابة واسعة في الأعصاب neural lesions، وسببها نقص في التغذية nutritional deficiencies خصوصًا فيتامين ب المركب، وبيحصل معاها pain يعني وجع وparesthesia يعني تنميل. وSciatic neuritis أو sciatica يعني التهاب شديد ومؤلم في العصب الوركي sciatic nerve."
+   "audio": "/derived/term-02-nervous/page-03.mp3",
+   "text": "أول قسم: I. Nerves يعني الأعصاب، والمصطلحات التشخيصية. Polyneuritis أو polyneuropathy يعني إصابة واسعة في الأعصاب neural lesions، وسببها نقص في التغذية nutritional deficiencies خصوصًا فيتامين ب المركب، وبيحصل معاها pain يعني وجع وparesthesia يعني تنميل. وSciatic neuritis أو sciatica يعني التهاب شديد ومؤلم في العصب الوركي sciatic nerve.",
+   "audioSeconds": 32.4
   },
   {
    "n": 4,
    "image": "/derived/term-02-nervous/page-04.jpg",
-   "audio": "",
-   "text": "صفحة العمليات على الأعصاب. Ganglionectomy يعني استئصال ganglion يعني عقدة عصبية. Neurectomy يعني استئصال عصب أو جزء منه. Neurolysis يعني تحرير العصب من الالتصاقات adhesions. Neuroplasty يعني ترميم أو إصلاح العصب. Neurorrhaphy يعني خياطة عصب متقطع. Neurotomy يعني قطع العصب جراحيًا. Sympathectomy يعني استئصال جزء من العصب السمبثاوي. Vagotomy يعني قطع العصب الحائر vagus nerve. لاحظ اللواحق: ectomy استئصال، وtomy قطع، وrrhaphy خياطة، وplasty ترميم."
+   "audio": "/derived/term-02-nervous/page-04.mp3",
+   "text": "صفحة العمليات على الأعصاب. Ganglionectomy يعني استئصال ganglion يعني عقدة عصبية. Neurectomy يعني استئصال عصب أو جزء منه. Neurolysis يعني تحرير العصب من الالتصاقات adhesions. Neuroplasty يعني ترميم أو إصلاح العصب. Neurorrhaphy يعني خياطة عصب متقطع. Neurotomy يعني قطع العصب جراحيًا. Sympathectomy يعني استئصال جزء من العصب السمبثاوي. Vagotomy يعني قطع العصب الحائر vagus nerve. لاحظ اللواحق: ectomy استئصال، وtomy قطع، وrrhaphy خياطة، وplasty ترميم.",
+   "audioSeconds": 44.4
   },
   {
    "n": 5,
    "image": "/derived/term-02-nervous/page-05.jpg",
-   "audio": "",
-   "text": "دخلنا على II. Brain & Spinal cord يعني المخ والحبل الشوكي، والمصطلحات التشخيصية. Anencephalia أو anencephalus يعني عدم وجود المخ. Brain tumor أو intracranial tumor يعني ورم في المخ، ممكن يكون حميد أو خبيث، وبياخد حيز space-occupying. Metastatic brain tumor يعني ورم ثانوي منتشر من ورم أساسي تاني، وأشهرهم سرطان الثدي والرئة. Meningioma يعني ورم في الأغشية اللي بتغطي المخ meninges. Cerebral concussion يعني ارتجاج، وهو فقدان مؤقت للوعي بعد إصابة في الرأس بسبب تأثير على جذع المخ brain stem."
+   "audio": "/derived/term-02-nervous/page-05.mp3",
+   "text": "دخلنا على II. Brain & Spinal cord يعني المخ والحبل الشوكي، والمصطلحات التشخيصية. Anencephalia أو anencephalus يعني عدم وجود المخ. Brain tumor أو intracranial tumor يعني ورم في المخ، ممكن يكون حميد أو خبيث، وبياخد حيز space-occupying. Metastatic brain tumor يعني ورم ثانوي منتشر من ورم أساسي تاني، وأشهرهم سرطان الثدي والرئة. Meningioma يعني ورم في الأغشية اللي بتغطي المخ meninges. Cerebral concussion يعني ارتجاج، وهو فقدان مؤقت للوعي بعد إصابة في الرأس بسبب تأثير على جذع المخ brain stem.",
+   "audioSeconds": 40.8
   },
   {
    "n": 6,
    "image": "/derived/term-02-nervous/page-06.jpg",
-   "audio": "",
-   "text": "Cerebrovascular disease يعني أي مرض في الأوعية الدموية للمخ cerebral blood vessels. الكلمة متكونة من cerebro يعني المخ، وvascular يعني الأوعية. الصفحة دي بتفتح باب المصطلحات اللي جاية كلها عن الجلطات والسكتات، وهي من أهم حاجات المحاضرة."
+   "audio": "/derived/term-02-nervous/page-06.mp3",
+   "text": "Cerebrovascular disease يعني أي مرض في الأوعية الدموية للمخ cerebral blood vessels. الكلمة متكونة من cerebro يعني المخ، وvascular يعني الأوعية. الصفحة دي بتفتح باب المصطلحات اللي جاية كلها عن الجلطات والسكتات، وهي من أهم حاجات المحاضرة.",
+   "audioSeconds": 18.2
   },
   {
    "n": 7,
    "image": "/derived/term-02-nervous/page-07.jpg",
-   "audio": "",
-   "text": "Cerebrovascular stroke يعني السكتة الدماغية، وتعريفها اضطراب عصبي neurologic disorder ناتج عن تلات أسباب: thrombosis يعني تجلط، أو embolism يعني انسداد بحاجة جاية من مكان تاني، أو hemorrhage يعني نزيف. خد بالك إن stroke مصطلح عام، والسبب هو اللي بيحدد نوعها."
+   "audio": "/derived/term-02-nervous/page-07.mp3",
+   "text": "Cerebrovascular stroke يعني السكتة الدماغية، وتعريفها اضطراب عصبي neurologic disorder ناتج عن تلات أسباب: thrombosis يعني تجلط، أو embolism يعني انسداد بحاجة جاية من مكان تاني، أو hemorrhage يعني نزيف. خد بالك إن stroke مصطلح عام، والسبب هو اللي بيحدد نوعها.",
+   "audioSeconds": 20.5
   },
   {
    "n": 8,
    "image": "/derived/term-02-nervous/page-08.jpg",
-   "audio": "",
-   "text": "الصفحة دي صورة بتفرّق بين نوعين من السكتة. Hemorrhagic stroke يعني سكتة نزيفية، وفيها الدم بيخرج من الوعاء وينزل في نسيج المخ نفسه. Ischemic stroke يعني سكتة إقفارية، وفيها جلطة clot بتقفل الوعاء فبيمنع الدم عن منطقة من المخ. الصورة بتوضح الفرق: واحدة دم داخل النسيج، والتانية منطقة فاضية من الدم."
+   "audio": "/derived/term-02-nervous/page-08.mp3",
+   "text": "الصفحة دي صورة بتفرّق بين نوعين من السكتة. Hemorrhagic stroke يعني سكتة نزيفية، وفيها الدم بيخرج من الوعاء وينزل في نسيج المخ نفسه. Ischemic stroke يعني سكتة إقفارية، وفيها جلطة clot بتقفل الوعاء فبيمنع الدم عن منطقة من المخ. الصورة بتوضح الفرق: واحدة دم داخل النسيج، والتانية منطقة فاضية من الدم.",
+   "audioSeconds": 25.0
   },
   {
    "n": 9,
    "image": "/derived/term-02-nervous/page-09.jpg",
-   "audio": "",
-   "text": "الصفحة دي تكرار للمقارنة بين hemorrhagic stroke وischemic stroke بنفس الصورة، عشان تثبّت الفرق. النزيفي دم بيسيح في المخ، والإقفاري منطقة من المخ محرومة من الدم. لو جالك سؤال يفرّق بينهم، الإجابة دايمًا في السبب: نزيف ولا انسداد."
+   "audio": "/derived/term-02-nervous/page-09.mp3",
+   "text": "الصفحة دي تكرار للمقارنة بين hemorrhagic stroke وischemic stroke بنفس الصورة، عشان تثبّت الفرق. النزيفي دم بيسيح في المخ، والإقفاري منطقة من المخ محرومة من الدم. لو جالك سؤال يفرّق بينهم، الإجابة دايمًا في السبب: نزيف ولا انسداد.",
+   "audioSeconds": 17.4
   },
   {
    "n": 10,
    "image": "/derived/term-02-nervous/page-10.jpg",
-   "audio": "",
-   "text": "مصطلحين مهمين هنا. Cerebral embolism يعني انسداد مفاجئ في وعاء دموي في المخ بسبب embolus يعني جسم سابح في الدم، ممكن يكون air bubble يعني فقاعة هوا، أو blood clot يعني جلطة، أو fat cells يعني خلايا دهنية، أو bacteria يعني بكتيريا. Cerebral thrombosis يعني تكوّن thrombus يعني جلطة جوه شريان داخل المخ intracranial artery، وده بيقفل الشريان."
+   "audio": "/derived/term-02-nervous/page-10.mp3",
+   "text": "مصطلحين مهمين هنا. Cerebral embolism يعني انسداد مفاجئ في وعاء دموي في المخ بسبب embolus يعني جسم سابح في الدم، ممكن يكون air bubble يعني فقاعة هوا، أو blood clot يعني جلطة، أو fat cells يعني خلايا دهنية، أو bacteria يعني بكتيريا. Cerebral thrombosis يعني تكوّن thrombus يعني جلطة جوه شريان داخل المخ intracranial artery، وده بيقفل الشريان.",
+   "audioSeconds": 29.3
   },
   {
    "n": 11,
    "image": "/derived/term-02-nervous/page-11.jpg",
-   "audio": "",
-   "text": "Intracranial hematoma يعني تجمع دموي جوه الجمجمة، وتعريفه: كتلة محلية من الدم بتتكون بعد نزيف داخل الجمجمة intracranial hemorrhage. الفرق بينه وبين الـ hemorrhagic stroke إن هنا الدم اتجمع في كتلة، وده اللي بيضغط على المخ."
+   "audio": "/derived/term-02-nervous/page-11.mp3",
+   "text": "Intracranial hematoma يعني تجمع دموي جوه الجمجمة، وتعريفه: كتلة محلية من الدم بتتكون بعد نزيف داخل الجمجمة intracranial hemorrhage. الفرق بينه وبين الـ hemorrhagic stroke إن هنا الدم اتجمع في كتلة، وده اللي بيضغط على المخ.",
+   "audioSeconds": 17.8
   },
   {
    "n": 12,
    "image": "/derived/term-02-nervous/page-12.jpg",
-   "audio": "",
-   "text": "صفحة مليانة مصطلحات. Cerebral ischemia يعني نقص تدفق الدم للمخ، وده بيسبب damage يعني تلف. Cerebral infarction يعني نخر necrosis محلي في نسيج المخ بسبب فقدان الدم. Epilepsy يعني الصرع، وهو اضطراب فيه convulsions يعني تشنجات متكررة مع اضطراب في الوعي. Meningitis يعني التهاب الأغشية السحائية meninges بسبب عدوى. Microcephalus يعني صغر غير طبيعي في الرأس. والعمليات: craniectomy يعني استئصال جزء من عظم الجمجمة، وcraniotomy يعني فتح الجمجمة."
+   "audio": "/derived/term-02-nervous/page-12.mp3",
+   "text": "صفحة مليانة مصطلحات. Cerebral ischemia يعني نقص تدفق الدم للمخ، وده بيسبب damage يعني تلف. Cerebral infarction يعني نخر necrosis محلي في نسيج المخ بسبب فقدان الدم. Epilepsy يعني الصرع، وهو اضطراب فيه convulsions يعني تشنجات متكررة مع اضطراب في الوعي. Meningitis يعني التهاب الأغشية السحائية meninges بسبب عدوى. Microcephalus يعني صغر غير طبيعي في الرأس. والعمليات: craniectomy يعني استئصال جزء من عظم الجمجمة، وcraniotomy يعني فتح الجمجمة.",
+   "audioSeconds": 40.1
   },
   {
    "n": 13,
    "image": "/derived/term-02-nervous/page-13.jpg",
-   "audio": "",
-   "text": "الصفحة دي كلها symptomatic terms يعني أعراض. Analgesia يعني فقدان الإحساس بالوجع. Anesthesia يعني فقدان الإحساس عمومًا. Aphasia يعني صعوبة في استخدام الكلام أو فهمه. Ataxia يعني عدم تناسق الحركة motor incoordination. Aura يعني مجموعة أعراض بتنبّه المريض إن فيه تشنج أو صداع نصفي جاي. Coma يعني غيبوبة. Euphoria يعني إحساس مبالغ فيه بالراحة. Hemiplegia يعني شلل في نص الجسم. Paraplegia يعني شلل في الطرفين السفليين ونص الجسم السفلي. Syncope يعني إغماء أو فقدان وعي مؤقت."
+   "audio": "/derived/term-02-nervous/page-13.mp3",
+   "text": "الصفحة دي كلها symptomatic terms يعني أعراض. Analgesia يعني فقدان الإحساس بالوجع. Anesthesia يعني فقدان الإحساس عمومًا. Aphasia يعني صعوبة في استخدام الكلام أو فهمه. Ataxia يعني عدم تناسق الحركة motor incoordination. Aura يعني مجموعة أعراض بتنبّه المريض إن فيه تشنج أو صداع نصفي جاي. Coma يعني غيبوبة. Euphoria يعني إحساس مبالغ فيه بالراحة. Hemiplegia يعني شلل في نص الجسم. Paraplegia يعني شلل في الطرفين السفليين ونص الجسم السفلي. Syncope يعني إغماء أو فقدان وعي مؤقت.",
+   "audioSeconds": 45.2
   },
   {
    "n": 14,
    "image": "/derived/term-02-nervous/page-14.jpg",
-   "audio": "",
-   "text": "دخلنا على III. Psychiatric disorders يعني الاضطرابات النفسية، والمصطلحات التشخيصية. Mental retardation يعني نقص غير طبيعي في الوظايف الذهنية من الولادة، ومن أسبابه hypothyroidism يعني قصور الغدة الدرقية. Neurosis يعني اضطراب الخوف أو القلق anxiety هو السمة الأساسية فيه. Psychosis يعني مرض نفسي كبير بيضعف فيه التفكير لدرجة إن المريض ميقدرش يتعامل مع متطلبات الحياة العادية، وبيظهر فيه اضطراب في الأفكار والمعتقدات."
+   "audio": "/derived/term-02-nervous/page-14.mp3",
+   "text": "دخلنا على III. Psychiatric disorders يعني الاضطرابات النفسية، والمصطلحات التشخيصية. Mental retardation يعني نقص غير طبيعي في الوظايف الذهنية من الولادة، ومن أسبابه hypothyroidism يعني قصور الغدة الدرقية. Neurosis يعني اضطراب الخوف أو القلق anxiety هو السمة الأساسية فيه. Psychosis يعني مرض نفسي كبير بيضعف فيه التفكير لدرجة إن المريض ميقدرش يتعامل مع متطلبات الحياة العادية، وبيظهر فيه اضطراب في الأفكار والمعتقدات.",
+   "audioSeconds": 32.9
   },
   {
    "n": 15,
    "image": "/derived/term-02-nervous/page-15.jpg",
-   "audio": "",
-   "text": "باقي المصطلحات النفسية. Agitation يعني تململ مزمن. Amnesia يعني فقدان الذاكرة بشكل مرضي. Delirium يعني تشوش في الوعي والانتباه مع فقدان التوجه للزمان والمكان. Delusions يعني اعتقادات خاطئة ناتجة عن احتياجات لاشعورية، والمريض مش قادر يفرّق بينها وبين الواقع. Hallucination يعني إحساس حسي كاذب من غير مؤثر خارجي، ممكن سمعي أو بصري أو لمسي، وهي عرض أساسي في psychosis. Phobia يعني خوف مرضي، ومن أعراض القلق."
+   "audio": "/derived/term-02-nervous/page-15.mp3",
+   "text": "باقي المصطلحات النفسية. Agitation يعني تململ مزمن. Amnesia يعني فقدان الذاكرة بشكل مرضي. Delirium يعني تشوش في الوعي والانتباه مع فقدان التوجه للزمان والمكان. Delusions يعني اعتقادات خاطئة ناتجة عن احتياجات لاشعورية، والمريض مش قادر يفرّق بينها وبين الواقع. Hallucination يعني إحساس حسي كاذب من غير مؤثر خارجي، ممكن سمعي أو بصري أو لمسي، وهي عرض أساسي في psychosis. Phobia يعني خوف مرضي، ومن أعراض القلق.",
+   "audioSeconds": 36.5
   },
   {
    "n": 16,
    "image": "/derived/term-02-nervous/page-16.jpg",
-   "audio": "",
-   "text": "آخر مصطلح في المحاضرة: Illusions يعني إدراك حسي متفسّر غلط، بمعنى إن المؤثر موجود فعلًا بس المريض فسّره تفسير خاطئ. الفرق بينه وبين hallucination إن في hallucination مفيش مؤثر أصلًا، وفي illusion المؤثر موجود والتفسير هو الغلط. بكده خلصنا الأعصاب والمخ والنفسية."
+   "audio": "/derived/term-02-nervous/page-16.mp3",
+   "text": "آخر مصطلح في المحاضرة: Illusions يعني إدراك حسي متفسّر غلط، بمعنى إن المؤثر موجود فعلًا بس المريض فسّره تفسير خاطئ. الفرق بينه وبين hallucination إن في hallucination مفيش مؤثر أصلًا، وفي illusion المؤثر موجود والتفسير هو الغلط. بكده خلصنا الأعصاب والمخ والنفسية.",
+   "audioSeconds": 24.2
   }
  ]
 }
