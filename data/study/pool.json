@@ -9749,313 +9749,9 @@
 "p": 5
 },
 {
-"id": "term-skin-breast-q1",
-"slug": "term-skin-breast",
-"title": "Disorders of the skin and breast",
-"subject": "Terminology 1",
-"subjectSlug": "terminology-1",
-"fileId": "15Eox2nB7M4F7ao2nUPxyDcOv1SSzpH88",
-"q": "Acne is an inflammatory condition of the:",
-"t": "mcq",
-"c": [
-"Sebaceous glands",
-"Nail bed",
-"Hair follicles only",
-"Sweat ducts"
-],
-"a": 0,
-"w": "Acne = inflammatory condition of sebaceous glands.",
-"p": 9
-},
-{
-"id": "term-skin-breast-q10",
-"slug": "term-skin-breast",
-"title": "Disorders of the skin and breast",
-"subject": "Terminology 1",
-"subjectSlug": "terminology-1",
-"fileId": "15Eox2nB7M4F7ao2nUPxyDcOv1SSzpH88",
-"q": "Diffuse redness of the skin is:",
-"t": "mcq",
-"c": [
-"Erythema",
-"Ecchymosis",
-"Macule",
-"Albinism"
-],
-"a": 0,
-"w": "Erythema = diffuse redness of skin.",
-"p": 11
-},
-{
-"id": "term-skin-breast-q11",
-"slug": "term-skin-breast",
-"title": "Disorders of the skin and breast",
-"subject": "Terminology 1",
-"subjectSlug": "terminology-1",
-"fileId": "15Eox2nB7M4F7ao2nUPxyDcOv1SSzpH88",
-"q": "Absence of a breast is:",
-"t": "mcq",
-"c": [
-"Amastia",
-"Athelia",
-"Hypermastia",
-"Hypomastia"
-],
-"a": 0,
-"w": "Amastia = absence of a breast؛ Athelia = absence of a breast nipple.",
-"p": 13
-},
-{
-"id": "term-skin-breast-q12",
-"slug": "term-skin-breast",
-"title": "Disorders of the skin and breast",
-"subject": "Terminology 1",
-"subjectSlug": "terminology-1",
-"fileId": "15Eox2nB7M4F7ao2nUPxyDcOv1SSzpH88",
-"q": "Absence of the breast nipple is:",
-"t": "mcq",
-"c": [
-"Athelia",
-"Amastia",
-"Thelitis",
-"Areola"
-],
-"a": 0,
-"w": "Athelia = absence of a breast nipple.",
-"p": 13
-},
-{
-"id": "term-skin-breast-q13",
-"slug": "term-skin-breast",
-"title": "Disorders of the skin and breast",
-"subject": "Terminology 1",
-"subjectSlug": "terminology-1",
-"fileId": "15Eox2nB7M4F7ao2nUPxyDcOv1SSzpH88",
-"q": "Inflammation of the nipple is:",
-"t": "mcq",
-"c": [
-"Thelitis",
-"Mastitis",
-"Athelia",
-"Onychia"
-],
-"a": 0,
-"w": "Thelitis = inflammation of the nipple.",
-"p": 13
-},
-{
-"id": "term-skin-breast-q14",
-"slug": "term-skin-breast",
-"title": "Disorders of the skin and breast",
-"subject": "Terminology 1",
-"subjectSlug": "terminology-1",
-"fileId": "15Eox2nB7M4F7ao2nUPxyDcOv1SSzpH88",
-"q": "Abnormally large breast is:",
-"t": "mcq",
-"c": [
-"Hypermastia",
-"Hypomastia",
-"Amastia",
-"Mastalgia"
-],
-"a": 0,
-"w": "Hypermastia = abnormally large breast؛ Hypomastia = abnormally small breast.",
-"p": 13
-},
-{
-"id": "term-skin-breast-q15",
-"slug": "term-skin-breast",
-"title": "Disorders of the skin and breast",
-"subject": "Terminology 1",
-"subjectSlug": "terminology-1",
-"fileId": "15Eox2nB7M4F7ao2nUPxyDcOv1SSzpH88",
-"q": "Breast pain occurring in the premenstrual period is:",
-"t": "mcq",
-"c": [
-"Mastalgia / mastodynia",
-"Thelitis",
-"Mastoplasty",
-"Hypermastia"
-],
-"a": 0,
-"w": "Mastalgia / mastodynia = breast pain occurring in premenstrual period and other disorders.",
-"p": 13
-},
-{
-"id": "term-skin-breast-q16",
-"slug": "term-skin-breast",
-"title": "Disorders of the skin and breast",
-"subject": "Terminology 1",
-"subjectSlug": "terminology-1",
-"fileId": "15Eox2nB7M4F7ao2nUPxyDcOv1SSzpH88",
-"q": "Surgical reconstruction of the breast is:",
-"t": "mcq",
-"c": [
-"Mastoplasty",
-"Mastectomy",
-"Mastalgia",
-"Thelitis"
-],
-"a": 0,
-"w": "Mastoplasty / mammaplasty = surgical reconstruction of the breast؛ Mastectomy = removal of the breast.",
-"p": 13
-},
-{
-"id": "term-skin-breast-q2",
-"slug": "term-skin-breast",
-"title": "Disorders of the skin and breast",
-"subject": "Terminology 1",
-"subjectSlug": "terminology-1",
-"fileId": "15Eox2nB7M4F7ao2nUPxyDcOv1SSzpH88",
-"q": "A congenital lack of normal skin pigment is:",
-"t": "mcq",
-"c": [
-"Albinism",
-"Leukoderma",
-"Vitiligo",
-"Erythema"
-],
-"a": 0,
-"w": "Albinism = a congenital lack of normal skin pigment؛ Leukoderma = white patches due to local absence of pigment.",
-"p": 9
-},
-{
-"id": "term-skin-breast-q3",
-"slug": "term-skin-breast",
-"title": "Disorders of the skin and breast",
-"subject": "Terminology 1",
-"subjectSlug": "terminology-1",
-"fileId": "15Eox2nB7M4F7ao2nUPxyDcOv1SSzpH88",
-"q": "Loss of hair is:",
-"t": "mcq",
-"c": [
-"Alopecia",
-"Onychia",
-"Eczema",
-"Thelitis"
-],
-"a": 0,
-"w": "Alopecia = loss of hair.",
-"p": 9
-},
-{
-"id": "term-skin-breast-q4",
-"slug": "term-skin-breast",
-"title": "Disorders of the skin and breast",
-"subject": "Terminology 1",
-"subjectSlug": "terminology-1",
-"fileId": "15Eox2nB7M4F7ao2nUPxyDcOv1SSzpH88",
-"q": "Inflammation of skin and subcutaneous tissue with or without pus formation is:",
-"t": "mcq",
-"c": [
-"Cellulites",
-"Dermatitis",
-"Eczema",
-"Gangrene"
-],
-"a": 0,
-"w": "Cellulites = inflammation of skin and subcutaneous tissue with or without formation of pus.",
-"p": 9
-},
-{
-"id": "term-skin-breast-q5",
-"slug": "term-skin-breast",
-"title": "Disorders of the skin and breast",
-"subject": "Terminology 1",
-"subjectSlug": "terminology-1",
-"fileId": "15Eox2nB7M4F7ao2nUPxyDcOv1SSzpH88",
-"q": "A form of necrosis of tissue is:",
-"t": "mcq",
-"c": [
-"Gangrene",
-"Eczema",
-"Epidermophytosis",
-"Eruption"
-],
-"a": 0,
-"w": "Gangrene = a form of necrosis.",
-"p": 9
-},
-{
-"id": "term-skin-breast-q6",
-"slug": "term-skin-breast",
-"title": "Disorders of the skin and breast",
-"subject": "Terminology 1",
-"subjectSlug": "terminology-1",
-"fileId": "15Eox2nB7M4F7ao2nUPxyDcOv1SSzpH88",
-"q": "Inflammation of the nail bed is:",
-"t": "mcq",
-"c": [
-"Onychia",
-"Thelitis",
-"Alopecia",
-"Dermatitis"
-],
-"a": 0,
-"w": "Onychia = inflammation of the nail bed.",
-"p": 9
-},
-{
-"id": "term-skin-breast-q7",
-"slug": "term-skin-breast",
-"title": "Disorders of the skin and breast",
-"subject": "Terminology 1",
-"subjectSlug": "terminology-1",
-"fileId": "15Eox2nB7M4F7ao2nUPxyDcOv1SSzpH88",
-"q": "A purple spot in the skin due to bleeding is:",
-"t": "mcq",
-"c": [
-"Ecchymosis",
-"Erythema",
-"Macule",
-"Petechiae"
-],
-"a": 0,
-"w": "Ecchymosis = purple spot in the skin due to bleeding.",
-"p": 11
-},
-{
-"id": "term-skin-breast-q8",
-"slug": "term-skin-breast",
-"title": "Disorders of the skin and breast",
-"subject": "Terminology 1",
-"subjectSlug": "terminology-1",
-"fileId": "15Eox2nB7M4F7ao2nUPxyDcOv1SSzpH88",
-"q": "Pin-size haemorrhagic spots in the skin are:",
-"t": "mcq",
-"c": [
-"Petechiae",
-"Macules",
-"Vesicles",
-"Ecchymoses"
-],
-"a": 0,
-"w": "Petechiae = pin size hemorrhagic spots in the skin.",
-"p": 11
-},
-{
-"id": "term-skin-breast-q9",
-"slug": "term-skin-breast",
-"title": "Disorders of the skin and breast",
-"subject": "Terminology 1",
-"subjectSlug": "terminology-1",
-"fileId": "15Eox2nB7M4F7ao2nUPxyDcOv1SSzpH88",
-"q": "Formation of blisters is:",
-"t": "mcq",
-"c": [
-"Vesiculation",
-"Eruption",
-"Erythema",
-"Macule"
-],
-"a": 0,
-"w": "Vesiculation = formation of blisters.",
-"p": 11
-},
-{
 "id": "term-specialists-q1",
 "slug": "term-specialists",
-"title": "Medical specialists and their specialities",
+"title": "Medical specialists, disorders of the skin and breast",
 "subject": "Terminology 1",
 "subjectSlug": "terminology-1",
 "fileId": "15Eox2nB7M4F7ao2nUPxyDcOv1SSzpH88",
@@ -10074,7 +9770,7 @@
 {
 "id": "term-specialists-q10",
 "slug": "term-specialists",
-"title": "Medical specialists and their specialities",
+"title": "Medical specialists, disorders of the skin and breast",
 "subject": "Terminology 1",
 "subjectSlug": "terminology-1",
 "fileId": "15Eox2nB7M4F7ao2nUPxyDcOv1SSzpH88",
@@ -10093,7 +9789,7 @@
 {
 "id": "term-specialists-q11",
 "slug": "term-specialists",
-"title": "Medical specialists and their specialities",
+"title": "Medical specialists, disorders of the skin and breast",
 "subject": "Terminology 1",
 "subjectSlug": "terminology-1",
 "fileId": "15Eox2nB7M4F7ao2nUPxyDcOv1SSzpH88",
@@ -10112,7 +9808,7 @@
 {
 "id": "term-specialists-q12",
 "slug": "term-specialists",
-"title": "Medical specialists and their specialities",
+"title": "Medical specialists, disorders of the skin and breast",
 "subject": "Terminology 1",
 "subjectSlug": "terminology-1",
 "fileId": "15Eox2nB7M4F7ao2nUPxyDcOv1SSzpH88",
@@ -10131,7 +9827,7 @@
 {
 "id": "term-specialists-q13",
 "slug": "term-specialists",
-"title": "Medical specialists and their specialities",
+"title": "Medical specialists, disorders of the skin and breast",
 "subject": "Terminology 1",
 "subjectSlug": "terminology-1",
 "fileId": "15Eox2nB7M4F7ao2nUPxyDcOv1SSzpH88",
@@ -10150,7 +9846,7 @@
 {
 "id": "term-specialists-q14",
 "slug": "term-specialists",
-"title": "Medical specialists and their specialities",
+"title": "Medical specialists, disorders of the skin and breast",
 "subject": "Terminology 1",
 "subjectSlug": "terminology-1",
 "fileId": "15Eox2nB7M4F7ao2nUPxyDcOv1SSzpH88",
@@ -10169,7 +9865,7 @@
 {
 "id": "term-specialists-q15",
 "slug": "term-specialists",
-"title": "Medical specialists and their specialities",
+"title": "Medical specialists, disorders of the skin and breast",
 "subject": "Terminology 1",
 "subjectSlug": "terminology-1",
 "fileId": "15Eox2nB7M4F7ao2nUPxyDcOv1SSzpH88",
@@ -10188,7 +9884,7 @@
 {
 "id": "term-specialists-q16",
 "slug": "term-specialists",
-"title": "Medical specialists and their specialities",
+"title": "Medical specialists, disorders of the skin and breast",
 "subject": "Terminology 1",
 "subjectSlug": "terminology-1",
 "fileId": "15Eox2nB7M4F7ao2nUPxyDcOv1SSzpH88",
@@ -10207,7 +9903,7 @@
 {
 "id": "term-specialists-q17",
 "slug": "term-specialists",
-"title": "Medical specialists and their specialities",
+"title": "Medical specialists, disorders of the skin and breast",
 "subject": "Terminology 1",
 "subjectSlug": "terminology-1",
 "fileId": "15Eox2nB7M4F7ao2nUPxyDcOv1SSzpH88",
@@ -10226,7 +9922,7 @@
 {
 "id": "term-specialists-q18",
 "slug": "term-specialists",
-"title": "Medical specialists and their specialities",
+"title": "Medical specialists, disorders of the skin and breast",
 "subject": "Terminology 1",
 "subjectSlug": "terminology-1",
 "fileId": "15Eox2nB7M4F7ao2nUPxyDcOv1SSzpH88",
@@ -10245,7 +9941,7 @@
 {
 "id": "term-specialists-q19",
 "slug": "term-specialists",
-"title": "Medical specialists and their specialities",
+"title": "Medical specialists, disorders of the skin and breast",
 "subject": "Terminology 1",
 "subjectSlug": "terminology-1",
 "fileId": "15Eox2nB7M4F7ao2nUPxyDcOv1SSzpH88",
@@ -10264,7 +9960,7 @@
 {
 "id": "term-specialists-q2",
 "slug": "term-specialists",
-"title": "Medical specialists and their specialities",
+"title": "Medical specialists, disorders of the skin and breast",
 "subject": "Terminology 1",
 "subjectSlug": "terminology-1",
 "fileId": "15Eox2nB7M4F7ao2nUPxyDcOv1SSzpH88",
@@ -10283,7 +9979,7 @@
 {
 "id": "term-specialists-q20",
 "slug": "term-specialists",
-"title": "Medical specialists and their specialities",
+"title": "Medical specialists, disorders of the skin and breast",
 "subject": "Terminology 1",
 "subjectSlug": "terminology-1",
 "fileId": "15Eox2nB7M4F7ao2nUPxyDcOv1SSzpH88",
@@ -10302,7 +9998,7 @@
 {
 "id": "term-specialists-q21",
 "slug": "term-specialists",
-"title": "Medical specialists and their specialities",
+"title": "Medical specialists, disorders of the skin and breast",
 "subject": "Terminology 1",
 "subjectSlug": "terminology-1",
 "fileId": "15Eox2nB7M4F7ao2nUPxyDcOv1SSzpH88",
@@ -10321,7 +10017,7 @@
 {
 "id": "term-specialists-q22",
 "slug": "term-specialists",
-"title": "Medical specialists and their specialities",
+"title": "Medical specialists, disorders of the skin and breast",
 "subject": "Terminology 1",
 "subjectSlug": "terminology-1",
 "fileId": "15Eox2nB7M4F7ao2nUPxyDcOv1SSzpH88",
@@ -10340,7 +10036,7 @@
 {
 "id": "term-specialists-q23",
 "slug": "term-specialists",
-"title": "Medical specialists and their specialities",
+"title": "Medical specialists, disorders of the skin and breast",
 "subject": "Terminology 1",
 "subjectSlug": "terminology-1",
 "fileId": "15Eox2nB7M4F7ao2nUPxyDcOv1SSzpH88",
@@ -10357,9 +10053,123 @@
 "p": 9
 },
 {
+"id": "term-specialists-q24",
+"slug": "term-specialists",
+"title": "Medical specialists, disorders of the skin and breast",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "15Eox2nB7M4F7ao2nUPxyDcOv1SSzpH88",
+"q": "Acne is an inflammatory condition of the:",
+"t": "mcq",
+"c": [
+"Sebaceous glands",
+"Nail bed",
+"Hair follicles only",
+"Sweat ducts"
+],
+"a": 0,
+"w": "Acne = inflammatory condition of sebaceous glands.",
+"p": 9
+},
+{
+"id": "term-specialists-q25",
+"slug": "term-specialists",
+"title": "Medical specialists, disorders of the skin and breast",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "15Eox2nB7M4F7ao2nUPxyDcOv1SSzpH88",
+"q": "A congenital lack of normal skin pigment is:",
+"t": "mcq",
+"c": [
+"Albinism",
+"Leukoderma",
+"Vitiligo",
+"Erythema"
+],
+"a": 0,
+"w": "Albinism = a congenital lack of normal skin pigment؛ Leukoderma = white patches due to local absence of pigment.",
+"p": 9
+},
+{
+"id": "term-specialists-q26",
+"slug": "term-specialists",
+"title": "Medical specialists, disorders of the skin and breast",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "15Eox2nB7M4F7ao2nUPxyDcOv1SSzpH88",
+"q": "Loss of hair is:",
+"t": "mcq",
+"c": [
+"Alopecia",
+"Onychia",
+"Eczema",
+"Thelitis"
+],
+"a": 0,
+"w": "Alopecia = loss of hair.",
+"p": 9
+},
+{
+"id": "term-specialists-q27",
+"slug": "term-specialists",
+"title": "Medical specialists, disorders of the skin and breast",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "15Eox2nB7M4F7ao2nUPxyDcOv1SSzpH88",
+"q": "Inflammation of skin and subcutaneous tissue with or without pus formation is:",
+"t": "mcq",
+"c": [
+"Cellulites",
+"Dermatitis",
+"Eczema",
+"Gangrene"
+],
+"a": 0,
+"w": "Cellulites = inflammation of skin and subcutaneous tissue with or without formation of pus.",
+"p": 9
+},
+{
+"id": "term-specialists-q28",
+"slug": "term-specialists",
+"title": "Medical specialists, disorders of the skin and breast",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "15Eox2nB7M4F7ao2nUPxyDcOv1SSzpH88",
+"q": "A form of necrosis of tissue is:",
+"t": "mcq",
+"c": [
+"Gangrene",
+"Eczema",
+"Epidermophytosis",
+"Eruption"
+],
+"a": 0,
+"w": "Gangrene = a form of necrosis.",
+"p": 9
+},
+{
+"id": "term-specialists-q29",
+"slug": "term-specialists",
+"title": "Medical specialists, disorders of the skin and breast",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "15Eox2nB7M4F7ao2nUPxyDcOv1SSzpH88",
+"q": "Inflammation of the nail bed is:",
+"t": "mcq",
+"c": [
+"Onychia",
+"Thelitis",
+"Alopecia",
+"Dermatitis"
+],
+"a": 0,
+"w": "Onychia = inflammation of the nail bed.",
+"p": 9
+},
+{
 "id": "term-specialists-q3",
 "slug": "term-specialists",
-"title": "Medical specialists and their specialities",
+"title": "Medical specialists, disorders of the skin and breast",
 "subject": "Terminology 1",
 "subjectSlug": "terminology-1",
 "fileId": "15Eox2nB7M4F7ao2nUPxyDcOv1SSzpH88",
@@ -10376,9 +10186,199 @@
 "p": 2
 },
 {
+"id": "term-specialists-q30",
+"slug": "term-specialists",
+"title": "Medical specialists, disorders of the skin and breast",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "15Eox2nB7M4F7ao2nUPxyDcOv1SSzpH88",
+"q": "A purple spot in the skin due to bleeding is:",
+"t": "mcq",
+"c": [
+"Ecchymosis",
+"Erythema",
+"Macule",
+"Petechiae"
+],
+"a": 0,
+"w": "Ecchymosis = purple spot in the skin due to bleeding.",
+"p": 11
+},
+{
+"id": "term-specialists-q31",
+"slug": "term-specialists",
+"title": "Medical specialists, disorders of the skin and breast",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "15Eox2nB7M4F7ao2nUPxyDcOv1SSzpH88",
+"q": "Pin-size haemorrhagic spots in the skin are:",
+"t": "mcq",
+"c": [
+"Petechiae",
+"Macules",
+"Vesicles",
+"Ecchymoses"
+],
+"a": 0,
+"w": "Petechiae = pin size hemorrhagic spots in the skin.",
+"p": 11
+},
+{
+"id": "term-specialists-q32",
+"slug": "term-specialists",
+"title": "Medical specialists, disorders of the skin and breast",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "15Eox2nB7M4F7ao2nUPxyDcOv1SSzpH88",
+"q": "Formation of blisters is:",
+"t": "mcq",
+"c": [
+"Vesiculation",
+"Eruption",
+"Erythema",
+"Macule"
+],
+"a": 0,
+"w": "Vesiculation = formation of blisters.",
+"p": 11
+},
+{
+"id": "term-specialists-q33",
+"slug": "term-specialists",
+"title": "Medical specialists, disorders of the skin and breast",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "15Eox2nB7M4F7ao2nUPxyDcOv1SSzpH88",
+"q": "Diffuse redness of the skin is:",
+"t": "mcq",
+"c": [
+"Erythema",
+"Ecchymosis",
+"Macule",
+"Albinism"
+],
+"a": 0,
+"w": "Erythema = diffuse redness of skin.",
+"p": 11
+},
+{
+"id": "term-specialists-q34",
+"slug": "term-specialists",
+"title": "Medical specialists, disorders of the skin and breast",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "15Eox2nB7M4F7ao2nUPxyDcOv1SSzpH88",
+"q": "Absence of a breast is:",
+"t": "mcq",
+"c": [
+"Amastia",
+"Athelia",
+"Hypermastia",
+"Hypomastia"
+],
+"a": 0,
+"w": "Amastia = absence of a breast؛ Athelia = absence of a breast nipple.",
+"p": 13
+},
+{
+"id": "term-specialists-q35",
+"slug": "term-specialists",
+"title": "Medical specialists, disorders of the skin and breast",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "15Eox2nB7M4F7ao2nUPxyDcOv1SSzpH88",
+"q": "Absence of the breast nipple is:",
+"t": "mcq",
+"c": [
+"Athelia",
+"Amastia",
+"Thelitis",
+"Areola"
+],
+"a": 0,
+"w": "Athelia = absence of a breast nipple.",
+"p": 13
+},
+{
+"id": "term-specialists-q36",
+"slug": "term-specialists",
+"title": "Medical specialists, disorders of the skin and breast",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "15Eox2nB7M4F7ao2nUPxyDcOv1SSzpH88",
+"q": "Inflammation of the nipple is:",
+"t": "mcq",
+"c": [
+"Thelitis",
+"Mastitis",
+"Athelia",
+"Onychia"
+],
+"a": 0,
+"w": "Thelitis = inflammation of the nipple.",
+"p": 13
+},
+{
+"id": "term-specialists-q37",
+"slug": "term-specialists",
+"title": "Medical specialists, disorders of the skin and breast",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "15Eox2nB7M4F7ao2nUPxyDcOv1SSzpH88",
+"q": "Abnormally large breast is:",
+"t": "mcq",
+"c": [
+"Hypermastia",
+"Hypomastia",
+"Amastia",
+"Mastalgia"
+],
+"a": 0,
+"w": "Hypermastia = abnormally large breast؛ Hypomastia = abnormally small breast.",
+"p": 13
+},
+{
+"id": "term-specialists-q38",
+"slug": "term-specialists",
+"title": "Medical specialists, disorders of the skin and breast",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "15Eox2nB7M4F7ao2nUPxyDcOv1SSzpH88",
+"q": "Breast pain occurring in the premenstrual period is:",
+"t": "mcq",
+"c": [
+"Mastalgia / mastodynia",
+"Thelitis",
+"Mastoplasty",
+"Hypermastia"
+],
+"a": 0,
+"w": "Mastalgia / mastodynia = breast pain occurring in premenstrual period and other disorders.",
+"p": 13
+},
+{
+"id": "term-specialists-q39",
+"slug": "term-specialists",
+"title": "Medical specialists, disorders of the skin and breast",
+"subject": "Terminology 1",
+"subjectSlug": "terminology-1",
+"fileId": "15Eox2nB7M4F7ao2nUPxyDcOv1SSzpH88",
+"q": "Surgical reconstruction of the breast is:",
+"t": "mcq",
+"c": [
+"Mastoplasty",
+"Mastectomy",
+"Mastalgia",
+"Thelitis"
+],
+"a": 0,
+"w": "Mastoplasty / mammaplasty = surgical reconstruction of the breast؛ Mastectomy = removal of the breast.",
+"p": 13
+},
+{
 "id": "term-specialists-q4",
 "slug": "term-specialists",
-"title": "Medical specialists and their specialities",
+"title": "Medical specialists, disorders of the skin and breast",
 "subject": "Terminology 1",
 "subjectSlug": "terminology-1",
 "fileId": "15Eox2nB7M4F7ao2nUPxyDcOv1SSzpH88",
@@ -10397,7 +10397,7 @@
 {
 "id": "term-specialists-q5",
 "slug": "term-specialists",
-"title": "Medical specialists and their specialities",
+"title": "Medical specialists, disorders of the skin and breast",
 "subject": "Terminology 1",
 "subjectSlug": "terminology-1",
 "fileId": "15Eox2nB7M4F7ao2nUPxyDcOv1SSzpH88",
@@ -10416,7 +10416,7 @@
 {
 "id": "term-specialists-q6",
 "slug": "term-specialists",
-"title": "Medical specialists and their specialities",
+"title": "Medical specialists, disorders of the skin and breast",
 "subject": "Terminology 1",
 "subjectSlug": "terminology-1",
 "fileId": "15Eox2nB7M4F7ao2nUPxyDcOv1SSzpH88",
@@ -10435,7 +10435,7 @@
 {
 "id": "term-specialists-q7",
 "slug": "term-specialists",
-"title": "Medical specialists and their specialities",
+"title": "Medical specialists, disorders of the skin and breast",
 "subject": "Terminology 1",
 "subjectSlug": "terminology-1",
 "fileId": "15Eox2nB7M4F7ao2nUPxyDcOv1SSzpH88",
@@ -10454,7 +10454,7 @@
 {
 "id": "term-specialists-q8",
 "slug": "term-specialists",
-"title": "Medical specialists and their specialities",
+"title": "Medical specialists, disorders of the skin and breast",
 "subject": "Terminology 1",
 "subjectSlug": "terminology-1",
 "fileId": "15Eox2nB7M4F7ao2nUPxyDcOv1SSzpH88",
@@ -10473,7 +10473,7 @@
 {
 "id": "term-specialists-q9",
 "slug": "term-specialists",
-"title": "Medical specialists and their specialities",
+"title": "Medical specialists, disorders of the skin and breast",
 "subject": "Terminology 1",
 "subjectSlug": "terminology-1",
 "fileId": "15Eox2nB7M4F7ao2nUPxyDcOv1SSzpH88",

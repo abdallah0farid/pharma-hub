@@ -1,6 +1,6 @@
 {
  "slug": "term-specialists",
- "title": "Medical specialists and their specialities",
+ "title": "Medical specialists, disorders of the skin and breast",
  "subject": "Terminology 1",
  "subjectSlug": "terminology-1",
  "file": "Lecture 6 Misc.pdf",
@@ -230,6 +230,131 @@
    "n": 45,
    "f": "Vascular surgeon",
    "b": "Diagnoses, medically manages and surgically treats diseases of the blood vessels"
+  },
+  {
+   "n": 46,
+   "f": "Acne",
+   "b": "Inflammatory condition of the sebaceous glands"
+  },
+  {
+   "n": 47,
+   "f": "Albinism",
+   "b": "A congenital lack of normal skin pigment"
+  },
+  {
+   "n": 48,
+   "f": "Alopecia",
+   "b": "Loss of hair"
+  },
+  {
+   "n": 49,
+   "f": "Cellulites",
+   "b": "Inflammation of skin and subcutaneous tissue with or without formation of pus"
+  },
+  {
+   "n": 50,
+   "f": "Dermatitis",
+   "b": "Inflammation of skin"
+  },
+  {
+   "n": 51,
+   "f": "Eczema",
+   "b": "Inflammatory condition producing red, vesicular lesions and scales"
+  },
+  {
+   "n": 52,
+   "f": "Epidermophytosis",
+   "b": "Parasitic or fungus infection"
+  },
+  {
+   "n": 53,
+   "f": "Gangrene",
+   "b": "A form of necrosis"
+  },
+  {
+   "n": 54,
+   "f": "Leukoderma (vitiligo)",
+   "b": "White patches of skin due to local absence of pigment"
+  },
+  {
+   "n": 55,
+   "f": "Onychia",
+   "b": "Inflammation of the nail bed"
+  },
+  {
+   "n": 56,
+   "f": "Ecchymosis",
+   "b": "Purple spot in the skin due to bleeding"
+  },
+  {
+   "n": 57,
+   "f": "Eruption",
+   "b": "A rash or skin lesion"
+  },
+  {
+   "n": 58,
+   "f": "Erythema",
+   "b": "Diffuse redness of skin"
+  },
+  {
+   "n": 59,
+   "f": "Macule",
+   "b": "Spot on the skin"
+  },
+  {
+   "n": 60,
+   "f": "Petechiae",
+   "b": "Pin-size haemorrhagic spots in the skin"
+  },
+  {
+   "n": 61,
+   "f": "Vesiculation",
+   "b": "Formation of blisters"
+  },
+  {
+   "n": 62,
+   "f": "Amastia",
+   "b": "Absence of a breast"
+  },
+  {
+   "n": 63,
+   "f": "Athelia",
+   "b": "Absence of a breast nipple"
+  },
+  {
+   "n": 64,
+   "f": "Areola",
+   "b": "The nipple and the surrounding small, circular, pigmented darker area of skin"
+  },
+  {
+   "n": 65,
+   "f": "Hypermastia",
+   "b": "Abnormally large breast"
+  },
+  {
+   "n": 66,
+   "f": "Hypomastia",
+   "b": "Abnormally small breast"
+  },
+  {
+   "n": 67,
+   "f": "Thelitis",
+   "b": "Inflammation of the nipple"
+  },
+  {
+   "n": 68,
+   "f": "Mastalgia / mastodynia",
+   "b": "Breast pain occurring in the premenstrual period and in other disorders"
+  },
+  {
+   "n": 69,
+   "f": "Mastoplasty / mammaplasty",
+   "b": "Surgical reconstruction of the breast"
+  },
+  {
+   "n": 70,
+   "f": "Mastectomy / mammectomy",
+   "b": "Removal of the breast"
   }
  ]
 }

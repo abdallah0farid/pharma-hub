@@ -3401,7 +3401,7 @@
    "slug": "term-specialists",
    "file": "Lecture 6 Misc.pdf",
    "fileId": "15Eox2nB7M4F7ao2nUPxyDcOv1SSzpH88",
-   "title": "Medical specialists and their specialities",
+   "title": "Medical specialists, disorders of the skin and breast",
    "cards": [
     {
      "f": "Addiction psychiatrist",
@@ -3582,6 +3582,106 @@
     {
      "f": "Vascular surgeon",
      "b": "Diagnoses, medically manages and surgically treats diseases of the blood vessels"
+    },
+    {
+     "f": "Acne",
+     "b": "Inflammatory condition of the sebaceous glands"
+    },
+    {
+     "f": "Albinism",
+     "b": "A congenital lack of normal skin pigment"
+    },
+    {
+     "f": "Alopecia",
+     "b": "Loss of hair"
+    },
+    {
+     "f": "Cellulites",
+     "b": "Inflammation of skin and subcutaneous tissue with or without formation of pus"
+    },
+    {
+     "f": "Dermatitis",
+     "b": "Inflammation of skin"
+    },
+    {
+     "f": "Eczema",
+     "b": "Inflammatory condition producing red, vesicular lesions and scales"
+    },
+    {
+     "f": "Epidermophytosis",
+     "b": "Parasitic or fungus infection"
+    },
+    {
+     "f": "Gangrene",
+     "b": "A form of necrosis"
+    },
+    {
+     "f": "Leukoderma (vitiligo)",
+     "b": "White patches of skin due to local absence of pigment"
+    },
+    {
+     "f": "Onychia",
+     "b": "Inflammation of the nail bed"
+    },
+    {
+     "f": "Ecchymosis",
+     "b": "Purple spot in the skin due to bleeding"
+    },
+    {
+     "f": "Eruption",
+     "b": "A rash or skin lesion"
+    },
+    {
+     "f": "Erythema",
+     "b": "Diffuse redness of skin"
+    },
+    {
+     "f": "Macule",
+     "b": "Spot on the skin"
+    },
+    {
+     "f": "Petechiae",
+     "b": "Pin-size haemorrhagic spots in the skin"
+    },
+    {
+     "f": "Vesiculation",
+     "b": "Formation of blisters"
+    },
+    {
+     "f": "Amastia",
+     "b": "Absence of a breast"
+    },
+    {
+     "f": "Athelia",
+     "b": "Absence of a breast nipple"
+    },
+    {
+     "f": "Areola",
+     "b": "The nipple and the surrounding small, circular, pigmented darker area of skin"
+    },
+    {
+     "f": "Hypermastia",
+     "b": "Abnormally large breast"
+    },
+    {
+     "f": "Hypomastia",
+     "b": "Abnormally small breast"
+    },
+    {
+     "f": "Thelitis",
+     "b": "Inflammation of the nipple"
+    },
+    {
+     "f": "Mastalgia / mastodynia",
+     "b": "Breast pain occurring in the premenstrual period and in other disorders"
+    },
+    {
+     "f": "Mastoplasty / mammaplasty",
+     "b": "Surgical reconstruction of the breast"
+    },
+    {
+     "f": "Mastectomy / mammectomy",
+     "b": "Removal of the breast"
     }
    ],
    "questions": [
@@ -3860,117 +3960,7 @@
      "a": 0,
      "w": "Venerologist = physician specializing in venereal diseases؛ Urologist بيشمل الجهاز البولي وأمراض الجهاز التناسلي الذكري.",
      "p": 9
-    }
-   ]
-  },
-  {
-   "slug": "term-skin-breast",
-   "file": "Lecture 6 Misc.pdf",
-   "fileId": "15Eox2nB7M4F7ao2nUPxyDcOv1SSzpH88",
-   "title": "Disorders of the skin and breast",
-   "cards": [
-    {
-     "f": "Acne",
-     "b": "Inflammatory condition of the sebaceous glands"
     },
-    {
-     "f": "Albinism",
-     "b": "A congenital lack of normal skin pigment"
-    },
-    {
-     "f": "Alopecia",
-     "b": "Loss of hair"
-    },
-    {
-     "f": "Cellulites",
-     "b": "Inflammation of skin and subcutaneous tissue with or without formation of pus"
-    },
-    {
-     "f": "Dermatitis",
-     "b": "Inflammation of skin"
-    },
-    {
-     "f": "Eczema",
-     "b": "Inflammatory condition producing red, vesicular lesions and scales"
-    },
-    {
-     "f": "Epidermophytosis",
-     "b": "Parasitic or fungus infection"
-    },
-    {
-     "f": "Gangrene",
-     "b": "A form of necrosis"
-    },
-    {
-     "f": "Leukoderma (vitiligo)",
-     "b": "White patches of skin due to local absence of pigment"
-    },
-    {
-     "f": "Onychia",
-     "b": "Inflammation of the nail bed"
-    },
-    {
-     "f": "Ecchymosis",
-     "b": "Purple spot in the skin due to bleeding"
-    },
-    {
-     "f": "Eruption",
-     "b": "A rash or skin lesion"
-    },
-    {
-     "f": "Erythema",
-     "b": "Diffuse redness of skin"
-    },
-    {
-     "f": "Macule",
-     "b": "Spot on the skin"
-    },
-    {
-     "f": "Petechiae",
-     "b": "Pin-size haemorrhagic spots in the skin"
-    },
-    {
-     "f": "Vesiculation",
-     "b": "Formation of blisters"
-    },
-    {
-     "f": "Amastia",
-     "b": "Absence of a breast"
-    },
-    {
-     "f": "Athelia",
-     "b": "Absence of a breast nipple"
-    },
-    {
-     "f": "Areola",
-     "b": "The nipple and the surrounding small, circular, pigmented darker area of skin"
-    },
-    {
-     "f": "Hypermastia",
-     "b": "Abnormally large breast"
-    },
-    {
-     "f": "Hypomastia",
-     "b": "Abnormally small breast"
-    },
-    {
-     "f": "Thelitis",
-     "b": "Inflammation of the nipple"
-    },
-    {
-     "f": "Mastalgia / mastodynia",
-     "b": "Breast pain occurring in the premenstrual period and in other disorders"
-    },
-    {
-     "f": "Mastoplasty / mammaplasty",
-     "b": "Surgical reconstruction of the breast"
-    },
-    {
-     "f": "Mastectomy / mammectomy",
-     "b": "Removal of the breast"
-    }
-   ],
-   "questions": [
     {
      "q": "Acne is an inflammatory condition of the:",
      "c": [

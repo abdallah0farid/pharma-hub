@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T14:23:42+02:00",
+ "generatedAt": "2026-12-30T14:25:17+02:00",
  "note": "Abdallah's own question banks, kept exactly as he wrote them: his numbering, his options and his answer key. They are not exam questions set by the doctor.",
  "subjects": [
   {
@@ -333,26 +333,18 @@
      "cards": 42
     },
     {
-     "slug": "term-skin-breast",
-     "title": "Disorders of the skin and breast",
-     "file": "Lecture 6 Misc.pdf",
-     "fileId": "15Eox2nB7M4F7ao2nUPxyDcOv1SSzpH88",
-     "questions": 16,
-     "cards": 25
-    },
-    {
      "slug": "term-specialists",
-     "title": "Medical specialists and their specialities",
+     "title": "Medical specialists, disorders of the skin and breast",
      "file": "Lecture 6 Misc.pdf",
      "fileId": "15Eox2nB7M4F7ao2nUPxyDcOv1SSzpH88",
-     "questions": 23,
-     "cards": 45
+     "questions": 39,
+     "cards": 70
     }
    ]
   }
  ],
  "totals": {
-  "lectures": 39,
+  "lectures": 38,
   "questions": 628,
   "cards": 1153
  }
