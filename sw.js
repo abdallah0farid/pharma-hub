@@ -3,7 +3,7 @@
    new deploy is visible on the next load instead of the load after it.
    The lecture files are never cached here: they stream from the site, and a
    shelf of whole PDFs would fill the phone's storage for no gain. */
-const CACHE = 'pharma-hub-v150';
+const CACHE = 'pharma-hub-v151';
 const SHELL = [
   '/', '/subjects', '/subject', '/search', '/status', '/about', '/deck', '/404',
   '/guide', '/study', '/quiz', '/cards', '/progress', '/tools', '/sheet', '/grades', '/favs', '/glossary', '/timeline', '/card', '/review', '/mock',
@@ -34,6 +34,10 @@ self.addEventListener('fetch', (event) => {
   // a served file goes straight to the network: it is big, it is read once, and
   // a partial (range) response cannot be stored anyway
   if (url.pathname.startsWith('/files/')) return;
+  // the page images and the narration clips of the decks stream the same way:
+  // a shelf of them would fill the phone's storage, and a media element's range
+  // request must reach the network untouched
+  if (url.pathname.startsWith('/derived/')) return;
   // the site guide video is a one-off watch, not part of the shell:
   // caching it would spend the phone's storage on a file that is never reopened offline
   if (url.pathname.startsWith('/media/')) return;
