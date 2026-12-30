@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T20:47:59+02:00",
+ "generatedAt": "2026-12-30T14:17:11+02:00",
  "note": "Abdallah's own question banks, kept exactly as he wrote them: his numbering, his options and his answer key. They are not exam questions set by the doctor.",
  "subjects": [
   {
@@ -305,16 +305,16 @@
      "title": "Disorders of the musculoskeletal system",
      "file": "01. Disorders of Musculoskeletal system.pdf",
      "fileId": "1bdf4IRm7BP4pXi7TAl7qWcGL1gsYT8KT",
-     "questions": 0,
-     "cards": 15
+     "questions": 20,
+     "cards": 49
     },
     {
      "slug": "term-nervous-system",
      "title": "Disorders of the nervous system",
      "file": "02. Disorders of Nervous system.pdf",
      "fileId": "1IaE6tMiqD4PwgI4vWoXMYBbXioNPTlBl",
-     "questions": 0,
-     "cards": 15
+     "questions": 21,
+     "cards": 52
     },
     {
      "slug": "term-respiratory-digestive",
@@ -337,7 +337,7 @@
  ],
  "totals": {
   "lectures": 37,
-  "questions": 411,
-  "cards": 668
+  "questions": 452,
+  "cards": 739
  }
 }

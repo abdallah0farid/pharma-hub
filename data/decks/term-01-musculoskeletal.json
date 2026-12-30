@@ -1,0 +1,129 @@
+{
+ "slug": "term-01-musculoskeletal",
+ "title": "Disorders of the musculoskeletal system",
+ "subject": "Terminology 1",
+ "subjectSlug": "terminology-1",
+ "original": {
+  "name": "01. Disorders of Musculoskeletal system.pdf",
+  "id": "1bdf4IRm7BP4pXi7TAl7qWcGL1gsYT8KT"
+ },
+ "deckUrl": "/files/term-01-musculoskeletal.pdf",
+ "deckLabel": "PDF",
+ "mindmapUrl": null,
+ "narration": {
+  "lang": "ar",
+  "note": "شرح عربي لكل صفحة، والمصطلح العلمي بالإنجليزي ومعناه بالعربي في نفس الجملة.",
+  "voiceStatus": "pending",
+  "scripts": "tools/narration/term-01-musculoskeletal/"
+ },
+ "slides": [
+  {
+   "n": 1,
+   "image": "/derived/term-01-musculoskeletal/page-01.jpg",
+   "audio": "",
+   "text": "أول صفحة هي الغلاف: Disorders of the Musculoskeletal system، يعني أمراض الجهاز الحركي، وهي Part II من سلسلة Medical Term. المحاضرة من إعداد Dr Asmaa Radwan من كلية الصيدلة جامعة قناة السويس. مفيش فيها محتوى علمي، بس بتقولك المحاضرة هتدور على مصطلحات العظام والمفاصل والعضلات، وكل مصطلح هيتفكك لأجزائه عشان تفهمه من غير حفظ."
+  },
+  {
+   "n": 2,
+   "image": "/derived/term-01-musculoskeletal/page-02.jpg",
+   "audio": "",
+   "text": "الصفحة دي فاصلة بسيطة مكتوب عليها Medical Term، بتفصلك بين الجزء الأول من المحاضرة والجزء اللي جاي. فايدتها إنها بتقولك إننا لسه بنتكلم في نفس الموضوع العام، وهو إن المصطلح الطبي بيتفكك لأجزاء وكل جزء له معنى ثابت."
+  },
+  {
+   "n": 3,
+   "image": "/derived/term-01-musculoskeletal/page-03.jpg",
+   "audio": "",
+   "text": "هنا الفكرة اللي المحاضرة كلها مبنية عليها. الكلمة الطبية بتتكون من تلات أجزاء: الـ prefix يعني السابقة، بتيجي في أول الكلمة وبتعدّل معناها. والـ root يعني الجذر، وهو قلب الكلمة وبيقولك العضو أو الجهاز. والـ suffix يعني اللاحقة، بتيجي في الآخر وبتوصف إجراء أو حالة أو مرض. لو عرفت التلاتة دول، تقدر تفهم مصطلح مسمعتوش قبل كده."
+  },
+  {
+   "n": 4,
+   "image": "/derived/term-01-musculoskeletal/page-04.jpg",
+   "audio": "",
+   "text": "الصفحة دي بتقسم الجهاز الحركي لجزئين. الأول هو Skeletal system يعني الجهاز الهيكلي، ومكوناته bones يعني العظام، وcartilage يعني الغضاريف، وligaments يعني الأربطة، وtendons يعني الأوتار. وظايفه support يعني يدعم الجسم، وprotection يعني يحميه، وأيضًا الحركة، وبيخزن nutrients يعني مغذيات، وبيصنّع blood cells يعني خلايا الدم. والتاني هو Muscular system يعني الجهاز العضلي، ومكوناته muscles يعني العضلات وdiaphragm يعني الحجاب الحاجز، ووظايفه الحركة والثبات وحركة المواد جوه الجسم."
+  },
+  {
+   "n": 5,
+   "image": "/derived/term-01-musculoskeletal/page-05.jpg",
+   "audio": "",
+   "text": "الصفحة دي صورة لجسم الإنسان وعليها الجذور المهمة في المحاضرة. Osteo- يعني bone يعني عظمة. Arthro- يعني joint يعني مفصل. Chondro- يعني cartilage يعني غضروف. Myel- يعني bone marrow يعني نخاع العظم. Spondyl- يعني vertebra يعني فقرة من فقرات العمود الفقري. وMusculo- أو Myo- يعني muscle يعني عضلة. احفظ الجذور دي كويس لأن كل المصطلحات اللي جاية هتبنى عليها."
+  },
+  {
+   "n": 6,
+   "image": "/derived/term-01-musculoskeletal/page-06.jpg",
+   "audio": "",
+   "text": "أول قسم في المحاضرة هو I. Bone يعني العظام، وبيبدأ بالـ Diagnostic terms يعني المصطلحات التشخيصية. Cervical rib يعني ضلع عنقي، وهو ضلع زايد متصل بفقرة من فقرات الرقبة. Fracture يعني كسر في العظم. وFracture of hip يعني كسر في الطرف العلوي من عظمة الفخذ femur، وده كسر مشهور عند كبار السن."
+  },
+  {
+   "n": 7,
+   "image": "/derived/term-01-musculoskeletal/page-07.jpg",
+   "audio": "",
+   "text": "هنا أربع مصطلحات لازم تفرّق بينهم. Osteitis يعني التهاب العظم. Osteomalacia يعني لين العظام، وسببه نقص الكالسيوم وفيتامين د. Osteomyelitis يعني التهاب العظم ونخاعه مع بعض. Osteoporosis يعني هشاشة العظام، بمعنى إن كثافة العظم قلت وبقى فيه فراغات porous. الفرق إن osteomalacia مشكلة في ترسيب الكالسيوم، وosteoporosis مشكلة في كثافة العظم نفسه."
+  },
+  {
+   "n": 8,
+   "image": "/derived/term-01-musculoskeletal/page-08.jpg",
+   "audio": "",
+   "text": "الصفحة دي صورة توضيحية لشكل العظم في حالة osteoporosis يعني هشاشة العظام. بتبيّن الفرق بين عظم سليم كثافته طبيعية وعظم تآكلت الحبيبات بتاعته وبقى فيه فراغات، وده اللي بيخليه سهل الكسر. الصورة مش فيها مصطلحات جديدة، هي بس بتثبّت معنى porous bone اللي اتكلمنا عنه في الصفحة اللي قبلها."
+  },
+  {
+   "n": 9,
+   "image": "/derived/term-01-musculoskeletal/page-09.jpg",
+   "audio": "",
+   "text": "مصطلح جديد هنا: whiplash injury of neck يعني إصابة السوط في الرقبة. تعريفها إن فيه ضغط على cervical spine يعني الفقرات العنقية، وبيشمل العظام والمفاصل والأقراص بين الفقرات intervertebral disks. السبب هو حركة عنيفة وسريعة للرقبة رايحة جاية، وده بيحصل غالبًا في حوادث العربيات."
+  },
+  {
+   "n": 10,
+   "image": "/derived/term-01-musculoskeletal/page-10.jpg",
+   "audio": "",
+   "text": "الصفحة دي فيها Operative terms يعني مصطلحات العمليات، وSymptomatic terms يعني مصطلحات الأعراض. Exostectomy يعني استئصال ورم عظمي حميد. Ostectomy يعني قطع جزء من العظم. Osteoclasis يعني كسر العظم صناعيًا عشان يعالج malunion يعني التئام غلط للعظم. Osteoplasty يعني إصلاح أو ترميم العظم. Osteotomy يعني شق أو تقسيم العظم جراحيًا. وفي الأعراض: ostealgia أو osteodynia يعني وجع العظم، وphantom limb pain يعني وجع في الطرف المقطوع كأنه لسه موجود."
+  },
+  {
+   "n": 11,
+   "image": "/derived/term-01-musculoskeletal/page-11.jpg",
+   "audio": "",
+   "text": "فاصلة صغيرة بتقول إننا خلصنا العظام وداخلين على الجزء التاني: II. Joints, Cartilage, Ligaments يعني المفاصل والغضاريف والأربطة. ومعاها الجذور اللي هنستخدمها: Arthro- للمفصل، وChondro- للغضروف، وMusculo- وMyo- للعضلة، وMyel- لنخاع العظم، وSpondyl- للفقرة."
+  },
+  {
+   "n": 12,
+   "image": "/derived/term-01-musculoskeletal/page-12.jpg",
+   "audio": "",
+   "text": "الصفحة دي أهم صفحة في الجزء التاني. Ankylosis يعني تيبّس المفصل، وankyl/o معناها متيبس أو ملتحم. Arthritis يعني التهاب المفاصل. Arthropathy يعني أي مرض في المفصل. Chondritis يعني التهاب الغضروف. Chondroblastoma يعني ورم غضروفي حميد. Spondylitis يعني التهاب فقرة أو أكتر. Spondylosis يعني أي تغيّر تنكسي degenerative في العمود الفقري. وSprain يعني شد أو التواء، وهو إصابة في المفصل مع تمزق في الأوتار والأربطة."
+  },
+  {
+   "n": 13,
+   "image": "/derived/term-01-musculoskeletal/page-13.jpg",
+   "audio": "",
+   "text": "الصفحة دي فيها مصطلح واحد بصورة: Kyphosis يعني hunchback، أي الحدبة أو تقوّس الظهر. التعريف الدقيق: انحناء خلفي غير طبيعي في thoracic spine يعني الفقرات الصدرية. الصورة بتوضح شكل الظهر المقوّس عند الشخص المصاب."
+  },
+  {
+   "n": 14,
+   "image": "/derived/term-01-musculoskeletal/page-14.jpg",
+   "audio": "",
+   "text": "صفحة المصطلحات دي فيها symptomatic وoperative للمفاصل. Arthralgia أو arthrodynia يعني وجع المفصل. Lumbago يعني وجع في منطقة أسفل الظهر lumbar. Diarthrosis يعني مفصل حر الحركة. وفي العمليات: arthroclasia يعني كسر مفصل متيبس جراحيًا، arthrodesis يعني تثبيت المفصل عشان يمنع الحركة، arthrolysis يعني تحرير المفصل من الأربطة اللي مقيّداه، arthroplasty يعني ترميم المفصل، arthrotomy يعني فتح المفصل جراحيًا، وchondrectomy يعني استئصال الغضروف."
+  },
+  {
+   "n": 15,
+   "image": "/derived/term-01-musculoskeletal/page-15.jpg",
+   "audio": "",
+   "text": "فاصلة للجزء التالت: III. Diaphragm, Muscle, Tendons يعني الحجاب الحاجز والعضلات والأوتار، ومعاها صورة توضيحية. لاحظ إن الحجاب الحاجز diaphragm اتحط مع العضلات لأنه أصلًا عضلة، وأهميته إنه اللي بيخليك تتنفس."
+  },
+  {
+   "n": 16,
+   "image": "/derived/term-01-musculoskeletal/page-16.jpg",
+   "audio": "",
+   "text": "الـ Diagnostic terms بتاعة العضلات: Myoma يعني ورم عضلي حميد. Myosarcoma يعني ورم عضلي خبيث. Myositis يعني التهاب في العضلات. Paralysis يعني فقدان الإحساس والحركة الإرادية مع بعض، مش مجرد ضعف."
+  },
+  {
+   "n": 17,
+   "image": "/derived/term-01-musculoskeletal/page-17.jpg",
+   "audio": "",
+   "text": "باقي مصطلحات العضلات. Operative: myoplasty يعني إصلاح العضلة جراحيًا، وmyorrhaphy يعني خياطة العضلة. Symptomatic: cramp يعني تشنج مؤلم طويل وشديد في عضلة واحدة، hyperkinesia يعني حركات زيادة لا إرادية وملهاش هدف، hypotonia يعني نقص في توتر العضلة مع ضمور فيها atrophy، وtremors يعني رجفة، حركات إيقاعية متذبذبة في مجموعة عضلات."
+  },
+  {
+   "n": 18,
+   "image": "/derived/term-01-musculoskeletal/page-18.jpg",
+   "audio": "",
+   "text": "آخر صفحة في الملف مكتوب عليها Assignment يعني واجب. مفيش محتوى علمي جديد، بس عادة معناها إن الدكتور هيطلب منكم تطبيق على المصطلحات دي. خلصنا بكده مصطلحات الجهاز الحركي كلها: العظام، والمفاصل والغضاريف والأربطة، والعضلات والحجاب الحاجز."
+  }
+ ]
+}

@@ -80,6 +80,176 @@
    "n": 15,
    "f": "Hyperkinesia",
    "b": "Purposeless, excessive, involuntary movements"
+  },
+  {
+   "n": 16,
+   "f": "Cervical rib",
+   "b": "A rib attached to a cervical vertebra"
+  },
+  {
+   "n": 17,
+   "f": "Fracture of hip",
+   "b": "A break in the upper end of the femur"
+  },
+  {
+   "n": 18,
+   "f": "Osteitis",
+   "b": "Inflammation of bone"
+  },
+  {
+   "n": 19,
+   "f": "Osteomyelitis",
+   "b": "Inflammation of bone and bone marrow"
+  },
+  {
+   "n": 20,
+   "f": "Ostealgia / osteodynia",
+   "b": "Bone pain"
+  },
+  {
+   "n": 21,
+   "f": "Phantom limb pain",
+   "b": "Painful sensation felt by an amputee as if the limb were still intact"
+  },
+  {
+   "n": 22,
+   "f": "Exostectomy",
+   "b": "Removal of a benign bone tumour"
+  },
+  {
+   "n": 23,
+   "f": "Ostectomy",
+   "b": "Excision of a bone"
+  },
+  {
+   "n": 24,
+   "f": "Osteoclasis",
+   "b": "Surgical refracture of a bone in case of malunion of the broken parts"
+  },
+  {
+   "n": 25,
+   "f": "Osteoplasty",
+   "b": "Reconstruction or repair of a bone"
+  },
+  {
+   "n": 26,
+   "f": "Ankylosis",
+   "b": "Stiff joint (ankyl/o means stiff, bent or fused)"
+  },
+  {
+   "n": 27,
+   "f": "Arthritis",
+   "b": "Inflammation of joints"
+  },
+  {
+   "n": 28,
+   "f": "Arthropathy",
+   "b": "Any disease affecting joints"
+  },
+  {
+   "n": 29,
+   "f": "Chondritis",
+   "b": "Inflammation of a cartilage"
+  },
+  {
+   "n": 30,
+   "f": "Chondroblastoma",
+   "b": "Benign cartilaginous tumour"
+  },
+  {
+   "n": 31,
+   "f": "Spondylitis",
+   "b": "Inflammation of one or several vertebrae"
+  },
+  {
+   "n": 32,
+   "f": "Spondylosis",
+   "b": "Any degenerative lesion of the spine"
+  },
+  {
+   "n": 33,
+   "f": "Sprain",
+   "b": "Injury to a joint with tearing of tendons and ligaments"
+  },
+  {
+   "n": 34,
+   "f": "Whiplash injury of neck",
+   "b": "Compression of the cervical spine involving bones, joints and intervertebral disks, due to forceful rapid back-and-forth movement of the neck"
+  },
+  {
+   "n": 35,
+   "f": "Arthralgia / arthrodynia",
+   "b": "Joint pain"
+  },
+  {
+   "n": 36,
+   "f": "Lumbago",
+   "b": "Aching pain in the lumbar region of the back"
+  },
+  {
+   "n": 37,
+   "f": "Diarthrosis",
+   "b": "Freely movable joint"
+  },
+  {
+   "n": 38,
+   "f": "Arthroclasia",
+   "b": "Surgical breaking of a stiff joint"
+  },
+  {
+   "n": 39,
+   "f": "Arthrolysis",
+   "b": "Freeing the joint from fibrous bands or excess cartilage"
+  },
+  {
+   "n": 40,
+   "f": "Arthrotomy",
+   "b": "Surgical opening of a joint"
+  },
+  {
+   "n": 41,
+   "f": "Chondrectomy",
+   "b": "Removal of a cartilage"
+  },
+  {
+   "n": 42,
+   "f": "Myoma",
+   "b": "Benign muscular tumour"
+  },
+  {
+   "n": 43,
+   "f": "Myosarcoma",
+   "b": "Malignant muscular tumour"
+  },
+  {
+   "n": 44,
+   "f": "Myositis",
+   "b": "Inflammatory process of muscles"
+  },
+  {
+   "n": 45,
+   "f": "Paralysis",
+   "b": "Loss of sensation and voluntary movement"
+  },
+  {
+   "n": 46,
+   "f": "Myoplasty",
+   "b": "Surgical repair of a muscle"
+  },
+  {
+   "n": 47,
+   "f": "Cramp",
+   "b": "Prolonged, intense spasm of one muscle"
+  },
+  {
+   "n": 48,
+   "f": "Hypotonia",
+   "b": "Reduced muscle tension associated with muscular atrophy"
+  },
+  {
+   "n": 49,
+   "f": "Tremors",
+   "b": "Oscillating, rhythmic movements of muscle groups"
   }
  ]
 }

@@ -67,6 +67,384 @@
     {
      "f": "Hyperkinesia",
      "b": "Purposeless, excessive, involuntary movements"
+    },
+    {
+     "f": "Cervical rib",
+     "b": "A rib attached to a cervical vertebra"
+    },
+    {
+     "f": "Fracture of hip",
+     "b": "A break in the upper end of the femur"
+    },
+    {
+     "f": "Osteitis",
+     "b": "Inflammation of bone"
+    },
+    {
+     "f": "Osteomyelitis",
+     "b": "Inflammation of bone and bone marrow"
+    },
+    {
+     "f": "Ostealgia / osteodynia",
+     "b": "Bone pain"
+    },
+    {
+     "f": "Phantom limb pain",
+     "b": "Painful sensation felt by an amputee as if the limb were still intact"
+    },
+    {
+     "f": "Exostectomy",
+     "b": "Removal of a benign bone tumour"
+    },
+    {
+     "f": "Ostectomy",
+     "b": "Excision of a bone"
+    },
+    {
+     "f": "Osteoclasis",
+     "b": "Surgical refracture of a bone in case of malunion of the broken parts"
+    },
+    {
+     "f": "Osteoplasty",
+     "b": "Reconstruction or repair of a bone"
+    },
+    {
+     "f": "Ankylosis",
+     "b": "Stiff joint (ankyl/o means stiff, bent or fused)"
+    },
+    {
+     "f": "Arthritis",
+     "b": "Inflammation of joints"
+    },
+    {
+     "f": "Arthropathy",
+     "b": "Any disease affecting joints"
+    },
+    {
+     "f": "Chondritis",
+     "b": "Inflammation of a cartilage"
+    },
+    {
+     "f": "Chondroblastoma",
+     "b": "Benign cartilaginous tumour"
+    },
+    {
+     "f": "Spondylitis",
+     "b": "Inflammation of one or several vertebrae"
+    },
+    {
+     "f": "Spondylosis",
+     "b": "Any degenerative lesion of the spine"
+    },
+    {
+     "f": "Sprain",
+     "b": "Injury to a joint with tearing of tendons and ligaments"
+    },
+    {
+     "f": "Whiplash injury of neck",
+     "b": "Compression of the cervical spine involving bones, joints and intervertebral disks, due to forceful rapid back-and-forth movement of the neck"
+    },
+    {
+     "f": "Arthralgia / arthrodynia",
+     "b": "Joint pain"
+    },
+    {
+     "f": "Lumbago",
+     "b": "Aching pain in the lumbar region of the back"
+    },
+    {
+     "f": "Diarthrosis",
+     "b": "Freely movable joint"
+    },
+    {
+     "f": "Arthroclasia",
+     "b": "Surgical breaking of a stiff joint"
+    },
+    {
+     "f": "Arthrolysis",
+     "b": "Freeing the joint from fibrous bands or excess cartilage"
+    },
+    {
+     "f": "Arthrotomy",
+     "b": "Surgical opening of a joint"
+    },
+    {
+     "f": "Chondrectomy",
+     "b": "Removal of a cartilage"
+    },
+    {
+     "f": "Myoma",
+     "b": "Benign muscular tumour"
+    },
+    {
+     "f": "Myosarcoma",
+     "b": "Malignant muscular tumour"
+    },
+    {
+     "f": "Myositis",
+     "b": "Inflammatory process of muscles"
+    },
+    {
+     "f": "Paralysis",
+     "b": "Loss of sensation and voluntary movement"
+    },
+    {
+     "f": "Myoplasty",
+     "b": "Surgical repair of a muscle"
+    },
+    {
+     "f": "Cramp",
+     "b": "Prolonged, intense spasm of one muscle"
+    },
+    {
+     "f": "Hypotonia",
+     "b": "Reduced muscle tension associated with muscular atrophy"
+    },
+    {
+     "f": "Tremors",
+     "b": "Oscillating, rhythmic movements of muscle groups"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Which part of a medical word names the body part or system?",
+     "c": [
+      "Prefix",
+      "Root",
+      "Suffix",
+      "Combining vowel"
+     ],
+     "a": 1,
+     "w": "الـ root هو قلب الكلمة وهو اللي بيقولك العضو أو الجهاز؛ الـ prefix بيعدّل المعنى والـ suffix بيوصف إجراء أو حالة أو مرض.",
+     "p": 3
+    },
+    {
+     "q": "A cervical rib means:",
+     "c": [
+      "A rib attached to a cervical vertebra",
+      "A broken cervical vertebra",
+      "Inflammation of a cervical joint",
+      "A rib removed from the thorax"
+     ],
+     "a": 0,
+     "w": "Cervical rib هو ضلع زايد متصل بفقرة من فقرات الرقبة cervical vertebra.",
+     "p": 6
+    },
+    {
+     "q": "Osteomalacia is softening of bone caused by deficiency of:",
+     "c": [
+      "Iron and vitamin B12",
+      "Calcium and vitamin D",
+      "Protein and vitamin C",
+      "Phosphorus and vitamin K"
+     ],
+     "a": 1,
+     "w": "التعريف في المحاضرة: softening of bone caused by calcium and vitamin D deficiency.",
+     "p": 7
+    },
+    {
+     "q": "Inflammation of bone and bone marrow is called:",
+     "c": [
+      "Osteitis",
+      "Osteomyelitis",
+      "Osteoporosis",
+      "Osteomalacia"
+     ],
+     "a": 1,
+     "w": "Osteomyelitis = inflammation of bone & bone marrow؛ أما osteitis فالتهاب العظم لوحده.",
+     "p": 7
+    },
+    {
+     "q": "Which term means porous bone due to a decrease in bone density?",
+     "c": [
+      "Osteoporosis",
+      "Osteomalacia",
+      "Osteoclasis",
+      "Ostectomy"
+     ],
+     "a": 0,
+     "w": "Osteoporosis = porous bone due to decrease in bone density.",
+     "p": 7
+    },
+    {
+     "q": "Osteoclasis is:",
+     "c": [
+      "Excision of a bone",
+      "Surgical refracture of a bone in case of malunion",
+      "Reconstruction of a bone",
+      "Removal of a benign bone tumour"
+     ],
+     "a": 1,
+     "w": "Osteoclasis = surgical refracture of a bone in case of malunion of broken parts.",
+     "p": 10
+    },
+    {
+     "q": "Removal of a benign bone tumour is:",
+     "c": [
+      "Ostectomy",
+      "Exostectomy",
+      "Osteotomy",
+      "Osteoplasty"
+     ],
+     "a": 1,
+     "w": "Exostectomy = removal of a benign bone tumour؛ Ostectomy = excision of a bone.",
+     "p": 10
+    },
+    {
+     "q": "An amputee who still feels pain as if the limb were present has:",
+     "c": [
+      "Ostealgia",
+      "Phantom limb pain",
+      "Lumbago",
+      "Cramp"
+     ],
+     "a": 1,
+     "w": "Phantom limb pain = painful sensation felt by the amputee as if the limb was still intact.",
+     "p": 10
+    },
+    {
+     "q": "Ankylosis means:",
+     "c": [
+      "A stiff joint",
+      "Inflammation of a joint",
+      "Any disease of a joint",
+      "Surgical opening of a joint"
+     ],
+     "a": 0,
+     "w": "Ankylosis = stiff joint، وankyl/o معناها stiff, bent or fused.",
+     "p": 12
+    },
+    {
+     "q": "Any degenerative lesion of the spine is called:",
+     "c": [
+      "Spondylitis",
+      "Spondylosis",
+      "Kyphosis",
+      "Spondylalgia"
+     ],
+     "a": 1,
+     "w": "Spondylosis = any degenerative lesion of the spine؛ Spondylitis = inflammation of one or several vertebrae.",
+     "p": 12
+    },
+    {
+     "q": "A sprain is:",
+     "c": [
+      "A stiff joint after fusion",
+      "Injury to a joint with tearing of tendons and ligaments",
+      "Inflammation of a cartilage",
+      "A benign cartilaginous tumour"
+     ],
+     "a": 1,
+     "w": "Sprain = injury to joint with tearing of tendons & ligaments.",
+     "p": 12
+    },
+    {
+     "q": "Hunchback, an abnormal posterior curvature of the thoracic spine, is:",
+     "c": [
+      "Kyphosis",
+      "Lumbago",
+      "Spondylosis",
+      "Ankylosis"
+     ],
+     "a": 0,
+     "w": "Kyphosis = hunch back / abnormal posterior curvature of thoracic spine.",
+     "p": 13
+    },
+    {
+     "q": "Surgical fixation of a joint to immobilise it is:",
+     "c": [
+      "Arthroclasia",
+      "Arthrodesis",
+      "Arthrolysis",
+      "Arthroplasty"
+     ],
+     "a": 1,
+     "w": "Arthrodesis = surgical fixation of a joint to immobilise it, i.e. artificial ankylosis.",
+     "p": 14
+    },
+    {
+     "q": "Freeing a joint from fibrous bands or excess cartilage is:",
+     "c": [
+      "Arthrolysis",
+      "Arthroclasia",
+      "Arthrotomy",
+      "Chondrectomy"
+     ],
+     "a": 0,
+     "w": "Arthrolysis = freeing the joint from fibrous bands or excess cartilage؛ Arthroclasia = surgical breaking of a stiff joint.",
+     "p": 14
+    },
+    {
+     "q": "Aching pain in the lumbar region of the back is:",
+     "c": [
+      "Lumbago",
+      "Sciatica",
+      "Arthralgia",
+      "Myalgia"
+     ],
+     "a": 0,
+     "w": "Lumbago = aching pain in the lumbar region of back.",
+     "p": 14
+    },
+    {
+     "q": "A malignant muscular tumour is:",
+     "c": [
+      "Myoma",
+      "Myosarcoma",
+      "Myositis",
+      "Myoplasty"
+     ],
+     "a": 1,
+     "w": "Myosarcoma = malignant muscular tumour؛ Myoma = benign muscular tumour.",
+     "p": 16
+    },
+    {
+     "q": "Purposeless, excessive, involuntary movements are:",
+     "c": [
+      "Tremors",
+      "Hyperkinesia",
+      "Cramp",
+      "Hypotonia"
+     ],
+     "a": 1,
+     "w": "Hyperkinesia = purposeless, excessive, involuntary movements.",
+     "p": 17
+    },
+    {
+     "q": "Reduced muscle tension associated with muscular atrophy is:",
+     "c": [
+      "Hyperkinesia",
+      "Hypotonia",
+      "Tremors",
+      "Cramp"
+     ],
+     "a": 1,
+     "w": "Hypotonia = reduced muscle tension associated with muscular atrophy.",
+     "p": 17
+    },
+    {
+     "q": "Whiplash injury of the neck involves:",
+     "c": [
+      "Only the skin and muscles of the neck",
+      "The bones, joints and intervertebral disks of the cervical spine",
+      "The thoracic vertebrae only",
+      "The lumbar spine and sacrum"
+     ],
+     "a": 1,
+     "w": "Whiplash = compression of cervical spine involving bones, joints and intervertebral disks due to forceful rapid back-and-forth movement.",
+     "p": 9
+    },
+    {
+     "q": "Which of these is a function of the skeletal system?",
+     "c": [
+      "Producing blood cells",
+      "Producing hormones",
+      "Digesting nutrients",
+      "Filtering air"
+     ],
+     "a": 0,
+     "w": "من وظايف الجهاز الهيكلي: support, protection, movement, store nutrients, and produce blood cells.",
+     "p": 4
     }
    ]
   },
@@ -135,6 +513,408 @@
     {
      "f": "Phobia",
      "b": "Any morbid fear; a symptom of anxiety"
+    },
+    {
+     "f": "Polyneuritis / polyneuropathy",
+     "b": "Widespread neural lesions due to nutritional deficiencies, especially vitamin B complex, with pain and paresthesia"
+    },
+    {
+     "f": "Sciatic neuritis / sciatica",
+     "b": "Very painful inflammation of the sciatic nerve"
+    },
+    {
+     "f": "Ganglionectomy",
+     "b": "Excision of a ganglion"
+    },
+    {
+     "f": "Neurectomy",
+     "b": "Excision of a nerve or of a lesion of a nerve"
+    },
+    {
+     "f": "Neuroplasty",
+     "b": "Plastic repair of a nerve"
+    },
+    {
+     "f": "Neurotomy",
+     "b": "Transection of a nerve"
+    },
+    {
+     "f": "Sympathectomy",
+     "b": "Excision of part of a sympathetic nerve"
+    },
+    {
+     "f": "Anencephalus",
+     "b": "Absence of brain"
+    },
+    {
+     "f": "Brain tumour / intracranial tumour",
+     "b": "Benign or malignant space-occupying brain lesion"
+    },
+    {
+     "f": "Metastatic brain tumour",
+     "b": "Most primary tumours may metastasise to the brain, especially breast and lung tumours"
+    },
+    {
+     "f": "Meningioma",
+     "b": "Neoplasm arising from the covering membrane of the brain"
+    },
+    {
+     "f": "Cerebral concussion",
+     "b": "Transient state of unconsciousness following head injury, as a result of damage to the brain stem"
+    },
+    {
+     "f": "Cerebrovascular disease",
+     "b": "Any disorder of the cerebral blood vessels"
+    },
+    {
+     "f": "Cerebrovascular stroke",
+     "b": "Neurologic disorder caused by thrombosis, embolism or haemorrhage"
+    },
+    {
+     "f": "Haemorrhagic stroke",
+     "b": "Haemorrhage: blood leaks into the brain tissue"
+    },
+    {
+     "f": "Ischaemic stroke",
+     "b": "A clot stops the blood supply to an area of the brain"
+    },
+    {
+     "f": "Cerebral embolism",
+     "b": "Sudden occlusion of a cerebral blood vessel by a circulatory embolus (air bubble, blood clot, fat cells or bacteria)"
+    },
+    {
+     "f": "Cerebral thrombosis",
+     "b": "Formation of a thrombus within an intracranial artery leading to its occlusion"
+    },
+    {
+     "f": "Intracranial haematoma",
+     "b": "Local mass of extravasated blood formed after an intracranial haemorrhage"
+    },
+    {
+     "f": "Cerebral ischaemia",
+     "b": "Damage of the brain resulting from diminished cerebral blood flow"
+    },
+    {
+     "f": "Cerebral infarction",
+     "b": "Local necrosis of brain tissue due to loss of blood supply"
+    },
+    {
+     "f": "Epilepsy",
+     "b": "Convulsion disorder consisting of recurrent seizures and impaired consciousness"
+    },
+    {
+     "f": "Meningitis",
+     "b": "Inflammation of the meninges resulting from infection"
+    },
+    {
+     "f": "Microcephalus",
+     "b": "Abnormally small head"
+    },
+    {
+     "f": "Craniectomy",
+     "b": "Removal of part of the skull bone"
+    },
+    {
+     "f": "Analgesia",
+     "b": "Loss of the normal sense of pain"
+    },
+    {
+     "f": "Anaesthesia",
+     "b": "Loss of sensation"
+    },
+    {
+     "f": "Aphasia",
+     "b": "Difficulty in the use or understanding of words"
+    },
+    {
+     "f": "Aura",
+     "b": "Set of symptoms that make the patient aware of a pending epileptic seizure or migraine"
+    },
+    {
+     "f": "Coma",
+     "b": "State of unconsciousness"
+    },
+    {
+     "f": "Paraplegia",
+     "b": "Paralysis of the lower limbs and lower trunk"
+    },
+    {
+     "f": "Mental retardation",
+     "b": "Abnormally low intellectual functioning from birth, e.g. hypothyroidism"
+    },
+    {
+     "f": "Neurosis",
+     "b": "Disorder in which the dominant trait is anxiety"
+    },
+    {
+     "f": "Psychosis",
+     "b": "A major mental illness in which intellectual function is impaired to a degree that the patient cannot meet the ordinary demands of life"
+    },
+    {
+     "f": "Agitation",
+     "b": "Chronic restlessness"
+    },
+    {
+     "f": "Amnesia",
+     "b": "A loss of memory, pathological in nature"
+    },
+    {
+     "f": "Hallucination",
+     "b": "False sensory perception without an actual external stimulus; auditory, visual or tactile; a major symptom of psychosis"
+    }
+   ],
+   "questions": [
+    {
+     "q": "A nerve is best defined as:",
+     "c": [
+      "A single nerve cell",
+      "A collection of many nerve fibres",
+      "The covering membrane of the brain",
+      "A group of muscles"
+     ],
+     "a": 1,
+     "w": "Nerve = a collection of many nerve fibres؛ والـ neuron هو الوحدة التشريحية للجهاز العصبي المركزي.",
+     "p": 2
+    },
+    {
+     "q": "Widespread neural lesions due to nutritional deficiency, especially of vitamin B complex, is:",
+     "c": [
+      "Polyneuropathy",
+      "Sciatica",
+      "Neurolysis",
+      "Neurectomy"
+     ],
+     "a": 0,
+     "w": "Polyneuritis / polyneuropathy = widespread neural lesions due to nutritional deficiencies especially vitamin B complex, with pain and paresthesia.",
+     "p": 3
+    },
+    {
+     "q": "Sciatica is:",
+     "c": [
+      "Inflammation of the optic nerve",
+      "Very painful inflammation of the sciatic nerve",
+      "Paralysis of one side of the body",
+      "Loss of sensation in the hand"
+     ],
+     "a": 1,
+     "w": "Sciatic neuritis / sciatica = very painful inflammation of the sciatic nerve.",
+     "p": 3
+    },
+    {
+     "q": "Freeing a nerve from adhesions is:",
+     "c": [
+      "Neurolysis",
+      "Neurorrhaphy",
+      "Neurotomy",
+      "Neuroplasty"
+     ],
+     "a": 0,
+     "w": "Neurolysis = freeing a nerve from adhesions؛ Neuroplasty = plastic repair of a nerve.",
+     "p": 4
+    },
+    {
+     "q": "Suture of an injured nerve is:",
+     "c": [
+      "Neurotomy",
+      "Neurorrhaphy",
+      "Neurectomy",
+      "Ganglionectomy"
+     ],
+     "a": 1,
+     "w": "Neurorrhaphy = suture of an injured nerve.",
+     "p": 4
+    },
+    {
+     "q": "Transection of the vagus nerve is:",
+     "c": [
+      "Sympathectomy",
+      "Vagotomy",
+      "Neurectomy",
+      "Neurotomy"
+     ],
+     "a": 1,
+     "w": "Vagotomy = transection of vagus nerve؛ Sympathectomy = excision of part of a sympathetic nerve.",
+     "p": 4
+    },
+    {
+     "q": "Absence of brain is called:",
+     "c": [
+      "Anencephalia",
+      "Microcephalus",
+      "Meningioma",
+      "Cerebral concussion"
+     ],
+     "a": 0,
+     "w": "Anencephalia / anencephalus = absence of brain؛ Microcephalus = abnormally small head.",
+     "p": 5
+    },
+    {
+     "q": "A neoplasm arising from the covering membrane of the brain is:",
+     "c": [
+      "Meningioma",
+      "Myoma",
+      "Chondroblastoma",
+      "Metastatic tumour"
+     ],
+     "a": 0,
+     "w": "Meningioma = neoplasm arising from the covering membrane of the brain.",
+     "p": 5
+    },
+    {
+     "q": "Transient unconsciousness immediately after head injury, due to damage to the brain stem, is:",
+     "c": [
+      "Cerebral concussion",
+      "Cerebral infarction",
+      "Coma",
+      "Syncope"
+     ],
+     "a": 0,
+     "w": "Cerebral concussion = transient state of unconsciousness following head injury immediately, as a result of damage to the brain stem.",
+     "p": 5
+    },
+    {
+     "q": "Cerebrovascular disease means:",
+     "c": [
+      "Any disorder of the cerebral blood vessels",
+      "Any tumour of the brain",
+      "Inflammation of the meninges",
+      "Loss of memory"
+     ],
+     "a": 0,
+     "w": "Cerebrovascular disease = any disorder of cerebral blood vessels.",
+     "p": 6
+    },
+    {
+     "q": "A cerebrovascular stroke is caused by all of these EXCEPT:",
+     "c": [
+      "Thrombosis",
+      "Embolism",
+      "Haemorrhage",
+      "Nutritional deficiency of vitamin B"
+     ],
+     "a": 3,
+     "w": "Stroke = neurologic disorder caused by thrombosis, embolism or hemorrhage.",
+     "p": 7
+    },
+    {
+     "q": "Sudden occlusion of a cerebral vessel by an air bubble, clot, fat cells or bacteria is:",
+     "c": [
+      "Cerebral thrombosis",
+      "Cerebral embolism",
+      "Cerebral ischaemia",
+      "Intracranial haematoma"
+     ],
+     "a": 1,
+     "w": "Cerebral embolism = sudden occlusion of a cerebral blood vessel by a circulatory embolus.",
+     "p": 10
+    },
+    {
+     "q": "Formation of a thrombus within an intracranial artery is:",
+     "c": [
+      "Cerebral thrombosis",
+      "Cerebral embolism",
+      "Cerebral concussion",
+      "Meningioma"
+     ],
+     "a": 0,
+     "w": "Cerebral thrombosis = formation of a thrombus within an intracranial artery leading to its occlusion.",
+     "p": 10
+    },
+    {
+     "q": "A local mass of extravasated blood formed after an intracranial haemorrhage is:",
+     "c": [
+      "Intracranial haematoma",
+      "Cerebral infarction",
+      "Meningioma",
+      "Cerebral ischaemia"
+     ],
+     "a": 0,
+     "w": "Intracranial hematoma = local mass of extravasated blood formed after intracranial hemorrhage.",
+     "p": 11
+    },
+    {
+     "q": "Local necrosis of brain tissue due to loss of blood supply is:",
+     "c": [
+      "Cerebral ischaemia",
+      "Cerebral infarction",
+      "Cerebral concussion",
+      "Cerebral thrombosis"
+     ],
+     "a": 1,
+     "w": "Cerebral infarction = local necrosis of brain tissue due to loss of blood supply؛ Ischaemia هو نقص التدفق اللي بيسبقه.",
+     "p": 12
+    },
+    {
+     "q": "Removal of part of the skull bone is:",
+     "c": [
+      "Craniotomy",
+      "Craniectomy",
+      "Cranioplasty",
+      "Craniosynostosis"
+     ],
+     "a": 1,
+     "w": "Craniectomy = removal of part of skull bone؛ Craniotomy = opening of skull.",
+     "p": 12
+    },
+    {
+     "q": "A set of symptoms that makes the patient aware of a pending epileptic seizure or migraine is:",
+     "c": [
+      "Aura",
+      "Aphasia",
+      "Ataxia",
+      "Euphoria"
+     ],
+     "a": 0,
+     "w": "Aura = set of symptoms make patient aware of pending epileptic seizures or migraine.",
+     "p": 13
+    },
+    {
+     "q": "Paralysis of the lower limbs and lower trunk is:",
+     "c": [
+      "Hemiplegia",
+      "Paraplegia",
+      "Ataxia",
+      "Syncope"
+     ],
+     "a": 1,
+     "w": "Paraplegia = paralysis of lower limbs and lower trunk؛ Hemiplegia = paralysis affecting one side of body.",
+     "p": 13
+    },
+    {
+     "q": "A disorder whose dominant trait is anxiety is:",
+     "c": [
+      "Psychosis",
+      "Neurosis",
+      "Delirium",
+      "Amnesia"
+     ],
+     "a": 1,
+     "w": "Neurosis = disorder in which the dominant trait is anxiety.",
+     "p": 14
+    },
+    {
+     "q": "False sensory perception without any actual external stimulus is:",
+     "c": [
+      "Illusion",
+      "Hallucination",
+      "Delusion",
+      "Aura"
+     ],
+     "a": 1,
+     "w": "Hallucination = false sensory perception without actual external stimuli؛ Illusion = misinterpretation of a real sensory impression.",
+     "p": 15
+    },
+    {
+     "q": "Misinterpretation of sensory impressions is:",
+     "c": [
+      "Illusion",
+      "Hallucination",
+      "Delusion",
+      "Phobia"
+     ],
+     "a": 0,
+     "w": "Illusions = falsely interpreted sensory perceptions, i.e. misinterpretation of sensory impressions.",
+     "p": 16
     }
    ]
   },

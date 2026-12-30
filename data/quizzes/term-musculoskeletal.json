@@ -1,0 +1,331 @@
+{
+ "slug": "term-musculoskeletal",
+ "title": "Disorders of the musculoskeletal system",
+ "subject": "Terminology 1",
+ "subjectSlug": "terminology-1",
+ "file": "01. Disorders of Musculoskeletal system.pdf",
+ "fileId": "1bdf4IRm7BP4pXi7TAl7qWcGL1gsYT8KT",
+ "note": "Abdallah's own question banks, kept exactly as he wrote them: his numbering, his options and his answer key. They are not exam questions set by the doctor.",
+ "questions": [
+  {
+   "id": "term-musculoskeletal-q1",
+   "n": 1,
+   "keep": false,
+   "q": "Which part of a medical word names the body part or system?",
+   "c": [
+    "Prefix",
+    "Root",
+    "Suffix",
+    "Combining vowel"
+   ],
+   "a": 1,
+   "w": "الـ root هو قلب الكلمة وهو اللي بيقولك العضو أو الجهاز؛ الـ prefix بيعدّل المعنى والـ suffix بيوصف إجراء أو حالة أو مرض.",
+   "p": 3,
+   "t": "mcq"
+  },
+  {
+   "id": "term-musculoskeletal-q2",
+   "n": 2,
+   "keep": false,
+   "q": "A cervical rib means:",
+   "c": [
+    "A rib attached to a cervical vertebra",
+    "A broken cervical vertebra",
+    "Inflammation of a cervical joint",
+    "A rib removed from the thorax"
+   ],
+   "a": 0,
+   "w": "Cervical rib هو ضلع زايد متصل بفقرة من فقرات الرقبة cervical vertebra.",
+   "p": 6,
+   "t": "mcq"
+  },
+  {
+   "id": "term-musculoskeletal-q3",
+   "n": 3,
+   "keep": false,
+   "q": "Osteomalacia is softening of bone caused by deficiency of:",
+   "c": [
+    "Iron and vitamin B12",
+    "Calcium and vitamin D",
+    "Protein and vitamin C",
+    "Phosphorus and vitamin K"
+   ],
+   "a": 1,
+   "w": "التعريف في المحاضرة: softening of bone caused by calcium and vitamin D deficiency.",
+   "p": 7,
+   "t": "mcq"
+  },
+  {
+   "id": "term-musculoskeletal-q4",
+   "n": 4,
+   "keep": false,
+   "q": "Inflammation of bone and bone marrow is called:",
+   "c": [
+    "Osteitis",
+    "Osteomyelitis",
+    "Osteoporosis",
+    "Osteomalacia"
+   ],
+   "a": 1,
+   "w": "Osteomyelitis = inflammation of bone & bone marrow؛ أما osteitis فالتهاب العظم لوحده.",
+   "p": 7,
+   "t": "mcq"
+  },
+  {
+   "id": "term-musculoskeletal-q5",
+   "n": 5,
+   "keep": false,
+   "q": "Which term means porous bone due to a decrease in bone density?",
+   "c": [
+    "Osteoporosis",
+    "Osteomalacia",
+    "Osteoclasis",
+    "Ostectomy"
+   ],
+   "a": 0,
+   "w": "Osteoporosis = porous bone due to decrease in bone density.",
+   "p": 7,
+   "t": "mcq"
+  },
+  {
+   "id": "term-musculoskeletal-q6",
+   "n": 6,
+   "keep": false,
+   "q": "Osteoclasis is:",
+   "c": [
+    "Excision of a bone",
+    "Surgical refracture of a bone in case of malunion",
+    "Reconstruction of a bone",
+    "Removal of a benign bone tumour"
+   ],
+   "a": 1,
+   "w": "Osteoclasis = surgical refracture of a bone in case of malunion of broken parts.",
+   "p": 10,
+   "t": "mcq"
+  },
+  {
+   "id": "term-musculoskeletal-q7",
+   "n": 7,
+   "keep": false,
+   "q": "Removal of a benign bone tumour is:",
+   "c": [
+    "Ostectomy",
+    "Exostectomy",
+    "Osteotomy",
+    "Osteoplasty"
+   ],
+   "a": 1,
+   "w": "Exostectomy = removal of a benign bone tumour؛ Ostectomy = excision of a bone.",
+   "p": 10,
+   "t": "mcq"
+  },
+  {
+   "id": "term-musculoskeletal-q8",
+   "n": 8,
+   "keep": false,
+   "q": "An amputee who still feels pain as if the limb were present has:",
+   "c": [
+    "Ostealgia",
+    "Phantom limb pain",
+    "Lumbago",
+    "Cramp"
+   ],
+   "a": 1,
+   "w": "Phantom limb pain = painful sensation felt by the amputee as if the limb was still intact.",
+   "p": 10,
+   "t": "mcq"
+  },
+  {
+   "id": "term-musculoskeletal-q9",
+   "n": 9,
+   "keep": false,
+   "q": "Ankylosis means:",
+   "c": [
+    "A stiff joint",
+    "Inflammation of a joint",
+    "Any disease of a joint",
+    "Surgical opening of a joint"
+   ],
+   "a": 0,
+   "w": "Ankylosis = stiff joint، وankyl/o معناها stiff, bent or fused.",
+   "p": 12,
+   "t": "mcq"
+  },
+  {
+   "id": "term-musculoskeletal-q10",
+   "n": 10,
+   "keep": false,
+   "q": "Any degenerative lesion of the spine is called:",
+   "c": [
+    "Spondylitis",
+    "Spondylosis",
+    "Kyphosis",
+    "Spondylalgia"
+   ],
+   "a": 1,
+   "w": "Spondylosis = any degenerative lesion of the spine؛ Spondylitis = inflammation of one or several vertebrae.",
+   "p": 12,
+   "t": "mcq"
+  },
+  {
+   "id": "term-musculoskeletal-q11",
+   "n": 11,
+   "keep": false,
+   "q": "A sprain is:",
+   "c": [
+    "A stiff joint after fusion",
+    "Injury to a joint with tearing of tendons and ligaments",
+    "Inflammation of a cartilage",
+    "A benign cartilaginous tumour"
+   ],
+   "a": 1,
+   "w": "Sprain = injury to joint with tearing of tendons & ligaments.",
+   "p": 12,
+   "t": "mcq"
+  },
+  {
+   "id": "term-musculoskeletal-q12",
+   "n": 12,
+   "keep": false,
+   "q": "Hunchback, an abnormal posterior curvature of the thoracic spine, is:",
+   "c": [
+    "Kyphosis",
+    "Lumbago",
+    "Spondylosis",
+    "Ankylosis"
+   ],
+   "a": 0,
+   "w": "Kyphosis = hunch back / abnormal posterior curvature of thoracic spine.",
+   "p": 13,
+   "t": "mcq"
+  },
+  {
+   "id": "term-musculoskeletal-q13",
+   "n": 13,
+   "keep": false,
+   "q": "Surgical fixation of a joint to immobilise it is:",
+   "c": [
+    "Arthroclasia",
+    "Arthrodesis",
+    "Arthrolysis",
+    "Arthroplasty"
+   ],
+   "a": 1,
+   "w": "Arthrodesis = surgical fixation of a joint to immobilise it, i.e. artificial ankylosis.",
+   "p": 14,
+   "t": "mcq"
+  },
+  {
+   "id": "term-musculoskeletal-q14",
+   "n": 14,
+   "keep": false,
+   "q": "Freeing a joint from fibrous bands or excess cartilage is:",
+   "c": [
+    "Arthrolysis",
+    "Arthroclasia",
+    "Arthrotomy",
+    "Chondrectomy"
+   ],
+   "a": 0,
+   "w": "Arthrolysis = freeing the joint from fibrous bands or excess cartilage؛ Arthroclasia = surgical breaking of a stiff joint.",
+   "p": 14,
+   "t": "mcq"
+  },
+  {
+   "id": "term-musculoskeletal-q15",
+   "n": 15,
+   "keep": false,
+   "q": "Aching pain in the lumbar region of the back is:",
+   "c": [
+    "Lumbago",
+    "Sciatica",
+    "Arthralgia",
+    "Myalgia"
+   ],
+   "a": 0,
+   "w": "Lumbago = aching pain in the lumbar region of back.",
+   "p": 14,
+   "t": "mcq"
+  },
+  {
+   "id": "term-musculoskeletal-q16",
+   "n": 16,
+   "keep": false,
+   "q": "A malignant muscular tumour is:",
+   "c": [
+    "Myoma",
+    "Myosarcoma",
+    "Myositis",
+    "Myoplasty"
+   ],
+   "a": 1,
+   "w": "Myosarcoma = malignant muscular tumour؛ Myoma = benign muscular tumour.",
+   "p": 16,
+   "t": "mcq"
+  },
+  {
+   "id": "term-musculoskeletal-q17",
+   "n": 17,
+   "keep": false,
+   "q": "Purposeless, excessive, involuntary movements are:",
+   "c": [
+    "Tremors",
+    "Hyperkinesia",
+    "Cramp",
+    "Hypotonia"
+   ],
+   "a": 1,
+   "w": "Hyperkinesia = purposeless, excessive, involuntary movements.",
+   "p": 17,
+   "t": "mcq"
+  },
+  {
+   "id": "term-musculoskeletal-q18",
+   "n": 18,
+   "keep": false,
+   "q": "Reduced muscle tension associated with muscular atrophy is:",
+   "c": [
+    "Hyperkinesia",
+    "Hypotonia",
+    "Tremors",
+    "Cramp"
+   ],
+   "a": 1,
+   "w": "Hypotonia = reduced muscle tension associated with muscular atrophy.",
+   "p": 17,
+   "t": "mcq"
+  },
+  {
+   "id": "term-musculoskeletal-q19",
+   "n": 19,
+   "keep": false,
+   "q": "Whiplash injury of the neck involves:",
+   "c": [
+    "Only the skin and muscles of the neck",
+    "The bones, joints and intervertebral disks of the cervical spine",
+    "The thoracic vertebrae only",
+    "The lumbar spine and sacrum"
+   ],
+   "a": 1,
+   "w": "Whiplash = compression of cervical spine involving bones, joints and intervertebral disks due to forceful rapid back-and-forth movement.",
+   "p": 9,
+   "t": "mcq"
+  },
+  {
+   "id": "term-musculoskeletal-q20",
+   "n": 20,
+   "keep": false,
+   "q": "Which of these is a function of the skeletal system?",
+   "c": [
+    "Producing blood cells",
+    "Producing hormones",
+    "Digesting nutrients",
+    "Filtering air"
+   ],
+   "a": 0,
+   "w": "من وظايف الجهاز الهيكلي: support, protection, movement, store nutrients, and produce blood cells.",
+   "p": 4,
+   "t": "mcq"
+  }
+ ]
+}

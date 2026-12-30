@@ -80,6 +80,191 @@
    "n": 15,
    "f": "Phobia",
    "b": "Any morbid fear; a symptom of anxiety"
+  },
+  {
+   "n": 16,
+   "f": "Polyneuritis / polyneuropathy",
+   "b": "Widespread neural lesions due to nutritional deficiencies, especially vitamin B complex, with pain and paresthesia"
+  },
+  {
+   "n": 17,
+   "f": "Sciatic neuritis / sciatica",
+   "b": "Very painful inflammation of the sciatic nerve"
+  },
+  {
+   "n": 18,
+   "f": "Ganglionectomy",
+   "b": "Excision of a ganglion"
+  },
+  {
+   "n": 19,
+   "f": "Neurectomy",
+   "b": "Excision of a nerve or of a lesion of a nerve"
+  },
+  {
+   "n": 20,
+   "f": "Neuroplasty",
+   "b": "Plastic repair of a nerve"
+  },
+  {
+   "n": 21,
+   "f": "Neurotomy",
+   "b": "Transection of a nerve"
+  },
+  {
+   "n": 22,
+   "f": "Sympathectomy",
+   "b": "Excision of part of a sympathetic nerve"
+  },
+  {
+   "n": 23,
+   "f": "Anencephalus",
+   "b": "Absence of brain"
+  },
+  {
+   "n": 24,
+   "f": "Brain tumour / intracranial tumour",
+   "b": "Benign or malignant space-occupying brain lesion"
+  },
+  {
+   "n": 25,
+   "f": "Metastatic brain tumour",
+   "b": "Most primary tumours may metastasise to the brain, especially breast and lung tumours"
+  },
+  {
+   "n": 26,
+   "f": "Meningioma",
+   "b": "Neoplasm arising from the covering membrane of the brain"
+  },
+  {
+   "n": 27,
+   "f": "Cerebral concussion",
+   "b": "Transient state of unconsciousness following head injury, as a result of damage to the brain stem"
+  },
+  {
+   "n": 28,
+   "f": "Cerebrovascular disease",
+   "b": "Any disorder of the cerebral blood vessels"
+  },
+  {
+   "n": 29,
+   "f": "Cerebrovascular stroke",
+   "b": "Neurologic disorder caused by thrombosis, embolism or haemorrhage"
+  },
+  {
+   "n": 30,
+   "f": "Haemorrhagic stroke",
+   "b": "Haemorrhage: blood leaks into the brain tissue"
+  },
+  {
+   "n": 31,
+   "f": "Ischaemic stroke",
+   "b": "A clot stops the blood supply to an area of the brain"
+  },
+  {
+   "n": 32,
+   "f": "Cerebral embolism",
+   "b": "Sudden occlusion of a cerebral blood vessel by a circulatory embolus (air bubble, blood clot, fat cells or bacteria)"
+  },
+  {
+   "n": 33,
+   "f": "Cerebral thrombosis",
+   "b": "Formation of a thrombus within an intracranial artery leading to its occlusion"
+  },
+  {
+   "n": 34,
+   "f": "Intracranial haematoma",
+   "b": "Local mass of extravasated blood formed after an intracranial haemorrhage"
+  },
+  {
+   "n": 35,
+   "f": "Cerebral ischaemia",
+   "b": "Damage of the brain resulting from diminished cerebral blood flow"
+  },
+  {
+   "n": 36,
+   "f": "Cerebral infarction",
+   "b": "Local necrosis of brain tissue due to loss of blood supply"
+  },
+  {
+   "n": 37,
+   "f": "Epilepsy",
+   "b": "Convulsion disorder consisting of recurrent seizures and impaired consciousness"
+  },
+  {
+   "n": 38,
+   "f": "Meningitis",
+   "b": "Inflammation of the meninges resulting from infection"
+  },
+  {
+   "n": 39,
+   "f": "Microcephalus",
+   "b": "Abnormally small head"
+  },
+  {
+   "n": 40,
+   "f": "Craniectomy",
+   "b": "Removal of part of the skull bone"
+  },
+  {
+   "n": 41,
+   "f": "Analgesia",
+   "b": "Loss of the normal sense of pain"
+  },
+  {
+   "n": 42,
+   "f": "Anaesthesia",
+   "b": "Loss of sensation"
+  },
+  {
+   "n": 43,
+   "f": "Aphasia",
+   "b": "Difficulty in the use or understanding of words"
+  },
+  {
+   "n": 44,
+   "f": "Aura",
+   "b": "Set of symptoms that make the patient aware of a pending epileptic seizure or migraine"
+  },
+  {
+   "n": 45,
+   "f": "Coma",
+   "b": "State of unconsciousness"
+  },
+  {
+   "n": 46,
+   "f": "Paraplegia",
+   "b": "Paralysis of the lower limbs and lower trunk"
+  },
+  {
+   "n": 47,
+   "f": "Mental retardation",
+   "b": "Abnormally low intellectual functioning from birth, e.g. hypothyroidism"
+  },
+  {
+   "n": 48,
+   "f": "Neurosis",
+   "b": "Disorder in which the dominant trait is anxiety"
+  },
+  {
+   "n": 49,
+   "f": "Psychosis",
+   "b": "A major mental illness in which intellectual function is impaired to a degree that the patient cannot meet the ordinary demands of life"
+  },
+  {
+   "n": 50,
+   "f": "Agitation",
+   "b": "Chronic restlessness"
+  },
+  {
+   "n": 51,
+   "f": "Amnesia",
+   "b": "A loss of memory, pathological in nature"
+  },
+  {
+   "n": 52,
+   "f": "Hallucination",
+   "b": "False sensory perception without an actual external stimulus; auditory, visual or tactile; a major symptom of psychosis"
   }
  ]
 }
