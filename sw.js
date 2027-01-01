@@ -3,7 +3,7 @@
    new deploy is visible on the next load instead of the load after it.
    The lecture files are never cached here: they stream from the site, and a
    shelf of whole PDFs would fill the phone's storage for no gain. */
-const CACHE = 'pharma-hub-v154';
+const CACHE = 'pharma-hub-v155';
 const SHELL = [
   '/', '/subjects', '/subject', '/search', '/status', '/about', '/deck', '/404',
   '/guide', '/study', '/quiz', '/cards', '/progress', '/tools', '/sheet', '/grades', '/favs', '/glossary', '/timeline', '/card', '/review', '/mock',
@@ -15,15 +15,7 @@ const SHELL = [
 ];
 
 self.addEventListener('install', (event) => {
-  /* One file that cannot be fetched must not throw the whole install away: a
-     failed addAll leaves no worker at all, and without a worker Chrome will not
-     offer to install the site. Each entry is cached on its own, and the misses
-     are simply picked up on a later visit. */
-  event.waitUntil(
-    caches.open(CACHE)
-      .then((c) => Promise.all(SHELL.map((u) => c.add(u).catch(() => {}))))
-      .then(() => self.skipWaiting())
-  );
+  event.waitUntil(caches.open(CACHE).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting()));
 });
 
 self.addEventListener('activate', (event) => {
