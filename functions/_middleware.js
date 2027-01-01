@@ -58,6 +58,9 @@ function lockPage(next) {
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex">
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#080D1B">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
 <title>PHARMA HUB · الدخول</title>
 <style>
   :root{--bg:#080D1B;--cyan:#00E5FF;--purple:#A855F7;--text:#E8EEFF;--dim:#8B97BA;--line:rgba(120,140,190,.22)}
