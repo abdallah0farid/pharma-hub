@@ -70,10 +70,13 @@ export async function onRequestPost(context) {
 
   if (!same(u, wantUser) || !same(p, wantPass)) return json({ ok: false }, 401);
 
-  /* a browser-session cookie: it ends when the browser session ends */
-  const exp = Math.floor(Date.now() / 1000) + 60 * 60 * 24 * 365;
+  /* 45 days on that device, the same life the middleware documents. A session
+     cookie would drop the login when Chrome is closed, and the installed app
+     would open on the lock page instead of the library. */
+  const life = 60 * 60 * 24 * 45;
+  const exp = Math.floor(Date.now() / 1000) + life;
   const sig = await sign(secret, 'v1.' + exp);
-  const cookie = `${COOKIE}=${exp}.${sig}; Path=/; HttpOnly; Secure; SameSite=Lax`;
+  const cookie = `${COOKIE}=${exp}.${sig}; Path=/; HttpOnly; Secure; SameSite=Lax; Max-Age=${life}`;
   return json({ ok: true }, 200, { 'set-cookie': cookie });
 }
 

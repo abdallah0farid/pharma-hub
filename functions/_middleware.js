@@ -153,6 +153,11 @@ function lockPage(next) {
   });
 })();
 </script>
+<script>
+  // the worker is public, so the lock screen can start installing it: by the time
+  // the password is in, Chrome already has what it needs to offer the install
+  try { if ('serviceWorker' in navigator) navigator.serviceWorker.register('/sw.js').catch(function(){}); } catch (e) {}
+</script>
 </body>
 </html>`;
   return new Response(html, {

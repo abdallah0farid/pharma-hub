@@ -95,6 +95,7 @@ const PH = (() => {
       'install.later': 'Not now',
       'install.by': 'Abdallah Farid',
       'install.iosSteps': 'On iPhone: open this page in Safari, tap Share, then “Add to Home Screen”.',
+      'install.androidSteps': 'On Android in Chrome: tap the ⋮ menu at the top right, then “Install app” (or “Add to Home screen”).',
       'deck.trackOriginal': 'Original audio',
       'deck.trackNarration': 'AI explanation',
       'deck.prev': 'Prev',
@@ -328,6 +329,7 @@ const PH = (() => {
       'install.later': 'مش دلوقتي',
       'install.by': 'Abdallah Farid',
       'install.iosSteps': 'على الآيفون: افتح الصفحة دي في سفاري، دوس زر المشاركة، وبعدين «إضافة إلى الشاشة الرئيسية».',
+      'install.androidSteps': 'على أندرويد في كروم: دوس على قائمة ⋮ فوق على اليمين، وبعدين «تثبيت التطبيق» (أو «إضافة إلى الشاشة الرئيسية»).',
       'deck.trackOriginal': 'الصوت الأصلي',
       'deck.trackNarration': 'شرح AI',
       'deck.prev': 'السابق',
@@ -2265,10 +2267,11 @@ const PH = (() => {
     setupTheme();
 
     // PWA: the service worker makes it installable and keeps it working offline.
+    // It registers straight away, not on load: Chrome only offers the install
+    // prompt on a page the worker already controls, and waiting for every image
+    // before registering cost the first visit its install prompt.
     if ('serviceWorker' in navigator && location.protocol === 'https:') {
-      window.addEventListener('load', () => {
-        navigator.serviceWorker.register('sw.js').catch(() => {});
-      });
+      navigator.serviceWorker.register('sw.js').catch(() => {});
     }
     setupInstall();
   }
@@ -2279,14 +2282,14 @@ const PH = (() => {
      comes back after he installs or says not now. */
   function setupInstall() {
     const standalone = (window.matchMedia && window.matchMedia('(display-mode: standalone)').matches) || navigator.standalone === true;
+    if (standalone) return;
     let off = false;
     try { off = localStorage.getItem('ph.install') === 'off'; } catch (e) {}
-    if (standalone || off) return;
     /* Once per visit is enough: after the first page it has been seen, and it
        must not follow him from page to page while he is reading. */
     let seen = false;
     try { seen = sessionStorage.getItem('ph.installShown') === '1'; } catch (e) {}
-    if (seen) return;
+    if (off) seen = true;
     const ua = navigator.userAgent || '';
     const isIOS = /iPad|iPhone|iPod/.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
     let deferred = null;
@@ -2294,8 +2297,8 @@ const PH = (() => {
 
     function remember() { try { localStorage.setItem('ph.install', 'off'); } catch (e) {} }
     function close() { if (card) { card.remove(); card = null; } }
-    function render(kind) {
-      try { if (localStorage.getItem('ph.install') === 'off') return; } catch (e) {}
+    function render(kind, force) {
+      if (!force) { try { if (localStorage.getItem('ph.install') === 'off') return; } catch (e) {} }
       close();
       const wrap = document.createElement('div');
       wrap.className = 'install-sheet';
@@ -2306,8 +2309,9 @@ const PH = (() => {
             <p>${t('install.body')}</p>
             <p class="install-by">${t('install.by')}</p>
             ${kind === 'ios' ? `<p class="install-steps">${t('install.iosSteps')}</p>` : ''}
+            ${kind === 'manual' ? `<p class="install-steps">${t('install.androidSteps')}</p>` : ''}
             <div class="install-actions">
-              ${kind === 'ios' ? '' : `<button class="btn btn-sm btn-primary" data-install-go>${t('install.cta')}</button>`}
+              ${kind === 'native' && deferred ? `<button class="btn btn-sm btn-primary" data-install-go>${t('install.cta')}</button>` : ''}
               <button class="btn btn-sm btn-ghost" data-install-close>${t('install.later')}</button>
             </div>
           </div>
@@ -2315,7 +2319,12 @@ const PH = (() => {
       document.body.appendChild(wrap);
       card = wrap;
       try { sessionStorage.setItem('ph.installShown', '1'); } catch (e) {}
-      $('[data-install-close]', wrap).addEventListener('click', () => { remember(); close(); });
+      $('[data-install-close]', wrap).addEventListener('click', () => {
+        // opening it from the header button is a deliberate ask: closing it then
+        // is not a "not now" for the whole feature
+        if (kind !== 'manual') remember();
+        close();
+      });
       const go = $('[data-install-go]', wrap);
       if (go) go.addEventListener('click', async () => {
         if (!deferred) { remember(); close(); return; }
@@ -2334,10 +2343,29 @@ const PH = (() => {
       if (isIOS) return;
       e.preventDefault();
       deferred = e;
-      setTimeout(() => { if (!card) render('native'); }, 2200);
+      setTimeout(() => { if (!card && !seen) render('native'); }, 2200);
     });
     window.addEventListener('appinstalled', () => { remember(); close(); });
-    if (isIOS) setTimeout(() => { if (!card && !deferred) render('ios'); }, 2600);
+    if (isIOS && !seen) setTimeout(() => { if (!card && !deferred) render('ios'); }, 2600);
+
+    /* A way in that does not depend on the browser's own prompt: the header
+       button is there on every page, and when Chrome has not offered its
+       prompt it shows the menu steps instead of nothing. */
+    const box = document.querySelector('.nav-right');
+    if (box && !box.querySelector('[data-install-open]')) {
+      const b = document.createElement('button');
+      b.className = 'icon-btn';
+      b.setAttribute('data-install-open', '');
+      b.setAttribute('aria-label', t('install.title'));
+      b.title = t('install.title');
+      b.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v10"/><path d="m8 10.5 4 4 4-4"/><path d="M5 19.5h14"/></svg>';
+      box.insertBefore(b, box.firstChild);
+      b.addEventListener('click', () => {
+        if (deferred) render('native', true);
+        else render(isIOS ? 'ios' : 'manual', true);
+      });
+      document.addEventListener('ph:lang', () => { b.title = t('install.title'); b.setAttribute('aria-label', t('install.title')); });
+    }
   }
 
   /* ------------------------------ file chooser ------------------------------ */
